@@ -1,5 +1,5 @@
 {
-  "news_updated_at": "2026-11-29T21:20:03.453763+00:00",
+  "news_updated_at": "2026-11-29T21:59:35.335778+00:00",
   "editorial_updated_at": "2026-11-29T20:30:08.224926+01:00",
   "translations_updated_at": "2026-11-29T20:35:40.418796+00:00",
   "feed_total": 120,
@@ -12,7 +12,7 @@
   "pending_total": 125,
   "pending_filtered_out": 113,
   "editorial_verde": 0,
-  "editorial_galben": 34,
+  "editorial_galben": 33,
   "editorial_rosu": 41,
   "pending": [
     {
@@ -618,11 +618,119 @@
   ],
   "recent_news": [
     {
+      "title": "Malore sugli spalti durante la finale di Coppa Davis: partita poi ripresa dopo pochi minuti",
+      "category": "Italia",
+      "published": "2026-11-29T21:54:49+00:00",
+      "url": "https://www.ilrestodelcarlino.it/bologna/cronaca/malore-sugli-spalti-snu1edxn",
+      "source": "Il Resto del Carlino",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "La Spagna in massa al voto. Esulta il Pp: 'Vinceremo le elezioni e Feijoo sarà premier'",
+      "category": "Italia",
+      "published": "2026-11-29T21:51:26+00:00",
+      "url": "https://www.ansa.it/sito/notizie/mondo/2026/11/29/la-spagna-in-massa-al-voto.-esulta-il-pp-vinceremo-le-elezioni-e-feijoo-sara-premier_ad0e153d-a7d0-4876-8e0e-da8e2e5fca05.html",
+      "source": "ANSA",
+      "status": "galben",
+      "words": 0
+    },
+    {
+      "title": "Meloni îi felicită pe „prietenii săi” de la PP și Vox după alegerile din Spania. Premierul italian le-a urat „un start de succes”",
+      "category": "România",
+      "published": "2026-11-29T21:47:48+00:00",
+      "url": "https://hotnews.ro/meloni-ii-felicita-pe-prietenii-sai-de-la-pp-si-vox-dupa-alegerile-din-spania-premierul-italian-le-a-urat-un-start-de-succes-2417580",
+      "source": "HotNews",
+      "status": "galben",
+      "words": 0
+    },
+    {
+      "title": "La finale di Coppa Davis, Il doppio è decisivo. Musetti e Vavassori sfidano Granollers e Alcaraz DIRETTA e FOTO",
+      "category": "Italia",
+      "published": "2026-11-29T21:46:45+00:00",
+      "url": "https://www.ansa.it/sito/notizie/sport/tennis/speciali/coppa-davis/2026/11/29/la-finale-di-coppa-davis-il-doppio-e-decisivo.-musetti-e-vavassori-sfidano-granollers-e-alcaraz_7dd75615-d982-4935-8e0d-81d0135ef0b0.html",
+      "source": "ANSA",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Jensen Huang scheduled to testify before Congress this week",
+      "category": "Tehnologie",
+      "published": "2026-11-29T21:43:48+00:00",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+      "source": "The Verge",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Serie A: il Como batte la Juventus 3-0, bianconeri in 10 dal 5' CRONACA e  FOTO",
+      "category": "Italia",
+      "published": "2026-11-29T21:41:34+00:00",
+      "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/11/29/serie-a-il-como-batte-la-juventus-3-0-bianconeri-in-10-dal-5-cronaca-e-foto_92d9fdbb-26a5-44a3-ab10-13dd5b4ed029.html",
+      "source": "ANSA",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Elezioni in Spagna, Feijoo batte Sanchez e la maggioranza va alla destra. Congratulazioni di Meloni: \"Auguri, amici\"",
+      "category": "Italia",
+      "published": "2026-11-29T21:40:00+00:00",
+      "url": "https://www.today.it/europa/attualita/elezioni-spagna-risultati-affluenza-ultime-notizie.html",
+      "source": "Today",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Alegeri generale în Spania: conservatorii din Partidul Popular au câștigat și vor putea guverna alături de partidul de extremă dreapta",
+      "category": "România",
+      "published": "2026-11-29T21:36:57+00:00",
+      "url": "https://www.libertatea.ro/stiri/alegeri-generale-in-spania-peste-386-milioane-de-cetateni-voteaza-intr-un-scrutin-decisiv-care-ar-putea-aduce-extrema-dreapta-la-guvernare-wyj5tw4",
+      "source": "Libertatea",
+      "status": "galben",
+      "words": 0
+    },
+    {
+      "title": "Alegeri în Spania: Prezență considerabilă la urne. Conservatorii câştigă, dar au nevoie de extrema dreaptă pentru a guverna (sondaje)",
+      "category": "România",
+      "published": "2026-11-29T21:34:35+00:00",
+      "url": "https://www.digi24.ro/stiri/externe/spania-merge-la-urne-intrebarea-este-cine-poate-decide-viitorul-guvern-sondajele-anunta-o-lupta-stransa-intre-stanga-si-dreapta-4057499",
+      "source": "Digi24",
+      "status": "galben",
+      "words": 0
+    },
+    {
+      "title": "🔴 Spain election live: Right-wing parties on course to win parliamentary majority, end Sanchez era",
+      "category": "Mondo",
+      "published": "2026-11-29T21:34:33+00:00",
+      "url": "https://www.france24.com/en/europe/20261129-live-results-spain-snap-election-mass-turnout-far-right-sight-power-sanchez",
+      "source": "France 24",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Tradiții străvechi în Noaptea Sfântului Andrei. De ce se pune usturoi la uși și ferestre și care este originea superstițiilor românești",
+      "category": "România",
+      "published": "2026-11-29T21:33:25+00:00",
+      "url": "https://adevarul.ro/stiri-interne/societate/traditii-stravechi-in-noaptea-sfantului-andrei-de-2574695.html",
+      "source": "Adevărul",
+      "status": "roșu",
+      "words": 0
+    },
+    {
       "title": "Albania: Clashes erupt for second day as protesters demand PM's resignation",
       "category": "Mondo",
       "published": "2026-11-29T21:18:28+00:00",
       "url": "https://www.euronews.com/video/2026/11/29/albania-clashes-erupt-for-second-day-as-protesters-demand-pms-resignation",
       "source": "Euronews English",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "VIDEO Zăpadă înaltă de 2 metri pe unele zone ale drumului național DN 65E, în județul Teleorman",
+      "category": "România",
+      "published": "2026-11-29T21:18:00+00:00",
+      "url": "https://www.profit.ro/stiri/social/video-zapada-inalta-de-2-metri-pe-unele-zone-ale-drumului-national-dn-65e-in-judetul-teleorman-23018962?utm_source=Rss&utm_medium=Referral&utm_campaign=Cross",
+      "source": "Profit.ro",
       "status": "roșu",
       "words": 0
     },
@@ -633,6 +741,33 @@
       "url": "https://www.france24.com/en/middle-east/20261129-israel-pilot-deployment-gaza-stabilisation-force-disarming-hamas-ceasefire-civilians",
       "source": "France 24",
       "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "‘Patently false’: SpaceX denies claims that Iran used Starlink to attack US",
+      "category": "Mondo",
+      "published": "2026-11-29T21:14:23+00:00",
+      "url": "https://www.aljazeera.com/news/2026/11/29/patently-false-spacex-denies-claims-that-iran-used-starlink-to-attack-us?traffic_source=rss",
+      "source": "Al Jazeera English",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Egypt football fans pay tribute to victims of road tragedy",
+      "category": "Mondo",
+      "published": "2026-11-29T21:13:20+00:00",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/egypt-football-fans-pay-tribute-to-victims-of-road-tragedy?traffic_source=rss",
+      "source": "Al Jazeera English",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Circulația trenurilor spre și dinspre Aeroportul Otopeni, întreruptă temporar după ce o garnitură s-a defectat și a scos fum între Pajura și Mogoșoaia",
+      "category": "România",
+      "published": "2026-11-29T21:10:37+00:00",
+      "url": "https://www.libertatea.ro/stiri/circulatia-trenurilor-aeroportul-otopeni-intrerupta-temporar-tren-defect-fum-mogosoaia-e2hh3be",
+      "source": "Libertatea",
+      "status": "galben",
       "words": 0
     },
     {
@@ -699,15 +834,6 @@
       "words": 0
     },
     {
-      "title": "La finale di Coppa Davis, Il doppio è decisivo. Musetti e Vavassori sfidano Granollers e Alcaraz DIRETTA e FOTO",
-      "category": "Italia",
-      "published": "2026-11-29T20:55:25+00:00",
-      "url": "https://www.ansa.it/sito/notizie/sport/tennis/speciali/coppa-davis/2026/11/29/la-finale-di-coppa-davis-il-doppio-e-decisivo.-musetti-e-vavassori-sfidano-granollers-e-alcaraz_7dd75615-d982-4935-8e0d-81d0135ef0b0.html",
-      "source": "ANSA",
-      "status": "roșu",
-      "words": 0
-    },
-    {
       "title": "Maccio Capatonda in \"Spettacolo Teatrale\"",
       "category": "Italia",
       "published": "2026-11-29T20:51:53+00:00",
@@ -749,6 +875,15 @@
       "published": "2026-11-29T20:48:33+00:00",
       "url": "https://www.digi24.ro/stiri/ministrul-dezvoltarii-le-cere-primarilor-sa-mearga-din-poarta-in-poarta-reforma-administrativa-nu-se-face-din-birou-4058033",
       "source": "Digi24",
+      "status": "galben",
+      "words": 0
+    },
+    {
+      "title": "Clădirile și străzile emblematice din București au fost decorate pentru Crăciun. Capitala este luminată de aproape milioane de beculețe colorate",
+      "category": "România",
+      "published": "2026-11-29T20:47:02+00:00",
+      "url": "https://www.libertatea.ro/stiri/cladirile-si-strazile-emblematice-din-bucuresti-au-fost-decorate-pentru-craciun-capitala-este-luminata-de-aproape-milioane-de-beculete-colorate-gjw6f65",
+      "source": "Libertatea",
       "status": "galben",
       "words": 0
     },
@@ -852,30 +987,12 @@
       "words": 0
     },
     {
-      "title": "Spain swings right in election, early results suggest",
-      "category": "Mondo",
-      "published": "2026-11-29T20:22:31+00:00",
-      "url": "https://www.politico.eu/article/spain-swings-right-in-election-early-results-suggest/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-      "source": "POLITICO Europe",
-      "status": "roșu",
-      "words": 0
-    },
-    {
       "title": "Horaţiu Moldovan, atac la Rogobete: Propunerea de a limita activitatea medicilor din privat e şocantă şi profund discriminatorie",
       "category": "România",
       "published": "2026-11-29T20:21:28+00:00",
       "url": "https://www.digi24.ro/stiri/actualitate/politica/horatiu-moldovan-atac-la-rogobete-propunerea-de-a-limita-activitatea-medicilor-din-privat-e-socanta-si-profund-discriminatorie-4058013",
       "source": "Digi24",
       "status": "galben",
-      "words": 0
-    },
-    {
-      "title": "Estonia - Closing the Russian Border: Fair or Folly?",
-      "category": "Mondo",
-      "published": "2026-11-29T20:20:21+00:00",
-      "url": "https://www.france24.com/en/tv-shows/spotlight/20261129-estonia-closing-the-russian-border-fair-or-folly",
-      "source": "France 24",
-      "status": "roșu",
       "words": 0
     },
     {
@@ -888,56 +1005,11 @@
       "words": 0
     },
     {
-      "title": "Ukraine: Deadly attacks hit residential buildings in Zaporizhzhia and Odesa",
-      "category": "Mondo",
-      "published": "2026-11-29T20:19:01+00:00",
-      "url": "https://www.euronews.com/video/2026/11/29/ukraine-deadly-attacks-hit-residential-buildings-in-zaporizhzhia-and-odesa",
-      "source": "Euronews English",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "14 tineri români, premiați la Paris de Ziua Națională / Ambasada României a lansat premiul „Génération Excellence”",
-      "category": "România",
-      "published": "2026-11-29T20:17:15+00:00",
-      "url": "https://www.g4media.ro/14-tineri-romani-premiati-paris-generation-excellence.html",
-      "source": "G4Media",
-      "status": "galben",
-      "words": 0
-    },
-    {
       "title": "Gli addetti alla sosta in sciopero per 4 giorni a Bologna: “Venga riconosciuta la nostra professionalità”",
       "category": "Italia",
       "published": "2026-11-29T20:16:43+00:00",
       "url": "https://www.ilrestodelcarlino.it/bologna/economia/addetti-sosta-sciopero-ufnkces6",
       "source": "Il Resto del Carlino",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Alegeri în Spania: Prezență considerabilă la urne. Conservatorii câştigă, dar au nevoie de extrema dreaptă pentru a guverna (sondaje)",
-      "category": "România",
-      "published": "2026-11-29T20:12:18+00:00",
-      "url": "https://www.digi24.ro/stiri/externe/spania-merge-la-urne-intrebarea-este-cine-poate-decide-viitorul-guvern-sondajele-anunta-o-lupta-stransa-intre-stanga-si-dreapta-4057499",
-      "source": "Digi24",
-      "status": "galben",
-      "words": 0
-    },
-    {
-      "title": "Alegeri generale în Spania: conservatorii sunt învingători, potrivit primelor proiecții, dar nu pot guverna fără extrema dreaptă. Partidul lui Pedro Sanchez, pe locul 2",
-      "category": "România",
-      "published": "2026-11-29T20:11:56+00:00",
-      "url": "https://www.libertatea.ro/stiri/alegeri-generale-in-spania-peste-386-milioane-de-cetateni-voteaza-intr-un-scrutin-decisiv-care-ar-putea-aduce-extrema-dreapta-la-guvernare-wyj5tw4",
-      "source": "Libertatea",
-      "status": "galben",
-      "words": 0
-    },
-    {
-      "title": "China recrutează specialiști AI pentru mediul rural. Ce avantaje le promite „nomazilor digitali\"",
-      "category": "România",
-      "published": "2026-11-29T20:11:25+00:00",
-      "url": "https://adevarul.ro/stiri-externe/in-lume/china-recruteaza-specialisti-ai-pentru-mediul-2575437.html",
-      "source": "Adevărul",
       "status": "roșu",
       "words": 0
     },
@@ -951,38 +1023,11 @@
       "words": 0
     },
     {
-      "title": "Exit-poll alegeri parlamentare Spania 2026: Partidul Popular câștigă scrutinul, dar are nevoie de extrema dreaptă Vox pentru majoritatea în Parlament",
-      "category": "România",
-      "published": "2026-11-29T20:08:21+00:00",
-      "url": "https://www.libertatea.ro/stiri/rezultate-exit-poll-alegeri-parlamentare-spania-2026-partidul-popular-vox-pedro-sanchez-czj90tq",
-      "source": "Libertatea",
-      "status": "galben",
-      "words": 0
-    },
-    {
-      "title": "Cum devorează Putin averile oligarhilor săi: confiscările au devenit masive pentru finanțarea războiului cu Ucraina",
-      "category": "România",
-      "published": "2026-11-29T20:08:07+00:00",
-      "url": "https://www.digi24.ro/stiri/externe/rusia/cum-devoreaza-putin-averile-oligarhilor-sai-confiscarile-au-devenit-masive-pentru-finantarea-razboiului-cu-ucraina-4057935",
-      "source": "Digi24",
-      "status": "galben",
-      "words": 0
-    },
-    {
       "title": "Kolo Muani espulso dopo 5’ in Como-Juventus: cosa è successo",
       "category": "Italia",
       "published": "2026-11-29T20:07:31+00:00",
       "url": "https://www.repubblica.it/sport/calcio/serie-a/2026/11/29/news/kolo_muani_espulsione_como_juventus_cosa_e_successo-425759470/",
       "source": "la Repubblica",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Cât câștigă Transgaz din Republica Moldova. Veniturile companiei au crescut cu peste 53 de milioane de lei",
-      "category": "România",
-      "published": "2026-11-29T20:07:11+00:00",
-      "url": "https://adevarul.ro/economie/cat-castiga-transgaz-din-republica-moldova-2575438.html",
-      "source": "Adevărul",
       "status": "roșu",
       "words": 0
     },
@@ -1014,56 +1059,11 @@
       "words": 0
     },
     {
-      "title": "Suspans până la sfârșit. Ce ne spun cifrele aflate după închiderea urnelor în alegerile cruciale din Spania",
-      "category": "România",
-      "published": "2026-11-29T20:01:01+00:00",
-      "url": "https://hotnews.ro/suspans-pana-la-sfarsit-ce-ne-spun-cifrele-aflate-dupa-inchiderea-urnelor-in-alegerile-cruciale-din-spania-2417376",
-      "source": "HotNews",
-      "status": "galben",
-      "words": 0
-    },
-    {
-      "title": "Qobuz is my streaming service of choice and it’s on sale during Cyber Monday",
-      "category": "Tehnologie",
-      "published": "2026-11-29T20:00:00+00:00",
-      "url": "https://www.theverge.com/gadgets/1045951/qobuz-cyber-monday-2026-deal-sale",
-      "source": "The Verge",
-      "status": "roșu",
-      "words": 0
-    },
-    {
       "title": "Morris si accende nel finale e la Fortitudo vola: arriva la sesta vittoria consecutiva",
       "category": "Italia",
       "published": "2026-11-29T19:59:10+00:00",
       "url": "https://www.ilrestodelcarlino.it/bologna/sport/fortitudo/morris-si-accende-nel-finale-e-la-fortitudo-vola-arriva-la-sesta-vittoria-consecutiva-d821da61",
       "source": "Il Resto del Carlino",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Uomini e donne, dopo 4 anni di silenzio Salvatore annuncia l'annullamento del matrimonio con Teresa e chiede un confronto",
-      "category": "Italia",
-      "published": "2026-11-29T19:56:00+00:00",
-      "url": "https://www.today.it/gossip/vip/uomini-donne-salvatore-teresa-annullamento-matrimonio.html",
-      "source": "Today",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Il Papa ai giovani: 'Un inganno il vostro migliore amico sia un chatbot'",
-      "category": "Italia",
-      "published": "2026-11-29T19:53:10+00:00",
-      "url": "https://www.ansa.it/vaticano/notizie/2026/11/29/il-papa-ad-acilia-visita-una-parrocchia-della-periferia-sud-di-roma_6999212f-6e10-4d50-a81b-8a776f94c842.html",
-      "source": "ANSA",
-      "status": "galben",
-      "words": 0
-    },
-    {
-      "title": "Chi è Alberto Nunez Feijoo, cosa vuole fare lo sfidante di Pedro Sanchez: carriera, famiglia e le controverse foto col narcotrafficante",
-      "category": "Italia",
-      "published": "2026-11-29T19:47:00+00:00",
-      "url": "https://www.today.it/europa/attualita/alberto-nunez-feijoo-chi-e-elezioni-spagna-foto-narcos.html",
-      "source": "Today",
       "status": "roșu",
       "words": 0
     },
@@ -1100,6 +1100,15 @@
       "published": "2026-11-29T17:54:29+00:00",
       "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQb2JsTTV6djktTlFDSUx2cXVWMmRQR0ZwYk91cWV1Wk4yZUgxbXdUVGFwa0ktMC1XUTc3Wl9ERmxMR3VlcnZUaGdxMWFZU0xtNnBoUXRVaWJoUU9hQUF4YUY2Q1lza0ppLTR3Q1R5YkhFZ2NNekFENWk3R3g3ZS15bkNZNXkzOVF0R0JJVFpfY0drd2lwWTlEdzU4cFFGZTBjVVQwLW1qekIwQ0lJbGlBSEVXZURlbThOaENCaHNGM2ZzZkJQd0U5QkNNcHFhOFBaWUoyUi0xREtwY2c2LU5GQTMwMjg3MEZHY1FqVTY0ZFg4UQ?oc=5",
       "source": "Formazione Anicia",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Minerva – La Scuola: trama, cast e uscita della nuova serie Netflix",
+      "category": "Cinema și seriale",
+      "published": "2026-11-29T17:23:35+00:00",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5LWVJVN1BhUGF0R1JZd0hrczhERmxuZUJMLTFPaVY1VEdsQXdFZEkxODdWc0xOajdCU0pGOVpLVUxWdnZMYzQ2ampqaThJZ213RUhFSnNNbmUxLVhlZ1BYQTg2NFhEdV92a29rOW5B?oc=5",
+      "source": "CorriereNerd.it",
       "status": "roșu",
       "words": 0
     },
@@ -1230,6 +1239,15 @@
       "words": 0
     },
     {
+      "title": "O seară cu prietenele s-a transformat într-o tragedie. O adolescentă de 14 ani a murit după ce a... - StiriDiaspora",
+      "category": "Diaspora",
+      "published": "2026-11-29T12:20:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOUFRSN2dvZmxDNjJ6ZzFCZHFsVFU5WHpUTnpiR2ltZlRHY2VIUnJLczNNNnM2dDFKVlV0MUtZVVM1eUR0RVQ0aGtiVXRfZFpqblJDbm1zLTRUbWc3bHNVeGd1TE5FcTdJTkRrOGJVWGdGNUJ0YmgwS2dnT1g5M0J1dW5rODhQcFJ6VTFvUkF1ZnNZbV9HY3dFdXRyOW9KdExram5pMlkzS3ZYS1A4Nzg4QzVULUNpLWZTMGxnWHk3cFZmSTRFVWg0QTNKLUlqOHpBaG5JaGlhaXJVY2JtLU9HTjBCTdIB6AFBVV95cUxQVkh6aEtZaEVjeU84X0VSTk1mRnROaFVjOTdsWi1vWUJzM1U2MGpXS0xocGRlR0ZodXNBMHVtSUd0NS0wMmdNbGhYYUZZaC1uQTZQVGdRZl91UW5vZE4zVmVMVTRfQkxUNXN4YmZHN1V",
+      "source": "StiriDiaspora",
+      "status": "roșu",
+      "words": 0
+    },
+    {
       "title": "ITET B. Pascal e Grani Digitali – Scuola e cultura d’impresa: la Regione Puglia presenta l’incubatore d’impresa del Pascal di Foggia a JOB&Orienta di Verona",
       "category": "Educație",
       "published": "2026-11-29T12:04:41+00:00",
@@ -1280,15 +1298,6 @@
       "published": "2026-11-29T11:29:38+00:00",
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPc0JLU002SWhqRG96QVppMFE2WWpPZmxkUXg2QjA2cWFCNy1OTm9XTlh5NkdiNUNrT1Zia3dUb1dGdExJZkY5alFpY3hzbXZjbHVIaTVDRWdKTUVnVmVpaFBSamFtakhOanoxZkVuU29qcmJiM0FvSExJdnhrcmw0ZA?oc=5",
       "source": "macitynet.it",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Minerva – La Scuola: trama, cast e uscita della nuova serie Netflix",
-      "category": "Cinema și seriale",
-      "published": "2026-11-29T11:22:54+00:00",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5LWVJVN1BhUGF0R1JZd0hrczhERmxuZUJMLTFPaVY1VEdsQXdFZEkxODdWc0xOajdCU0pGOVpLVUxWdnZMYzQ2ampqaThJZ213RUhFSnNNbmUxLVhlZ1BYQTg2NFhEdV92a29rOW5B?oc=5",
-      "source": "CorriereNerd.it",
       "status": "roșu",
       "words": 0
     },
@@ -1505,15 +1514,6 @@
       "published": "2026-11-28T17:10:27+00:00",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNajFTMTAyb2VvLUFXX3RGZHIwakJncEY2NjhyU2ZUekU3QkJESlFTR09IQVZmSG5YQkpFNm1BdVdSajN6a01DdklWVGRHcW5tWUd6SVhuemVDamZ1aUNiTHFhWDMzSXA4bVpYalRuekRrQ1l1ZXJ4U2hxckVvWGtsa1JYWDJEckhnRWF4QnZvdXJHN2xZbHZ2a3dQYw?oc=5",
       "source": "Informat.ro",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Videomessaggio del Ministro Tajani in occasione dell’inaugurazione della quarantesima edizione della Fiera del Libro di Guadalajara - Ministero degli Affari Esteri e della Cooperazione Internazionale",
-      "category": "Istituzioni",
-      "published": "2026-11-28T17:05:57+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxNa05tQmhvQlNZTjdsS3dQeEF3b3JwOE1TNHRQa1EzQk14X3BVdnRVMDQ1YVNENHJUY09xelBFOV90TXkyalMwMVFTMlZoMzU2T0dHdU5pc3NPVnRWT1N0REl1UGNEcjlYNUc4T2cyaFE2UFVjZ0lObEdqM0lqU09mNVMzMVdabTNEYzFUM2lVTWQyd1puVXpVOEFRbGwtZnplM3BfUWYxRU9waWMxQ0liWG9Ca0llNUR2RFZrQzg5RkRscnFXM1ppUDhyMHFnajhwcVJJLXdDUHhVZnprcDFvT1VQMjNQT2RaYmg4N2FXTUJwNHhXY01ZNGZmZ09CX1h4SHZzcnh6cnRGSm5xcVV4MnFzWG0ybEpoWmJtTV9ya2syVldCNTZKRDllNA?oc=5",
-      "source": "Ministero degli Esteri",
       "status": "roșu",
       "words": 0
     }
