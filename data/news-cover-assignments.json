@@ -1,14 +1,26 @@
 {
+  "https://www.ansa.it/sito/notizie/sport/calcio/2026/11/30/serie-a-il-milan-batte-il-cagliari-1-0_e790d5bb-f711-433d-bb8a-f40ffff405a8.html": {
+    "image": "./editorial-images/news-covers/rdi-sport-amatoriale.jpg",
+    "credit": "Copertina fotorealistica generata con IA; immagine di contesto, non la fotografia dell’evento.",
+    "matched_description": "Partita di calcio amatoriale, scena sportiva riutilizzabile",
+    "selection": "subject-matched-v3"
+  },
+  "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/": {
+    "image": "./editorial-images/news-covers/rdi-biblioteca-robotica-industriale.jpg",
+    "credit": "Copertina fotorealistica generata con IA; immagine di contesto, non la fotografia dell’evento.",
+    "matched_description": "Ingegneri testano un braccio robotico",
+    "selection": "subject-matched-v3"
+  },
+  "https://www.theverge.com/gadgets/1046057/best-cyber-monday-deals-2026-tech-gadgets-gift-ideas": {
+    "image": "./editorial-images/news-covers/rdi-biblioteca-sicurezza-informatica.jpg",
+    "credit": "Copertina fotorealistica generata con IA; immagine di contesto, non la fotografia dell’evento.",
+    "matched_description": "Tecnico monitora sistemi informatici in ufficio",
+    "selection": "subject-matched-v3"
+  },
   "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5DaFQ0Uk5hUHZUR3R3S1JINVZid3BBbU5BbzcyNXo5WEJGYThKVENUMDNYZ0hFbUhmb1BOd3VHVlU0NzBIdWotNDFDOTRLZjNwSmc?oc=5": {
     "image": "./editorial-images/news-covers/rdi-biblioteca-allenamento-calcio.jpg",
     "credit": "Copertina fotorealistica generata con IA; immagine di contesto, non la fotografia dell’evento.",
     "matched_description": "Squadra amatoriale si allena su un campo di calcio",
-    "selection": "subject-matched-v3"
-  },
-  "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5lWWNKZTU1Y3FKaEI5SG5xb085cE55Smo3SmdiVXl3WVlsaTh0eDdyNVZ0WTYzTndlV2hSV3FXZXhmWVh2R3c5cGFMV0FZQktNUGc?oc=5": {
-    "image": "./editorial-images/news-covers/rdi-sport-amatoriale.jpg",
-    "credit": "Copertina fotorealistica generata con IA; immagine di contesto, non la fotografia dell’evento.",
-    "matched_description": "Partita di calcio amatoriale, scena sportiva riutilizzabile",
     "selection": "subject-matched-v3"
   },
   "https://www.ansa.it/sito/notizie/mondo/2026/11/30/la-spagna-vira-a-destra-sanchez-si-dimette-da-segretario-del-psoe-e-da-deputato-saro_e41c1862-04f9-41a9-b40b-943413160914.html": {
@@ -17,22 +29,10 @@
     "matched_description": "Aula parlamentare durante una seduta",
     "selection": "subject-matched-v3"
   },
-  "https://adevarul.ro/sport/victorie-cu-focuri-de-artificii-universitatea-2575648.html": {
-    "image": "./editorial-images/news-covers/rdi-biblioteca-studio-universitario.jpg",
+  "https://news.google.com/rss/articles/CBMipwFBVV95cUxNX1F5UmlTd0xDSnROSVlTSEtmbkV2RkdCU2d1Q3VaNzFLcWF0OEJHeG1aNTExOE41ZFJrTi1fTVIxYi1lU0hRQ2R6eVdCejFNRHVHWjl6N1IxWmdEeldMX2JEX0xwTnBPcWNsandMa1I2YjJmcEpPcDNtS0lGbVdsSnFOUFdEUGdrY3BVMzRVbnM3Z1NFQmlNb3VRc2dtbFlvSi11d3Aycw?oc=5": {
+    "image": "./editorial-images/news-covers/rdi-biblioteca-incontro-genitori-scuola.jpg",
     "credit": "Copertina fotorealistica generata con IA; immagine di contesto, non la fotografia dell’evento.",
-    "matched_description": "Studenti studiano in una biblioteca universitaria",
-    "selection": "subject-matched-v3"
-  },
-  "https://www.theverge.com/gadgets/1045627/black-friday-cyber-monday-gaming-laptop-deals-nvidia-rtx-hp-asus-acer": {
-    "image": "./editorial-images/news-covers/rdi-biblioteca-sicurezza-informatica.jpg",
-    "credit": "Copertina fotorealistica generata con IA; immagine di contesto, non la fotografia dell’evento.",
-    "matched_description": "Tecnico monitora sistemi informatici in ufficio",
-    "selection": "subject-matched-v3"
-  },
-  "https://www.ilsole24ore.com/art/da-modena-taxi-robot-il-gruppo-amazon-AJLmOkXC": {
-    "image": "./editorial-images/news-covers/rdi-biblioteca-robotica-industriale.jpg",
-    "credit": "Copertina fotorealistica generata con IA; immagine di contesto, non la fotografia dell’evento.",
-    "matched_description": "Ingegneri testano un braccio robotico",
+    "matched_description": "Genitori romeni parlano con insegnanti a scuola",
     "selection": "subject-matched-v3"
   },
   "https://news.google.com/rss/articles/CBMioAFBVV95cUxQMk5yNk9FaXVxTHpSLXJsdzNjX2Jfb08tc1VVOHVXcmlIa2dVOVM2QTJwWE1semJ6Z1pfR1VzVjNFQnQyeWtRZGhuY3NZcWdxRE55YkFBdUNYZzFHVlZRcWRMQ0NiaGhWbUFpc3BQWnk4SkJINjZQN0l5c0pkZ001MG1ieW4taHJlTDc0eGFzNklrMGtiZFNEVWR2cHduUHpo?oc=5": {
@@ -48,15 +48,15 @@
     "selection": "subject-matched-v3"
   },
   "https://news.google.com/rss/articles/CBMixgFBVV95cUxQRVM5eFdUQXNfM2hPY2l4c0RiLThnVGVKV25MNUxFLV9mUDc5UUd5YUFUdlBFR3N2LTRCeFkzbV8zWVdQVVYzVWF6aV82emN6RW16WFF5VTB2ZU1KazNDNURlM3F0SkNrWURrWXZwSUlFZHdmcG9NY1RBQnNPcy10ellXdXUwWGh0U0R6OFVQNEc5X3owRk11VURqa2FDM1dOUlY1R2s2MmlCNl9JcWtVYzM4TUN0ODM3SGNoVDFJblBMd0syMmc?oc=5": {
-    "image": "./editorial-images/news-covers/rdi-biblioteca-incontro-genitori-scuola.jpg",
-    "credit": "Copertina fotorealistica generata con IA; immagine di contesto, non la fotografia dell’evento.",
-    "matched_description": "Genitori romeni parlano con insegnanti a scuola",
-    "selection": "subject-matched-v3"
-  },
-  "https://news.google.com/rss/articles/CBMihgJBVV95cUxNdzVHMlRvX0NwQWZuTlI3dnpDU1BxR0xtNjctM1c4SHdidk10N1RLN01VdzlKU0lwc1J4d3FUd0pTb3hxb0l6MXcwUEpHaWVVNDJIUmVOQm1ERFhVTjQ5RGpTWG1qbjgxQVBQVGd0czl6R3AxWFkzTmFHSGw0Nk1XbFd1WVlhbmZGbElrS1c4cVIzWXJfc3N6WExodXc0OXR2eFIyamU5QzkxRDAyYS00bmRpUWdLbDNlbTJMS1lkUE9XR0Y4Nmk4Y25najR2aGx6c2VWamgxNS1Scmk3bURPdDRKZXlkSkx2WFkwMU80U0J1U0lVbjV5c0tHa3BoNTlpdXZ5Q1Jn?oc=5": {
     "image": "./editorial-images/news-covers/rdi-biblioteca-lezione-scientifica.jpg",
     "credit": "Copertina fotorealistica generata con IA; immagine di contesto, non la fotografia dell’evento.",
     "matched_description": "Insegnante segue una lezione di scienze a scuola",
+    "selection": "subject-matched-v3"
+  },
+  "https://news.google.com/rss/articles/CBMihgJBVV95cUxNdzVHMlRvX0NwQWZuTlI3dnpDU1BxR0xtNjctM1c4SHdidk10N1RLN01VdzlKU0lwc1J4d3FUd0pTb3hxb0l6MXcwUEpHaWVVNDJIUmVOQm1ERFhVTjQ5RGpTWG1qbjgxQVBQVGd0czl6R3AxWFkzTmFHSGw0Nk1XbFd1WVlhbmZGbElrS1c4cVIzWXJfc3N6WExodXc0OXR2eFIyamU5QzkxRDAyYS00bmRpUWdLbDNlbTJMS1lkUE9XR0Y4Nmk4Y25najR2aGx6c2VWamgxNS1Scmk3bURPdDRKZXlkSkx2WFkwMU80U0J1U0lVbjV5c0tHa3BoNTlpdXZ5Q1Jn?oc=5": {
+    "image": "./editorial-images/news-covers/rdi-biblioteca-studio-universitario.jpg",
+    "credit": "Copertina fotorealistica generata con IA; immagine di contesto, non la fotografia dell’evento.",
+    "matched_description": "Studenti studiano in una biblioteca universitaria",
     "selection": "subject-matched-v3"
   },
   "https://news.google.com/rss/articles/CBMijAFBVV95cUxQeXNTVmtYWkNpOGhDeU1kemlHeUFvUC1DQlVKNkJPOU4xUV9WNzFnMnN2QWxpbWpqVWx1ZUlpV0Y3UHdpcnE2TnVVWXFqUURiSFRkWlJFTmkycWNWSHBsemxhLXZQNVpaTGVteTJNYk1TaTRVRVpYZUJ2SmlMNl91QnM5aHlGLVkxb1F5Z9IBkgFBVV95cUxOcU5FMHVzWU14UVRrS2NiTk1FcjctVlBjaU92QnJxdy1MQkxPYWNzWmtGWEFlQVJ0T0QzQW5KYktqUGR2bE84dkRCNklNOEtFanNWN1pLUHhxNzhMUnFGM1VoaWQyUHdZemZkZnktRlRwbnZlNkJneGpNYWpPZFVBWTZyclZHcDI4bnJnVHZkYTdiQQ?oc=5": {
