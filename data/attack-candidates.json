@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-03T09:08:20.910842+00:00",
+  "updated_at": "2026-12-04T16:01:50.666403+00:00",
   "state": "leads_pending_manual_verification",
   "notice": "Not verified. Publication/observation date is NOT incident date for press aggregators. NEVER auto-publish to attack-monitor.json or editorial.json.",
   "sources": {
@@ -12,20 +12,20 @@
   "source_status": {
     "cspii": {
       "status": "ok",
-      "new_leads": 74
+      "new_leads": 70
     },
     "google_news": {
-      "status": "ok",
-      "new_leads": 140
-    },
-    "bbc_world": {
-      "status": "ok",
-      "new_leads": 2
-    },
-    "gdelt": {
       "status": "rate_limited",
       "error_type": "HTTPError",
       "http_status": 429
+    },
+    "bbc_world": {
+      "status": "ok",
+      "new_leads": 3
+    },
+    "gdelt": {
+      "status": "error",
+      "error_type": "URLError"
     }
   },
   "items": [
@@ -900,6 +900,22 @@
       "review_note": "Corroborato con fonti giornalistiche indipendenti e collegato a un unico episodio della mappa; le piste duplicate non sono nuovi attacchi."
     },
     {
+      "id": "lead-efe7f7b5cdaa16c95a",
+      "date": "2026-12-04",
+      "date_kind": "article_publication_date_NOT_event_date",
+      "country": "",
+      "place": "",
+      "description_en": "Five killed in explosion at Russian nuclear centre, officials say",
+      "kind_hint": "unclassified_news_lead",
+      "review_state": "pending",
+      "attribution": "News headline to verify; no incident facts inferred.",
+      "source_id": "bbc_world",
+      "source_name": "BBC World RSS",
+      "publisher": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
+      "event_date_confirmed": false
+    },
+    {
       "id": "lead-fd5f57d836260b1149",
       "date": "2026-12-03",
       "date_kind": "article_publication_date_NOT_event_date",
@@ -1140,6 +1156,22 @@
       "event_date_confirmed": false
     },
     {
+      "id": "lead-a7c1df912b58b51b76",
+      "date": "2026-12-03",
+      "date_kind": "article_publication_date_NOT_event_date",
+      "country": "",
+      "place": "",
+      "description_en": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
+      "kind_hint": "unclassified_news_lead",
+      "review_state": "pending",
+      "attribution": "News headline to verify; no incident facts inferred.",
+      "source_id": "bbc_world",
+      "source_name": "BBC World RSS",
+      "publisher": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
+      "event_date_confirmed": false
+    },
+    {
       "id": "lead-9cdb13ce141a764e75",
       "date": "2026-12-03",
       "date_kind": "article_publication_date_NOT_event_date",
@@ -1217,6 +1249,22 @@
       "source_name": "Google News search / en",
       "publisher": "شبكة تواصل الإخبارية",
       "source_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5CeGExa0c2dl9iTjVULXNxcVlneUZNeldsRDN2U3dsLWRGWjJ6ZnlrNVUtQ1Z4ZnM5YUs0LTdJQzcxcklKY2ZfZ2hYemhlVy1UUVpv?oc=5",
+      "event_date_confirmed": false
+    },
+    {
+      "id": "lead-84194e0670c0237ec1",
+      "date": "2026-12-03",
+      "date_kind": "article_publication_date_NOT_event_date",
+      "country": "",
+      "place": "",
+      "description_en": "Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack",
+      "kind_hint": "unclassified_news_lead",
+      "review_state": "pending",
+      "attribution": "News headline to verify; no incident facts inferred.",
+      "source_id": "bbc_world",
+      "source_name": "BBC World RSS",
+      "publisher": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/cmwy8161dg59o?at_medium=RSS&at_campaign=rss",
       "event_date_confirmed": false
     },
     {
@@ -3951,54 +3999,6 @@
       "source_name": "Google News search / fr",
       "publisher": "franceinfo",
       "source_url": "https://news.google.com/rss/articles/CBMi6gJBVV95cUxQbWtDaUhSVUd3OHdUOXI5elJZeFVXMnQ4NmNsSUoxRDJFZlU1THNYUkg5R081VW9DRVhFcS15NkYxX1VadGFadlMzaDNwN3UzRXN3YkRlVmJ4RkdLQzNSdHZKYjFmRkZ0eUxyYmR6N1hTb08wOU1pYnNfOXFmYllTejBzcjlOeXJpMTdZVlpTX3dyM0lpbnhiMjVrYmh1aE1WUTBYa1FZc3FiODJjbk5IdFRQOE9hNlhhZ2ZLYUVtZXdQMW05RXVpOUlHTUU4YzczRDRzWk9ZUGpFNmliMWV1R0s4cUtzU01NeUtFcUxsSDVtLXRNcTlncmZFWE93UURPZFpHalpFWmNEUlh0WWRBRWRJQ0VXQ2k0eklSdzU4V0V0dnJaeHA5alpiWnF4Qlk3UWx4bkU0a3pQVVpMcVM2TlNxWDZ3UXd2TFA4NUVvOHhnS3FBMmk5QlZlSDZYeHducTRUSE1DcjhiZw?oc=5",
-      "event_date_confirmed": false
-    },
-    {
-      "id": "lead-77ff68330590b74340",
-      "date": "2026-11-30",
-      "date_kind": "article_publication_date_NOT_event_date",
-      "country": "",
-      "place": "",
-      "description_en": "Un tribunal de Jordania ratifica la pena de muerte a los tres condenados por el atentado en una iglesia en Karak - Europa Press",
-      "kind_hint": "unclassified_news_lead",
-      "review_state": "pending",
-      "attribution": "Search discovery only. Incident, date, actors and motives unverified.",
-      "source_id": "google_news_es",
-      "source_name": "Google News search / es",
-      "publisher": "Europa Press",
-      "source_url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOMzRPZV9iMV9NMzIwM21VWlV4OVhMTmR5RnlaRTI1MXo5STl6a2N2SF9XbHZwaDZ0VnZHc3lpY05UeTZndEszMHFmWk16dWFTSHFoVGdnYXdZN09Cdk5PcHkyLV85Mm5ncXk2SjU3ZkwwYmxnQzRES0FtaU9iejhiX1FJcWxTa3lnSG44aGg2c0E3eWxjd25YRWxDUzJlaG5VNTFYQV9naG93aG11d0NBU3VoTGl5NDJfLUo5NVZCMnlVS1RyWUZ5dWxGZGpYSkh2RkVSazM0THNxMUVZVjlR?oc=5",
-      "event_date_confirmed": false
-    },
-    {
-      "id": "lead-7063c65a7a8e218575",
-      "date": "2026-11-30",
-      "date_kind": "article_publication_date_NOT_event_date",
-      "country": "",
-      "place": "",
-      "description_en": "Nuevo ataque terrorista a transporte intermunicipal - Sistema INRAI",
-      "kind_hint": "unclassified_news_lead",
-      "review_state": "pending",
-      "attribution": "Search discovery only. Incident, date, actors and motives unverified.",
-      "source_id": "google_news_es",
-      "source_name": "Google News search / es",
-      "publisher": "Sistema INRAI",
-      "source_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOaDdsQjlWUHpOVWhXUzVEWnFQN2Z6N1NvY3RMVlRwY0dJUnBCUS1YSHY0WFNkVWc5N1B6TjJ6X3paTGVpZFU1UWkzbnR1TjE0NGJfT3VmTF9jWjE0c2hGSnAweDB0TG80WTY2YUUyeWRpR20tR3JCSzdSeUpodTl2S0FTMk9qaTM1V2wzVEtIYw?oc=5",
-      "event_date_confirmed": false
-    },
-    {
-      "id": "lead-6e4fddb9b811183718",
-      "date": "2026-11-30",
-      "date_kind": "article_publication_date_NOT_event_date",
-      "country": "",
-      "place": "",
-      "description_en": "L’hommage national aux victimes de l’attentat de Trappes aura lieu le 4 décembre - EVASION",
-      "kind_hint": "unclassified_news_lead",
-      "review_state": "pending",
-      "attribution": "Search discovery only. Incident, date, actors and motives unverified.",
-      "source_id": "google_news_fr",
-      "source_name": "Google News search / fr",
-      "publisher": "EVASION",
-      "source_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOSUt0RnZLWFpLT3ZEbGJnWlI3T0dGRE4xaTJ3M1FyeE00SFNITnA2aHFoWEZLY3BESkM5andvWjJfanlEQS1DdnJ3YlZaa2JIaUxuWW1BMkJrekpzVWx2eThPZ3QzWkRiOFlLM2o1TXpOQUZsbHZUR3B4c09md1QxV3JtamhRLWpueWV6ZFcyVl9SSDhCN0JQNzM3LTdSSzlJampDNkxqYVAwZw?oc=5",
       "event_date_confirmed": false
     }
   ]
