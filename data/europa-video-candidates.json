@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-05T13:14:47.891710+00:00",
+  "updated_at": "2026-12-05T21:28:30.861925+00:00",
   "success_sources": 2,
   "sources": [
     {
@@ -15,6 +15,27 @@
     }
   ],
   "items": [
+    {
+      "id": "90c3787636ae399192",
+      "source_id": "commissione_europea",
+      "source": "Commissione europea",
+      "title": "European Commissioner Apostolos TZITZIKOSTAS in Doha, Qatar",
+      "source_url": "https://audiovisual.ec.europa.eu/en/media/video/I-298698",
+      "published_at": "2026-12-05",
+      "language_hint": "und",
+      "italian_audio_in_player_verified": false,
+      "italian_audio_download_option_verified": false,
+      "audio_evidence": "",
+      "audio_italiano_verificato": false,
+      "diritti_verificati": false,
+      "status": "DA_VERIFICARE",
+      "languages_declared": "Original",
+      "italian_version_available": false,
+      "italian_audio_candidate": false,
+      "language_status": "ITALIANO_NON_LISTATO",
+      "language_checked_at": "2026-12-05T21:28:30.861925+00:00",
+      "language_probe_version": 3
+    },
     {
       "id": "a21757dbe34fa29a21",
       "source_id": "parlamento_europeo",
@@ -2993,24 +3014,9 @@
       "language_status": "ITALIANO_NON_LISTATO",
       "language_checked_at": "2026-11-24T10:24:09.245361+00:00",
       "language_probe_version": 3
-    },
-    {
-      "id": "304bd7ac15ec38a0a8",
-      "source_id": "commissione_europea",
-      "source": "Commissione europea",
-      "title": "KOASTAL - A new model of seaweed farming",
-      "source_url": "https://audiovisual.ec.europa.eu/en/media/video/I-299613",
-      "published_at": "2026-11-19",
-      "language_hint": "und",
-      "italian_audio_in_player_verified": false,
-      "italian_audio_download_option_verified": false,
-      "audio_evidence": "",
-      "audio_italiano_verificato": false,
-      "diritti_verificati": false,
-      "status": "DA_VERIFICARE"
     }
   ],
   "italian_versions": [],
-  "language_checks_this_run": 8,
+  "language_checks_this_run": 1,
   "disclaimer": "Candidate da fonti ufficiali: il titolo o la lingua del feed NON verifica audio italiano o licenze."
 }
