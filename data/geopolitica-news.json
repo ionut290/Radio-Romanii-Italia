@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-05T08:55:41.030726Z",
+  "updated_at": "2026-12-05T17:53:49.483496Z",
   "origin": "Google News RSS / publisher headlines",
   "verification": "external_headlines_not_independently_verified",
   "translation_policy": "Display only records translated into the selected Romanian or Italian language; translations may be automatic.",
@@ -8,14 +8,454 @@
   "note_it": "Flusso automatico di titoli. Verificare sempre il pezzo e la data presso la fonte citata.",
   "items": [
     {
-      "id": "geo-4b764e4ff349c197",
+      "id": "geo-d148a5461251ec1d",
+      "category": "clima",
+      "region": "global",
+      "title": "Climate summits still have great value but they must evolve",
+      "summary": "",
+      "source": "Arab News",
+      "published": "2026-12-05T17:32:19Z",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbGFRXzV1QWZHQmFOREFqNmc0ZTFMT2NqTElqd3hOcldvdzdEZ3BrcjROczdHZ0p6TTR4UG5rVzRMOTVxLUhmY3lsTWtMdkd2LU11RDZKQ1M5cmE4ckZPRlFPQWg0SXlGUTVWVnRLWXZVeEwwX2JTY1hVT0FPUktoTmZOanNyMzh4ckdlY2Fxa1M5RG9tclV6RWt2TlJiQS0zOUE?oc=5",
+      "review_status": "external_headline_unverified"
+    },
+    {
+      "id": "geo-940f6213e440f717",
       "category": "diplomatie",
       "region": "americi",
-      "title": "Ukraine, US, Europe Declare They Are ‘Fully Aligned’ for Peace Talks and Urge Russia to Set Date",
+      "title": "\"Trump Loves Dictators\": Foreign Policy Expert Fareed Zakaria To NDTV",
+      "summary": "",
+      "source": "NDTV",
+      "published": "2026-12-05T17:24:06Z",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNFdWUENOZlUzX1dWQkxiUHAwSTl6RS1kUFAzZlM3V1hXeS1QTl9nbzBHR1piMkhPNmgwMGxhMlA0UmgxU3NWZUlKSFJHZ1Uta3dtSndWZWlxdFdvdGl1eFdWV2tVV3FwaXpxdjUwS0RJbTdEWXZQanh4Mi16N29mQ0pKek5wUVpqenJqVUV5Z2wwRGUtOXlJZlB2YmdIOTN1VW9WeG5JaFpnQ1XSAbMBQVVfeXFMTi1rbVhaRW52cTYxdVkxNFJWTEdvdkN0XzZVTTJZSXd0OWZDSERVV2x3VzFmNWZoTk44dmsyVm1RMDJKU004eXRhdUg5bk5CbndUblRETXpCdWIxQWVZb2M3cWlRdDBIQS1ITTVWWThpbGJRZ1lUeGFUR0h4MFdoYkVHY1Fiak9DUWRjX1M1YUFpb2dtX3k0OXBmc0F4dHZMUW5lZWJVN2lCdmQwTm1TWWJJdlU?oc=5",
+      "review_status": "external_headline_unverified"
+    },
+    {
+      "id": "geo-77f24ba82b74b4ca",
+      "category": "conflicte",
+      "region": "orient",
+      "title": "Jordan FM says ‘Israel’ trying to become the “new bully” of Middle East",
+      "summary": "",
+      "source": "Roya News",
+      "published": "2026-12-05T17:13:20Z",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1vOU8xdlpyM0IwV2cyMWpCZFZoWktCUjloUjNQX1BmaVlvaTFTVy1qTTJZbkVBVDRjRVdIdElCWXRIX2NKWXFxVQ?oc=5",
+      "review_status": "external_headline_unverified"
+    },
+    {
+      "id": "geo-d6cca484d941fdcd",
+      "category": "conflicte",
+      "region": "europa",
+      "title": "Russia kills eight in 'massive' attack on Ukraine, Kyiv says",
+      "summary": "",
+      "source": "RTE.ie",
+      "published": "2026-12-05T16:56:31Z",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5oalFGaTBMSmFLNUswRzlxeUFQOEVWUE5GT0g5UE1PZGREOFcwYWZEaEI3VkZaSkw5Vmk2NlhQS0NjUWpsWUl6U0F4b1hnalg4N1JpR3lqZldVNVItRlZndWFKWGgtVS1pNk03UlRVcDgzN1JENlV4ZQ?oc=5",
+      "review_status": "external_headline_unverified"
+    },
+    {
+      "id": "geo-b9a3b5766728816f",
+      "category": "diplomatie",
+      "region": "asia",
+      "title": "Trump-Putin-Xi summit reflects reluctance to acknowledge shifting global power dynamics",
+      "summary": "",
+      "source": "Social News XYZ",
+      "published": "2026-12-05T16:49:31Z",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQX3B3SmMxVXRmRi11MWJOWmp2Ylg1TlBuSWhnRHR1b3had3FmYlhUdkVNX0J0R3Z5YWNrNFljVnc1VHJnTGVTZWxFd3Rpem5uaEJXTjlQeWxfMkU4c0VFaGd1eHp5ZTNEODNFYnBpbTZFbEpMUnhGSzEtdGJSU2Z3TERZRGcwZF9zQTRLcGRlTDZvYlJBQkNPUm92Mzk0WTNid0VOanRnbEJKSWhTQUN2Rk1GaXRiR2EzS0dxWUhaUmM5aHZR0gHEAUFVX3lxTFBfcHdKYzFVdGZGLXUxYk5aanZiWDVOUG5JaGdEdHVveFp3cWZiWFR2RU1fQnRHdnlhY2s0WWNWdzVUcmdMZVNlbEV3dGl6bm5oQldOOVB5bF8yRThzRUVoZ3V4enllM0Q4M0VicGltNkVsSkxSeEZLMS10YlJTZndMRFlEZzBkX3NBNEtwZGVMNm9iUkFCQ09Sb3YzOTRZM2J3RU5qdGdsQkpJaFNBQ3ZGTUZpdGJHYTNLR3FZSFpSYzlodlE?oc=5",
+      "review_status": "external_headline_unverified"
+    },
+    {
+      "id": "geo-4e891d991bd58dfa",
+      "category": "clima",
+      "region": "global",
+      "title": "The Antalya autopsy: How global civil society, the Global South, Lula, and Guterres exposed the hollow core of COP31",
+      "summary": "",
+      "source": "King's College London",
+      "published": "2026-12-05T16:24:43Z",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9kX2VJTnJqSDY5cWhwakJxTGl2LWluVV9PZUtsN25DVDAwei1MT19JeUFZYkZsS2VYVU50Q0YtX2k0Qi01V2sxRDRWTTZuM01DUEpN?oc=5",
+      "review_status": "external_headline_unverified"
+    },
+    {
+      "id": "geo-c1868b25cfe49f5e",
+      "category": "conflicte",
+      "region": "orient",
+      "title": "World leaders warn of no clear exit strategy for US-Iran war",
+      "summary": "",
+      "source": "Ynetnews",
+      "published": "2026-12-05T16:09:22Z",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE40OVRkOV9lOGhtN0lTMmhhbHhHdXZPaW9PTl81YkpLYVh1V3hpRTR6SjRXTVBrTnhJYjM2TEM1RWNfUkVoTU1jQ3ZkeGJybFlHSFZ6MTFn?oc=5",
+      "review_status": "external_headline_unverified"
+    },
+    {
+      "id": "geo-a0b9cb5217debbc8",
+      "category": "conflicte",
+      "region": "orient",
+      "title": "Israel’s Middle East policies come under scrutiny at Doha Forum",
+      "summary": "",
+      "source": "www.thenationalnews.com",
+      "published": "2026-12-05T16:04:31Z",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNUWJ0VzZFcEJLQmF1SmRDejRrY1diRGVDVUVpdzBJVWlhYTVPbGd4TlNNLUlyMUpmTmFudVMzbG9KWjhILXFYamlJVllvY0VIYmo5UEFpT2lCMUhSM2pyMjd5eHdBQ2JuZTlaMjlOWFVVeFluR2wwaHYwTEdJN0tiSGlvMDhOQ3VTeENRWTNpYlBuWlQtR0lOUGhBUWNpUHVhZktldlAyZkNIdVpQZ2ZXeW1TU0ZBNEE?oc=5",
+      "review_status": "external_headline_unverified"
+    },
+    {
+      "id": "geo-3015ec3b197e0946",
+      "category": "diplomatie",
+      "region": "asia",
+      "title": "Stronger civil society engagement key to expanding India's global influence: Report",
+      "summary": "",
+      "source": "The Hawk",
+      "published": "2026-12-05T15:37:05Z",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQN2lISVphQ3JCYVl1UE9GV2hWcWVaaXBhRzdQN1dhLVhtdHR1UGNYZFg4ZEJOVy13a2Y1UzdwS1UxMGxJelVMTUJKR3JieDNvc1dkbzMyRHVFQXB5emFCNzBTMkpERWRGd3NHb3YzczRDR2lFVjB4c1YtUFQ1Qm5YajNNSFJFR2x1UWh0X3k3dEpfWmgyMUJzeUhBMnhoVzEwUU9mNWk4Q1NkLWlBanJzN3lEYmI2Zw?oc=5",
+      "review_status": "external_headline_unverified"
+    },
+    {
+      "id": "geo-80148b5356f9d6d9",
+      "category": "europa",
+      "region": "europa",
+      "title": "Primul lift exterior din programul „Lift pentru viață” prinde contur în Sectorul 2. Anunțul lui Cazanciuc (PSD)",
+      "summary": "",
+      "source": "DCNews",
+      "published": "2026-12-05T15:35:00Z",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcnFRUW9MTHlXbHo4cXBjUGlHN0dkNmpFdHNaYU9nZjVHVjNoUFRMNDJFbGt6YWttRG8wWm5wWkcyUGEyNUItdzEyWEJpSzVobVF4Smtkdm8zaV81Sk02QklablRpb3BEYlJGV3ZHZWhlcjlwalZiN3hZOEpyVUtwY2ZDakJIM0NGY1VRejVwSUM5RFV40gGaAUFVX3lxTE9QLWRIaGQzZmFaVXdxa19USkhBSlFscWhzVDBfdy15Z1JYNGl6a2l1eng1Qkd0R2RwX3NnVThURy1CRV9jRGVPc1V4dHBveEpoRkVpMFMyYThWb0kzT2gwUFIzSElWNmk0Q3YteXdEODJWS1NlVDdfQVZpVUs5bWF2OHdpOV8zdXgzLXZrSnF0XzBIOWoyXzIyclE?oc=5",
+      "review_status": "external_headline_unverified"
+    },
+    {
+      "id": "geo-9709fdf83cda6cbd",
+      "category": "conflicte",
+      "region": "orient",
+      "title": "Mladenov says US, Board of Peace pressure secured Israeli approval for Gaza humanitarian measures",
+      "summary": "",
+      "source": "The Jerusalem Post",
+      "published": "2026-12-05T15:22:52Z",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBpSmhlTTZwelZrVms4R3VHUDAzSkNCLVNBZ3JUSmZLOW95OEgtYlBaZTFuRmVNbmpFNU85MmJ6VzBuckJmc2pSMkw5QldBcHVUVVM3Y3NaNVYzZXNM?oc=5",
+      "review_status": "external_headline_unverified"
+    },
+    {
+      "id": "geo-d7527e488099847a",
+      "category": "securitate",
+      "region": "asia",
+      "title": "China expands undersea capabilities, raising concerns for regional security",
+      "summary": "",
+      "source": "MorungExpress",
+      "published": "2026-12-05T15:17:53Z",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVURmU0hlX1JZOHRaZVVzSTRzdHFITWVuaUlZZkxNS0RhZkpyeGlDbmp4eGo5SFA3a3FlV1RSUk1TZ2ZacWVmR0kyd0lGUmtMaDk4VFg2TlBoaEgtWEpBamN3ZFhlMHd0T3hwdmxGdHE4aXNpOERwQnN2bGhVY1VEVDktYkZsRTdTSHJCZHJKcmV2dU5yamtGTHdQUklvRldyV3hTdHhQdw?oc=5",
+      "review_status": "external_headline_unverified"
+    },
+    {
+      "id": "geo-09529182585df902",
+      "category": "diplomatie",
+      "region": "americi",
+      "title": "OPINION: The Three Stooges: From Yalta to Shenzhen",
+      "summary": "",
+      "source": "Kyiv Post",
+      "published": "2026-12-05T15:15:28Z",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9nYnh0M1FLbkJPa1Q4dTlWSVhfMWZveXpxUEZsMnRqenM0MS1YREF4aUhqSnNYSzljUXoyVTV5VFF2RHJ6TWhycEZSMA?oc=5",
+      "review_status": "external_headline_unverified"
+    },
+    {
+      "id": "geo-97eb6796446cb7ed",
+      "category": "conflicte",
+      "region": "europa",
+      "title": "Kremlin Calls on Europe to Clarify Position on Ukraine Peace Talks",
+      "summary": "",
+      "source": "PUKmedia",
+      "published": "2026-12-05T14:41:00Z",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1OUTN6TjRTbEoyc2R2dkFJdF96cFVFODVjbnFMRGFvS2RaTkU0TW9rcjRIM0ZKM2RiLUxWdWR2N3ZkR0w4MElhMmJGMWVJZG9nOEpN?oc=5",
+      "review_status": "external_headline_unverified"
+    },
+    {
+      "id": "geo-89895eef7c6cba19",
+      "category": "diplomatie",
+      "region": "americi",
+      "title": "Trump Invites Tinubu To G-20 US Summit",
+      "summary": "",
+      "source": "THISAGE",
+      "published": "2026-12-05T14:35:24Z",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA4SEVIQ2ZpZm5UZTk4eVZObEgxZk9Ib09ESHBWbWNLS1lyUk04aDB5QXVHd09VeDJVcVNCc1ltcHdibkV3c3Znc0ZDMlluQ0NTSW9LRXphTGhrQ3pRWjZLbHFxdUN4Wm1KNlpxb3lpWQ?oc=5",
+      "review_status": "external_headline_unverified"
+    },
+    {
+      "id": "geo-5b5c90cfcc401287",
+      "category": "securitate",
+      "region": "europa",
+      "title": "UK diplomatic retreat trap: No war with Russia, EU-US fiasco, secret mediator talks",
+      "summary": "",
+      "source": "Bankingnews",
+      "published": "2026-12-05T14:28:59Z",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOUDlZREdaU3pOVThwa1RxSHViUk45R29sTnl2Y3k2ZWhxVnJqbTFuMjl3UFJIcHMxcnA3Tm1RM2N5V0FHWW94SGFlQ2hqNjhVcWdqalZ0bkFCZ2IyQ0dnaXZfbWZwMS1hZXlDMnJzQmhkMk56Y0toUlQzRHE5d0VXWHRwWWpmYVZpOUUxQ1lnVmNhakl5VU5pSmVTS255VnZZZGoxaENvX1o0dlRCU1pjQzlOdzRsRGMteUZ4UnpVOVRUUWtpaGFEZlZoZldCc0VvaGdwQk50Sko3S21RcnUwTGQ4R3lSRWhXbmc?oc=5",
+      "review_status": "external_headline_unverified"
+    },
+    {
+      "id": "geo-65a9cd32ce2f6634",
+      "category": "conflicte",
+      "region": "orient",
+      "title": "More than 20,000 Tents Damaged in Gaza Amid Escalating Humanitarian Crisis Caused by Heavy Rainfall",
+      "summary": "",
+      "source": "Middle East Monitor",
+      "published": "2026-12-05T13:42:00Z",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQRTJ2bnFWWDAzT1NVMDVhTUJwWDhRNlV3d2tDdS1yWnJsWUlyTTM1Q2hVYlg5WXEzMUNaT2ZLNFVnSFlBUFpvU0wxTzd2YUN3b25wRC1WOXJWSTc4VmFSRjY4N1R0dUZid1ZodEgxQTlLcWdSMzlqQ0dVWGJrXzFqOXVEZ0psSk5jck0wSjJQR0pHeGNvc0dWdEF0OG8zTjJjMWhFTEFVZ3Y4UWdaa2c0NnhrU1M1ZC1Ta3BxSnI5WjdxZ01fUm5CYmtiNUN6OXhLN1FzUHQydEo3UdIB3wFBVV95cUxOZU5lTUFtMmhtaHJKMHpuLXBBTk42Rm9xSVFlcHJTMnpxOW9YVWlBUndUdHVLMm80aTNHQUVaRkJxY1lXUV9ZUzZnV082WUdVeGhIeTdwaWt1eF92WVFUSkgwV05IVk1HS2tuUjAwVF9yel9XN1gxWGVJTHBxQUZZYzNEY2hSYkxla251ZzZZWjNuMnVlZWdyREJORXUyVGJienduWkE0SDdaaENVTFJiWHR1Zm9BUkRicDF1c2dwTFV1NVVVcnI5ZUV4YVUwRU1GYXd4VklVV29UY25mOHpj?oc=5",
+      "review_status": "external_headline_unverified"
+    },
+    {
+      "id": "geo-7099d61b589708a1",
+      "category": "europa",
+      "region": "europa",
+      "title": "Importurile de cereale ucrainene, aproape inexistente. Ce arată datele Serviciului Vamal",
+      "summary": "",
+      "source": "noi.md",
+      "published": "2026-12-05T13:34:45Z",
+      "url": "https://news.google.com/rss/articles/CBMigwNBVV95cUxQUHZWWlY2R0Jjc2FQaXBIUG1hTktVazhER1paQ0xFdW9rcmgwU19pOEl0Ym5BaHdmOGxwTk1UeWx3dHNGN3NuVGt2alg0SkpsQ1o3OEFnRTAtZUZjVm9GZGl6MzRuamJiRVpTNnZDX3RqcHJUMi1vbzZNQnBXcHJpUEZYWjdodmk3ZFJKLUkxRjh4TkpRbVhkUDM5QXdpR2tlRVJaTkxzUVczRzNtRDZZd2s4Qmg5UF9ZSHEtOExsamd2Njl6M252QVdUdjloM0lNVFY4VF9pdlBMZ3ZyVi1kbUtodjA2clhwZ1VVOUQ2bmVSUEZ6SDc3U2FHLVUxRldxSzdxMUs3VjgzQTNVdzNCbWR4UlU2OEstWW4way1UcEVkLU5yY09FUkZodFZHVEtaMU00cG5HVWtJWTdLNlpIX0dwSjVwYjZTUHVSRmNOZlpPYVgxbld3WFRLVld5aUthNUNtcG9QTFVwcUl3VjhvdzhPR21xdTlINkliV0laMHFEMUk?oc=5",
+      "review_status": "external_headline_unverified"
+    },
+    {
+      "id": "geo-f8e8111f5bea9c39",
+      "category": "securitate",
+      "region": "europa",
+      "title": "Poland Urges NATO to Shoot Down Russian Missiles Over Ukraine",
+      "summary": "",
+      "source": "The Defense Watch",
+      "published": "2026-12-05T13:25:07Z",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxORjFtSmJVUzJkU2p2bVJnOVFGaTZ3TzZfN2NGYllCTmY0N3RRQ2RYOXQtSW0zRlJ2ejUwVDNtaEt4QTU0UGJhbUV2WG5vSFpISjl3SzloWXd5M2RJbW16STRyUGhNTUo1ZzhrTGhyNVRVMGVIcE50UWxHTUlvUFFGRUprcHp5T25mUFAzNUlXY1d0bnFpQTZZMnl2d0U0Zw?oc=5",
+      "review_status": "external_headline_unverified"
+    },
+    {
+      "id": "geo-49a335cc78986266",
+      "category": "europa",
+      "region": "europa",
+      "title": "Plan radical pentru UE: Marine Le Pen vrea să limiteze puterea Bruxellesului dacă ajunge la conducerea Franței",
+      "summary": "",
+      "source": "noi.md",
+      "published": "2026-12-05T13:20:05Z",
+      "url": "https://news.google.com/rss/articles/CBMimAZBVV95cUxNNEFZMDM1amU0NWdoMFZDRTl0aEVUQldMb2JkUW1LWlBIR2pCMWlLM1dCa1pEMlJORVNYNTVaMjdCNVkwQ1lubmNhekgxRGh6aVQ2bzJmWUM3R3JCM0V1XzBqcjNvVXdZNTBOYnVLUzZzS0dnM3RhcWRTcGJvOFpEVW1kN01fS0JBVGZhQzFDSExqcXAySjdpNWdlSXl3a1FtQllGOURSb2tXdWdJVU1ZRTcweWpMeVYxMXJQMWNfTGRCa2g1VnRZS0xQbFJiTDNVSGRNVUwtSlNJdWkzZlYyYW1fbDlaZzZLSFlhcDVrQjlrUWpiaVlaYTBhVUU2eW9KZXNVUUpBVTBtRlhLdERkeFA3T0lSOUZ4dlB1bUU1dkFHWHZjWTRTQnNncXZhaHhXMm5RM2R2UWM2OUh3OHFaaFpGZWtVdnk1UzkzM0Fma2F4OXBOdVQ2QWtDN051RjV5ZGpaTjFkSlozbERLTjZYVS13aTRibWt3VWV4NHVTYXY2MjE1NUFoVnh1V2oweVFlVG80WDhRcmZ2Zjl0bVdrcm1FczRQd2ZGZWdkUEtwZ09uWnlWa1B3OWdSbnRaYlAyaHNxSzJ0akNzVWhmcnVKWFQ3ZEZIZWZFUi05V2ZIb2ZOdGNjZDhrdjVzTm1sQlhwMUFkTTB0OUhDTmJiM0RZTlRUUF9KajZfNUlFTzlXaEV1LVc3NElNUzNMMVU4V3RUbktZSkdBZ1RfUGlrb0tWTFZTdUFtb2E2UlJ6em8zMVp4d3lmYjFnZXRMZDF3WFhpakJZQ3V2YktielZjZkxQbzl4WEl5MHppZjFld2xuQ1JuaHJ2SzVya1FHOWlSR0ZrNFZoZTBrUFc5M1hvb0Q0U0hRaThBdnVoMkxvZEMydGdDUllyaEhCREtsVnh2ZFA0RXM2bjdQSXdZRHJ5ZUJLMkxBMEcxZkNWZFZnU1lZOHRJNXpfT0dUbk1XNDJXaDVaWU05Q1p4R1BNU2ZzaklpUHJENEVJZWJNNFR2SjZRV2Zrcl9vTmlPZXJhSmhkYUhJOTBHaGNydWw?oc=5",
+      "review_status": "external_headline_unverified"
+    },
+    {
+      "id": "geo-9988298e7183b09f",
+      "category": "europa",
+      "region": "europa",
+      "title": "UE pregătește prelungirea restricțiilor de călătorie pentru oficialii georgieni până în 2029",
+      "summary": "",
+      "source": "ziar.md",
+      "published": "2026-12-05T12:43:17Z",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbm5IZzZXbHpnSlQ1SDlDU3hZRldEeGk1RFlLV0FrMWJwSUJqZXYyUTVIbkF4Rk80NUhPZGhnaDZzZEV5b3hMdWdFVW1Mc2d4eFREZ3QyNDVLZlBpSVB0bnpOY2VYTFIxd2pXWld2d2dOdFB2YnA2aTlYdzA4VmQtS0JoZzhlRnoxNGNPeHY4V3VfQWxwTHB6d3ZYdkw0dUtfUFB4Q3BrUVpYcjlOZWc?oc=5",
+      "review_status": "external_headline_unverified"
+    },
+    {
+      "id": "geo-f699b5e21ce3f052",
+      "category": "diplomatie",
+      "region": "asia",
+      "title": "APEC summit spotlights deep-rooted US-China rivalry, regional stakes",
+      "summary": "",
+      "source": "The Hawk",
+      "published": "2026-12-05T12:37:04Z",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPX0luSTQyZTI1RFZZUXpaMGQyZXFhZ2ZfeFVmRHRKVFNjRGlBZVFEMjZhMFl2Vzh1WkNsSEoxcWo5M2dZamtSTDdGaUZXV0QwR2c2eHE0TjV5VDZsNjcyeUN3U2ZnZnk3ejFsVFZydjhPWmpRQW1odEdyaTBkUmdCV1NjeWhSNkZ4ejEtQzkxcThYVGM0SjhXZUFrZzNjQ2dxYVhEX2c0Nzc0QndFd3lLNnJpNA?oc=5",
+      "review_status": "external_headline_unverified"
+    },
+    {
+      "id": "geo-8fdc7ee3ba6f3da1",
+      "category": "diplomatie",
+      "region": "americi",
+      "title": "Lula and Milei bring their feud to a fracturing Mercosur",
+      "summary": "",
+      "source": "Buenos Aires Times",
+      "published": "2026-12-05T12:16:21Z",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPS0EtanlYYVd3REpCNnVBVUllbF9xWnVRTGIwMnFiX1FQcjIxNkFMLW5LcHBJOEZwaDFsX0pZUk14bWFZSWRQMEpFa29MMXBtaExkRmJYUEdlOXdPSmxVWGJ3V0ExMXg1aGxvSlhqeS1lZWFRTko5eU9XaHl4UXItajZOSmNEWHNieWtyRWkxeHJnZ1gwLXNrRDJxLUg0RlnSAaQBQVVfeXFMTks5cFI2b3FIS0I4aU5yN2NJWk5sdXZwVWNnb05vSzFUV1lSN0hNZE0yNnJQR0JMXzY3bFYxaFhROGhJeUwyTklzdHFNb2EzOWdpb0Rnc214VkJ6cE90bnFkVnJFM3ZrRzUzd0QwNUhYSGhDTnh5WWV6ZDBONmNxakFoRHBjSG0wTlpnZ00yWWM2aGZlSmJJRzJMVTBwTmFYeHo0SnU?oc=5",
+      "review_status": "external_headline_unverified"
+    },
+    {
+      "id": "geo-99f87a0d66dad21b",
+      "category": "conflicte",
+      "region": "europa",
+      "title": "“Complete Nonsense”: US, UK, and France Deny Russian Fake Claim About Macron–Burnham Phone Call",
+      "summary": "",
+      "source": "uatv.ua",
+      "published": "2026-12-05T12:07:00Z",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQd2I2THpPUDg0eHBmYm0tekZ1a01jdjJLdjlpUUFiM3hPZzR3VlotUHdrZDdTeDZlSThBM2s0d2Z5c3BtekNfZW9HZTl2REZhTk82VXo5Q0VSQk5DM09qQjRZVnlkS0lPXzZJNzFHQ3QyczExV0d5UjNOaV9wX1VtcmlqYTdwZUNPMkZkNUw4OThJQUN5RmFyNjBVLUFOOE8xMkVXZVFSbTEtczRDNU1n?oc=5",
+      "review_status": "external_headline_unverified"
+    },
+    {
+      "id": "geo-44442a441df06ccf",
+      "category": "securitate",
+      "region": "europa",
+      "title": "Shekerinska: KFOR Can Strengthen Its Presence in Kosovo, but Solutions to Problems Must Be Political",
+      "summary": "",
+      "source": "Kosovo Online",
+      "published": "2026-12-05T12:00:53Z",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQbnd6VkxCM1BHV2lYTmF0NlRJdE42NFduQnlLR1owUHhXZ0ZJRGxPRG40RjJuRlhZYlFFUjJoU2V0a202b2pmeXZfd3FWSnoxTGI4ZHN6MGRsSE5SLUdsT3JCd2FBeXpPQVJHVTVMS040LXJlaVZlbHdhMUZ2NGNiWTEtMXotdERyN3UzNGtFY2xtb1V1Njc2enNpQUZ3VEZNUXlqNEFzU2NfSXdYNUM0V0puU3dvd0VYWWFVTGJMazhuQU0?oc=5",
+      "review_status": "external_headline_unverified"
+    },
+    {
+      "id": "geo-fceb0d820d97845d",
+      "category": "conflicte",
+      "region": "europa",
+      "title": "NATO’s assessment of Russia’s war in Ukraine: 10 key findings and a six-month forecast",
+      "summary": "",
+      "source": "The New Voice of Ukraine",
+      "published": "2026-12-05T11:49:00Z",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPeVAzaU9wTmtuM3Y4QmRZZGhYTF90d3RNZUJkLUw0eWhsdDVkSlJLWWtGZkpsQm5KNEF3cU5mZnRoLUxpUlRzMjN0ZWZoYnYzaXcwUEhjcEM2czhnUXRLeDI1djFNUS05ZWVkbHk4MURuZHJTOUlURzF6b05heWVlSG1ETGp2c3hUQ0hFRFYtbnZqc3gxNGZCN3l4dVZBNkRnb3dqckxUZFpfSGFqM25iRmxmazhuS0NyRXZIQ0xR0gG6AUFVX3lxTE1faUFjc3ExWnF1SVVtOHVpVzlXUHRJbXNPYmY3M2pxdmVjNWtNeFNCaDN6dFNoYm1LVUN3QnA1N20xU2pXR2V6UWV1c1VJZ1dQaTlmVlRndzczMXI5bVR3M2lIMkdZcnVadnJIcHBRWm1lc29HVW94YU9aTG54Y3dFZ0Z6X0luYjI1aHMwUWwycU5QcUdWRnM4bE5zZjg0SXUzYU5yOVhjOXNxTVJlekRYV055WVM5Vk81UQ?oc=5",
+      "review_status": "external_headline_unverified"
+    },
+    {
+      "id": "geo-ef78e9ad75345ab0",
+      "category": "conflicte",
+      "region": "europa",
+      "title": "Melania Trump Faces Scrutiny Over Ukraine Ceasefire",
+      "summary": "",
+      "source": "cwibc.co.id",
+      "published": "2026-12-05T11:41:31Z",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4xMzhuS01fUDFQYlJCVHBYNE51bmxoZWtBVEI1SXpZQjZpSDZlSi1NcGJaa2xqNmgwNFotUDRxcy1mVVNOVDNDemo5OUg2TXp3X2I5SXBFODhvMU9laDBlcWFveEM?oc=5",
+      "review_status": "external_headline_unverified"
+    },
+    {
+      "id": "geo-6005810a39cedf11",
+      "category": "diplomatie",
+      "region": "americi",
+      "title": "Vietnam proposes three orientations to boost cooperation with MERCOSUR",
+      "summary": "",
+      "source": "VOV World",
+      "published": "2026-12-05T10:12:00Z",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxONHR6UEpLRWp0eGFIYlFHZjJ5aUdRNzVIcWxqMEtXVTFNQXRLNi1aTVQ4VGh1ekN3dGJuZ2FzbGducWpKOFFnMkU1N2ZaSE9vdXg5YWd0VTY0M3BZNzFsV0V2Z1Bud19RNlNEVU56bEEtemZ3WGlXclhlbUxpZzUyZnRRU1RTMmZOd3I2bUxzaHVDZGNLVFcwX09mNXZBaHVTX3FQcXBEd244c3ZR?oc=5",
+      "review_status": "external_headline_unverified"
+    },
+    {
+      "id": "geo-d7b3618f695cca06",
+      "category": "conflicte",
+      "region": "europa",
+      "title": "🔴 Tensions have ratcheted up between the UK and Russia this week after the Kremlin amplified a fake phone call between Prime Minister Andy Burnham and French President Emmanuel Macron in which they are said to have spoken about purposefully",
+      "summary": "",
+      "source": "Facebook",
+      "published": "2026-12-05T10:08:13Z",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNVzRQb25vRlJhYzM1ejFGN1U5eWJhN0FrU0Y1bFJwRDdMeEpzT0Q1RjRLUjVwTVZIX3F6Nmk4TEFaaUhMLXg2aEFsVmY5SkNFMUoyS1ByRnpDNkhqZTBLeEpxWG5ybFQ2d2M4TTBWX2kzUUJHWVRGdFNvYmk4RTdvRHdYZ0xLVUdGa3dEZXE0NUQ0X1gtb1VuelV3X3VEWS16MGVRRjZNQjJzRHJJLVFqRlczeW5FajRDMGs0cC1LcEVOYTNXbmprRkRMWF9rbExmSEgtdUgxZXlUZEdBdXBUSlVIbWtJYkE?oc=5",
+      "review_status": "external_headline_unverified"
+    },
+    {
+      "id": "geo-804ab10d5fbf74f8",
+      "category": "securitate",
+      "region": "europa",
+      "title": "NATO Envoy Says Alliance Has No Offensive Aims Toward Russia",
+      "summary": "",
+      "source": "Wisevoter",
+      "published": "2026-12-05T10:07:00Z",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQazgtS0tkRnRXeWU1Y0NQcUlrSDJjWEZMRm9xZmJfUE05NkdkQ2lEejJGUXZGbGFXNFhRbXJKd1lkYUxMTDdKZkt1WFhtU25SbTJTOUEydXBUXzktM1RoeWhiMkV6eXBXUFVJcjBrVmRrWUhCYWNEOHlJQWpyWDItRE1R?oc=5",
+      "review_status": "external_headline_unverified"
+    },
+    {
+      "id": "geo-641e0006b8134fb7",
+      "category": "energie",
+      "region": "global",
+      "title": "Strategic Oil Reserve Buying Set to Support Crude Demand Through 2028",
+      "summary": "",
+      "source": "EnergyNow.com",
+      "published": "2026-12-05T10:06:47Z",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQc2NrcWFuNXRIbm9FbUZHSUllMHMzQ1oySzVxdmxUeDRrUDRway1WNTZrdnRHYTA1Q1Fjd1dCMjlyOC1xUVM1NHBIRmFfa0JrUXV4Mmtqb1J4c2hraklGM2EtdVJYd3J4MmVvVXRDNmM3YXluNHExYWpRUXlqLWJuRlkzb1lNUjE4VVNHdHQwdmo2enZLT1poMVhFZ2JVRHBkWGc?oc=5",
+      "review_status": "external_headline_unverified"
+    },
+    {
+      "id": "geo-642f5b1cff009cd9",
+      "category": "conflicte",
+      "region": "orient",
+      "title": "Israeli Attacks on Gaza Must End Immediately, Says Turkish Vice President",
+      "summary": "",
+      "source": "ABNA English",
+      "published": "2026-12-05T10:03:00Z",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOSXFWcGlJWjFxQmdBNHJNRDU2VndnaG40NU1fTjNjTnhkcmtTTWpPLUxLbUVIZFJRb1ZRaHE3eXdheUJvanpNeWhNb3FBc1VnY2hIMXNHdXZQYlhHVFIya2o0a2M3VVNFRktLaG9aSXY4MUl5Nm0zSmxHaVpUcGdFTjRmbkkwOHp0cHRveU9FUTVEenFkcGo0WF9IUlJzZw?oc=5",
+      "review_status": "external_headline_unverified"
+    },
+    {
+      "id": "geo-53a67c11653c78d1",
+      "category": "diplomatie",
+      "region": "asia",
+      "title": "China’s elderly population fears pension shortfalls amid rising healthcare costs: Report",
+      "summary": "",
+      "source": "The Hawk",
+      "published": "2026-12-05T10:02:05Z",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPQ3hRcHdQQm13aVZWa2V5YkhvSGpWTjRfOHpvYnVlODVVV1pfcmVjNkM5M3ZFV2JXMzczMkNxRGFQODNWT2xkNy01Mjg2eVRNVzlpOWIzVHZpelI3Y3dMUXhUVFhqcE1FcGZQQlpEMUMyaVgtUkk3bmc5SXJNRElELTVLYXVHQlFOck1sczRBWXJ3VVZCTlNJbGpoNUJLNkxqSEhBSFI5Ykh2U29CUDl2cTZ6MV9LMnpVd2tVRA?oc=5",
+      "review_status": "external_headline_unverified"
+    },
+    {
+      "id": "geo-27a6039b1334aff0",
+      "category": "diplomatie",
+      "region": "asia",
+      "title": "PM Modi's Canada visit to pave way for new chapter in bilateral ties",
+      "summary": "",
+      "source": "The Hawk",
+      "published": "2026-12-05T10:02:04Z",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNeXRVZlZwcDdmSnV4Nkt3QTJxaEt1SHhjNnpLUWxWV1dEdFJUWFcyQ0V0OS1Rb1JvZEhSMUJ4M1piaHV4ZUEwbENkNjloLTNUTHNsdEJmdGhGSWdsVERDVXltWUNfYldxcnc2S2t0VlpuT0szZk5qeEdqSHlEVEpFUmRsYVJCWkx4Vk16el91MTc2Yk5sekVZUmlaYWlfcmwySkQ4R2NURGJtd3hIY2l5NVd2eDE2M1hKc29UQjUxSkdqbUZ5TGJv?oc=5",
+      "review_status": "external_headline_unverified"
+    },
+    {
+      "id": "geo-7518a03e5d7fe0ae",
+      "category": "europa",
+      "region": "europa",
+      "title": "Feijóo delinea la sua agenda estera con i suoi primi contatti: EEUU, Iberoamerica e Ucraina",
+      "summary": "",
+      "source": "Demócrata",
+      "published": "2026-12-05T10:01:03Z",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNTDUxMFB4NFhRRlg2ellER2dPNVdmejRiWlluNmphby1oTXNrOFl0dUJ1ak9BV3NCZVJUcDlrNjA2ZDRvS3hwLWxrUjYtUXExNTNrU3czOUhMNFVZTzdJenJXXzdIcHduRnprV2NwdWE0Rl9jaDFVOW1XNlNUc3RUVVo5Y2xHLVFUcWFReV9XWEg5cTV5T1hyaFJ4MndpZjZxamQwc3VyRE5FaUlBWVp4cy1yX2JXYU9XRWdTX0JINUxzSTRBRVHSAcsBQVVfeXFMT1hBX0hZU2lSUVkxcWhRZVg2bnFaRFBjTlV3c2d2dEFub0hxV1Y1VVBkY1h5TE5lblEtTHcyZzNxNlE5UWpvSDJBRUp0Vm1yNHVqX0dqVUtNUS05LXUyM2h3d2pSeTF5ckZnOFl5NUxkTzQ0ZVc5NFBQTW1FS1llVERlYVlzdW9sMzhzNHAwR1QxZlpVZlJzRXFwY3FvdHhSLWN2WmVOMnBKVWwtNzdCLUtZc1lhaEVuUjBGNkZYQU1QMUpYNXExbG1wLUU?oc=5",
+      "review_status": "external_headline_unverified"
+    },
+    {
+      "id": "geo-9fa48822951b088c",
+      "category": "diplomatie",
+      "region": "asia",
+      "title": "Sheikh Hasina's Possible Return to Bangladesh: The Prodigal People's Leader or the Beginning of Another Political Storm?",
+      "summary": "",
+      "source": "IBG News",
+      "published": "2026-12-05T08:59:56Z",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOMjJMbEZfeWlWcTg1Q2MxaEh5Y1JEeWpVVlMwcmEtSHdWWUh2M2pEcVNTd3RnS3NrMkw4QmpxVmhrTkJrMmJNWWpYb3g5OEpPTko0Q1RmMVhNeE1YMDJFTG1lMjhzT01BV0ZYOFRTNVd6dE5FWDlCWU1Bd2owWXlRQjN6cGhkTEUxQU9Dei1ZM1MyaVlSeHd2UFhmUjY4R3pjcDVDbWlLZGp6RTA5RGpGQ2kxYW1pZ0JyN1lIaTZDWFJjLUlBQ0NRQ1ZYcDZWeGdfeWxrNFdqM196M1phVGZmbHJ3?oc=5",
+      "review_status": "external_headline_unverified"
+    },
+    {
+      "id": "geo-957c81369ba4396e",
+      "category": "europa",
+      "region": "europa",
+      "title": "Maia Sandu merge la Bruxelles: Cu cine se va întîlni și despre ce va discuta",
+      "summary": "",
+      "source": "noi.md",
+      "published": "2026-12-05T08:36:29Z",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNLVBQeHZ6ckVseERIQlNTc3pmZ3J4WmgxZmFIYUl4OFFVMlhYNkVuUlZ1UGY5dFdjTXdKQ01EeWdDMXVReE9VZkcxUDNvdE5yeG9uVldNaERlUnZ1N294RG9QWXkxS3lxNWdiT0luaVVjdC1TY0ZlVEp3X2FTa1djVUowbkgzdXhOR3lOcVp4bGVHSS01NmZ2SUlGa05DdnlULUNXbjB4RWtvU2JBQ3BKenVpR2pfYVlOWktaTks5YURRSWs?oc=5",
+      "review_status": "external_headline_unverified"
+    },
+    {
+      "id": "geo-dd5e8f7b67c2c883",
+      "category": "diplomatie",
+      "region": "americi",
+      "title": "Ukraine, US, Europe Urge Russia to Set Date for Peace Talks",
       "summary": "",
       "source": "Kyiv Post",
       "published": "2026-12-05T08:25:52Z",
       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1ndWdkREd5eVBRdmhzOFFvVDFtNXpNSks2TERpWHFsNlUxOGd2ZzZETG10UWNzeWpldmxPVDM5LXhVTGV2b3Z4OExORQ?oc=5",
+      "review_status": "external_headline_unverified"
+    },
+    {
+      "id": "geo-677562879e4ad340",
+      "category": "conflicte",
+      "region": "orient",
+      "title": "Shafaq News..Flooding hits 12 Gaza camps housing +1K families",
+      "summary": "",
+      "source": "شفق نيوز",
+      "published": "2026-12-05T07:34:37Z",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZWtyQ0FhUHN3aXlLZmgtb0RBa3ZabU5xWkJQcE5XdU9mOUVXcDNMMFJMNm02ZEUyUUFpdm5Cam0zTHRlVVZZWDFLU2w2eFlwdm1fYmJ4R3FFS0x1WjFka2NpV1RoU2diX0JIdUkwS3NSczVMUTdfZU4yT2ttclBzQ1Jra2NBbENEcGZQbGVn?oc=5",
+      "review_status": "external_headline_unverified"
+    },
+    {
+      "id": "geo-e9af429d1b9e9e2c",
+      "category": "diplomatie",
+      "region": "global",
+      "title": "Trump Hints at Future Meeting With Kim",
+      "summary": "",
+      "source": "Wisevoter",
+      "published": "2026-12-05T06:55:00Z",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPSUpUQzVvWVlRM3AxYUdVTENjenNPamZNQzF2Z3h5RW5ETEtuN3pXWDhRZThGX1lxZWpMOWRONlBBS3YxcEVUUVpPSHM1VlF0Wjk4a1VMdjZzS2hzdjNvb18yWVk1NzdWdlU4bkpGYVl0STJaMmx5bjBka0lxZlRyTXU5bw?oc=5",
+      "review_status": "external_headline_unverified"
+    },
+    {
+      "id": "geo-162051fd33d3cbad",
+      "category": "diplomatie",
+      "region": "americi",
+      "title": "Kenya's growing global influence as President Donald Trump invites Ruto to 2026 G20 summit at Miami,US",
+      "summary": "",
+      "source": "The Kenyan Diaspora Media",
+      "published": "2026-12-05T06:50:00Z",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQRU9hUTEzUU1mdnVxcHZ0XzV6OWFMdnh5TjVxYkFpQng2NXU0eUJNbnpPUGI3U1k4Wm83ZE9YSzNmQ1hQRG55SGFKWmd2X3B4WHg2X3VsNWtFSnN5OXIxZm5xRVJoMmxIbWc4c2Y4REZRRTdORWtqeEZpZVRnWTk3X2lFbGJiQkZDVU5FOHM1d3VURTIyT05rR3M2QmswWHlONDMwS0dpMkhNMk9qUm9BS0JHUW9kU0MwX0s2eW1relNaLU5vS1k4alctMFhrcFRVUXZLb2EwMkpaRnJ5aEhOQlln?oc=5",
       "review_status": "external_headline_unverified"
     },
     {
@@ -41,29 +481,15 @@
       "review_status": "external_headline_unverified"
     },
     {
-      "id": "geo-a0855924b12d7460",
-      "category": "diplomatie",
-      "region": "americi",
-      "title": "Vietnam proposes three major orientations to boost cooperation with MERCOSUR",
-      "summary": "",
-      "source": "VOV.VN",
-      "published": "2026-12-05T06:10:21Z",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNd1ZxODhGWE90V3QwZ2pUTVNMeURqQkl3aVFYWHFfWEJES0F6R1YyQ3FScGdaOHJrY3JHeDN3ejloNlZiOTN1aC1TX25KazRjRVhmb3hRWFREbEczc0VBVnhxMlgxaUNZMHJpRHJiaGw1WUxmTjkzUVktZUM4Mlc2b2dPQWI5aGVvdzhWRjhmc0RJd2E0eVM0ZlhuOWVrRldEQXQ5MEF4WU8xM193ZlZBQU4wRDRMSmJRMTU2VFhhSzhNRURYbHVxLW5SaVllNnJ0ZjVB?oc=5",
-      "review_status": "external_headline_unverified"
-    },
-    {
-      "id": "geo-4f8a000c527bb8c3",
+      "id": "geo-690fb7f753a5190c",
       "category": "diplomatie",
       "region": "global",
-      "title": "Xi-Putin-Trump trilateral summit 2026",
+      "title": "Why Vladimir Putin Is Skipping The Florida G20 Summit And What It Means For Us Diplomacy",
       "summary": "",
-      "source": "Pakistan Observer",
-      "published": "2026-12-05T05:58:35Z",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1pbktKcS1qZzFGNkg4MG1YdnNTRXZ3MHBwdjVzUS1xV09PSkEtcWhHZFZwc1ZldDQ0Z2dNcGRndjdxR1ZjNUxUUVFlbFpac2hNbnhVNk5NSG1qdFdUakF3Xy1tdE03YnFOS0NKaWg5dw?oc=5",
-      "review_status": "external_headline_unverified",
-      "title_ro": "Summit-ul trilateral Xi-Putin-Trump 2026",
-      "title_it": "Vertice trilaterale Xi-Putin-Trump 2026",
-      "translation_status": "machine_translation"
+      "source": "ИФЗ РАН",
+      "published": "2026-12-05T05:58:33Z",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOTGlRanNMRDRvTFU1WjZYai1xUDdNNWstQkJEelpkMlV4dmdYWHJxU3B2TnVPUmZ4U0hJVE4ycVZKMlc3QnBzR3d1QnBOOGlLM2V5MTk5cWZqYXNMcEU1cDU3TTUxRXJpZ1Q3NDJwc2xTZFkyZmxPMWxhOTc4SUxHMlppN1FBM1VUTWpONUJyTQ?oc=5",
+      "review_status": "external_headline_unverified"
     },
     {
       "id": "geo-9606692eddf669b1",
@@ -88,17 +514,6 @@
       "review_status": "external_headline_unverified"
     },
     {
-      "id": "geo-5242205458158db8",
-      "category": "conflicte",
-      "region": "europa",
-      "title": "UK and France rebuke Russia over ‘crude disinformation’ on Kaliningrad",
-      "summary": "",
-      "source": "India News Network",
-      "published": "2026-12-05T05:28:05Z",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSVdpSTA1QWEtUG13SU9oVXhKNEVGVEhuem94RDVETl9UN2c3WVc4eUhWdjdNV00ydXhlZzJtOG1NOGVPOXZqRThBVGE2YTNrOHp2M01XM3I2bTVWWlV2T1VLR1k4eG9vU05NclFhUlRQbkNRNEdLT19HOVBwMlJna3prZTNVWWpSaHdLWi0tdG5BWHo0UGFMTkh0MmZvdmRpLVJRNU4xVG5xdw?oc=5",
-      "review_status": "external_headline_unverified"
-    },
-    {
       "id": "geo-f25704fb1490b145",
       "category": "diplomatie",
       "region": "americi",
@@ -107,17 +522,6 @@
       "source": "NewsCord",
       "published": "2026-12-05T05:25:10Z",
       "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPQ1dBNlFWTS14VUVCdW1MdW5MWWVnaFRrazI0b3dRTHgza2xCRkFfZmlLZVE1Y1o0V2F6dG9iQUNRZDNXcWh3Q3ZjV0h6cUhFVzZ5cWQtNFEtM1NwZHRqaEphV18xQ3JIYUJQcFFJOVQtSFlqQmNQSWRkbnRYOUNhSXd0S1l5Y0g2bnl6aGZOdU5obWU2V2tHNTREeEM3enhmZWYta3F5bUVtZHVyQmxaLWdndVU0UEpDcGFTNmlXWklweFlIeWNRRnVQNHRGOEhkZGRhdmZHN0s1dHJ3NVFSdw?oc=5",
-      "review_status": "external_headline_unverified"
-    },
-    {
-      "id": "geo-a45acace0dc689e4",
-      "category": "diplomatie",
-      "region": "global",
-      "title": "Russia, Africa Sign 166 Agreements at Moscow Summit",
-      "summary": "",
-      "source": "Wisevoter",
-      "published": "2026-12-05T05:22:00Z",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbmxvSmc5TTNOU1NXcVlEeDRBQUU3aDJ3S0ktMnpUMC0tUkJMTUpNcEV2UlZ3NTdsOGxCRHo4Y2doWmhzNlpsbnhBMGNDYldQOVBmWmV2UmRJRHEyR29aeXh1bGR2WFdKeWpoREFkSkhPSDdBOEZ5OUlSd0tqOWpnZHNNSk5mNnpk?oc=5",
       "review_status": "external_headline_unverified"
     },
     {
@@ -132,80 +536,36 @@
       "review_status": "external_headline_unverified"
     },
     {
-      "id": "geo-f839a8b0303287c2",
+      "id": "geo-d10cb033dd945ac5",
       "category": "diplomatie",
       "region": "americi",
-      "title": "Why did Putin decline Trump's invitation to the G20 summit?",
+      "title": "Lula Says Trump and Netanyahu Electoral Defeats Are “Reasons to Celebrate”: 7 outlets compared",
       "summary": "",
-      "source": "Vietnam.vn",
-      "published": "2026-12-05T05:08:10Z",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOZUoweGZ0S2lRNHBiaHZaQktmRjRLSXpKQm55YzlEV1kyeFNpQlgxNjFVbkRGSW9wX29xa2RaMW5weE9mRmJwVGoydVE2dEZYV1MycEtwTlllYnpZbDlKMGdFWWdjLVhOYVFYWmszNVRJQ1lwYWZhWW9MaUJHWXo3TkdmdWJ1TGFKLWtmRDdyaW5rMmRvNG00OEJn?oc=5",
-      "review_status": "external_headline_unverified"
-    },
-    {
-      "id": "geo-e7453d07b04b81e9",
-      "category": "conflicte",
-      "region": "orient",
-      "title": "Lewis Hamilton calls for 'humanitarian rescue mission' for Gaza",
-      "summary": "",
-      "source": "SunOnline International",
-      "published": "2026-12-05T04:56:03Z",
-      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE94czB6WjRidm5JSmNpbklNd1ZQZEdCRU5lMjNEYnFNR1NkeFM2TFZ6Z2F3dHRDZ0JLYmNHUW1vWVVtbkU?oc=5",
-      "review_status": "external_headline_unverified"
-    },
-    {
-      "id": "geo-da10b86119f651ac",
-      "category": "diplomatie",
-      "region": "americi",
-      "title": "Ruto to Fly to U.S. On Trump Invitation",
-      "summary": "",
-      "source": "Kenyans.co.ke",
-      "published": "2026-12-05T04:53:24Z",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQSVVDOElCX3V6SXJhVWxBVks0T3dwbWJLVGo5a0hEWm52TER4TEhxdnNIZWxvd2taWU5qUy1qcEtfdGtBOU1NUkxnandPZ3k4YTdyVFlTTnlRY2t2YXFGYXpfbnlmbWpMYU9lVG9qcDhiNHhPZnEtVFp6c1lTd01ZLWotdUx0ZFA5VXN4WEQ3NA?oc=5",
-      "review_status": "external_headline_unverified"
-    },
-    {
-      "id": "geo-fe139eecc84c032e",
-      "category": "diplomatie",
-      "region": "asia",
-      "title": "UN diplomats mark 10 years of US Diwali stamp with 'Power of One' awards",
-      "summary": "",
-      "source": "The Hawk",
-      "published": "2026-12-05T04:32:04Z",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOanZQSll2aWxRQ1dOeVNFbEZHUDJKcjVZcmlMbFJOaDRSd1Y4RHJrX2VXU3VQMkVxRDVzdWVHaUswX2t3TlVYd21aMU1qU0k1MmZlcFhKWE5SQkNlV040b0p1bERrRHFFSjNnOEt0S1I1SDBoczlodHUtWlNBSXlTX3RIcXBqRG5Uei1WZGU3dlhpU3I1Z3FDUzB0NXAtM2JjTEtHQWgxZkFDcjJiUGYwX3dn?oc=5",
-      "review_status": "external_headline_unverified"
-    },
-    {
-      "id": "geo-41756cec83f81e77",
-      "category": "conflicte",
-      "region": "orient",
-      "title": "Board of Peace head: International force could enter Gaza in a month",
-      "summary": "",
-      "source": "アラブニュース",
-      "published": "2026-12-05T04:29:30Z",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNRVZBb2xuLXhHSUtpQUxLTmZubEtTV1N0QnIzTG91QlB3d1VKWlJPamhqdWh0S3lXbXVYbjhZZklHckxtUFpHd1J4Mi1NcU1TWFkyb1pVMnhZZTdSREtHQzBDZUF4QnFnZl94Szk3Vnd1cEpBVVhMNUI5VndJRHJKYnZhWnAtMlpveGVHWWpyOXdXSTZtYkZUZG1Jc0NFN2taak1SSWZ0NDlwNWsxSkFqbkhSYUg?oc=5",
+      "source": "NewsCord",
+      "published": "2026-12-05T05:19:33Z",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQd3RJZHp1cnhPUkd2STMyLURnbE9EUUo3UHBEXzBoVU4zMDI3VWVYQ0pYRERGT3c2OEJ4NWtUN2ZhRlRLZDVUZEFtN0ZRYV9nUTNpR1hTRnUydHd2aGlETWI3TTJtbDRhWWgwVnpsY3VHMmpCdi1sQl9oUkNzR3U1S3Z0d0tJcVYtRHNLUzN4eEpNaTNXU0xjQ05BRUJVRk4wZENSdE9UWUNlOG5GUGk5c1VfUF81Vm1VdUVjZGZ3WEFMQ25P?oc=5",
       "review_status": "external_headline_unverified"
     },
     {
       "id": "geo-6f5061d0ec6d15fc",
-      "category": "diplomatie",
+      "category": "securitate",
       "region": "asia",
       "title": "Lebanon envoy urges stronger ties with India, citing shared UN Charter principles",
       "summary": "",
-      "source": "www.thehawk.in",
+      "source": "The Hawk",
       "published": "2026-12-05T04:12:04Z",
       "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOR20zdWhrUm1FcXhOd190LXRvbVF5c3QxV21GUDhRQ1NKM2ZmWndsYWozYmJJdUVoaU9NeUtNa2ZTa2tYWVJuU2xJNXU2Tzh1TERncDRfcjIwUFJkTGZTVHJBYkVQdW1UQVFHZTNwdmFBUlFETVRfODVXRnZBNTFTRFJKc3NQbWVwTDJxZG5RV052MEozYkZNUUxTZ1dTNzlmSERkTEhNWlhkLXMwQ0xiM2FuWkhieEhYMVhWNDdjM01YR19KRlVQZmtiYmVuZ25oZEN0b2FwV0o?oc=5",
       "review_status": "external_headline_unverified"
     },
     {
-      "id": "geo-49cbe7eb1fc6f042",
+      "id": "geo-a5aaf90248810e23",
       "category": "securitate",
       "region": "europa",
       "title": "The next mission of the new Spain in NATO: navigating an Alliance under pressure",
       "summary": "",
       "source": "Demócrata",
       "published": "2026-12-05T04:00:00Z",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNeWV0RTFhR2lSTmxhdUJoUXdTOGI0RkFMRVNyWXQ4VVJQaTRCR0I3S1VJSHItRjl4ZW4wNGtxTFVPSTBLMXlsNGRMem1NNVFUelQzNXVoSVpjaW5ER1h3VkwxbEhPeUV3bGJrekc4ckN0NkdHR3A5QkZ2bTRsQWgwMnpPM21ReDJIY0JOMmNQUVlicDlCYUhhSmxmaVFXZjIyZERWa0NTeGZUYkR0M3F1bGJYMEVHY29DM2Z30gG7AUFVX3lxTE15ZXRFMWFHaVJObGF1QmhRd1M4YjRGQUxFU3JZdDhVUlBpNEJHQjdLVUlIci1GOXhlbjA0a3FMVU9JMEsxeWw0ZEx6bU01UVR6VDM1dWhJWmNpbkRHWHdWTDFsSE95RXdsYmt6RzhyQ3Q2R0dHcDlCRnZtNGxBaDAyek8zbVF4MkhjQk4yY1BRWWJwOUJhSGFKbGZpUVdmMjJkRFZrQ1N4ZlRiRHQzcXVsYlgwRUdjb0MzZnc?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNeHFDRE0xQ3hPcDZPdi0yTXBKbGxhRmgxb05BaDF3TDdvR1FzSTM1NURwcDVQZjFIak8zdXh3NU9UWnJRSFJsLU5FTVdpNnF0dlZpYUgyeUF0dXVuLUctOTVHbDNBdWhRVmJCR1dsU19zb01DN09zNElXRGJiazRrLUwtdXZNcGRkWDRWREZnRllGOTFybmVydjJRcXpsYzlzdXc3RndCNVQxUi11dGQ1ZE51S0RQQdIBuwFBVV95cUxNeWV0RTFhR2lSTmxhdUJoUXdTOGI0RkFMRVNyWXQ4VVJQaTRCR0I3S1VJSHItRjl4ZW4wNGtxTFVPSTBLMXlsNGRMem1NNVFUelQzNXVoSVpjaW5ER1h3VkwxbEhPeUV3bGJrekc4ckN0NkdHR3A5QkZ2bTRsQWgwMnpPM21ReDJIY0JOMmNQUVlicDlCYUhhSmxmaVFXZjIyZERWa0NTeGZUYkR0M3F1bGJYMEVHY29DM2Z3?oc=5",
       "review_status": "external_headline_unverified"
     },
     {
@@ -229,6 +589,20 @@
       "published": "2026-12-05T03:14:00Z",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPV0VNTjFYN05BdWVFRGVBdE82UkpxcVRIWWl0a3V6TktQVDB0ZjdNdm42SE82dGNKdW91b0NwLUo2UWRLZnBxZXJ3UnRTcTQ4OVVvRkQyd1hEQlBGQ0RzbDJmNWZEVHpkUTVYWU9QYUZ6RUpnVTBwTU5YbnVDbW1FMGFyUWoxczV4QXdKcXdlalBwZWhRY09HRi1GZnJ0NDJjQmc?oc=5",
       "review_status": "external_headline_unverified"
+    },
+    {
+      "id": "geo-4f8a000c527bb8c3",
+      "category": "diplomatie",
+      "region": "global",
+      "title": "Xi-Putin-Trump trilateral summit 2026",
+      "summary": "",
+      "source": "Pakistan Observer",
+      "published": "2026-12-05T02:59:35Z",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1pbktKcS1qZzFGNkg4MG1YdnNTRXZ3MHBwdjVzUS1xV09PSkEtcWhHZFZwc1ZldDQ0Z2dNcGRndjdxR1ZjNUxUUVFlbFpac2hNbnhVNk5NSG1qdFdUakF3Xy1tdE03YnFOS0NKaWg5dw?oc=5",
+      "review_status": "external_headline_unverified",
+      "title_ro": "Summit-ul trilateral Xi-Putin-Trump 2026",
+      "title_it": "Vertice trilaterale Xi-Putin-Trump 2026",
+      "translation_status": "machine_translation"
     },
     {
       "id": "geo-dfeb3692947b4d45",
@@ -275,28 +649,6 @@
       "review_status": "external_headline_unverified"
     },
     {
-      "id": "geo-e6b28cc7625bca06",
-      "category": "diplomatie",
-      "region": "americi",
-      "title": "JD Vance coordinates diplomatic outreach to Iran through Qatar, UAE",
-      "summary": "",
-      "source": "The Jerusalem Post",
-      "published": "2026-12-05T00:11:34Z",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5zb3k1SmF5UDlFVUZncVMxR1EtcU1iYVZVaUFOVjJqR0lBQU4yOHVoaGd4M01taDRDUk5jMnRhaUVPZU96MXNnT0h2OEtRQTg4dXFLTUkyTVYyYXV2czZ6U2dpS0YyZGs3Qnc?oc=5",
-      "review_status": "external_headline_unverified"
-    },
-    {
-      "id": "geo-bd7f89c3241effe3",
-      "category": "diplomatie",
-      "region": "americi",
-      "title": "Iran hosts ECO summit as it looks to offset US blockade",
-      "summary": "",
-      "source": "Modern Ghana",
-      "published": "2026-12-04T23:50:00Z",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAyeThnb0wwYTRoWnZHVTgtV0xYaThEZkVuVzgzSjdWdGxFc1JMZDFET09JX3p3a3lRU04tLWctaF96aUJkMjVPY0d3dWZlQmxNOW1kb2pXOUJJdjdFZHVOWnpjLTRpVjTSAVxBVV95cUxOY3VESnkxY052c05yUkhmM2tud0hZVmtBSGpMT2lYZTlvTE56dUNUN2Fkb0UxcGxwZjR5LWdsZ0REbWVjS3EyZldQTHVHai1CLU90VWtrM3ctVk1PdA?oc=5",
-      "review_status": "external_headline_unverified"
-    },
-    {
       "id": "geo-613cc542c060db58",
       "category": "conflicte",
       "region": "europa",
@@ -320,34 +672,6 @@
       "published": "2026-12-04T23:40:55Z",
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPdW9tRG9SS0tLWGdfMFhKMzJmVEJBajZfTHJZUDZoMHZSUlExeklHRURyaVJ6eUJQSXlUOUhaQjg2dEc5a0ZGR29POXhYTFozMk1YZ3FEcno4bHV5NDlPQVNaOVRyOXVEZVhXbW8wbFVpbW4xZmZIbmFBVFBUYzI2eEZvcHhlRmM5VEN6OEV6dVMybG8?oc=5",
       "review_status": "external_headline_unverified"
-    },
-    {
-      "id": "geo-49db9dedd0248fce",
-      "category": "diplomatie",
-      "region": "asia",
-      "title": "The Moscow Talks: Pakistan’s Search For Relevance Or Another Exercise In Strategic Maneuvring? - OpEd",
-      "summary": "",
-      "source": "Eurasia Review",
-      "published": "2026-12-04T23:24:08Z",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOd19wS0xvR0x6YVdmcHU3clNKUEhjdXRtN2stYzhXMEM0MG5tQ0U0Q3NwOHVqcFE0SmZodVF1cndRNzlKc0p1TXZDbjJhaHRzVnpYczlwbUIwS0dPVV9rV0FPSmtUSVZVVk52NGdLRTh5UEI3bzhqbHRLRHpXaEpIZUNodkcxSnlTTmpLQlJvcDE2d3V2aWplRXhKb1lwczFPUTBNTXdISWV4dk1aaEhOeVh4UXdyOFJtdXhYRVJvT0M4anAwT0Q0X2J5N0pOYkJvWVE?oc=5",
-      "review_status": "external_headline_unverified",
-      "title_ro": "Discuțiile de la Moscova: căutarea relevanței de către Pakistan sau un alt exercițiu de manevră strategică? - OpEd",
-      "title_it": "I colloqui di Mosca: ricerca di rilevanza da parte del Pakistan o un altro esercizio di manovra strategica? - OpEd",
-      "translation_status": "machine_translation"
-    },
-    {
-      "id": "geo-1bbfea7b66ae1042",
-      "category": "conflicte",
-      "region": "europa",
-      "title": "EU announces new sanctions against Russia for continued attacks on Ukraine",
-      "summary": "",
-      "source": "Anadolu Ajansı",
-      "published": "2026-12-04T23:09:34Z",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQU0NxNDhGanpRWFo1MWx2bXJlZl9CeDJrQU1GZFR3Y25VT2t4N08yR1ppb0VqbjFCQTBUeVhHaTAyUlZFNGREOHpaM0E5dHM0ZzNYRGhzMkhMTzA0ZUNBNFBqMjJYcFU4WU9kaWRuMmRLUnk4V3lrQV9XWHdUdnJiZjhtaThnbkdYdGItaUZ2QVRJOVR0V1lLQWRkV2lpNExqZjVaYjZxZlBZbldLMDl4dkU2RS1iMlY4UURHaGc1UQ?oc=5",
-      "review_status": "external_headline_unverified",
-      "title_ro": "UE anunță noi sancțiuni împotriva Rusiei pentru atacurile continue asupra Ucrainei",
-      "title_it": "L'UE annuncia nuove sanzioni contro la Russia per i continui attacchi all'Ucraina",
-      "translation_status": "machine_translation"
     }
   ]
 }
