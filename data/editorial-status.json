@@ -1,19 +1,19 @@
 {
-  "news_updated_at": "2026-12-06T21:49:46.602124+00:00",
+  "news_updated_at": "2026-12-06T23:00:17.896273+00:00",
   "editorial_updated_at": "2026-12-06T19:07:35.068256+01:00",
-  "translations_updated_at": "2026-12-06T16:36:47.093936+00:00",
+  "translations_updated_at": "2026-12-06T22:57:37.660295+00:00",
   "feed_total": 120,
   "feed_extended_400": 0,
   "feed_missing_body": 120,
   "feed_short_body": 0,
   "editorial_total": 22,
   "archived_editorials": 483,
-  "translation_records": 29,
+  "translation_records": 30,
   "pending_total": 125,
   "pending_filtered_out": 113,
   "editorial_verde": 0,
-  "editorial_galben": 37,
-  "editorial_rosu": 47,
+  "editorial_galben": 33,
+  "editorial_rosu": 52,
   "pending": [
     {
       "title": "66.000 de tone de petrol adus cu acte false în România. Fost director Oil Terminal, reținut de DIICOT - StiriDiaspora",
@@ -618,12 +618,219 @@
   ],
   "recent_news": [
     {
+      "title": "UK: 13,000 Santas take to Liverpool's streets for annual Christmas run",
+      "category": "Mondo",
+      "published": "2026-12-06T22:49:31+00:00",
+      "url": "https://www.euronews.com/video/2026/12/06/uk-13000-santas-take-to-liverpools-streets-for-annual-christmas-run",
+      "source": "Euronews English",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Prima reacție a dezvoltatorului Astorium, după incendiul de la blocul aflat în construcție din București: Ce anunță despre predarea apartamentelor",
+      "category": "România",
+      "published": "2026-12-06T22:48:05+00:00",
+      "url": "https://www.economica.net/incendiu-bloc-astorium_1002372.html",
+      "source": "Economica.net",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Marea Britanie va apela la companii private pentru detectarea submarinelor rusești în Atlantic. Care este motivul?",
+      "category": "România",
+      "published": "2026-12-06T22:30:25+00:00",
+      "url": "https://adevarul.ro/stiri-externe/europa/marea-britanie-va-apela-la-companii-private-pentru-2576878.html",
+      "source": "Adevărul",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Qatar PM says Middle East security must come from within the region",
+      "category": "Mondo",
+      "published": "2026-12-06T22:19:56+00:00",
+      "url": "https://www.aljazeera.com/news/2026/12/6/qatar-pm-says-middle-east-security-must-come-from-within-the-region?traffic_source=rss",
+      "source": "Al Jazeera English",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "EXCLUSIV Americanii de la Popeyes accelerează în România. Raluca Ciucă, Marketing Manager: Numărul total de restaurante poate ajunge la 170 pe termen lung. Deschiderea unui restaurant ne costă între 3,6 și 4,6 milioane l",
+      "category": "România",
+      "published": "2026-12-06T22:18:00+00:00",
+      "url": "https://www.profit.ro/povesti-cu-profit/exclusiv-americanii-popeyes-accelereaza-romania-raluca-ciuca-marketing-manager-numarul-total-restaurante-ajunge-170-termen-lung-deschiderea-unui-restaurant-ne-costa-intre-3-6-4-6-milioane-lei-23025126?utm_source=Rss&utm_medium=Referral&utm_campaign=Cross",
+      "source": "Profit.ro",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "EXCLUSIV Din cauza incertitudinii din mediul politic și economic, Inovalabel pune în așteptare dublarea spațiului de producție: Sunt riscuri greu de ignorat, așteptăm clarificări; o piață cu multe presiuni și un paradox",
+      "category": "România",
+      "published": "2026-12-06T22:16:00+00:00",
+      "url": "https://www.profit.ro/povesti-cu-profit/retail/exclusiv-cauza-incertitudinii-mediul-politic-economic-inovalabel-pune-asteptare-dublarea-spatiului-productie-riscuri-greu-ignorat-asteptam-clarificari-piata-multe-presiuni-paradox-23026328?utm_source=Rss&utm_medium=Referral&utm_campaign=Cross",
+      "source": "Profit.ro",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Pâinea s-a scumpit în unele brutării de cartier, inclusiv franzela simplă. Guvernul tocmai a prelungit plafonarea adaosului comercial pentru alimentele de bază",
+      "category": "România",
+      "published": "2026-12-06T22:14:00+00:00",
+      "url": "https://www.profit.ro/povesti-cu-profit/retail/painea-s-a-scumpit-in-unele-brutarii-de-cartier-inclusiv-franzela-simpla-guvernul-tocmai-a-prelungit-plafonarea-adaosului-comercial-pentru-alimentele-de-baza-23035046?utm_source=Rss&utm_medium=Referral&utm_campaign=Cross",
+      "source": "Profit.ro",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "EXCLUSIV Matei Lucescu. Avantajul numelui legendar, concurența cu marii producători de bere, extinderea pe piețele externe și viitorul afacerii pe care a construit-o, Bere Grivița: Pentru noi, succesul se măsoară în dece",
+      "category": "România",
+      "published": "2026-12-06T22:12:00+00:00",
+      "url": "https://www.profit.ro/povesti-cu-profit/exclusiv-matei-lucescu-avantajul-numelui-legendar-concurenta-marii-producatori-bere-extinderea-pietele-externe-viitorul-afacerii-construit-bere-grivita-succesul-masoara-decenii-ani-interviu-23016904?utm_source=Rss&utm_medium=Referral&utm_campaign=Cross",
+      "source": "Profit.ro",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Cesare Cremonini da record all’Unipol, premiato per i 100mila fan: “Qui qualcosa di unico”",
+      "category": "Italia",
+      "published": "2026-12-06T22:11:58+00:00",
+      "url": "https://www.ilrestodelcarlino.it/bologna/cultura/cremonini-record-unipol-arena-premiato-100mila-fan-k7izq6t0",
+      "source": "Il Resto del Carlino",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Reforma administrației, între comasări și concedieri. Avertismentul unui politolog: „Ajung să sufere tot cei care efectiv fac treaba”",
+      "category": "România",
+      "published": "2026-12-06T22:10:25+00:00",
+      "url": "https://adevarul.ro/stiri-interne/reforma-administratiei-intre-comasari-si-2576681.html",
+      "source": "Adevărul",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Elodie a Sanremo 77? Tutti gli indizi che portano all’Ariston: due nuovi album, il ritorno sulle scene e quel silenzio che alimenta i sospetti",
+      "category": "Muzică",
+      "published": "2026-12-06T22:09:05+00:00",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOSEpwRUtUTVJkVk5lcEs0aWcyY0s1VTlmZ3hZT0xvNTd2SlZsRWV3Q1pGR0taV2Z6VkFLZThIV1A1bnVIZEtoUkROY1N6aDBYWVROZFdDZGVzQjF1QzBpZjF6QlhSLUMyRU9tYjFfSUZvSmJHYWtkUnBBOC1SNmF2SFVqT2l3c2RuZXpTd0cwNnoxWFY2N0NYRTZibGpXTUhXSTZ3bDJKNENsSXhUdHdBUVR2dnUwYmVGXzdhUEtjc2otT3JJODhGSS1FeTNSY2hXVmRWS2pBdUZEZEdqa2VrNk1kbUFRRnowNzdnMkk0d0VSU19sbjVXT0Vn?oc=5",
+      "source": "Domanipress",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Qatar’s PM says ending violence against Palestinians is a priority",
+      "category": "Mondo",
+      "published": "2026-12-06T22:07:48+00:00",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/qatars-pm-says-ending-violence-against-palestinians-is-a-priority?traffic_source=rss",
+      "source": "Al Jazeera English",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Cine va câștiga noua cursă pentru Lună dintre SUA și China? Expert: „Seamănă cu fabula iepurelui și a țestoasei”",
+      "category": "România",
+      "published": "2026-12-06T22:05:48+00:00",
+      "url": "https://www.libertatea.ro/stiri/cine-castiga-cursa-luna-dintre-sua-china-expert-interviu-rkg9l7n",
+      "source": "Libertatea",
+      "status": "galben",
+      "words": 0
+    },
+    {
+      "title": "Cristian Mungiu și Sebastian Stan își testează astăzi șansele la Premiile Oscar cu „Fjord”, la gala care le prefațează anual. Numele grele cu care concurează pentru nominalizări la Globurile de Aur",
+      "category": "România",
+      "published": "2026-12-06T22:05:00+00:00",
+      "url": "https://hotnews.ro/cristian-mungiu-si-sebastian-stan-isi-testeaza-maine-sansele-la-premiile-oscar-cu-fjord-la-gala-care-le-prefateaza-anual-numele-grele-cu-care-concureaza-pentru-nominalizari-la-glo-2423726",
+      "source": "HotNews",
+      "status": "galben",
+      "words": 0
+    },
+    {
+      "title": "NSW resident isolating as possible first Ebola case in Australia",
+      "category": "Mondo",
+      "published": "2026-12-06T22:03:52+00:00",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/07/nsw-man-isolating-as-possible-first-ebola-case-in-australia",
+      "source": "The Guardian",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "7 decembrie. Foc peste Pacific: 85 de ani de la atacul care a aruncat SUA în Al Doilea Război Mondial",
+      "category": "România",
+      "published": "2026-12-06T22:01:25+00:00",
+      "url": "https://adevarul.ro/istoria-zilei/7-decembrie-foc-peste-pacific-85-de-ani-de-la-2576609.html",
+      "source": "Adevărul",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Știri Jurnalul din 07 Decembrie 2026 - Jurnalul",
+      "category": "România",
+      "published": "2026-12-06T22:00:15+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBGbTFFMHFmUGpMMGN0ZlVacDZGNDNKblFfU3BZT2YyY2J2SGU4S1ZsaTNUSmNrb1NGZHhQX0pPU0tUMXgtR0E?oc=5",
+      "source": "Jurnalul",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "România şi-a aflat adversarele din preliminariile UEFA Euro 2028. „Tricolorii” mai au doar o mică necunoscută",
+      "category": "România",
+      "published": "2026-12-06T21:59:22+00:00",
+      "url": "https://www.digi24.ro/stiri/sport/fotbal/romania-si-a-aflat-adversarele-din-preliminariile-uefa-euro-2028-4067869",
+      "source": "Digi24",
+      "status": "galben",
+      "words": 0
+    },
+    {
+      "title": "Le big frenano e la Lazio non cade, vittorie pesanti per Milan e Juve",
+      "category": "Italia",
+      "published": "2026-12-06T21:56:52+00:00",
+      "url": "https://www.ansa.it/sito/notizie/sport/2026/12/06/le-big-frenano-e-la-lazio-non-cade-vittorie-pesanti-per-milan-e-juve_b777a82e-7dac-4424-be92-1b6ec48342c5.html",
+      "source": "ANSA",
+      "status": "galben",
+      "words": 0
+    },
+    {
+      "title": "Netherlands: Hundreds march in The Hague in support of the ICC",
+      "category": "Mondo",
+      "published": "2026-12-06T21:51:56+00:00",
+      "url": "https://www.euronews.com/video/2026/12/06/netherlands-hundreds-march-in-the-hague-in-support-of-the-icc",
+      "source": "Euronews English",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Natale ad Abano: il 7 e 8 dicembre mercatini e Medioevo - Padova24Ore",
+      "category": "Italia",
+      "published": "2026-12-06T21:48:51+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9mSUNGV3lkZW5xOFZTM29DNzVOYnlXU2M4WEs2a0hudHUwNURhRVNVeFo0QkkxaUo4TWY4UllsWE5kSWZqRzQ1N0FfSmNtTzNIcW82d2pXNHVDWFJwcUhaalJiNHkzeEk?oc=5",
+      "source": "Padova24Ore",
+      "status": "roșu",
+      "words": 0
+    },
+    {
       "title": "Hezbollah supporters block Beirut airport route amid government clashes",
       "category": "Mondo",
       "published": "2026-12-06T21:46:25+00:00",
       "url": "https://www.france24.com/en/middle-east/20261206-hezbollah-supporters-block-beirut-airport-route-amid-government-clashes",
       "source": "France 24",
       "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Elon Musk susține că SpaceX ar putea valora de un milion de ori mai mult decât economia lumii, dacă îndeplinește această condiție",
+      "category": "România",
+      "published": "2026-12-06T21:42:38+00:00",
+      "url": "https://www.libertatea.ro/stiri/elon-musk-soarele-afacerea-suprema-128-trilioane-dolari-spacex-kcgqwbz",
+      "source": "Libertatea",
+      "status": "galben",
+      "words": 0
+    },
+    {
+      "title": "USR Sector 1 a distribuit un video cu „mistreţi plimbându-se” în București și susține că „Administraţia George Tuţă este în minivacanţa de sărbători”. Reacția primarului PNL",
+      "category": "România",
+      "published": "2026-12-06T21:37:23+00:00",
+      "url": "https://www.libertatea.ro/stiri/usr-sector-1-a-distribuit-un-video-cu-mistreti-plimbandu-se-in-bucuresti-si-sustine-ca-administratia-george-tuta-este-in-minivacanta-de-sarbatori-6d3fcfy",
+      "source": "Libertatea",
+      "status": "galben",
       "words": 0
     },
     {
@@ -699,30 +906,12 @@
       "words": 0
     },
     {
-      "title": "Prețuri foarte mari și luni la energie electrică în România și în Europa. Suntem din nou printre piețele cele mai scumpe de pe continent",
-      "category": "România",
-      "published": "2026-12-06T21:17:08+00:00",
-      "url": "https://www.economica.net/preturi-foarte-mari-si-luni-la-energie-electrica-in-romania-si-in-europa-suntem-din-nou-printre-pietele-cele-mai-scumpe-de-pe-continent_1002369.html",
-      "source": "Economica.net",
-      "status": "roșu",
-      "words": 0
-    },
-    {
       "title": "Qatar’s PM praises Trump’s willingness to engage with adversaries",
       "category": "Mondo",
       "published": "2026-12-06T21:14:16+00:00",
       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/qatars-pm-praises-trumps-willingness-to-engage-with-adversaries?traffic_source=rss",
       "source": "Al Jazeera English",
       "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "„Lupul neiubit” de la Intermarché a revenit într-o nouă reclamă de Crăciun, de data aceasta în postura de tată. Povestea spotului publicitar francez care a făcut furori",
-      "category": "România",
-      "published": "2026-12-06T21:08:23+00:00",
-      "url": "https://www.libertatea.ro/stiri/reclama-de-craciun-intermarche-2026-lupul-neiubit-revine-poveste-noua-h5drjg1",
-      "source": "Libertatea",
-      "status": "galben",
       "words": 0
     },
     {
@@ -744,93 +933,12 @@
       "words": 0
     },
     {
-      "title": "Primăria București, în disputa cu ELCEN: De ce, la doi ani după ce a primit de la Guvern suma uriașă de 5 miliarde de lei pentru retehnologizarea CET-urilor, nici măcar nu a început proiectarea lucrărilor?",
-      "category": "România",
-      "published": "2026-12-06T21:05:22+00:00",
-      "url": "https://www.g4media.ro/primaria-bucuresti-in-disputa-cu-elcen-de-ce-la-doi-ani-dupa-ce-a-primit-de-la-guvern-suma-uriasa-de-5-miliarde-de-lei-pentru-retehnologizarea-cet-urilor-nici-macar-nu-a-inceput-proiectarea-lucrar.html",
-      "source": "G4Media",
-      "status": "galben",
-      "words": 0
-    },
-    {
-      "title": "Cine va câștiga noua cursă pentru Lună dintre SUA și China? Expert: „Seamănă cu fabula iepurelui și a țestoasei”",
-      "category": "România",
-      "published": "2026-12-06T21:04:23+00:00",
-      "url": "https://www.libertatea.ro/stiri/cine-castiga-cursa-luna-dintre-sua-china-expert-interviu-rkg9l7n",
-      "source": "Libertatea",
-      "status": "galben",
-      "words": 0
-    },
-    {
-      "title": "A descoperit 500.000 de euro într-o pivniță din Paris și a sunat la poliție, dar șase ani mai târziu regretă gestul",
-      "category": "România",
-      "published": "2026-12-06T21:02:28+00:00",
-      "url": "https://www.libertatea.ro/stiri/comoara-de-peste-500000-de-euro-gasita-intr-o-pivnita-din-paris-barbatul-care-a-sunat-la-politie-regreta-gestul-hsn8czd",
-      "source": "Libertatea",
-      "status": "galben",
-      "words": 0
-    },
-    {
       "title": "EU sees 'a new era' in Europe-Gulf relations and Turkey calls for regional security self-reliance",
       "category": "Mondo",
       "published": "2026-12-06T21:02:20+00:00",
       "url": "https://www.euronews.com/2026/12/06/eu-sees-a-new-era-in-europe-gulf-relations-and-turkey-calls-for-regional-security-self-rel",
       "source": "Euronews English",
       "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Norocul ne-a ocolit. Cu cine va juca naționala României în preliminariile EURO 2028. Prima reacție a lui Gică Hagi",
-      "category": "România",
-      "published": "2026-12-06T21:01:43+00:00",
-      "url": "https://www.libertatea.ro/sport/grupa-romaniei-preliminarii-euro-2028-adversari-belfast-live-text-2h13jkz",
-      "source": "Libertatea",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Tornadoes tear through Texas and Arkansas, leaving homes destroyed",
-      "category": "Mondo",
-      "published": "2026-12-06T21:00:56+00:00",
-      "url": "https://www.euronews.com/2026/12/06/tornadoes-tear-through-texas-and-arkansas-leaving-homes-destroyed",
-      "source": "Euronews English",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "De ce este vulnerabil sistemul democratic din România. Bogdan Iancu, profesor de drept constituțional: „Am ratat «momentul constituțional» de atunci și altul nici nu văd de unde mai poate veni”",
-      "category": "România",
-      "published": "2026-12-06T21:00:25+00:00",
-      "url": "https://adevarul.ro/stiri-interne/societate/de-ce-este-vulnerabil-sistemul-democratic-din-2576543.html",
-      "source": "Adevărul",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "NSW resident isolating as possible first Ebola case in Australia",
-      "category": "Mondo",
-      "published": "2026-12-06T20:59:33+00:00",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/07/nsw-man-isolating-as-possible-first-ebola-case-in-australia",
-      "source": "The Guardian",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Alexandru Muraru (PNL): PSD capturează statul român şi îi îndepărtează pe toţi cei care nu acceptă să execute ordinele de partid",
-      "category": "România",
-      "published": "2026-12-06T20:59:23+00:00",
-      "url": "https://www.digi24.ro/stiri/actualitate/politica/alexandru-muraru-pnl-psd-captureaza-statul-roman-si-ii-indeparteaza-pe-toti-cei-care-nu-accepta-sa-execute-ordinele-de-partid-4068007",
-      "source": "Digi24",
-      "status": "galben",
-      "words": 0
-    },
-    {
-      "title": "Primarul unui mare oraș al Franței a refuzat să-l primească pe ambasadorul SUA la Paris, tatăl lui Jared Kushner",
-      "category": "România",
-      "published": "2026-12-06T20:57:29+00:00",
-      "url": "https://hotnews.ro/primarul-unui-mare-oras-al-frantei-a-refuzat-sa-l-primeasca-pe-ambasadorul-sua-la-paris-tatal-lui-jared-kushner-2424068",
-      "source": "HotNews",
-      "status": "galben",
       "words": 0
     },
     {
@@ -843,15 +951,6 @@
       "words": 0
     },
     {
-      "title": "Japonia și concediul de maternitate. Cazul unei primărițe care scoate în evidență „disfuncționalitatea sistemului”",
-      "category": "România",
-      "published": "2026-12-06T20:50:00+00:00",
-      "url": "https://hotnews.ro/japonia-si-concediul-de-maternitate-cazul-unei-primarite-scoate-in-evidenta-disfunctionalitatea-sistemului-2424067",
-      "source": "HotNews",
-      "status": "galben",
-      "words": 0
-    },
-    {
       "title": "Eisenkot annuncia a Herzog un governo di minoranza, Netanyahu resta fuori",
       "category": "Italia",
       "published": "2026-12-06T20:48:58+00:00",
@@ -861,65 +960,11 @@
       "words": 0
     },
     {
-      "title": "Epidemia de Ebola din Congo riscă să scape de sub control. OMS avertizează că violențele fac „aproape imposibilă” combaterea virusului",
-      "category": "România",
-      "published": "2026-12-06T20:48:04+00:00",
-      "url": "https://www.digi24.ro/stiri/externe/mapamond/epidemia-de-ebola-din-congo-risca-sa-scape-de-sub-control-oms-avertizeaza-ca-violentele-fac-aproape-imposibila-combaterea-virusului-4067991",
-      "source": "Digi24",
-      "status": "galben",
-      "words": 0
-    },
-    {
-      "title": "Președintele Asociației Prosumatorilor: Chisăliță a știut în ce intră, dar realitatea a fost mai cruntă. Zona este puternic căpușată",
-      "category": "România",
-      "published": "2026-12-06T20:45:36+00:00",
-      "url": "https://www.digi24.ro/stiri/economie/energie/presedintele-asociatiei-prosumatorilor-chisalita-a-stiut-in-ce-intra-dar-realitatea-a-fost-mai-crunta-zona-este-puternic-capusata-4067839",
-      "source": "Digi24",
-      "status": "galben",
-      "words": 0
-    },
-    {
       "title": "La Vuelle rompe l’incantesimo. Pesaro ritrova la vena in attacco, doma Brindisi e riaccende il palas",
       "category": "Italia",
       "published": "2026-12-06T20:43:15+00:00",
       "url": "https://www.ilrestodelcarlino.it/pesaro/sport/vuelle-vince-basket-partita-lw3ly4cd",
       "source": "Il Resto del Carlino",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Comandantul şef al armatei ucrainene: Frontul este „stabilizat”, nu sunt motive pentru a face „concesii” Rusiei",
-      "category": "România",
-      "published": "2026-12-06T20:41:37+00:00",
-      "url": "https://www.digi24.ro/stiri/externe/comandantul-sef-al-armatei-ucrainene-frontul-este-stabilizat-nu-sunt-motive-pentru-a-face-concesii-rusiei-4067975",
-      "source": "Digi24",
-      "status": "galben",
-      "words": 0
-    },
-    {
-      "title": "Thousands take to Mexico's streets to protest electoral rules",
-      "category": "Mondo",
-      "published": "2026-12-06T20:35:09+00:00",
-      "url": "https://www.france24.com/en/americas/20261206-thousands-take-to-mexico-s-streets-to-protest-electoral-rules",
-      "source": "France 24",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Last year it was the site of Australia’s worst terror attack. This year Bondi beach saw tears, laughter – and defiance",
-      "category": "Mondo",
-      "published": "2026-12-06T20:33:49+00:00",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/06/bondi-beach-anniversary-terror-attack-we-are-one-event-ntwnfb",
-      "source": "The Guardian",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "How Myanmar was finally held accountable for genocide",
-      "category": "Mondo",
-      "published": "2026-12-06T20:25:29+00:00",
-      "url": "https://www.aljazeera.com/video/the-bottom-line/2026/12/6/how-myanmar-was-finally-held-accountable-for-genocide?traffic_source=rss",
-      "source": "Al Jazeera English",
       "status": "roșu",
       "words": 0
     },
@@ -1014,6 +1059,15 @@
       "words": 0
     },
     {
+      "title": "Giulio Terzi: “Fu una cena con karaoke ad avvicinare Le Pen e Meloni, cantarono insieme Edith Piaf”",
+      "category": "Italia",
+      "published": "2026-12-06T19:41:37+00:00",
+      "url": "https://www.repubblica.it/politica/2026/12/06/news/terzi_karaoke_le_pen_meloni_cena_edith_piaf-425777126/",
+      "source": "la Repubblica",
+      "status": "roșu",
+      "words": 0
+    },
+    {
       "title": "Una Hotels Reggio Emilia – Maxima Roma 89-90. Reggio beffata all'instant-replay",
       "category": "Italia",
       "published": "2026-12-06T19:40:21+00:00",
@@ -1028,42 +1082,6 @@
       "published": "2026-12-06T19:32:00+00:00",
       "url": "https://www.today.it/tech/lg-smart-monitor-ai.html",
       "source": "Today",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Sanità, le promesse non bastano: “Senza un confronto sarà sciopero”",
-      "category": "Italia",
-      "published": "2026-12-06T19:30:20+00:00",
-      "url": "https://www.repubblica.it/economia/2026/12/06/news/sanita_fondi_promesse_meloni_medici_manovra_sciopero-425777089/",
-      "source": "la Repubblica",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Riabilitarsi al mondo, prudenza con l’Iran, qualche concessione su Gaza: come cambierà Israele con Eisenkot",
-      "category": "Italia",
-      "published": "2026-12-06T19:28:33+00:00",
-      "url": "https://www.repubblica.it/esteri/2026/12/06/news/israele_nuovo_governo_eisenkot_cosa_succede_ora-425777076/",
-      "source": "la Repubblica",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Riscatto Juve con poker allo Stadium, l'Udinese crolla 4-0",
-      "category": "Italia",
-      "published": "2026-12-06T19:22:40+00:00",
-      "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/06/riscatto-juve-con-poker-allo-stadium-ludinese-crolla-4-0_b7ebf3da-d86a-4f56-96b3-733d4564c92b.html",
-      "source": "ANSA",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Antonelli chiude l'anno da sogno sul podio: \"Finire così è pazzesco, non ho ancora realizzato del tutto\"",
-      "category": "Italia",
-      "published": "2026-12-06T19:18:08+00:00",
-      "url": "https://www.bolognatoday.it/sport/altro/gran-premio-abu-dhabi-2026.html",
-      "source": "BolognaToday",
       "status": "roșu",
       "words": 0
     },
@@ -1225,6 +1243,15 @@
       "category": "Diaspora",
       "published": "2026-12-06T13:11:51+00:00",
       "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOREl6SXUtOGY5bG9tQURiQml5Y3JWa01GMFFxTVRFdUhTNmRqc1Z4dElRc0tRdS13eVpqSTVndUl5RF9tUWY0U3FhcTFhSmNENEduZzlMQ0duTG84dDFSLXlJNlYxWXBRd0laSk4xN3lybnJhN0pSdFJEV2FaN3pPT3JTWk04N2k4WWxoNENzNmt5U1E3UTdNN2FpcWc2RkVNalAtSUxtQVVSajFnTDQ3ZlpIeTJZU1E0TjI3S2xqN0hMS2E5Nk1lQXc0VXMtLWs5WnItSUU4YURlc2xFa3gzYjRVWnhIelk?oc=5",
+      "source": "Rotalianul – Revista românului din Italia",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Articole corelate – Pagina 401 - Rotalianul – Revista românului din Italia",
+      "category": "Diaspora",
+      "published": "2026-12-06T12:57:52+00:00",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZDVTNl9wX1RqOGF3ejJ1d0FBdkxpRXBodGZHM2ZnZ0FzRlBaQXRaYVNUSklXUk1RNHhyOHF5WlRkLUJ0bWNoVEU1NGhFd0RzcDhxMl9pcU9VblhWMjM2dV9pZFkySTRaam5OZ1A5MkhibWFGWUdMeFY1RUoySE9KeWpfSnM?oc=5",
       "source": "Rotalianul – Revista românului din Italia",
       "status": "roșu",
       "words": 0
@@ -1464,15 +1491,6 @@
       "words": 0
     },
     {
-      "title": "Måneskin, il duetto con Mina si chiamerebbe Mai più. Ma in radio a gennaio andrebbe Tender",
-      "category": "Muzică",
-      "published": "2026-12-05T22:28:43+00:00",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9NLW1vVmRtWXFEY3VfOTFKZWQxalZJX21GdDBVTUtUR1pwMUNBSk9BWDdWZ05mZ0tfeEQxemVsNFBSTU9pMVBKYnlubXlSckZNdlp0WnFiOHdjNkhyYXNHVXlqZm5qeU9WNXV0ekhaSnRQLVNidDFz?oc=5",
-      "source": "All Music Italia",
-      "status": "roșu",
-      "words": 0
-    },
-    {
       "title": "Urmărind tendințele de călătorie ale tinerilor.",
       "category": "Călătorii",
       "published": "2026-12-05T21:51:39+00:00",
@@ -1495,24 +1513,6 @@
       "category": "Diaspora",
       "published": "2026-12-05T21:18:49+00:00",
       "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNYUF4cWF2ckhmdDhwRXNqQ0QxLWcyZWJqZGNfU3N1bU8wLXdTeGRxWk9CWUVaYVctcF82ZGRvc3JmWmdMenE0ZGg4UlRxZnJCNENnSHJPalNHNEV6bkdDX3N3bzc2UmdpX3paMnMzVi1sUmlGTE1LM2xvMjdPYjdFaVZtcjN3R2VHUFRpdEx5Z0lPUW93am5DQlFZSUtDZHk2WU5VMDdzVHA4WlBpVENCV1NTdno5dUhjR3lGNFJnZmI3Y29UUktsUVJRM1Bsd2NBWVdxN2F4eWdxV3dObXhpcUZNaWtjYXE2WmtyNlFUSQ?oc=5",
-      "source": "Rotalianul – Revista românului din Italia",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Seguire le tendenze di viaggio dei giovani.",
-      "category": "Călătorii",
-      "published": "2026-12-05T21:01:19+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBYN1dxd0NPWEd3MzQ0UUlaQ3htUGotc3JCWnZTZFNtU3dtcXlQUGtvOXhrSkxiOHNtUWFZaFhCeTJHX3J3eUZFcWx4YnZOWE1ndngzUlRvSmVfZWJWOXZIQ0RIeWdxU3M?oc=5",
-      "source": "Vietnam.vn",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Români din Torino au ieșit în piață împotriva violenței asupra femeilor. „Vrem ca victimele să știe că nu sunt singure” - Rotalianul – Revista românului din Italia",
-      "category": "Diaspora",
-      "published": "2026-12-05T15:57:38+00:00",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPZHRaNWgwQUkzNzg3dks4a2p2QUc2ZmRfaVFxT0hSNWNPbXVqNmZMTVloMVpZYmMxTGIwelg2QUxOZXRPX0libzFiNnA5NWQwT0EySmlUOXdYRS1BN1pUeDBZcGpEUWJXRFdOdEt6Vl8zc3l0VWotWVotZTk3QUpmZ1puSnVJUlpMcVVJV1lfRmx3Q3VsblF0azB5RzNnQ2VBdnhsanRhc1B1aW9IWWlzRXRLN2Y4ajBnZnQ3a3h1azBoS1N5T0JFYnFLeVR5Ym5PM0plN0paYw?oc=5",
       "source": "Rotalianul – Revista românului din Italia",
       "status": "roșu",
       "words": 0
