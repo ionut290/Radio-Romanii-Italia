@@ -1,19 +1,19 @@
 {
-  "news_updated_at": "2026-12-09T02:40:16.799459+00:00",
-  "editorial_updated_at": "2026-12-08T21:47:04.005791+01:00",
-  "translations_updated_at": "2026-12-08T17:13:16.573383+00:00",
+  "news_updated_at": "2026-12-09T05:37:25.203557+00:00",
+  "editorial_updated_at": "2026-12-09T06:35:47.239130+01:00",
+  "translations_updated_at": "2026-12-09T02:41:45.994225+00:00",
   "feed_total": 120,
   "feed_extended_400": 0,
   "feed_missing_body": 120,
   "feed_short_body": 0,
-  "editorial_total": 14,
-  "archived_editorials": 505,
-  "translation_records": 14,
+  "editorial_total": 17,
+  "archived_editorials": 508,
+  "translation_records": 17,
   "pending_total": 125,
   "pending_filtered_out": 113,
   "editorial_verde": 0,
-  "editorial_galben": 14,
-  "editorial_rosu": 46,
+  "editorial_galben": 20,
+  "editorial_rosu": 42,
   "pending": [
     {
       "title": "66.000 de tone de petrol adus cu acte false în România. Fost director Oil Terminal, reținut de DIICOT - StiriDiaspora",
@@ -618,29 +618,326 @@
   ],
   "recent_news": [
     {
+      "title": "Compania greacă Hellenic Dairies face o nouă achiziție majoră în România: cumpără compania Friesland, care deține brandul istoric Napolact",
+      "category": "România",
+      "published": "2026-12-09T05:39:35+00:00",
+      "url": "https://www.g4media.ro/compania-greaca-hellenic-dairies-face-o-noua-achizitie-majora-in-romania-cumpara-compania-friesland-care-detine-brandul-istoric-napolact.html",
+      "source": "G4Media",
+      "status": "galben",
+      "words": 0
+    },
+    {
+      "title": "Respins din concurs pentru că un funcționar a plecat acasă și nu a primit la timp dosarul de candidatură / Selecția pentru conducerea Aeroportului Iași se mută în instanță / Miza: indemnizație de 7.500 de lei net",
+      "category": "România",
+      "published": "2026-12-09T05:39:13+00:00",
+      "url": "https://www.g4media.ro/respins-din-concurs-pentru-ca-un-functionar-a-plecat-acasa-si-nu-a-primit-la-timp-dosarul-de-candidatura-selectia-pentru-conducerea-aeroportului-iasi-se-muta-in-instanta-miza-indemnizatie-de-7-50.html",
+      "source": "G4Media",
+      "status": "galben",
+      "words": 0
+    },
+    {
+      "title": "Nasce la Radio Podcast, Rulli Frulli senza confini: \"Dare voce ai giovani\"",
+      "category": "Italia",
+      "published": "2026-12-09T05:35:09+00:00",
+      "url": "https://www.ilrestodelcarlino.it/ferrara/cronaca/nasce-la-radio-podcast-rulli-a97a61ed",
+      "source": "Il Resto del Carlino",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Un appuntamento di note musicali per aiutare la casa di Sant’Andrea fondata da Maria Chiera",
+      "category": "Italia",
+      "published": "2026-12-09T05:35:00+00:00",
+      "url": "https://www.ilrestodelcarlino.it/fano/cronaca/un-appuntamento-di-note-a44e7893",
+      "source": "Il Resto del Carlino",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "San Marino chiama Mercedes. Wolff apre a nuovi progetti sul Titano",
+      "category": "Italia",
+      "published": "2026-12-09T05:34:53+00:00",
+      "url": "https://www.ilrestodelcarlino.it/rimini/cronaca/san-marino-chiama-mercedes-wolff-d940bc51",
+      "source": "Il Resto del Carlino",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Dalla scuola musicale faentina alla Carnegie Hall di New York",
+      "category": "Italia",
+      "published": "2026-12-09T05:34:23+00:00",
+      "url": "https://www.ilrestodelcarlino.it/ravenna/cronaca/dalla-scuola-musicale-faentina-alla-4e657c42",
+      "source": "Il Resto del Carlino",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "La Croce Azzurra senza linea telefonica e internet. Emergenze garantite col 118, operatori in difficoltà",
+      "category": "Italia",
+      "published": "2026-12-09T05:34:00+00:00",
+      "url": "https://www.ilrestodelcarlino.it/reggio-emilia/cronaca/la-croce-azzurra-senza-linea-e25b8d9a",
+      "source": "Il Resto del Carlino",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "PNL, obligat de AEP să restituie banii cheltuiți pentru promovarea cărții lui Nicolae Ciucă pe panouri publicitare. S-a decis confiscarea a 10 milioane de lei",
+      "category": "România",
+      "published": "2026-12-09T05:33:54+00:00",
+      "url": "https://adevarul.ro/politica/pnl-obligat-de-aep-sa-restituie-banii-cheltuiti-2577624.html",
+      "source": "Adevărul",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Comerțul dintre Bulgaria și România a înregistrat o creștere record, în ciuda provocărilor economice din Europa",
+      "category": "România",
+      "published": "2026-12-09T05:33:51+00:00",
+      "url": "https://www.g4media.ro/comertul-dintre-bulgaria-si-romania-a-inregistrat-o-crestere-record-in-ciuda-provocarilor-economice-din-europa.html",
+      "source": "G4Media",
+      "status": "galben",
+      "words": 0
+    },
+    {
+      "title": "Una vitella sbranata dai lupi. Coldiretti: \"Allevatori esasperati\"",
+      "category": "Italia",
+      "published": "2026-12-09T05:33:42+00:00",
+      "url": "https://www.ilrestodelcarlino.it/macerata/cronaca/una-vitella-sbranata-dai-lupi-9b5e6dde",
+      "source": "Il Resto del Carlino",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Incendiu puternic în Sectorul 2 din București, la două clădiri alipite",
+      "category": "România",
+      "published": "2026-12-09T05:32:37+00:00",
+      "url": "https://hotnews.ro/incendiu-puternic-in-sectorul-2-din-bucuresti-la-doua-cladiri-alipite-2426212",
+      "source": "HotNews",
+      "status": "galben",
+      "words": 0
+    },
+    {
+      "title": "Il Governo dirotta sul progetto idrogeno risorse europee la transizione destinate a Taranto, la Regione teme di perderle",
+      "category": "Italia",
+      "published": "2026-12-09T05:32:01+00:00",
+      "url": "https://www.ilsole24ore.com/art/il-governo-dirotta-progetto-idrogeno-risorse-europee-transizione-destinate-taranto-regione-teme-perderle-AJ2MKBgC",
+      "source": "Il Sole 24 Ore Economia",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Avertismente globale privind atacurile cibernetice cu AI",
+      "category": "România",
+      "published": "2026-12-09T05:30:49+00:00",
+      "url": "https://www.romania-actualitati.ro/stiri/in-lume/avertismente-globale-privind-atacurile-cibernetice-cu-ai-id238776.html",
+      "source": "Radio România Actualități",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Zelenskyy: Trump’s administration doesn’t want us to win",
+      "category": "Mondo",
+      "published": "2026-12-09T05:30:00+00:00",
+      "url": "https://www.politico.eu/podcast/brussels-playbook-podcast/zelenskyy-trumps-administration-doesnt-want-us-to-win/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+      "source": "POLITICO Europe",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "După patru nominalizări la Globurile de Aur, filmul „Fjord” ajunge la Bruxelles",
+      "category": "România",
+      "published": "2026-12-09T05:28:39+00:00",
+      "url": "https://www.romania-actualitati.ro/stiri/cultura/dupa-patru-nominalizari-la-globurile-de-aur-filmul-fjord-ajunge-la-bruxelles-id238775.html",
+      "source": "Radio România Actualități",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Austria decide astăzi dacă prelungește durata serviciului militar obligatoriu",
+      "category": "România",
+      "published": "2026-12-09T05:26:58+00:00",
+      "url": "https://www.economica.net/austria-decide-astazi-daca-prelungeste-durata-serviciului-militar-obligatoriu_1003165.html",
+      "source": "Economica.net",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Actualizarea taxelor locale cu rata inflaţiei va reveni în Codul Fiscal, dar aplicarea sa va fi opţională",
+      "category": "România",
+      "published": "2026-12-09T05:26:58+00:00",
+      "url": "https://www.romania-actualitati.ro/stiri/economie/actualizarea-taxelor-locale-cu-rata-inflatiei-va-reveni-in-codul-fiscal-dar-aplicarea-sa-va-fi-optionala-id238774.html",
+      "source": "Radio România Actualități",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "“Regele Pantofilor” aduce în România un nou mare brand de magazine",
+      "category": "România",
+      "published": "2026-12-09T05:26:00+00:00",
+      "url": "https://www.profit.ro/povesti-cu-profit/retail/regele-pantofilor-semnat-proprietarul-regina-maria-acord-exclusiv-modivo-cvc-capital-partners-vor-formeze-joint-venture-includa-intreaga-operatiune-modivo-off-price-inclusiv-magazinele-halfprice-23040904?utm_source=Rss&utm_medium=Referral&utm_campaign=Cross",
+      "source": "Profit.ro",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Zelenskyy: Trump doesn’t want Ukraine to win",
+      "category": "Mondo",
+      "published": "2026-12-09T05:25:00+00:00",
+      "url": "https://www.politico.eu/article/volodymyr-zelenskyy-donald-trump-ukraine/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+      "source": "POLITICO Europe",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Slitta il taglio delle bollette promesso da Meloni: cosa vuole scontare il governo e chi pagherà meno",
+      "category": "Italia",
+      "published": "2026-12-09T05:24:00+00:00",
+      "url": "https://www.today.it/economia/taglio-bollette-nuovo-sconto-quando-per-chi.html",
+      "source": "Today",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Premierul anunță bugete multianuale pentru investițiile în infrastructură",
+      "category": "România",
+      "published": "2026-12-09T05:23:27+00:00",
+      "url": "https://www.romania-actualitati.ro/stiri/romania/premierul-anunta-bugete-multianuale-pentru-investitiile-in-infrastructura-id238773.html",
+      "source": "Radio România Actualități",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Australia ia „foarte în serios” suspiciunile de ingerinţă chineză",
+      "category": "România",
+      "published": "2026-12-09T05:23:09+00:00",
+      "url": "https://www.economica.net/australia-ia-foarte-in-serios-suspiciunile-de-ingerinta-chineza_1003163.html",
+      "source": "Economica.net",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Nancy Pelosi bids farewell to the House",
+      "category": "Mondo",
+      "published": "2026-12-09T05:07:49+00:00",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/nancy-pelosi-bids-farewell-to-the-house?traffic_source=rss",
+      "source": "Al Jazeera English",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Alberto, Simone e i trentenni tech con passioni anni 90: \"Interroghiamo l'IA meglio di Boomer e GenZ\"",
+      "category": "Italia",
+      "published": "2026-12-09T05:06:45+00:00",
+      "url": "https://www.repubblica.it/cronaca/2026/12/09/news/alberto_simone_e_i_trentenni_tech_con_passioni_anni_90_interroghiamo_l_ia_meglio_di_boomer_e_genz-425781571/",
+      "source": "la Repubblica",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "CIA downplayed Havana syndrome medical findings, House committee report finds",
+      "category": "Mondo",
+      "published": "2026-12-09T05:03:03+00:00",
+      "url": "https://www.theguardian.com/world/2026/dec/09/havana-syndrome-house-committee-report-findings-cia",
+      "source": "The Guardian",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Siegmunds Pläne und Merz’ Sorgen",
+      "category": "Mondo",
+      "published": "2026-12-09T05:00:00+00:00",
+      "url": "https://www.politico.eu/podcast/berlin-playbook-podcast/siegmunds-plane-und-merz-sorgen/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+      "source": "POLITICO Europe",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "EU set to unveil ‘kill switch’ in case of trade war with China",
+      "category": "Mondo",
+      "published": "2026-12-09T04:45:03+00:00",
+      "url": "https://www.aljazeera.com/news/2026/12/9/eu-set-to-unveil-kill-switch-in-case-of-trade-war-with-china?traffic_source=rss",
+      "source": "Al Jazeera English",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "La7 minaccia di fare causa a Sky e Mentana, lui replica in diretta: \"Oggi sono qui, dopo decido io\"",
+      "category": "Italia",
+      "published": "2026-12-09T04:38:00+00:00",
+      "url": "https://www.today.it/tv/news/enrico-mentana-la7-sky-tv8-scontro-diretta-tg.html",
+      "source": "Today",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Fratelli Boffi, contract, monomarca e mercato indiano spingono la crescita",
+      "category": "Italia",
+      "published": "2026-12-09T04:32:02+00:00",
+      "url": "https://www.ilsole24ore.com/art/fratelli-boffi-contract-monomarca-e-mercato-indiano-spingono-crescita-AJkzLwfC",
+      "source": "Il Sole 24 Ore Economia",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Protests hit Canada over bill to speed major projects",
+      "category": "Mondo",
+      "published": "2026-12-09T04:25:18+00:00",
+      "url": "https://www.aljazeera.com/news/2026/12/9/protests-hit-canada-over-bill-to-speed-major-projects?traffic_source=rss",
+      "source": "Al Jazeera English",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Houthis hit Saudi Arabia's iconic Kingdom Tower, 13 injuries reported",
+      "category": "Mondo",
+      "published": "2026-12-09T04:21:00+00:00",
+      "url": "https://www.dw.com/en/houthis-hit-saudi-arabia-s-iconic-kingdom-tower-13-injuries-reported/a-80174459?maca=en-rss-en-all-1573-xml-mrss",
+      "source": "Deutsche Welle",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Da pista per ultraleggeri a scuola internazionale: vi porto dentro la casa dei futuri piloti",
+      "category": "Italia",
+      "published": "2026-12-09T04:16:00+00:00",
+      "url": "https://www.bolognatoday.it/dossier/aviosuperficie-aerei-scuola-piloti-elicorrei-ozzano.html",
+      "source": "BolognaToday",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Houthi strike on Saudi Kingdom Tower causes damage and injures 13",
+      "category": "Mondo",
+      "published": "2026-12-09T04:14:30+00:00",
+      "url": "https://www.euronews.com/2026/12/09/houthi-strike-on-saudi-kingdom-tower-causes-damage-and-injures-13",
+      "source": "Euronews English",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "What Europe’s latest product safety checks found",
+      "category": "Mondo",
+      "published": "2026-12-09T04:00:00+00:00",
+      "url": "https://www.politico.eu/sponsored-content/what-europes-latest-product-safety-checks-found/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+      "source": "POLITICO Europe",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Nigeria allows states to form own police forces amid rising attacks",
+      "category": "Mondo",
+      "published": "2026-12-09T03:46:00+00:00",
+      "url": "https://www.dw.com/en/nigeria-allows-states-to-form-own-police-forces-amid-rising-attacks/a-80174449?maca=en-rss-en-all-1573-xml-mrss",
+      "source": "Deutsche Welle",
+      "status": "roșu",
+      "words": 0
+    },
+    {
       "title": "Bologna, le mostre dei Musei Civici durante le feste",
       "category": "Cultură și cărți",
       "published": "2026-12-09T02:30:36+00:00",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQQVVnWG9wVGlENnBCRnRicE1HUER2bmhxaXo1R1dPNE1vU0ZEYU8tNndtNU0zdm9nUHZRLU5xMkowLU4tY1V5eXF6aUdHd1VITmY0SlhMbS1ZVzNKVUhERkY1NXB0aC1qSWk1QnoySGFjSlhId05GMl9TcWhydmRPbDZMWGxyM1V5UkxFb0J5UU9NZlhHRjc1eXlxQlhndw?oc=5",
       "source": "latestata.it",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "ANAF vrea să includă mai mulți români bogați în categoria marilor averi. Pragul scade de la 25 la 10 milioane de euro",
-      "category": "România",
-      "published": "2026-12-09T02:29:25+00:00",
-      "url": "https://adevarul.ro/economie/anaf-vrea-sa-includa-mai-multi-romani-bogati-in-2577386.html",
-      "source": "Adevărul",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "„Perla Banatului montan“, stațiunea cu un lac de șapte kilometri și un hotel uriaș. Este printre cele mai vechi zone balneare din țară",
-      "category": "România",
-      "published": "2026-12-09T02:11:25+00:00",
-      "url": "https://adevarul.ro/stiri-locale/resita/perla-banatului-montan-statiunea-cu-un-lac-de-2577461.html",
-      "source": "Adevărul",
       "status": "roșu",
       "words": 0
     },
@@ -654,227 +951,11 @@
       "words": 0
     },
     {
-      "title": "US Supreme Court weighs Arizona’s proof-of-citizenship voter requirements",
-      "category": "Mondo",
-      "published": "2026-12-09T02:08:01+00:00",
-      "url": "https://www.aljazeera.com/news/2026/12/9/us-supreme-court-weighs-arizonas-proof-of-citizenship-voter-requirements?traffic_source=rss",
-      "source": "Al Jazeera English",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "An economic ‘reckoning’? US Treasury’s Bessent announces new Iran sanctions",
-      "category": "Mondo",
-      "published": "2026-12-09T02:02:52+00:00",
-      "url": "https://www.aljazeera.com/news/2026/12/9/an-economic-reckoning-us-treasurys-bessent-announces-new-iran-sanctions?traffic_source=rss",
-      "source": "Al Jazeera English",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Houthi strike on Riyadh’s Kingdom Tower injures 13, damages site",
-      "category": "Mondo",
-      "published": "2026-12-09T02:02:32+00:00",
-      "url": "https://www.aljazeera.com/news/2026/12/9/houthi-strike-on-riyadhs-kingdom-tower-injures-13-damages-site?traffic_source=rss",
-      "source": "Al Jazeera English",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Un prefetto per i granchi, il filosofo per le fogne: l'esercito dei 176 commissari straordinari d'Italia, chi sono e quanto ci costano",
-      "category": "Italia",
-      "published": "2026-12-09T02:01:00+00:00",
-      "url": "https://www.today.it/dossier/potere/commissari-straordinari-italia-chi-sono-stipendi-costi-meloni.html",
-      "source": "Today",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Comune pronto a pagare 2,5 milioni per il Settebello e i terreni vicini. Ma il cinema rischia la demolizione",
-      "category": "Italia",
-      "published": "2026-12-09T02:00:00+00:00",
-      "url": "https://www.ilrestodelcarlino.it/rimini/cronaca/comune-pagare-settebello-cinema-8cf40808",
-      "source": "Il Resto del Carlino",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Tende rovinate al Liceo Classico, gli studenti: \"Mettiamo i fogli di giornale sulle finestre, così ci ripariamo dal sole\"",
-      "category": "Italia",
-      "published": "2026-12-09T02:00:00+00:00",
-      "url": "https://www.ilrestodelcarlino.it/ascoli/cronaca/tende-rovinate-liceo-classico-studenti-riparo-ascoli-cc6d227f",
-      "source": "Il Resto del Carlino",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Brazilian crime boss expelled by Bolivia after hospital shootout",
-      "category": "Mondo",
-      "published": "2026-12-09T01:55:43+00:00",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/brazilian-crime-boss-expelled-by-bolivia-after-hospital-shootout?traffic_source=rss",
-      "source": "Al Jazeera English",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Marito ucciso a coltellate, giudizio immediato per la moglie di 78 anni",
-      "category": "Italia",
-      "published": "2026-12-09T01:55:00+00:00",
-      "url": "https://www.ilrestodelcarlino.it/imola/cronaca/marito-ucciso-coltellate-giudizio-345a5077",
-      "source": "Il Resto del Carlino",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "US says Iran’s economic collapse in ‘acceleration phase’",
-      "category": "Mondo",
-      "published": "2026-12-09T01:54:20+00:00",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/us-says-irans-economic-collapse-in-acceleration?traffic_source=rss",
-      "source": "Al Jazeera English",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Istoria nefardată a României. Coșmarul de la Țiganca, o victorie cât o înfrângere, în Basarabia. General neamţ: „Românilor daţi-le şefi buni şi nu veţi găsi trupe mai bune“",
-      "category": "România",
-      "published": "2026-12-09T01:51:25+00:00",
-      "url": "https://adevarul.ro/stil-de-viata/magazin/istoria-nefardata-a-romaniei-cosmarul-de-la-2577375.html",
-      "source": "Adevărul",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "PSG endure one of their ‘worst matches’ says Luis Enrique after Villa draw",
-      "category": "Mondo",
-      "published": "2026-12-09T01:36:16+00:00",
-      "url": "https://www.aljazeera.com/sports/2026/12/9/psg-endure-one-of-their-worst-matches-says-luis-enrique-after-villa-draw?traffic_source=rss",
-      "source": "Al Jazeera English",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Due attentati al bar a colpi di molotov: “Siamo nel mirino senza un perché”",
-      "category": "Italia",
-      "published": "2026-12-09T01:30:00+00:00",
-      "url": "https://www.ilrestodelcarlino.it/reggio-emilia/cronaca/attentati-bar-molotov-x2vmp6th",
-      "source": "Il Resto del Carlino",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Respiro di sollievo del commissario Castelli sulla Crucianelli: \"Evitato lo stop indiscriminato per 400 cantieri\"",
-      "category": "Italia",
-      "published": "2026-12-09T01:25:00+00:00",
-      "url": "https://www.ilrestodelcarlino.it/macerata/cronaca/inchiesta-sisma-commissario-castelli-cantieri-crucianelli-8b1d8c58",
-      "source": "Il Resto del Carlino",
-      "status": "roșu",
-      "words": 0
-    },
-    {
       "title": "Esame finale basato su una serie di domande comuni: Garantire la tutela dei diritti degli studenti.",
       "category": "Educație",
       "published": "2026-12-09T01:22:13+00:00",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQbUFZRldFUjh4Q0k4bnpNX2RvSjJtQ3VpaWptVDUyTV9mUHhKWW43QnptalhJVTlEazdPc1ZaM3piQXhOaVpJa1FSS0w3UERuN192eWdMOThaMEFELTlacU9HSGJJZzlHdkI0aFpvajJZNnhPYjBGMmJ6OWpYRm5UajFad2VhTXhqZFNwQUNMZ1dVb0hWSWc?oc=5",
       "source": "Vietnam.vn",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Ponte crollato, si ipotizza un’azione legale: \"Contattate dai clienti per il risarcimento, a disposizione per una class action\"",
-      "category": "Italia",
-      "published": "2026-12-09T01:15:00+00:00",
-      "url": "https://www.ilrestodelcarlino.it/ravenna/cronaca/ponte-crollato-contattate-risarcimento-a3a891fe",
-      "source": "Il Resto del Carlino",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Il tunnel un mese dopo, i residenti: \"Adesso c’è meno traffico, ma le case hanno le crepe\"",
-      "category": "Italia",
-      "published": "2026-12-09T01:15:00+00:00",
-      "url": "https://www.ilrestodelcarlino.it/ferrara/cronaca/il-tunnel-un-mese-dopo-35791276",
-      "source": "Il Resto del Carlino",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "PSG tied with Aston Villa as Barca beat Man City in Champions League",
-      "category": "Mondo",
-      "published": "2026-12-09T01:11:26+00:00",
-      "url": "https://www.france24.com/en/sport/20261209-psg-tied-with-aston-villa-as-barca-beat-man-city-in-champions-league",
-      "source": "France 24",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Cât ne costă luminile de Crăciun și cum le folosim în siguranță. Un electrician explică la ce trebuie să fim atenți",
-      "category": "România",
-      "published": "2026-12-09T01:07:25+00:00",
-      "url": "https://adevarul.ro/stiri-interne/societate/cat-ne-costa-luminile-de-craciun-si-cum-le-folosim-2577499.html",
-      "source": "Adevărul",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Ricci-Santini, le chat. Le ‘perentorie direttive’. \"Devo fare solo politica\"",
-      "category": "Italia",
-      "published": "2026-12-09T01:00:00+00:00",
-      "url": "https://www.ilrestodelcarlino.it/pesaro/cronaca/ricci-santini-chat-09822950",
-      "source": "Il Resto del Carlino",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Investì di proposito due ragazze e fu assolto per vizio di mente, domenica ha ucciso il suocero",
-      "category": "Italia",
-      "published": "2026-12-09T00:55:00+00:00",
-      "url": "https://www.ilrestodelcarlino.it/modena/cronaca/investi-ragazze-assolto-ucciso-suocero-l7kn4k1e",
-      "source": "Il Resto del Carlino",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Batman and Sin City comic book writer Frank Miller dies at 69",
-      "category": "Mondo",
-      "published": "2026-12-09T00:54:28+00:00",
-      "url": "https://www.aljazeera.com/news/2026/12/9/batman-and-sin-city-comic-book-writer-frank-miller-dies-at-69?traffic_source=rss",
-      "source": "Al Jazeera English",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Costul ascuns al războiului cu Iranul: 14 sinucideri și 124 de tentative în rândul marinarilor americani",
-      "category": "România",
-      "published": "2026-12-09T00:52:25+00:00",
-      "url": "https://adevarul.ro/stiri-externe/sua/costul-ascuns-al-razboiului-cu-iranul-14-2577551.html",
-      "source": "Adevărul",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Nigeria decentralises police in bid to counter armed violence",
-      "category": "Mondo",
-      "published": "2026-12-09T00:51:56+00:00",
-      "url": "https://www.aljazeera.com/news/2026/12/9/nigeria-decentralises-police-in-bid-to-counter-armed-violence?traffic_source=rss",
-      "source": "Al Jazeera English",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Piscina sotto le Torri, lo storico: “Mi chiedo perché autorizzarla, serve armonia negli interventi”",
-      "category": "Italia",
-      "published": "2026-12-09T00:45:00+00:00",
-      "url": "https://www.ilrestodelcarlino.it/bologna/cronaca/piscina-torri-storico-autorizzazione-interventi-s8kwi1if",
-      "source": "Il Resto del Carlino",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Inteligența artificială începe deja să încalce instrucțiunile și să comunice în limbaje pe care oamenii nu le înțeleg, avertizează Microsoft",
-      "category": "România",
-      "published": "2026-12-09T00:43:25+00:00",
-      "url": "https://adevarul.ro/stiri-externe/sua/inteligenta-artificiala-incepe-deja-sa-incalce-2577540.html",
-      "source": "Adevărul",
       "status": "roșu",
       "words": 0
     },
@@ -888,66 +969,12 @@
       "words": 0
     },
     {
-      "title": "ChatGPT exchanged nearly 29,000 messages with shooter before deadly Canada school attack",
-      "category": "Mondo",
-      "published": "2026-12-09T00:37:21+00:00",
-      "url": "https://www.theguardian.com/technology/2026/dec/08/chatgpt-canada-school-shooting",
-      "source": "The Guardian",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Afghanistan launches retaliatory strikes on Pakistan as conflict intensifies",
-      "category": "Mondo",
-      "published": "2026-12-09T00:33:27+00:00",
-      "url": "https://www.france24.com/en/middle-east/20261209-afghanistan-launches-retaliatory-strikes-on-pakistan-as-conflict-intensifies",
-      "source": "France 24",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Cât de sănătos mai poți mânca în România cu 500 de lei pe lună. Ce alimente recomandă specialiștii când bugetul este de 16 lei pe zi",
-      "category": "România",
-      "published": "2026-12-09T00:18:25+00:00",
-      "url": "https://adevarul.ro/stiri-interne/societate/cat-de-sanatos-mai-poti-manca-in-romania-cu-500-de-2577282.html",
-      "source": "Adevărul",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Vânzare majoră în România. Gigantul Tenaris cumpără Artrom Steel Tubes, cu aproape 2.000 de angajați. Fondul american condus de un antreprenor care a lucrat și la Casa Albă se retrage după doar 1 an - Tranzacție finaliza",
-      "category": "România",
-      "published": "2026-12-09T00:18:00+00:00",
-      "url": "https://www.profit.ro/povesti-cu-profit/energie/vanzare-majora-romania-gigantul-tenaris-cumpara-artrom-steel-tubes-aproape-2-000-angajati-fondul-american-condus-antreprenor-lucrat-casa-alba-retrage-dupa-1-an-tranzactie-finalizata-23040683?utm_source=Rss&utm_medium=Referral&utm_campaign=Cross",
-      "source": "Profit.ro",
-      "status": "roșu",
-      "words": 0
-    },
-    {
       "title": "Antreprenorii din Iași primesc banii în programul pentru digitalizare în 2027. Pot achiziționa echipamente, aplicații software, inteligență artificială și securitate cibernetică",
       "category": "Tehnologie",
       "published": "2026-12-09T00:05:56+00:00",
       "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxNU25pWjZtTTJuUG1fOG9MakhQVldzdGplMHVPMUowMGdESWlYYktwWnpfeEFBaXEyS3pRSlExY2gyOGJqOTBMOHZKbllhUUk1SWxuUi1KVzF5ZHFiU3hRMHVvT1E3MU9rQTkyZzkzTkNKZ2dFT0dBNmlRb0liZS1VUmo2VFFUSUlUVXJ3OGZkWG43a0xWVzNGdXRwMEFOc0M5Y1FCQTlXemM5cXlMNklQR290SG0yeXFNTzVYbnNDYlRJeU8wRmd0RVhEcHVPcXlveUJrWi13X1NEV0NQMldqVTNmWEphQnMtVXlMODhoaU5kRHVDYUVhY3YtMDh1U3Z1TEpXRnNzcDdyTWNidzN1TXB1ejhFdFlxUUhtYnppSEFURG9XMEJpag?oc=5",
       "source": "BZI.ro",
       "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Ports, gold and power: Inside the UAE’s expanding role in Africa",
-      "category": "Mondo",
-      "published": "2026-12-09T00:02:21+00:00",
-      "url": "https://www.aljazeera.com/news/2026/12/9/ports-gold-and-power-inside-the-uaes-expanding-role-in-africa?traffic_source=rss",
-      "source": "Al Jazeera English",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Ioana și Ilie Năstase, scandal în fața blocului din Mamaia: „Ăla-i amantul tău! Te-am văzut, am auzit tot!”",
-      "category": "România",
-      "published": "2026-12-09T00:01:20+00:00",
-      "url": "https://www.libertatea.ro/entertainment/ioana-si-ilie-nastase-scandal-in-fata-blocului-din-mamaia-4990171",
-      "source": "Libertatea",
-      "status": "galben",
       "words": 0
     },
     {
@@ -960,38 +987,11 @@
       "words": 0
     },
     {
-      "title": "Jucăriile periculoase de sub brad. De ce contează de unde cumpărăm cadourile de Crăciun",
-      "category": "România",
-      "published": "2026-12-08T23:33:25+00:00",
-      "url": "https://adevarul.ro/economie/jucariile-periculoase-de-sub-brad-de-ce-conteaza-2577036.html",
-      "source": "Adevărul",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Val de branduri americane pe piața restaurantelor: Celebrul lanț TGI Fridays este adus în România de Pax Hospitality din Grecia",
-      "category": "România",
-      "published": "2026-12-08T23:17:41+00:00",
-      "url": "https://www.economica.net/tgi-fridays-in-romania_1003126.html",
-      "source": "Economica.net",
-      "status": "roșu",
-      "words": 0
-    },
-    {
       "title": "Outlook classic users will dodge a 2027 forced migration bullet",
       "category": "Tehnologie",
       "published": "2026-12-08T23:09:00+00:00",
       "url": "https://arstechnica.com/gadgets/2026/12/classic-outlook-lives-on-as-microsoft-scraps-automatic-2027-migration/",
       "source": "Ars Technica Gadgets",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Secretul ascuns printre rafturile din supermarket. Cum a născut războiul chipsurile, supele instant, băuturile răcoritoare",
-      "category": "România",
-      "published": "2026-12-08T22:58:25+00:00",
-      "url": "https://adevarul.ro/stil-de-viata/magazin/secretul-ascuns-printre-rafturile-din-supermarket-2577252.html",
-      "source": "Adevărul",
       "status": "roșu",
       "words": 0
     },
