@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-11T21:53:22.863706+00:00",
+  "updated_at": "2026-12-12T11:50:09.343616+00:00",
   "success_sources": 2,
   "sources": [
     {
@@ -15,6 +15,27 @@
     }
   ],
   "items": [
+    {
+      "id": "0cedc259abd9daa4e6",
+      "source_id": "commissione_europea",
+      "source": "Commissione europea",
+      "title": "Economic and Financial Affairs Council",
+      "source_url": "https://audiovisual.ec.europa.eu/en/media/video/I-299125",
+      "published_at": "2026-12-12",
+      "language_hint": "und",
+      "italian_audio_in_player_verified": false,
+      "italian_audio_download_option_verified": false,
+      "audio_evidence": "",
+      "audio_italiano_verificato": false,
+      "diritti_verificati": false,
+      "status": "DA_VERIFICARE",
+      "languages_declared": "Original",
+      "italian_version_available": false,
+      "italian_audio_candidate": false,
+      "language_status": "ITALIANO_NON_LISTATO",
+      "language_checked_at": "2026-12-12T11:50:09.343616+00:00",
+      "language_probe_version": 3
+    },
     {
       "id": "6ecc68829fc1e56096",
       "source_id": "parlamento_europeo",
@@ -225,7 +246,13 @@
       "audio_evidence": "",
       "audio_italiano_verificato": false,
       "diritti_verificati": false,
-      "status": "DA_VERIFICARE"
+      "status": "DA_VERIFICARE",
+      "languages_declared": "Original",
+      "italian_version_available": false,
+      "italian_audio_candidate": false,
+      "language_status": "ITALIANO_NON_LISTATO",
+      "language_checked_at": "2026-12-12T11:50:09.343616+00:00",
+      "language_probe_version": 3
     },
     {
       "id": "6c47839dbc73656b1d",
@@ -240,7 +267,13 @@
       "audio_evidence": "",
       "audio_italiano_verificato": false,
       "diritti_verificati": false,
-      "status": "DA_VERIFICARE"
+      "status": "DA_VERIFICARE",
+      "languages_declared": "Original",
+      "italian_version_available": false,
+      "italian_audio_candidate": false,
+      "language_status": "ITALIANO_NON_LISTATO",
+      "language_checked_at": "2026-12-12T11:50:09.343616+00:00",
+      "language_probe_version": 3
     },
     {
       "id": "214b332458b73c3685",
@@ -255,7 +288,13 @@
       "audio_evidence": "",
       "audio_italiano_verificato": false,
       "diritti_verificati": false,
-      "status": "DA_VERIFICARE"
+      "status": "DA_VERIFICARE",
+      "languages_declared": "Original",
+      "italian_version_available": false,
+      "italian_audio_candidate": false,
+      "language_status": "ITALIANO_NON_LISTATO",
+      "language_checked_at": "2026-12-12T11:50:09.343616+00:00",
+      "language_probe_version": 3
     },
     {
       "id": "114fe53b8f56cc5d43",
@@ -270,7 +309,13 @@
       "audio_evidence": "",
       "audio_italiano_verificato": false,
       "diritti_verificati": false,
-      "status": "DA_VERIFICARE"
+      "status": "DA_VERIFICARE",
+      "languages_declared": "Original English français",
+      "italian_version_available": false,
+      "italian_audio_candidate": false,
+      "language_status": "ITALIANO_NON_LISTATO",
+      "language_checked_at": "2026-12-12T11:50:09.343616+00:00",
+      "language_probe_version": 3
     },
     {
       "id": "10dee37bf5b40c998a",
@@ -285,7 +330,13 @@
       "audio_evidence": "",
       "audio_italiano_verificato": false,
       "diritti_verificati": false,
-      "status": "DA_VERIFICARE"
+      "status": "DA_VERIFICARE",
+      "languages_declared": "Original",
+      "italian_version_available": false,
+      "italian_audio_candidate": false,
+      "language_status": "ITALIANO_NON_LISTATO",
+      "language_checked_at": "2026-12-12T11:50:09.343616+00:00",
+      "language_probe_version": 3
     },
     {
       "id": "c4a2731f3a135a2385",
@@ -909,7 +960,13 @@
       "audio_evidence": "",
       "audio_italiano_verificato": false,
       "diritti_verificati": false,
-      "status": "DA_VERIFICARE"
+      "status": "DA_VERIFICARE",
+      "languages_declared": "Original",
+      "italian_version_available": false,
+      "italian_audio_candidate": false,
+      "language_status": "ITALIANO_NON_LISTATO",
+      "language_checked_at": "2026-12-12T11:50:09.343616+00:00",
+      "language_probe_version": 3
     },
     {
       "id": "5f5df18780ab07dd7f",
@@ -924,7 +981,13 @@
       "audio_evidence": "",
       "audio_italiano_verificato": false,
       "diritti_verificati": false,
-      "status": "DA_VERIFICARE"
+      "status": "DA_VERIFICARE",
+      "languages_declared": "Original English français",
+      "italian_version_available": false,
+      "italian_audio_candidate": false,
+      "language_status": "ITALIANO_NON_LISTATO",
+      "language_checked_at": "2026-12-12T11:50:09.343616+00:00",
+      "language_probe_version": 3
     },
     {
       "id": "4cebd86f0897c426a6",
@@ -2985,27 +3048,6 @@
       "italian_audio_candidate": false,
       "language_status": "ITALIANO_NON_LISTATO",
       "language_checked_at": "2026-12-02T04:57:43.902737+00:00",
-      "language_probe_version": 3
-    },
-    {
-      "id": "180f982db9be1fd6a1",
-      "source_id": "commissione_europea",
-      "source": "Commissione europea",
-      "title": "Foreign Affairs Council (Development)",
-      "source_url": "https://audiovisual.ec.europa.eu/en/media/video/I-298871",
-      "published_at": "2026-12-01",
-      "language_hint": "und",
-      "italian_audio_in_player_verified": false,
-      "italian_audio_download_option_verified": false,
-      "audio_evidence": "",
-      "audio_italiano_verificato": false,
-      "diritti_verificati": false,
-      "status": "DA_VERIFICARE",
-      "languages_declared": "Original",
-      "italian_version_available": false,
-      "italian_audio_candidate": false,
-      "language_status": "ITALIANO_NON_LISTATO",
-      "language_checked_at": "2026-12-05T13:14:47.891710+00:00",
       "language_probe_version": 3
     }
   ],
