@@ -1,5 +1,5 @@
 {
-  "news_updated_at": "2026-12-12T18:48:57.747096+00:00",
+  "news_updated_at": "2026-12-12T19:34:17.383723+00:00",
   "editorial_updated_at": "2026-12-12T12:56:51.396569+01:00",
   "translations_updated_at": "2026-12-12T05:54:09.467489+00:00",
   "feed_total": 120,
@@ -12,8 +12,8 @@
   "pending_total": 125,
   "pending_filtered_out": 113,
   "editorial_verde": 0,
-  "editorial_galben": 25,
-  "editorial_rosu": 37,
+  "editorial_galben": 27,
+  "editorial_rosu": 35,
   "pending": [
     {
       "title": "66.000 de tone de petrol adus cu acte false în România. Fost director Oil Terminal, reținut de DIICOT - StiriDiaspora",
@@ -618,39 +618,246 @@
   ],
   "recent_news": [
     {
-      "title": "Serie A: in campo Lecce-Sassuolo 0-1 DIRETTA",
+      "title": "Un sat din România, inclus pe lista celor mai bune destinații turistice rurale din lume în 2026. Ce alte localități europene au fost selectate",
+      "category": "România",
+      "published": "2026-12-12T19:34:08+00:00",
+      "url": "https://hotnews.ro/un-sat-din-romania-inclus-pe-lista-celor-mai-bune-destinatii-turistice-rurale-din-lume-in-2026-ce-alte-localitati-europene-au-fost-selectate-2430458",
+      "source": "HotNews",
+      "status": "galben",
+      "words": 0
+    },
+    {
+      "title": "Bilanțul tragediei de la fabrica din Serbia: 11 morți, peste 1.700 de răniți, trei zile de doliu național. România, pregătită să ajute",
+      "category": "România",
+      "published": "2026-12-12T19:29:57+00:00",
+      "url": "https://www.digi24.ro/stiri/externe/explozii-puternice-la-o-fabrica-de-armament-din-serbia-mai-multe-persoane-ar-fi-fost-ranite-4076341",
+      "source": "Digi24",
+      "status": "galben",
+      "words": 0
+    },
+    {
+      "title": "Fischi per Conte ad Atreju, Donzelli si alza per calmare la platea",
       "category": "Italia",
-      "published": "2026-12-12T18:47:20+00:00",
+      "published": "2026-12-12T19:26:37+00:00",
+      "url": "https://www.ansa.it/sito/notizie/politica/2026/12/12/conte-ad-atreju-da-patrioti-dire-basta-armi-a-kiev-rompere-linerzia-verso_2de9081e-7b82-4ce5-b15a-a17b2116abc3.html",
+      "source": "ANSA",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Protest pro-Călin Georgescu la Piața Universității din București",
+      "category": "România",
+      "published": "2026-12-12T19:23:03+00:00",
+      "url": "https://www.g4media.ro/protest-pro-calin-georgescu-la-piata-universitatii-din-bucuresti.html",
+      "source": "G4Media",
+      "status": "galben",
+      "words": 0
+    },
+    {
+      "title": "Morto un bimbo di sei mesi, la procura indaga per omicidio",
+      "category": "Italia",
+      "published": "2026-12-12T19:22:46+00:00",
+      "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/12/in-ospedale-con-trauma-cranico-morto-bimbo-di-sei-mesi_53f1667f-b81d-4baf-ac2c-1022ea9709b0.html",
+      "source": "ANSA",
+      "status": "galben",
+      "words": 0
+    },
+    {
+      "title": "Trump signs spending bill, averting last-minute government shutdown",
+      "category": "Mondo",
+      "published": "2026-12-12T19:21:06+00:00",
+      "url": "https://www.aljazeera.com/news/2026/12/12/trump-signs-spending-bill-averting-last-minute-government-shutdown?traffic_source=rss",
+      "source": "Al Jazeera English",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Esplode fabbrica di ordigni in Serbia, 'almeno 11 morti e 1.800 feriti'",
+      "category": "Italia",
+      "published": "2026-12-12T19:18:39+00:00",
+      "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/12/esplode-una-fabbrica-di-ordigni-in-serbia-11-morti-e-oltre-1.600-feriti.-lazienda_8b231526-bc40-408b-a584-187187755992.html",
+      "source": "ANSA",
+      "status": "galben",
+      "words": 0
+    },
+    {
+      "title": "Who is Ron Prosor, Eisenkot’s pick for Israeli Ambassador to the US?",
+      "category": "Mondo",
+      "published": "2026-12-12T19:16:45+00:00",
+      "url": "https://www.aljazeera.com/news/2026/12/12/who-is-ron-prosor-eisenkots-pick-for-israeli-ambassador-to-the-us?traffic_source=rss",
+      "source": "Al Jazeera English",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Un bărbat a fost împuşcat mortal de poliţiști după ce a atacat mai mulţi trecători la Viena",
+      "category": "România",
+      "published": "2026-12-12T19:13:20+00:00",
+      "url": "https://www.g4media.ro/un-barbat-a-fost-impuscat-mortal-de-politisti-dupa-ce-a-atacat-mai-multi-trecatori-la-viena.html",
+      "source": "G4Media",
+      "status": "galben",
+      "words": 0
+    },
+    {
+      "title": "Researchers derailed AI cyberattacks with video games",
+      "category": "Tehnologie",
+      "published": "2026-12-12T19:13:02+00:00",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+      "source": "The Verge",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "L'omicidio di Riccardo Argint, fermato anche il complice di Gatti",
+      "category": "Italia",
+      "published": "2026-12-12T19:12:39+00:00",
+      "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/12/lomicidio-del-16enne-riccardo-argint-fermato-anche-il-secondo-ragazzo_bf4e574f-8b2d-4389-95bb-9d95a0663fb6.html",
+      "source": "ANSA",
+      "status": "galben",
+      "words": 0
+    },
+    {
+      "title": "Bolojan, discuții cu tinerii liberali: Reconstrucția PNL presupune muncă, seriozitate și performanță",
+      "category": "România",
+      "published": "2026-12-12T19:10:22+00:00",
+      "url": "https://www.g4media.ro/bolojan-discutii-cu-tinerii-liberali-reconstructia-pnl-presupune-munca-seriozitate-si-performanta.html",
+      "source": "G4Media",
+      "status": "galben",
+      "words": 0
+    },
+    {
+      "title": "Adio, vechilor cupoane de transport. Se schimbă regulile pentru reducerile pensionarilor. Ce apare pe taloanele de pensie",
+      "category": "România",
+      "published": "2026-12-12T19:08:45+00:00",
+      "url": "https://adevarul.ro/stiri-interne/societate/adio-vechilor-cupoane-de-transport-se-schimba-2578609.html",
+      "source": "Adevărul",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Tokayev praises Trump's Ukraine peace effort ahead of G20",
+      "category": "Mondo",
+      "published": "2026-12-12T19:08:26+00:00",
+      "url": "https://www.euronews.com/2026/12/12/tokayev-praises-trumps-ukraine-peace-effort-ahead-of-g20",
+      "source": "Euronews English",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Trump i-a cerut lui Zelenski să meargă la Moscova pentru negocieri de pace directe",
+      "category": "România",
+      "published": "2026-12-12T19:05:31+00:00",
+      "url": "https://www.g4media.ro/trump-i-a-cerut-lui-zelenski-sa-mearga-la-moscova-pentru-negocieri-de-pace-directe.html",
+      "source": "G4Media",
+      "status": "galben",
+      "words": 0
+    },
+    {
+      "title": "Momentul în care un șofer beat lovește un polițist în București, după ce a avariat mai multe mașini. Bărbatul, arestat la domiciliu",
+      "category": "România",
+      "published": "2026-12-12T19:03:50+00:00",
+      "url": "https://www.digi24.ro/stiri/momentul-in-care-un-sofer-beat-loveste-un-politist-in-bucuresti-dupa-ce-a-avariat-mai-multe-masini-barbatul-arestat-la-domiciliu-4076999",
+      "source": "Digi24",
+      "status": "galben",
+      "words": 0
+    },
+    {
+      "title": "Serie A: Lecce-Sassuolo 0-1",
+      "category": "Italia",
+      "published": "2026-12-12T19:03:07+00:00",
       "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/11/serie-a-sabato-alle-18-in-campo-lecce-sassuolo-diretta_3dcdf169-786e-4ecd-8f38-0acf9d2576e6.html",
       "source": "ANSA",
       "status": "roșu",
       "words": 0
     },
     {
-      "title": "Planul lui Bolojan pentru recâștigarea încrederii românilor în PNL: cum vrea să reconstruiască partidul",
-      "category": "România",
-      "published": "2026-12-12T18:45:30+00:00",
-      "url": "https://adevarul.ro/politica/planul-lui-bolojan-pentru-recastigarea-increderii-2578607.html",
-      "source": "Adevărul",
+      "title": "Belgium's prime minister resigns after failed budget negotiations",
+      "category": "Mondo",
+      "published": "2026-12-12T19:03:04+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
       "status": "roșu",
       "words": 0
     },
     {
-      "title": "Dezastru pentru România! Ungaria a umilit tricolorele: eșec istoric la Europene, 34-19",
-      "category": "România",
-      "published": "2026-12-12T18:41:11+00:00",
-      "url": "https://adevarul.ro/sport/dezastru-pentru-romania-ungaria-a-umilit-2578606.html",
-      "source": "Adevărul",
+      "title": "Serbia: Is the Balkans' arms powerhouse in trouble?",
+      "category": "Mondo",
+      "published": "2026-12-12T19:03:00+00:00",
+      "url": "https://www.dw.com/en/serbia-is-the-balkans-arms-powerhouse-in-trouble/a-80210125?maca=en-rss-en-all-1573-xml-mrss",
+      "source": "Deutsche Welle",
       "status": "roșu",
       "words": 0
     },
     {
-      "title": "ANALIZĂ Degradarea accentuată a statului de drept din România în regimul Nicușor Dan – PSD – Lia Savonea, constatat de cinci instituții și organizații europene: CEDO, CJUE, Comisia Europeană, Comisia de la Veneția și Ins",
+      "title": "Suceava: Un șofer a murit după un accident rutier",
       "category": "România",
-      "published": "2026-12-12T18:35:39+00:00",
-      "url": "https://www.g4media.ro/analiza-degradarea-accentuata-a-statului-de-drept-din-romania-in-regimul-nicusor-dan-psd-lia-savonea-constatat-de-cinci-institutii-si-organizatii-europene-cedo-cjue-comisia-europeana-comisia.html",
-      "source": "G4Media",
+      "published": "2026-12-12T19:02:37+00:00",
+      "url": "https://www.romania-actualitati.ro/stiri/romania/suceava-un-sofer-a-murit-dupa-un-accident-rutier-id238996.html",
+      "source": "Radio România Actualități",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Corteo a Roma contro il carovita e il riarmo. Tensione con la polizia, usati gli idranti",
+      "category": "Italia",
+      "published": "2026-12-12T19:02:24+00:00",
+      "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/12/corteo-a-roma-contro-il-carovita-e-il-riarmo.-tensione-con-la-polizia-usati-gli_91e8bab2-27cb-4056-a260-59aa847aa792.html",
+      "source": "ANSA",
       "status": "galben",
+      "words": 0
+    },
+    {
+      "title": "Trump, Putin și papa: cum îi fascinează „prințesa-moștenitoare” a Uzbekistanului pe liderii mondiali",
+      "category": "România",
+      "published": "2026-12-12T19:01:12+00:00",
+      "url": "https://www.digi24.ro/stiri/externe/mapamond/trump-putin-si-papa-cum-fascineaza-printesa-mostenitoare-a-uzbekistanului-liderii-mondiali-4069439",
+      "source": "Digi24",
+      "status": "galben",
+      "words": 0
+    },
+    {
+      "title": "Estrazioni Lotto e SuperEnalotto di oggi, di sabato 12 dicembre 2026: tutti i numeri vincenti e le quote",
+      "category": "Italia",
+      "published": "2026-12-12T19:01:00+00:00",
+      "url": "https://www.today.it/lotto-superenalotto/estrazioni-oggi-12-dicembre-2026.html",
+      "source": "Today",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Amendă de 130.000 de lei pentru firma care a mutilat 26 de copaci de pe Bulevardul Regina Elisabeta. Cât a încasat pentru toaletare",
+      "category": "România",
+      "published": "2026-12-12T18:57:23+00:00",
+      "url": "https://adevarul.ro/stiri-locale/bucuresti/amenda-de-130000-de-lei-pentru-firma-care-a-2578602.html",
+      "source": "Adevărul",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Un oficial american cu acces la informații „Top Secret”, arestat pentru furt de date. A folosit Grok pentru a prelucra informații pe care i le-a trimis soției",
+      "category": "România",
+      "published": "2026-12-12T18:55:00+00:00",
+      "url": "https://www.profit.ro/stiri/politic/un-oficial-american-cu-acces-la-informatii-top-secret-arestat-pentru-furt-de-date-a-folosit-grok-pentru-a-prelucra-informatii-pe-care-i-le-a-trimis-sotiei-23050983?utm_source=Rss&utm_medium=Referral&utm_campaign=Cross",
+      "source": "Profit.ro",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Il Cesena non sfigura contro un super Palermo, ma resta a mani vuote: finisce 0-1",
+      "category": "Italia",
+      "published": "2026-12-12T18:51:53+00:00",
+      "url": "https://www.ilrestodelcarlino.it/cesena/sport/cesena-palermo-risultato-partita-a2d295bf",
+      "source": "Il Resto del Carlino",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Litiga per la passeggiata con il cane e spara tre colpi di pistola a un 55enne: arrestato",
+      "category": "Italia",
+      "published": "2026-12-12T18:50:00+00:00",
+      "url": "https://www.today.it/citta/spara-lite-cane-arrestato-tentato-omicidio-capurso.html",
+      "source": "Today",
+      "status": "roșu",
       "words": 0
     },
     {
@@ -663,24 +870,6 @@
       "words": 0
     },
     {
-      "title": "Naționala de handbal feminin a României a fost umilită de Ungaria, la Cluj-Napoca, și ratează orice șansă la semifinalele CE 2026",
-      "category": "România",
-      "published": "2026-12-12T18:32:47+00:00",
-      "url": "https://www.digi24.ro/stiri/sport/handbal/nationala-de-handbal-feminin-a-romaniei-a-fost-umilita-de-ungaria-la-cluj-napoca-si-rateaza-orice-sansa-la-semifinalele-ce-2026-4076979",
-      "source": "Digi24",
-      "status": "galben",
-      "words": 0
-    },
-    {
-      "title": "Incendiu violent în Sectorul 1 al Capitalei. Zece persoane au fost evacuate dintr-un bloc învecinat. Două mașini au ars",
-      "category": "România",
-      "published": "2026-12-12T18:32:33+00:00",
-      "url": "https://www.digi24.ro/stiri/actualitate/evenimente/incendiu-violent-in-sectorul-1-al-capitalei-zece-persoane-au-fost-evacuate-dintr-un-bloc-invecinat-doua-masini-au-ars-4076971",
-      "source": "Digi24",
-      "status": "galben",
-      "words": 0
-    },
-    {
       "title": "Addio a Cino Ricci, con Azzurra fece scoprire la vela agli italiani",
       "category": "Italia",
       "published": "2026-12-12T18:32:28+00:00",
@@ -690,110 +879,29 @@
       "words": 0
     },
     {
-      "title": "Premieră pentru București, după 34 de ani: intră în conducerea unei organizații internaționale care reunește 350 de orașe",
-      "category": "România",
-      "published": "2026-12-12T18:32:18+00:00",
-      "url": "https://adevarul.ro/stiri-locale/bucuresti/premiera-pentru-bucuresti-dupa-34-de-ani-2578576.html",
-      "source": "Adevărul",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Cel mai mare parc eolian plutitor din lume, de 3.600 MW, a fost avizat. Este în Europa",
-      "category": "România",
-      "published": "2026-12-12T18:32:11+00:00",
-      "url": "https://www.economica.net/cel-mai-mare-parc-eolian-plutitor-din-lume-de-3-600-mw-a-fost-avizat-este-in-europa_1004443.html",
-      "source": "Economica.net",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Marea Britanie încearcă să-l convingă pe Trump să susțină un acord de miliarde de dolari pentru țările sărace. Planul pregătit de Londra",
-      "category": "România",
-      "published": "2026-12-12T18:31:45+00:00",
-      "url": "https://adevarul.ro/stiri-externe/europa/marea-britanie-incearca-sa-l-convinga-pe-trump-sa-2578601.html",
-      "source": "Adevărul",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Trump: 'Vedrò Meloni al G20 in un bilaterale'",
+      "title": "Stop halal e velo integrale in Comune, poi impegni sulla parità: la Lega lancia la raccolta firme contro la \"radicalizzazione islamica\" | VIDEO",
       "category": "Italia",
-      "published": "2026-12-12T18:26:50+00:00",
-      "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/12/trump-vedro-meloni-al-g20-in-un-bilaterale_96e9a842-5eca-40c8-ba25-a1c0ed29165d.html",
-      "source": "ANSA",
+      "published": "2026-12-12T18:31:03+00:00",
+      "url": "https://www.bolognatoday.it/politica/lega-raccolta-firme-halal.html",
+      "source": "BolognaToday",
       "status": "roșu",
       "words": 0
     },
     {
-      "title": "Emilia Romagna segreta: 6 gite tematiche in programma tra dicembre e gennaio",
-      "category": "Italia",
-      "published": "2026-12-12T18:26:32+00:00",
-      "url": "https://www.ilrestodelcarlino.it/emilia-romagna/cosa-fare/6-gite-programma-dicembre-gennaio-f1562c19",
-      "source": "Il Resto del Carlino",
+      "title": "Israeli PM Eisenkot names diplomat Ron Prosor as next ambassador to US",
+      "category": "Mondo",
+      "published": "2026-12-12T18:28:55+00:00",
+      "url": "https://www.aljazeera.com/news/2026/12/12/israeli-pm-eisenkot-names-diplomat-ron-prosor-as-next-ambassador-to-us?traffic_source=rss",
+      "source": "Al Jazeera English",
       "status": "roșu",
       "words": 0
     },
     {
-      "title": "Un tânăr de 22 de ani a fost împuşcat mortal de poliţie, după ce a atacat mai mulţi oameni la Viena",
-      "category": "România",
-      "published": "2026-12-12T18:26:25+00:00",
-      "url": "https://www.digi24.ro/stiri/externe/un-tanar-de-22-de-ani-a-fost-impuscat-mortal-de-politie-dupa-ce-a-atacat-mai-multi-oameni-la-viena-4076969",
-      "source": "Digi24",
-      "status": "galben",
-      "words": 0
-    },
-    {
-      "title": "Nuova bozza di condono, per la vendita di case sanate basterà l'autocertificazione",
-      "category": "Italia",
-      "published": "2026-12-12T18:24:44+00:00",
-      "url": "https://www.ansa.it/sito/notizie/economia/aziende/2026/12/12/nuova-bozza-di-condono-per-la-vendita-di-case-sanate-bastera-lautocertificazione_32bb65e6-9132-4e5b-9e95-00d5cb347c8c.html",
-      "source": "ANSA",
-      "status": "galben",
-      "words": 0
-    },
-    {
-      "title": "EURO 2026: Naționala de handbal, fără șanse la semifinale după cea mai dură înfrângere din istorie în fața Ungariei",
-      "category": "România",
-      "published": "2026-12-12T18:23:26+00:00",
-      "url": "https://www.romania-actualitati.ro/stiri/sport/euro-2026-nationala-de-handbal-fara-sanse-la-semifinale-dupa-cea-mai-dura-infrangere-din-istorie-in-fata-ungariei-id238995.html",
-      "source": "Radio România Actualități",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Ce s-ar întâmpla dacă Pământul s-ar opri brusc din rotație. Oamenii de știință explică de ce consecințele ar fi catastrofale",
-      "category": "România",
-      "published": "2026-12-12T18:22:23+00:00",
-      "url": "https://www.digi24.ro/stiri/sci-tech/descoperiri/ce-s-ar-intampla-daca-pamantul-s-ar-opri-brusc-din-rotatie-oamenii-de-stiinta-explica-de-ce-consecintele-ar-fi-catastrofale-4076135",
-      "source": "Digi24",
-      "status": "galben",
-      "words": 0
-    },
-    {
-      "title": "Maia Sandu i-a acordat lui Cristian Mungiu cetățenia Republicii Moldova. Povestea străbunicii sale, rămasă la Cahul după ocupația sovietică din iunie 1940",
-      "category": "România",
-      "published": "2026-12-12T18:21:39+00:00",
-      "url": "https://hotnews.ro/maia-sandu-i-a-acordat-lui-cristian-mungiu-cetatenia-republicii-moldova-povestea-strabunicii-sale-ramasa-la-cahul-dupa-ocupatia-sovietica-din-iunie-1940-2430439",
-      "source": "HotNews",
-      "status": "galben",
-      "words": 0
-    },
-    {
-      "title": "Esplode una fabbrica di ordigni in Serbia, 11 morti e oltre 1.600 feriti. 'Produceva esplosivi per munizioni esportate in Ucraina'",
-      "category": "Italia",
-      "published": "2026-12-12T18:16:59+00:00",
-      "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/12/esplode-una-fabbrica-di-ordigni-in-serbia-11-morti-e-oltre-1.600-feriti.-lazienda_8b231526-bc40-408b-a584-187187755992.html",
-      "source": "ANSA",
-      "status": "galben",
-      "words": 0
-    },
-    {
-      "title": "La Russa: “La Costituzione non è antifascista, è per la libertà”. E difende il sostegno a Kiev",
-      "category": "Italia",
-      "published": "2026-12-12T18:15:02+00:00",
-      "url": "https://www.repubblica.it/politica/2026/12/12/news/ignazio_la_russa_atreju_la_costituzione_non_e_antifascista-425791042/",
-      "source": "la Repubblica",
+      "title": "Blast at Serbia explosives factory kills 11 and injures more than 1,700",
+      "category": "Mondo",
+      "published": "2026-12-12T18:15:40+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
       "status": "roșu",
       "words": 0
     },
@@ -807,47 +915,11 @@
       "words": 0
     },
     {
-      "title": "Corteo a Roma contro il carovita e il riarmo. Tensione con la polizia, usati gli idranti",
-      "category": "Italia",
-      "published": "2026-12-12T18:07:32+00:00",
-      "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/12/corteo-a-roma-contro-il-carovita-e-il-riarmo.-tensione-con-la-polizia-usati-gli_91e8bab2-27cb-4056-a260-59aa847aa792.html",
-      "source": "ANSA",
-      "status": "galben",
-      "words": 0
-    },
-    {
-      "title": "Forza Italia rilancia il Ppe e prende le distanze da Le Pen: le divisioni della destra in Italia e in Europa",
-      "category": "Italia",
-      "published": "2026-12-12T18:06:53+00:00",
-      "url": "https://it.euronews.com/2026/12/12/forza-italia-rilancia-il-ppe-e-prende-le-distanze-da-le-pen-le-divisioni-della-destra-in-i",
-      "source": "Euronews",
-      "status": "galben",
-      "words": 0
-    },
-    {
-      "title": "Fabbrica del programma, al via i tavoli per il Lepore bis. I partiti della coalizione: casa, welfare, sicurezza e caro vita | VIDEO",
-      "category": "Italia",
-      "published": "2026-12-12T18:04:47+00:00",
-      "url": "https://www.bolognatoday.it/politica/fabbrica-programma-lepore-bologna.html",
-      "source": "BolognaToday",
-      "status": "roșu",
-      "words": 0
-    },
-    {
       "title": "Serbia explosion survivors describe waking to screams and blasts rocking homes",
       "category": "Mondo",
       "published": "2026-12-12T18:04:30+00:00",
       "url": "https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Fischi per Conte ad Atreju, Donzelli si alza per calmare la platea",
-      "category": "Italia",
-      "published": "2026-12-12T18:02:23+00:00",
-      "url": "https://www.ansa.it/sito/notizie/politica/2026/12/12/conte-ad-atreju-da-patrioti-dire-basta-armi-a-kiev-rompere-linerzia-verso_2de9081e-7b82-4ce5-b15a-a17b2116abc3.html",
-      "source": "ANSA",
       "status": "roșu",
       "words": 0
     },
@@ -897,11 +969,11 @@
       "words": 0
     },
     {
-      "title": "Deadly Serbian arms factory blast hits a country with no government",
-      "category": "Mondo",
-      "published": "2026-12-12T17:25:48+00:00",
-      "url": "https://www.politico.eu/article/serbia-prva-iskra-factory-explosion-country-no-government/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-      "source": "POLITICO Europe",
+      "title": "Creare un ambiente educativo sicuro, sano e privo di droghe.",
+      "category": "Educație",
+      "published": "2026-12-12T17:27:27+00:00",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPTGdrc0tTaGx6WVN3RVY3aURrYThMYVVQelI3SHBCbWNnZngwSU4xXzA3RExNZzg5eFpnUlJUMmp3VjZUbzlITlZuZGNqbEl0TVktQ1dFb29jNEhmdTM3blRmUjdRU2luMHJ3YWs4TlN1alpLNnZ5NndwQ0VpVG5sa3YyX1ZJMVp3LUNuZ2JR?oc=5",
+      "source": "Vietnam.vn",
       "status": "roșu",
       "words": 0
     },
@@ -924,51 +996,6 @@
       "words": 0
     },
     {
-      "title": "Belgium's prime minister resigns after failed budget negotiations",
-      "category": "Mondo",
-      "published": "2026-12-12T17:15:24+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Iran shuts down schools, offices as energy shortage bites",
-      "category": "Mondo",
-      "published": "2026-12-12T17:02:40+00:00",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/iran-shuts-down-schools-offices-as-energy-shortage-bites?traffic_source=rss",
-      "source": "Al Jazeera English",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Latest news bulletin | December 12th, 2026 – Evening",
-      "category": "Mondo",
-      "published": "2026-12-12T17:00:26+00:00",
-      "url": "https://www.euronews.com/video/2026/12/12/latest-news-bulletin-december-12th-2026-evening",
-      "source": "Euronews English",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Ben McKenzie: Inside the multibillion-dollar crypto gamble",
-      "category": "Mondo",
-      "published": "2026-12-12T17:00:00+00:00",
-      "url": "https://www.aljazeera.com/video/upfront/2026/12/12/ben-mckenzie-inside-the-multibillion-dollar-crypto-gamble?traffic_source=rss",
-      "source": "Al Jazeera English",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Myanmar nationals returned from Malaysia despite risks of persecution",
-      "category": "Mondo",
-      "published": "2026-12-12T16:58:54+00:00",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/myanmar-nationals-returned-from-malaysia-despite-risks-of-persecution?traffic_source=rss",
-      "source": "Al Jazeera English",
-      "status": "roșu",
-      "words": 0
-    },
-    {
       "title": "L’arte come una forma di cura",
       "category": "Sănătate",
       "published": "2026-12-12T16:53:00+00:00",
@@ -978,29 +1005,11 @@
       "words": 0
     },
     {
-      "title": "Belgium: Prime Minister Bart de Wever resigns over budget impasse",
-      "category": "Mondo",
-      "published": "2026-12-12T16:41:00+00:00",
-      "url": "https://www.dw.com/en/belgium-prime-minister-bart-de-wever-resigns-over-budget-impasse/a-80209316?maca=en-rss-en-all-1573-xml-mrss",
-      "source": "Deutsche Welle",
-      "status": "roșu",
-      "words": 0
-    },
-    {
       "title": "Camerae Sanitatis. Intervista a Ignazio Zullo (FdI): manovra e riforma farmaceutica, verso un cambio di paradigma nella governance della spesa",
       "category": "Sănătate",
       "published": "2026-12-12T16:25:22+00:00",
       "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQU0pDVUZRZGRXMFJtdDExeXItRzBLQzJpNGZLak53alY0NWJqYWo2RlZLRjVqNEZyQmtob2N1MFFNZ2NNREtNMXFHNEg3eG5wSnlKU3dkUnYyS05XN1dfNGNMUkNWcnRheHdHdzhneE4ya1ZiLU55OWNlcXl0YTluMWhNR0diQWNXWkdVRFFTS040aEFqbjhVSFlmajFyb1gxRTd1YXZMMlRJTmxVNzRsbkJET3NkLTFYbWF5T3ZleXdMSFc0dEIzR2JIRnNSZmZWRlh5OHVlRWE0VWJHOUZjeXdLVmVVWHJBR1V0enVYemVxZkhhUDZfNFhIbHdWbnBLRWZSaDlVZTJQVWx6d0tGZW13?oc=5",
       "source": "Quotidiano Sanità",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Skylight Buddy is a kid-friendly gadget that turns chores and routines into a game",
-      "category": "Tehnologie",
-      "published": "2026-12-12T16:12:00+00:00",
-      "url": "https://techcrunch.com/2026/12/12/skylight-buddy-is-a-kid-friendly-gadget-that-turns-chores-and-routines-into-a-game/",
-      "source": "TechCrunch Hardware",
       "status": "roșu",
       "words": 0
     },
@@ -1158,6 +1167,15 @@
       "words": 0
     },
     {
+      "title": "Villa Adriana, una mostra racconta la rinascita del sito",
+      "category": "Cultură și cărți",
+      "published": "2026-12-12T09:01:58+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB3OGRPOU53VTVIa2RrakdFNTBRVWdiUTFOd0YzU2pvaVFreDhmOC1sN2dqLUtvbm8tQWdjSnQzbmFfVVAtM0xjYVBfNU43eEFzY19hSVgxaU5WVWFVRDRNc213?oc=5",
+      "source": "Uozzart",
+      "status": "roșu",
+      "words": 0
+    },
+    {
       "title": "Dagli incendi ai rapimenti: strategia del terrore per negare l’istruzione ai giovani",
       "category": "Educație",
       "published": "2026-12-12T08:53:52+00:00",
@@ -1185,6 +1203,15 @@
       "words": 0
     },
     {
+      "title": "Explozia uriașă de la fabrica de armament din Serbia s-a simțit și în România. Oamenii din... - StiriDiaspora",
+      "category": "Diaspora",
+      "published": "2026-12-12T07:42:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNZ3ljZTRMb2JTc0ZaXzhGMzg3RjgyRDl6QjNmZnF6eFVWaVRPaGpqOGtoTHV4NEQxSjZxM3RESzdRTFU2UXhwaTAxWjRpbU1FeGxIX2J0Y3Fyc1JtakRFSkpWN0FybFNXb04tdGJjZG13a3RtNjU5M2Q2NFBZb1ZXTjNzNmM1OHFodHNjaExvSW5OR0lyRU1kQ28xd2VXUVN1U2p4a1BYZXBhZEJoY3hJUEFlMnVjZ3dLQmlyeDZZQVRSSUUtMU1qQlJvaTJNM2s3UzBEXzBpQ1paQUxnOEhTeXRlU2p3aEZJZTkzelFxdFZwUHBmSVJXalQyOXpsUlg0N21MLWhlcndibl80aHc5Z1d3bEJUNmZETC1wSHZKY27SAaYCQVVfeXFMUFBzS2JJeERJSXlEcWFYMGttclNXNEFyemNLM1otSkxmVUJENUo2WDA3U0p",
+      "source": "StiriDiaspora",
+      "status": "roșu",
+      "words": 0
+    },
+    {
       "title": "Alertă de călătorie pentru românii care merg în Grecia! MAE anunță cod roșu de vreme severă - Kanal D Romania",
       "category": "Știri consulare",
       "published": "2026-12-12T07:18:34+00:00",
@@ -1203,10 +1230,10 @@
       "words": 0
     },
     {
-      "title": "44.000 de elevi britanici riscă întreruperea activităților educaționale, deoarece 15 școli s-ar putea închide.",
-      "category": "Educație",
-      "published": "2026-12-12T06:58:06+00:00",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPOFB5UVVRbHp4RHlmcGtDRzRrUDAyeVdjMkhxZjNJNXk4VUtmRmNNUVVSWjRxQ0g3S3VsTlNjMXA4b1JOSVBuV05ZSzBudHRzc2djbDRUNGV3MVhkUmE5TTdwa3NZSU5OTDZjbUs4b3MzNXd3TTVnb1Y2U1kxd1ByVUNVQWFlMGFuNHR2Rm1xMTRwQWVSNFVLaVhidFNJakd2T2ZPVG5TN05uMXgwSm1lbEZ3?oc=5",
+      "title": "Universitatea de Transporturi și Comunicații: Pionierat în dezvoltarea durabilă în ingineria construcțiilor.",
+      "category": "Inteligență artificială",
+      "published": "2026-12-12T06:52:12+00:00",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNT1NfWjdwZTBvWUs5ekZEc1laakdONFh0clRMM0JfUl9KSExfNUJ2NzVCMTBEazhSdnJJSFhZd1JhckFRUnA1QU80ZW42THBOa0Zpb1lhQXMwcE5LNmxjZEpHNUFjWThvU1NJV0JoZ2lGc0VJMFh4VHZPZWM1VTA1XzZtRU5ZYTl2VGY0RlFvbVhqNWQwaTExQ05QZFZ1bWtvVXg1ZlBnbUZXb09kSDhCM0dPYlg?oc=5",
       "source": "Vietnam.vn",
       "status": "roșu",
       "words": 0
@@ -1221,11 +1248,29 @@
       "words": 0
     },
     {
+      "title": "Chi sono i Santamarea, vincitori a sorpresa di Sarà Sanremo e tra i Big del Festival 2027",
+      "category": "Muzică",
+      "published": "2026-12-12T06:15:03+00:00",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQYldzOVB6M0dSMlQ1MkQ5bXV0bGxSV09GeWQ0ZVlBUkF6ZzFwVS1UaVNpdkx3TTlobm5ub1AzMHQ5SjR0U2dOd2F2MnZGeUhrQlFvNGRIbkp0TlBEYll1NmlfTl91MGFzQjRfdkpCVmpDRExNbldHcW5va2ZCVEE1WEMzYXFlM3pzXzYzUk5YZVNqN2hQQ2VUSTQtOVdfWEFIdUtqUVFwN3JiRk5DNWxZejJBRUREckNyNUdFMg?oc=5",
+      "source": "Fanpage",
+      "status": "roșu",
+      "words": 0
+    },
+    {
       "title": "Preot român, răpus de o boală cruntă în Italia. Sora lui i-a fost alături până în ultima clipă - Rotalianul – Revista românului din Italia",
       "category": "Diaspora",
       "published": "2026-12-12T05:58:41+00:00",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNMTFGM1pGU1FWamZYVkp0bjNzMV9rSTlKaWNEWkZNUzZJWE5ra1NiOWZ0ZnJxaFo4OHFaUFJWOXZGYVU0ZnpQR2EyWHBYbm94SW16alJBdk16WHlQMjJCdDhMdE9ybXVQYjNZTHg1NUc1ZnhTTDZRQTNCVWVnLVR5cDQyRk1rX3A1cDFsOWdqemVFQ0tKX25tbzBoOGJHWnhJQXNPeXN4bDlwM2pBUTlhdGpITXBwYTQ?oc=5",
       "source": "Rotalianul – Revista românului din Italia",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Piață de Predicție Sileks Kratovo vs FK Arsimi 1973 – Valoare Corectă Contracte Da/Nu & Strategie | All Football",
+      "category": "Sport",
+      "published": "2026-12-12T05:55:31+00:00",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAwaHdBX2k2Njl1YzMxTXM0Z05KUnUxVXBlZWJLbHQ2SmxjLVdqYmF0aUlDNGpkSE9VVHJUdTF6ZHFrdVJQUVlWOFgxYTVXRm1xVDI4bmlNQU0wWS1qNkQ0dEhiZVNIT2RURUlMcQ?oc=5",
+      "source": "懂球帝",
       "status": "roșu",
       "words": 0
     },
@@ -1284,38 +1329,11 @@
       "words": 0
     },
     {
-      "title": "Live Parma - Fiorentina - Serie A: Punteggi & Highlights Calcio - 13/12/2026",
-      "category": "Sport",
-      "published": "2026-12-11T23:53:38+00:00",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZTVBQkVFX3ZRUmRGX094aTFEd0tHZ25EZy1KOE5NMVdGZFBCeTNsN2xMT04wNk5pcmdjOG9pdDlkS0htc1hjT0lIVzQtUU1Pc1dLdHVMU1BrWFJnLXRWdmxHYTczZ2RqSURCR0ZsUnpkME9GbGh6WVhYX1lGVnA0c0VYMXJSYjU5VkFfUEp6bnVUZjA?oc=5",
-      "source": "Eurosport.it",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Chi sono i \"Tamango\" di Sanremo 2027: saranno in 40 sul palco. La storia, le canzoni, la \"rampallonata\"",
-      "category": "Muzică",
-      "published": "2026-12-11T22:23:40+00:00",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1EOWFUOHZLRWo3M1JrYkl0LVQyaHMyM3RMSTJGai0xejdCekN6V0dRSHlTanh6aW1oT3dhRkxkY0UxazFsT3RqOGxlZk15UTVEY3pYZ19JWk5JdWN0cUpCdGVwWGNvbUotTFo2bm1XNGJ1RHhl0gF0QVVfeXFMTTdrTXZJX0Q5Tl9xSWpYSjE3dDVyeUZOZ3pnMUppTzRaaGEzSHR1dUxLb2x5bVBDY0toVXFQNC1VMUlEWGZqQno1U08ybUNmYnlUX2hxaDBhS0VBMkE2MU9iZTZsYXZKVk9fRHBpNVM0OE9QVEk?oc=5",
-      "source": "Today",
-      "status": "roșu",
-      "words": 0
-    },
-    {
       "title": "Fava (Inps), «la cultura è un pilastro del welfare»",
       "category": "Cultură și cărți",
       "published": "2026-12-11T21:40:53+00:00",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPb0FmREpzTGVRSG5jRVdEaXd4T054clZhTEhrb2F4blR0elZmdWg0cUU3bHNBclhlTXlPSW9XUV9HU0VGc08tc01BYVBZaHhXNzJYUW9XUDUydXY4clRpZkVKZmJyQ0twQk5hbWJXcmZzTUlvaGNtLXBUOUhqNVNlUEpKMA?oc=5",
       "source": "Gazzetta di Roma",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Intelligenza artificiale, studio Anthropic-Stanford: l’IA potrebbe superare le capacità cognitive umane entro il 2028",
-      "category": "Inteligență artificială",
-      "published": "2026-12-11T21:36:13+00:00",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQRE1JWEMxTGV5TE5NQnNmU3VidzA4bnV0Q0pJME5uSHMzMmw1eUE0Y19pU2xLQkNTNmxLTG9kTnNKQ3dSZzZpTEgyWUhzcUJxaWFwdXZPVDBoSHNjNUJSeW5NbTNhc2dVRG5pdzZjY2dCbTM1VVhCM2R0TERaX1FndER2U2hENEVSZnl4eTBvNWZKZWNXempDM1NPUjJOUEg4cVRYYmkxX0NhajZTaFVrUkhYdGhxTnhiUUE5S19SME9ZRVJ3NmRLTHVJTlZxUGFia3Y1b09GN0p4NVRRWlpZ?oc=5",
-      "source": "Agenparl",
       "status": "roșu",
       "words": 0
     },
@@ -1388,15 +1406,6 @@
       "published": "2026-12-11T18:05:49+00:00",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9LR1p3eFlRQ0FJYzBhMFZBVElCMkZRV2NsZ0JiMGFYNGM3bTJ5X1BfZXh5aDFYWmdyWFl3VVA5UWZwZDJBOVNweng1V1ZKZEVlZW1WOTdB?oc=5",
       "source": "NATO",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Român de 51 de ani din Germania, eliberat instant de judecător după ce a vrut să fure laptopul unei... - StiriDiaspora",
-      "category": "Diaspora",
-      "published": "2026-12-11T17:56:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNTWJCemtfUFYybHlSSG0zQTFHdHNYR0ZLa3VvWVk1bVVKYTR3RWJhWFY4S1VuUVJHQkZzaDVfdnhLaWd6NlZtM29ncndvT1loNFNheU01dUFrUlZxOTM2aG1xUkZnZFE2dUlhTTA4dmg0UDJHcWRjYWQxaFRXYWlqYjNleDExVkJFMzN5Q3VSd1ZGS2lnVF80QjV4Vl9JWm1paThYX0xadFVPS0dmLXExZWM2QjdOVUZ5S3IwUmNYQ0NZU0VVbVl6MW1qUzZFRkkzOUdocjZhZlI1THM3ZGZodHhNMFZWdTZDU1FYRWNRU0N6dGN2UDZJeHJ5bGhmLXI30gGGAkFVX3lxTE9zV0RiWXJheHBGX29TLVBvdnNrV21kUjB5OXRNdjdMYnFvemg4WngxNER0WU5JeWhXbWUyZGN6M0lEMFdSTXZBR3hHVjF6TE90R1h",
-      "source": "StiriDiaspora",
       "status": "roșu",
       "words": 0
     },
@@ -1505,15 +1514,6 @@
       "published": "2026-12-11T14:27:34+00:00",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPWG96Y3NOb3RNT0hJbUJHTkprNFh1R09WRjZYbjFMRGk2UndiSnhtbG9DcTVxZnhJOEl4c0Z2R0hLaTNfazNVMVBQUEpTWU5yd0tjQTFUWm1RSkFncEQtVU5YMWRyWFhXRERzS1c5LUpSQUFqRG9SLU9HVlk2bkktbHI1YkN3MmZ3Y2dNZ3RB?oc=5",
       "source": "NATO",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Premiul Internațional de Literatură Francofonă „Benjamin Fondane”, acordat scriitoarei de origine vietnameză Anna Moï",
-      "category": "Cultură și cărți",
-      "published": "2026-12-11T14:16:59+00:00",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOVHk1eUJZT19RRTItaDZBWm8wQV94dG1TV0ZsZFZHV2xua0NxajVfcGxZQ2k1ZnFpelZvLWFRcVNGMjZUTEFSUUxCYlVidHgxYkp3MFBtM0lqUjJtLXg3RWU3Z1YyR1lvRjQxaDl1OWxvLUlldEtzOFhscWdkTXYzeDJBR1dySzhjSmxPb1A0VGNlbzlJMWtBN3AzZ3lWR3dmdnQyY3lrWXlxbHduMmF0eTVIX1F5bXl3dGFsamFoX0ZNbzFWc2pSN3RoeEF0T05lUmNwTHVEcFRhcV9JeE5maA?oc=5",
-      "source": "Ziarul Metropolis",
       "status": "roșu",
       "words": 0
     }
