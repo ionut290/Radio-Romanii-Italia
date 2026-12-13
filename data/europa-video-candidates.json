@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-12T11:50:09.343616+00:00",
+  "updated_at": "2026-12-13T19:29:09.746442+00:00",
   "success_sources": 2,
   "sources": [
     {
@@ -15,6 +15,27 @@
     }
   ],
   "items": [
+    {
+      "id": "68aac9d35d006eea74",
+      "source_id": "commissione_europea",
+      "source": "Commissione europea",
+      "title": "EU- Gulf Cooperation Council Ministerial Meeting dinner",
+      "source_url": "https://audiovisual.ec.europa.eu/en/media/video/I-298987",
+      "published_at": "2026-12-13",
+      "language_hint": "und",
+      "italian_audio_in_player_verified": false,
+      "italian_audio_download_option_verified": false,
+      "audio_evidence": "",
+      "audio_italiano_verificato": false,
+      "diritti_verificati": false,
+      "status": "DA_VERIFICARE",
+      "languages_declared": "Original English français",
+      "italian_version_available": false,
+      "italian_audio_candidate": false,
+      "language_status": "ITALIANO_NON_LISTATO",
+      "language_checked_at": "2026-12-13T19:29:09.746442+00:00",
+      "language_probe_version": 3
+    },
     {
       "id": "0cedc259abd9daa4e6",
       "source_id": "commissione_europea",
@@ -3048,30 +3069,9 @@
       "language_status": "ITALIANO_NON_LISTATO",
       "language_checked_at": "2026-12-02T04:57:43.902737+00:00",
       "language_probe_version": 3
-    },
-    {
-      "id": "1f167f8ead9fd75665",
-      "source_id": "commissione_europea",
-      "source": "Commissione europea",
-      "title": "Transport, Telecommunications and Energy Council (Telecommunications)",
-      "source_url": "https://audiovisual.ec.europa.eu/en/media/video/I-298869",
-      "published_at": "2026-12-01",
-      "language_hint": "und",
-      "italian_audio_in_player_verified": false,
-      "italian_audio_download_option_verified": false,
-      "audio_evidence": "",
-      "audio_italiano_verificato": false,
-      "diritti_verificati": false,
-      "status": "DA_VERIFICARE",
-      "languages_declared": "Original",
-      "italian_version_available": false,
-      "italian_audio_candidate": false,
-      "language_status": "ITALIANO_NON_LISTATO",
-      "language_checked_at": "2026-12-02T04:57:43.902737+00:00",
-      "language_probe_version": 3
     }
   ],
   "italian_versions": [],
-  "language_checks_this_run": 4,
+  "language_checks_this_run": 1,
   "disclaimer": "Candidate da fonti ufficiali: il titolo o la lingua del feed NON verifica audio italiano o licenze."
 }
