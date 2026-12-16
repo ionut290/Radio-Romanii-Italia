@@ -1,5 +1,5 @@
 {
-  "news_updated_at": "2026-12-16T17:40:20.355650+00:00",
+  "news_updated_at": "2026-12-16T19:54:21.770328+00:00",
   "editorial_updated_at": "2026-12-16T15:45:37.527080+01:00",
   "translations_updated_at": "2026-12-16T17:37:45.818458+00:00",
   "feed_total": 120,
@@ -12,8 +12,8 @@
   "pending_total": 125,
   "pending_filtered_out": 113,
   "editorial_verde": 0,
-  "editorial_galben": 26,
-  "editorial_rosu": 37,
+  "editorial_galben": 27,
+  "editorial_rosu": 31,
   "pending": [
     {
       "title": "66.000 de tone de petrol adus cu acte false în România. Fost director Oil Terminal, reținut de DIICOT - StiriDiaspora",
@@ -618,147 +618,399 @@
   ],
   "recent_news": [
     {
-      "title": "Intelligenza artificiale nelle imprese, la classifica delle regioni: Trentino-Alto Adige in testa, Basilicata ultima",
+      "title": "Ministrul Bușoi spune că în guvernul PSD va urmări să aplice principiile liberale. Reacția lui Bolojan când i-a anunțat decizia",
+      "category": "România",
+      "published": "2026-12-16T19:51:10+00:00",
+      "url": "https://www.digi24.ro/stiri/actualitate/politica/ministrul-busoi-spune-ca-in-guvernul-psd-va-urmari-sa-aplice-principiile-liberale-reactia-lui-bolojan-cand-i-a-anuntat-decizia-4083171",
+      "source": "Digi24",
+      "status": "galben",
+      "words": 0
+    },
+    {
+      "title": "Stalking in Accademia, Cati si difende: \"Rimproveri sì, non punizioni\"",
       "category": "Italia",
-      "published": "2026-12-16T17:39:53+00:00",
-      "url": "https://www.ilsole24ore.com/art/intelligenza-artificiale-imprese-classifica-regioni-trentino-alto-adige-testa-basilicata-ultima-AJCMFsmC",
-      "source": "Il Sole 24 Ore",
+      "published": "2026-12-16T19:50:32+00:00",
+      "url": "https://www.ilrestodelcarlino.it/modena/cronaca/stalking-accademia-cati-5503d762",
+      "source": "Il Resto del Carlino",
       "status": "roșu",
       "words": 0
     },
     {
-      "title": "L'Idf colpisce 'per errore' una struttura Onu in Siria, morti 4 caschi blu nepalesi",
+      "title": "Nazare: Prin participarea cu 50 de milioane de euro la noul Fond pentru Infrastructură, la paritate cu banca de dezvoltare a Poloniei, BGK, România contribuie activ la construirea arhitecturii de finanțare a investițiilo",
+      "category": "România",
+      "published": "2026-12-16T19:50:22+00:00",
+      "url": "https://www.g4media.ro/nazare-prin-participarea-cu-50-de-milioane-de-euro-la-noul-fond-pentru-infrastructura-la-paritate-cu-banca-de-dezvoltare-a-poloniei-bgk-romania-contribuie-activ-la-construirea-arhitecturii-de-fina.html",
+      "source": "G4Media",
+      "status": "galben",
+      "words": 0
+    },
+    {
+      "title": "Un supraviețuitor al masacrului din 7 octombrie de la festivalul de muzică Nova a câștigat 4,5 milioane de euro la Loto. Ce vrea să facă cu banii",
+      "category": "România",
+      "published": "2026-12-16T19:50:03+00:00",
+      "url": "https://hotnews.ro/un-supravietuitor-al-masacrului-din-7-octombrie-de-la-festivalul-de-muzica-nova-a-castigat-45-milioane-de-euro-la-loto-ce-vrea-sa-faca-cu-banii-2434700",
+      "source": "HotNews",
+      "status": "galben",
+      "words": 0
+    },
+    {
+      "title": "Garlasco, Garofano in procura: \"Abbiamo sempre lavorato onestamente\"",
       "category": "Italia",
-      "published": "2026-12-16T17:37:37+00:00",
+      "published": "2026-12-16T19:49:44+00:00",
+      "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/16/garlasco-garofano-in-procura-io-e-miei-collaboratori-abbiamo-sempre-lavorato-onestamente_36ee7255-4d01-489d-a8fc-778506923b8a.html",
+      "source": "ANSA",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Société Générale se așteaptă ca boomul de finanțare a investițiilor în regenerabile să continue și în 2027",
+      "category": "România",
+      "published": "2026-12-16T19:49:23+00:00",
+      "url": "https://www.economica.net/societe-generale-se-asteapta-ca-boomul-de-finantare-a-investitiilor-in-regenerabile-sa-continue-si-in-2027_1005726.html",
+      "source": "Economica.net",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Coppa Italia, in campo Napoli-Fiorentina DIRETTA",
+      "category": "Italia",
+      "published": "2026-12-16T19:48:31+00:00",
+      "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/16/coppa-italia-in-campo-napoli-fiorentina-diretta_d437b511-02cd-4f26-aaa1-c42c14db94a5.html",
+      "source": "ANSA",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Baschet: Universitatea Cluj și CSM Oradea, victorioase pe plan continental",
+      "category": "România",
+      "published": "2026-12-16T19:47:26+00:00",
+      "url": "https://www.romania-actualitati.ro/stiri/sport/baschet-universitatea-cluj-si-csm-oradea-victorioase-pe-plan-continental-id239225.html",
+      "source": "Radio România Actualități",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "LG TV firmware suggests performance tuned for reviews site, not real-life content",
+      "category": "Tehnologie",
+      "published": "2026-12-16T19:46:55+00:00",
+      "url": "https://arstechnica.com/gadgets/2026/12/lg-tv-firmware-suggests-performance-tuned-for-reviews-site-not-real-life-content/",
+      "source": "Ars Technica Gadgets",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Avengers: Doomsday is the quintessential Marvel disappointment",
+      "category": "Tehnologie",
+      "published": "2026-12-16T19:45:40+00:00",
+      "url": "https://www.theverge.com/entertainment/1057402/avengers-doomsday-review",
+      "source": "The Verge",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "L'Idf spara per errore su una postazione Onu in Siria, morti 4 soldati",
+      "category": "Italia",
+      "published": "2026-12-16T19:42:34+00:00",
       "url": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/16/lidf-colpisce-per-errore-una-struttura-onu-in-siria-morti-4-caschi_81a28ba2-9a0b-4b9b-bd78-1fe53f073fe7.html",
       "source": "ANSA",
       "status": "galben",
       "words": 0
     },
     {
-      "title": "Uniunea Europeană pregătește un nou împrumut pentru Ucraina",
+      "title": "Salariul minim ar putea ajunge la 4.600 de lei în 2027, anunță Florin Manole",
       "category": "România",
-      "published": "2026-12-16T17:37:22+00:00",
-      "url": "https://www.romania-actualitati.ro/stiri/in-lume/uniunea-europeana-pregateste-un-nou-imprumut-pentru-ucraina-id239218.html",
+      "published": "2026-12-16T19:41:14+00:00",
+      "url": "https://www.libertatea.ro/stiri/florin-manole-spune-ca-salariul-minim-in-2027-ar-putea-fi-4600-de-lei-brut-wl7hql3",
+      "source": "Libertatea",
+      "status": "galben",
+      "words": 0
+    },
+    {
+      "title": "Emmanuel Macron îi răspunde lui Donald Trump, care a susținut că Ucraina nu își dorește pacea",
+      "category": "România",
+      "published": "2026-12-16T19:41:09+00:00",
+      "url": "https://www.libertatea.ro/stiri/emmanuel-macron-donald-trump-pace-ucraina-volodimir-zelenski-sisteme-patriot-freyja-6k54kz7",
+      "source": "Libertatea",
+      "status": "galben",
+      "words": 0
+    },
+    {
+      "title": "Ministrul Justiției răspunde criticilor Comisiei Europene. Cum explică Radu Marinescu problema prescripției",
+      "category": "România",
+      "published": "2026-12-16T19:39:10+00:00",
+      "url": "https://www.digi24.ro/stiri/actualitate/justitie/ministrul-justitiei-raspunde-criticilor-comisiei-europene-cum-explica-radu-marinescu-problema-prescriptiei-4083175",
+      "source": "Digi24",
+      "status": "galben",
+      "words": 0
+    },
+    {
+      "title": "Negocieri pentru salariul minim din 2027. Ce majorare propune ministrul Muncii",
+      "category": "România",
+      "published": "2026-12-16T19:38:30+00:00",
+      "url": "https://www.digi24.ro/stiri/actualitate/social/negocieri-pentru-salariul-minim-din-2027-ce-majorare-propune-ministrul-muncii-4083163",
+      "source": "Digi24",
+      "status": "galben",
+      "words": 0
+    },
+    {
+      "title": "15 cadavre și cenușă au fost descoperite într-un camion furat și abandonat cu motorul pornit în California",
+      "category": "România",
+      "published": "2026-12-16T19:38:04+00:00",
+      "url": "https://www.libertatea.ro/stiri/15-cadavre-si-cenusa-au-fost-gasite-intr-un-camion-furat-in-california-w5behre",
+      "source": "Libertatea",
+      "status": "galben",
+      "words": 0
+    },
+    {
+      "title": "Furnizorii de energie ar putea fi obligaţi să le comunice clienților unde găsesc curent mai ieftin",
+      "category": "România",
+      "published": "2026-12-16T19:37:58+00:00",
+      "url": "https://www.romania-actualitati.ro/stiri/romania/furnizorii-de-energie-ar-putea-fi-obligati-sa-le-comunice-clientilor-unde-gasesc-curent-mai-ieftin-id239224.html",
       "source": "Radio România Actualități",
       "status": "roșu",
       "words": 0
     },
     {
-      "title": "Un elev din Constanța a fost prins de jandarmi cu un cuţit asupra sa, în curtea unui liceu",
-      "category": "România",
-      "published": "2026-12-16T17:36:13+00:00",
-      "url": "https://www.digi24.ro/stiri/un-elev-din-constanta-a-fost-prins-de-jandarmi-cu-un-cutit-asupra-sa-in-curtea-unui-liceu-4082963",
-      "source": "Digi24",
-      "status": "galben",
+      "title": "Tribute to French Holocaust survivor exposes a dark history Le Pen’s far right cannot shake off",
+      "category": "Mondo",
+      "published": "2026-12-16T19:36:49+00:00",
+      "url": "https://www.france24.com/en/france/20261216-tribute-french-holocaust-survivor-ginette-kolinka-exposes-dark-history-le-pen-far-right-cannot-shake-off",
+      "source": "France 24",
+      "status": "roșu",
       "words": 0
     },
     {
-      "title": "Danemarca afirmă că Rusia plănuiește asasinarea unor lideri ai industriei europene de apărare",
-      "category": "România",
-      "published": "2026-12-16T17:35:59+00:00",
-      "url": "https://www.digi24.ro/stiri/externe/danemarca-afirma-ca-rusia-planuieste-asasinarea-unor-lideri-ai-industriei-europene-de-aparare-4082919",
-      "source": "Digi24",
-      "status": "galben",
-      "words": 0
-    },
-    {
-      "title": "I grandi della vela a Forlì per l’ultimo saluto a Cino Ricci: “È stato tutto per noi, ci ha fatto diventare un equipaggio”",
+      "title": "La manovra in Aula alla Camera da domenica, il voto finale a Montecitorio il 22 dicembre",
       "category": "Italia",
-      "published": "2026-12-16T17:35:12+00:00",
-      "url": "https://www.ilrestodelcarlino.it/forli/cronaca/ultimo-saluto-cino-ricci-h1fyv5tq",
+      "published": "2026-12-16T19:34:50+00:00",
+      "url": "https://www.ansa.it/sito/notizie/politica/2026/12/16/la-manovra-in-aula-alla-camera-da-domenica-il-voto-finale-a-montecitorio-il-22-dicembre_7aacee87-2724-4fd1-bd03-a1765654d7ed.html",
+      "source": "ANSA",
+      "status": "galben",
+      "words": 0
+    },
+    {
+      "title": "US Supreme Court to hear Trump appeal in E. Jean Carroll case",
+      "category": "Mondo",
+      "published": "2026-12-16T19:34:00+00:00",
+      "url": "https://www.dw.com/en/us-supreme-court-to-hear-trump-appeal-in-e-jean-carroll-case/a-80245201?maca=en-rss-en-all-1573-xml-mrss",
+      "source": "Deutsche Welle",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Oppo A7 Pro 5G: elevata autonomia e raffinato design",
+      "category": "Italia",
+      "published": "2026-12-16T19:32:00+00:00",
+      "url": "https://www.today.it/tech/smartphone/oppo-a7-pro-5g.html",
+      "source": "Today",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "How to fight a hybrid war? What's the answer to Russian disinformation and sabotage?",
+      "category": "Mondo",
+      "published": "2026-12-16T19:28:22+00:00",
+      "url": "https://www.france24.com/en/tv-shows/the-debate/20261216-how-to-fight-a-hybrid-war-what-s-the-answer-to-russian-disinformation-and-sabotage",
+      "source": "France 24",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Minnesota seeks arrest of immigration agent charged over Alex Pretti's death",
+      "category": "Mondo",
+      "published": "2026-12-16T19:26:16+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/c8wy599yl94no?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "New York AG probes Nvidia board on CEO’s affair",
+      "category": "Mondo",
+      "published": "2026-12-16T19:24:52+00:00",
+      "url": "https://www.aljazeera.com/economy/2026/12/16/new-york-ag-probes-nvidia-board-on-ceos-affair?traffic_source=rss",
+      "source": "Al Jazeera English",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Copilul unei moldovence și al unui român din Italia, mort într-un accident în drum spre România. Mama: „Era un copil extraordinar. Abia împlinise 12 ani” - Rotalianul – Revista românului din Italia",
+      "category": "Diaspora",
+      "published": "2026-12-16T19:24:50+00:00",
+      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQa0lmaUMweFpKcG5vX1lfbzhHcjNqOFNGMTRMYUNoUm5VVDBQd3VQVUVncHpxYWlrSkV3bWplVktMRFNsY1hJSzlmYVZ3Nm1NeXVpdWM4N2VyQ1QwYUkyQUowc2c2YzBXcVJyZUJiSHYyVDJQWHBtdWNuc3hKdEVVWTNJT25LXzNDZW1FdTN2clVnT0JKdzV0enZmblNiRUZuR3YwUG9uSDRJR0kyYVJDbWpLUlBydjN0NkNZZEhJZDV1TUo2RThSemhfSExtLXVIZGlCdWVKN3AyTkd3emNLVE9OZzctVWs5VmxJcl9XYW9RRDVYZFhiMEVUSk1tbkE?oc=5",
+      "source": "Rotalianul – Revista românului din Italia",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Three UN peacekeepers killed by Israeli artillery in southern Syria, Nepal says",
+      "category": "Mondo",
+      "published": "2026-12-16T19:24:43+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Un’altra tragedia sul lavoro: Adelmo muore a 75 anni travolto dal suo trattore",
+      "category": "Italia",
+      "published": "2026-12-16T19:23:48+00:00",
+      "url": "https://www.ilrestodelcarlino.it/ravenna/cronaca/incidente-lavoro-travolto-trattore-cwjwsx7x",
       "source": "Il Resto del Carlino",
       "status": "roșu",
       "words": 0
     },
     {
-      "title": "Romsilva estimează că va încheia anul 2026 cu un profit de 110 milioane de lei, în creștere peste bugetul aprobat pentru acest an",
-      "category": "România",
-      "published": "2026-12-16T17:33:10+00:00",
-      "url": "https://www.economica.net/romsilva-estimeaza-ca-va-incheia-anul-2026-cu-un-profit-de-110-milioane-de-lei-in-crestere-peste-bugetul-aprobat-pentru-acest-an_1005697.html",
-      "source": "Economica.net",
+      "title": "Kimi Antonelli a testa in giù: bufera su un professore di Pistoia",
+      "category": "Italia",
+      "published": "2026-12-16T19:21:11+00:00",
+      "url": "https://www.bolognatoday.it/cronaca/kimi-antonelli-post-pistoia-insegnante-atreju.html",
+      "source": "BolognaToday",
       "status": "roșu",
       "words": 0
     },
     {
-      "title": "Ucraina și Rusia au făcut al doilea schimb de prizonieri în Belarus. Steve Witkoff şi Jared Kushner au fost de față",
-      "category": "România",
-      "published": "2026-12-16T17:31:22+00:00",
-      "url": "https://www.digi24.ro/stiri/externe/ucraina-si-rusia-au-facut-al-doilea-schimb-de-prizonieri-in-belarus-steve-witkoff-si-jared-kushner-au-fost-de-fata-4082941",
-      "source": "Digi24",
+      "title": "Stellantis sprofonda in Borsa, titolo al minimo storico: “Pagamenti rinviati ai fornitori”",
+      "category": "Italia",
+      "published": "2026-12-16T19:12:13+00:00",
+      "url": "https://www.repubblica.it/economia/2026/12/16/news/stellantis_borsa_minimo_storico_pagamenti_rinviati_fornitori-425801320/",
+      "source": "la Repubblica",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Zelensky atteso a Bruxelles, prima del vertice nuova riunione dei 'frugali'",
+      "category": "Italia",
+      "published": "2026-12-16T19:10:34+00:00",
+      "url": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/16/zelensky-atteso-a-bruxelles-prima-del-vertice-nuova-riunione-dei-frugali_80e3b965-c610-402c-abc2-a6e9bb1a2c53.html",
+      "source": "ANSA",
       "status": "galben",
+      "words": 0
+    },
+    {
+      "title": "Procedure di accredito della stampa agli eventi organizzati dalla Farnesina - Ministero degli Affari Esteri e della Cooperazione Internazionale",
+      "category": "Istituzioni",
+      "published": "2026-12-16T19:10:32+00:00",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPYTdoMG40WERzMm1ob0xRc2JVRDd5NzAtOHhGX1dZdEdyQXpyR0lTLVpIc1I1YnN1WXFIQk52S0pRODlGeFBZdzdYaTc5d21ZMmZsYmViUGRqU0ZtUUVnb3M0R1dCc3Z2RHhZRnRxX1NtYXV4NlBLYVpPZUJ1ZEM1X0lPQWdkNnhtS3JBXzdUdmJYcEJXTVh2UU5oaTBqeUprdjFnclF1TU5wb0NKWEQ0ZWRyRW9COFBrdWY3cW1BaXVROXlMUUp1WHRrTld3cnVfaUxQVmxHRWxDZllwTl8tQUV3?oc=5",
+      "source": "Ministero degli Esteri",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "La scelta per l'ex Ilva è Arvedi, al via trattativa in esclusiva",
+      "category": "Italia",
+      "published": "2026-12-16T19:10:06+00:00",
+      "url": "https://www.ansa.it/sito/notizie/politica/2026/12/16/urso-per-ex-ilva-trattativa-in-esclusiva-con-arvedi-progetto-solido_e533c933-3ad5-4a13-8f91-a8bcf799045b.html",
+      "source": "ANSA",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Serbia: Rescuers comb through shattered homes after deadly factory blasts",
+      "category": "Mondo",
+      "published": "2026-12-16T19:09:31+00:00",
+      "url": "https://www.euronews.com/video/2026/12/16/serbia-rescuers-comb-through-shattered-homes-after-deadly-factory-blasts",
+      "source": "Euronews English",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "La sanità digitale porta vantaggi se si formano i medici per usarla",
+      "category": "Sănătate",
+      "published": "2026-12-16T19:00:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBGMnNEOTZfeWJhekdROU5GYld3SkVueVNlbHN5SzBQUmR2aTBZUnZEWEh2R29FajQtdFVzSXk0Mnh1bTM4VHVISlh6d081NXBYRXJLbGEtamlyeHgyOVc2ZjUxbkdWZw?oc=5",
+      "source": "La Verità",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Israeli strike on UN site in Syria kills two Nepalese peacekeepers and injures a dozen others",
+      "category": "Mondo",
+      "published": "2026-12-16T18:54:54+00:00",
+      "url": "https://www.euronews.com/2026/12/16/israeli-strike-on-un-site-in-syria-kills-two-nepalese-peacekeepers-and-injures-a-dozen-oth",
+      "source": "Euronews English",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Conjoined babies die as Israeli restrictions delay Gaza evacuation",
+      "category": "Mondo",
+      "published": "2026-12-16T18:53:17+00:00",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/aje-onl-nf_conjoined-twins-die-israel-blocks-gaza-evacuation-161226?traffic_source=rss",
+      "source": "Al Jazeera English",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Russia lured foreigners to fight in Ukraine using Silicon Valley's AI tools",
+      "category": "Tehnologie",
+      "published": "2026-12-16T18:47:34+00:00",
+      "url": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/",
+      "source": "Ars Technica Gadgets",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Veto, sign or stay silent? Trump faces deadline on new Epstein legislation",
+      "category": "Mondo",
+      "published": "2026-12-16T18:46:44+00:00",
+      "url": "https://www.aljazeera.com/news/2026/12/16/veto-sign-or-stay-silent-trump-faces-deadline-on-new-epstein-legislation?traffic_source=rss",
+      "source": "Al Jazeera English",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Binaghi attacca Ranieri: \"Ha cercato di condizionare le elezioni della FIGC\"",
+      "category": "Sport",
+      "published": "2026-12-16T18:39:02+00:00",
+      "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQTEZZcDdaeEJWWlpmYzk2dGRIWDU4SExBSmZ0UEQzVkl1UzJ0alZ5Q2tqS2hSUjU5aDRKbXlXNXdRbi1Gd0NfcXNPcTdERUlhcjVEbndpNkRMMDRBQUVZVHltWmtyb2JOZlVVQkRxell0emZuVnZsYjBraUFITS1abjY3U1R5M21IaF9XRThsZm51TGdXQnJnbmlvc25EMkRfaHVkaUpSNjBZdlZSeVVSdlRlLTdsM3EwRVVSSUpRclI0eGlEcFkwU0Fqa0Zid2YwNDREUFNJY3J2THozdDF0NklhRWhyUDJzMV9va01WV3Z6enE4TXF0dEJrcmdJVG95UUFSZ2NreXcyOW1IVjVHaFBkcw?oc=5",
+      "source": "Eurosport.it",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "La dynamique Lisnard peut-elle faire dérailler la campagne le Pen?",
+      "category": "Mondo",
+      "published": "2026-12-16T18:34:23+00:00",
+      "url": "https://www.politico.eu/podcast/playbook-paris-podcast/la-dynamique-lisnard-peut-elle-faire-derailler-la-campagne-le-pen/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+      "source": "POLITICO Europe",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Dario Amodei, persona dell’anno per il TIME e Ceo di una delle più grandi aziende AI, ha detto che lui non è che proprio capisce né sa come funzioni l’AI",
+      "category": "Inteligență artificială",
+      "published": "2026-12-16T18:31:16+00:00",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9hWHNEeWZ5elhDeHNNdDIwekhqWVVhUjUxN05xQ29WX2hxYWJNUVZ4T2R3SklnX3U2X2VxdGRrejhRMnVlRno3R3RzM2pZem1aLTJuYlhqWUJKVjZtSnFtWm9HZFIzYnZsVnJ5UlUzRWZPYzVrMDEw?oc=5",
+      "source": "Rivista Studio",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Românul acuzat că a ucis un politician în Norvegia a fost arestat preventiv. Susține că a fost legitimă apărare - StiriDiaspora",
+      "category": "Diaspora",
+      "published": "2026-12-16T18:01:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOeV9DbWlBYTNPdGFMdk5LRmtBSTFjU3EzSU1EVFNTd0FVTXZmbFd1Wm5FX2sxOS1pMnlXY3AzRi1lZEZZanpiNkxOMTFDWU9Ndk1mNkl5aGhEZkpwaFNyRFFUc09GYXladGJZTTlUZTZUcGpsTV9Ta3FhQ0x4NlkyTEphNGpySE8xTk5Wc0E2TzB0U1dDb29Tbl85UGFnQjFWNl9yYVFMV1RLSDJOOGZYQ3RjU3ozbm4xeTdGTGpsTC15NXptNFRiTG5jd29FemwyM1duWVZGa0ZXeFljOUhKeUM5NnNPUQ?oc=5",
+      "source": "StiriDiaspora",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Perplexity lansează Hydra, un model cu ponderi deschise pentru cercetare web cu mai mulți agenți",
+      "category": "Inteligență artificială",
+      "published": "2026-12-16T17:44:01+00:00",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTFVhM09VR21rMENpZEd6MmRQb3JuczNjbEt5bmhHOWU3RmpNYl9NN2NLOVQwUlJISFN5SkdlR2Y3X0NFU2hPWm5oUUxTdUs2QlY1NF8xVTUtaHVZRVFmbHZpOFBBU01wdWFja0p2V3RhUWpxUllMbmdZTElJVV93X1ZURFFvSnZIcjZYaUlvMGxwcG80MEE?oc=5",
+      "source": "Unite.AI",
+      "status": "roșu",
       "words": 0
     },
     {
       "title": "Cât mai durează dominaţia Claude Mythos? Google lansează Gemini Titanium, un model avansat de inteligenţă artificială destinat securităţii cibernetice. Nu va fi disponibil publicului larg. „Abilităţile modelului sunt rem",
       "category": "Inteligență artificială",
       "published": "2026-12-16T17:30:50+00:00",
-      "url": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxQVjVNQXA4VElCNjI0YnE1LXhQVXNTSW4xWjNCM1FNZEZIMm5kN0Z1LVlvVG1LWlVEWFVhV2FLWWJiSGxLUDB2QmlnOGtaV1ZlMnJ2TjBnYlBZc29MT0VfaWJROWt4cDh6T3RSN25QZnpuZE9ja2EzcW9ZdVJmdkxkaV93SWN4R01nZmtOQjJrOV9aX1BGTUdUWGswdE1YR253dUJWc0dJR0xKQ25iZzJwSFRpV2tVclYzN2E4dnNvdGlPV2R2WUF5TGlFdXRCdk9FcDBUdXdjRXhfNTd0MkxqVV9lZlZKQnZ5SFdKdHFPZ2owNFNkRl9UQjN1LTgwcENmcW11Y0RMRkFwMHpqckMyZ0xZMmFJNU5Wc3hNMHR5RWZlSndSeWx4alluUlMtMjRPelByRXBIMUNCaV8xUmdLTUg3WC1GQTNkREZzS2Y3aXhqNUQ0VFE",
+      "url": "https://news.google.com/rss/articles/CBMi6gJBVV95cUxQbEZ3UUNHYUt1N0NoNG1MVzBhaTFCckN2SHdlcHJUazM1eFVYTFFzZG1qSDdGNnd1TjdnT0tkZDBGbGVKSnJXbUNrVXhaTlpfZjRUZ0h6Nl94dDNJTS1SRlE1Z05XSDFEWkRLZVlqd0J1MzdGSGhRVloya3JmQk5hM0FUa3p1b1V1cTRJRUVrLXV2eGJuNlBxUFAwQ3JGamtJQXZ5Q1dESkV1Z1pjd1NkNUw4eFoxSXN6b1JVUHJJR1dkQkNnMlFCRkZ1cndhSlhzT2JwdnNWMWxmOW0yZ3NYQmNDWjU3akZxT3BBYmdjNk1NZTJUMWFTWGNTdWVBMmxKZTNPMUUyX2ptS2Nsa1BZNUtxeDhweWpaZ0s1dFdJNU5oZldQaW1BcUNuMGI3QlFMTmo0U3lQV0x4eTlpR0NMS2RIQnVwT0prSldwTTl2MGFCcE5Ybk1",
       "source": "zfcorporate",
       "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Descoperire macabră în California: 15 cadavre și rămășițele incinerate ale altor 13 persoane, găsite într-o camionetă",
-      "category": "România",
-      "published": "2026-12-16T17:30:17+00:00",
-      "url": "https://adevarul.ro/stiri-externe/sua/descoperire-macabra-in-california-15-cadavre-si-2579721.html",
-      "source": "Adevărul",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "În România, hotărârile Curții de Justiție a Uniunii Europene „nu sunt respectate”",
-      "category": "România",
-      "published": "2026-12-16T17:30:10+00:00",
-      "url": "https://www.romania-actualitati.ro/stiri/romania/in-romania-hotararile-curtii-de-justitie-a-uniunii-europene-nu-sunt-respectate-id239217.html",
-      "source": "Radio România Actualități",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "O femeie din Mehedinți a găsit în grădină un obiect căzut din cer după alerta aeriană: „Am dat peste tubul ăla. Se vedeau dungi pe sus”",
-      "category": "România",
-      "published": "2026-12-16T17:29:47+00:00",
-      "url": "https://adevarul.ro/stiri-locale/turnu-severin/o-femeie-din-mehedinti-a-gasit-in-gradina-un-2579718.html",
-      "source": "Adevărul",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Justiţia americană deblochează 3 milioane de dolari pentru familia unui student din SUA, mort după detenţia în Coreea de Nord",
-      "category": "România",
-      "published": "2026-12-16T17:27:53+00:00",
-      "url": "https://www.g4media.ro/justitia-americana-deblocheaza-3-milioane-de-dolari-pentru-familia-unui-student-din-sua-mort-dupa-detentia-in-coreea-de-nord.html",
-      "source": "G4Media",
-      "status": "galben",
-      "words": 0
-    },
-    {
-      "title": "Cât economisesc românii la cumpărăturile de Crăciun cu programele de fidelitate ale supermarketurilor",
-      "category": "România",
-      "published": "2026-12-16T17:27:25+00:00",
-      "url": "https://adevarul.ro/economie/cat-economisesc-romanii-la-cumparaturile-de-2579262.html",
-      "source": "Adevărul",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Ministerul Finanțelor pune la bătaie 5,3 miliarde de lei pentru cercetare și producție industrială. Ce firme pot primi finanțare prin programul TechUp România",
-      "category": "România",
-      "published": "2026-12-16T17:27:25+00:00",
-      "url": "https://economedia.ro/ministerul-finantelor-pune-la-bataie-53-miliarde-de-lei-pentru-cercetare-si-productie-industriala-ce-firme-pot-primi-finantare-prin-programul-techup-romania.html",
-      "source": "Economedia",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "I sindacati della sanità scrivono a Mattarella sulla manovra: 'Le nostre richieste inascoltate'",
-      "category": "Italia",
-      "published": "2026-12-16T17:26:46+00:00",
-      "url": "https://www.ansa.it/sito/notizie/politica/2026/12/16/manovra-2027-emendamenti-_7aacee87-2724-4fd1-bd03-a1765654d7ed.html",
-      "source": "ANSA",
-      "status": "galben",
       "words": 0
     },
     {
@@ -767,33 +1019,6 @@
       "published": "2026-12-16T17:26:06+00:00",
       "url": "https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026",
       "source": "The Verge",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Lyria 4: la nuova AI di Google per creare musica da zero senza essere musicisti",
-      "category": "Italia",
-      "published": "2026-12-16T17:26:00+00:00",
-      "url": "https://www.today.it/tech/lyria-4-ia-musica.html",
-      "source": "Today",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Could US President Trump push for military intervention in Cuba?",
-      "category": "Mondo",
-      "published": "2026-12-16T17:22:00+00:00",
-      "url": "https://www.dw.com/en/could-us-president-trump-push-for-military-intervention-in-cuba/a-80242821?maca=en-rss-en-all-1573-xml-mrss",
-      "source": "Deutsche Welle",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "\"There is no democracy without free, independent, verified and balanced information\"",
-      "category": "Mondo",
-      "published": "2026-12-16T17:19:41+00:00",
-      "url": "https://www.france24.com/en/europe/20261216-there-is-no-democracy-without-free-independent-verified-and-balanced-information",
-      "source": "France 24",
       "status": "roșu",
       "words": 0
     },
@@ -807,110 +1032,11 @@
       "words": 0
     },
     {
-      "title": "\"People need reliable information to make their own opinion based on facts\"",
-      "category": "Mondo",
-      "published": "2026-12-16T17:19:24+00:00",
-      "url": "https://www.france24.com/en/europe/20261216-people-need-reliable-information-to-make-their-own-opinion-based-on-facts",
-      "source": "France 24",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "\"Our media are under attack, especially when our brands are impersonated by fake identities\"",
-      "category": "Mondo",
-      "published": "2026-12-16T17:19:06+00:00",
-      "url": "https://www.france24.com/en/europe/20261216-our-media-are-under-attack-especially-when-our-brands-are-impersonated-by-fake-identities",
-      "source": "France 24",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Garlasco, Garofano in Procura: 'Sono serenissimo e assolutamente tranquillo'",
-      "category": "Italia",
-      "published": "2026-12-16T17:18:56+00:00",
-      "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/16/garlasco-garofano-in-procura-sono-serenissimo-e-assolutamente-tranquillo_36ee7255-4d01-489d-a8fc-778506923b8a.html",
-      "source": "ANSA",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "\"The Democracy Shield is also about protecting journalists that are more and more under pressure\"",
-      "category": "Mondo",
-      "published": "2026-12-16T17:18:46+00:00",
-      "url": "https://www.france24.com/en/europe/20261216-the-democracy-shield-is-also-about-protecting-journalists-that-are-more-and-more-under-pressure",
-      "source": "France 24",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "\"We can never be complacent about the risk of interference in our elections\"",
-      "category": "Mondo",
-      "published": "2026-12-16T17:18:24+00:00",
-      "url": "https://www.france24.com/en/europe/20261216-we-can-never-be-complacent-about-the-risk-of-interference-in-our-elections",
-      "source": "France 24",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "\"We need independent and trustworthy information so that people can make up their mind\"",
-      "category": "Mondo",
-      "published": "2026-12-16T17:17:57+00:00",
-      "url": "https://www.france24.com/en/europe/20261216-we-need-independent-and-trustworthy-information-so-that-people-can-make-up-their-mind",
-      "source": "France 24",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Corno alle Scale chiude fino al 22 dicembre per meteo avverso: salta il weekend di sci",
-      "category": "Italia",
-      "published": "2026-12-16T17:17:12+00:00",
-      "url": "https://www.ilrestodelcarlino.it/bologna/cronaca/corno-scale-chiude-22-dicembre-meteo-jdcl237z",
-      "source": "Il Resto del Carlino",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Venezuela, Bruxelles rinvia decisione sulle sanzioni alla presidente Rodríguez fino a nuovo governo in Spagna",
-      "category": "Italia",
-      "published": "2026-12-16T17:17:03+00:00",
-      "url": "https://it.euronews.com/2026/12/16/venezuela-bruxelles-rinvia-decisione-sulle-sanzioni-alla-presidente-rodriguez-fino-a-nuovo",
-      "source": "Euronews",
-      "status": "galben",
-      "words": 0
-    },
-    {
-      "title": "Zelensky atteso a Bruxelles, prima del vertice nuova riunione dei 'frugali'",
-      "category": "Italia",
-      "published": "2026-12-16T17:15:39+00:00",
-      "url": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/16/zelensky-atteso-a-bruxelles-prima-del-vertice-nuova-riunione-dei-frugali_80e3b965-c610-402c-abc2-a6e9bb1a2c53.html",
-      "source": "ANSA",
-      "status": "galben",
-      "words": 0
-    },
-    {
-      "title": "Quattro Stati americani fanno causa a OpenAI, SpaceX e altri big dell'IA: chiesto lo stop ai nuovi modelli ad alto rischio",
-      "category": "Italia",
-      "published": "2026-12-16T17:13:58+00:00",
-      "url": "https://www.today.it/mondo/quattro-stati-usa-causa-big-intelligenza-artificiale.html",
-      "source": "Today",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Procura europea chiede revoca dell'immunità a cinque eurodeputati per indagini su frodi",
-      "category": "Italia",
-      "published": "2026-12-16T17:06:25+00:00",
-      "url": "https://it.euronews.com/2026/12/16/procura-europea-chiede-revoca-dellimmunita-a-cinque-eurodeputati-per-indagini-su-frodi",
-      "source": "Euronews",
-      "status": "galben",
-      "words": 0
-    },
-    {
-      "title": "Latest news bulletin | December 16th, 2026 – Evening",
-      "category": "Mondo",
-      "published": "2026-12-16T17:00:26+00:00",
-      "url": "https://www.euronews.com/video/2026/12/16/latest-news-bulletin-december-16th-2026-evening",
-      "source": "Euronews English",
+      "title": "Schillaci: “In manovra 4 miliardi in più per la sanità, il Mef cerca le coperture. Ancora troppi esami inutili, fino al 20%”. E sul riparto del Fondo sanitario: “Le Regioni trovino un accordo”",
+      "category": "Sănătate",
+      "published": "2026-12-16T17:11:39+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxNSDFocERRU0ZtMTIya3ZxWXQwbkIwOG0wczFuZF83ZzZ2cXFFT2Y2eWVYTWZWY1pJM29vbWRXUC1YdXctUFd0RGlmT1N6b0F0djNOUzROQlhiVU5hb1BDamdIekpXWG5seDBvdDB1eUpZdkZFQ3NaeTlZc0VkLWw4Q0pidHlDUERGLU1La0d0U2lLTy1JZS1VNGlpczE2UHo2bVpOcEoxbU83OUUwT3RubTR0VzRTY1pwLUpMNThGbzhjSGZ2a3lOdmdIeWNRdnlLWURtZlRlLUM0MEp6Y0hxaU90dU92OXZXM2NIMW50VnhRWmZqZmtQNUwyNm9OZENSbnl3dU9MNGF2amcyOGV2OG01T0llejlXV3YyaVlpUzFUWVppV3dYeElIYmNrLVNlVElfR254a2pJVGtYN0dpekJaSQ?oc=5",
+      "source": "Quotidiano Sanità",
       "status": "roșu",
       "words": 0
     },
@@ -924,11 +1050,11 @@
       "words": 0
     },
     {
-      "title": "US Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
-      "category": "Mondo",
-      "published": "2026-12-16T16:54:50+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
+      "title": "Bebeluș găsit mort într-o pungă de cumpărături din România, pe marginea unui drum din Germania - StiriDiaspora",
+      "category": "Diaspora",
+      "published": "2026-12-16T16:52:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOOTM3Q090OUpwSXNPWkZTWE0xNU53bnRCTXp3R09jaWxkdVNsRVVtRFpwdU5NamhuUVoydlRuUmhxRDM3cHNncjF3aE5YbmkwN01Dc1Nqd3JVWmQ1YVFJNW8zcXVDbVByOVFoc0U4bDBwMnpGR1FGelh3bXl2YlFnTGJoQUhxVzNRTTBBLTFpTHktT0VaVnBsQjFIQkdKbC1pSEs3VmxYNkVwS2ZDQ3F5VHJESWVsTUhUeWRTaUJIVWl2MmQ5ajQ1SkFjTXQzazQ?oc=5",
+      "source": "StiriDiaspora",
       "status": "roșu",
       "words": 0
     },
@@ -938,24 +1064,6 @@
       "published": "2026-12-16T16:48:28+00:00",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPT2dCQUFtRmZyczVRWV9YMVFLd0djbVNvUUpXLXhpa1VndFJzYkUxRzR6XzlHdzNpanNlNmZ6M2gtTmVEdmF3LWdweVR1Y2FlakxCRHJfZE05Z1NLVHk3b21VSElqQUdXS0xOSnhlajQ5NnFmaWk3V3VSTkRKSGk5VnJWX0I?oc=5",
       "source": "Vietnam.vn",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Two UN peacekeepers killed by Israeli artillery fire in southern Syria, Guterres says",
-      "category": "Mondo",
-      "published": "2026-12-16T16:46:13+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "OpenAI thinks AI agents need to get simpler",
-      "category": "Tehnologie",
-      "published": "2026-12-16T16:33:19+00:00",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
-      "source": "The Verge",
       "status": "roșu",
       "words": 0
     },
@@ -987,38 +1095,11 @@
       "words": 0
     },
     {
-      "title": "Arm o ajută pe Anthropic să extindă standardul hardware pentru modele la flote de dispozitive",
-      "category": "Inteligență artificială",
-      "published": "2026-12-16T16:14:04+00:00",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPd1J6NmZQbWlhYWQweDI3UUhza2ltWjBzR21nVGNwVHBzUmpxLVoxMHJnc08zVTVzWmJmcWNLVE1GS0lEdWJ0N2Y3cVJTRVhyMDdYN1piX3d6Ynkta0dmNnQ0M3BLbkREdFRpLTZNdmxaQ0dmdFZUXzJTQnhrLXRER1ZiNDZRbUVYbHhYR25WNTM5cm9za1hz?oc=5",
-      "source": "Unite.AI",
-      "status": "roșu",
-      "words": 0
-    },
-    {
       "title": "Avvicinare gli studenti ai messaggi di prevenzione della droga attraverso spazi gioco creativi.",
       "category": "Educație",
       "published": "2026-12-16T16:00:11+00:00",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVG5FWDc0T3pGUXYyeU9GLXdESm5MV0ktVkE3QWdibDVLYzVHSm5JelpkTnpuMVpHbmFQZjBVR01IYWFhYl9LTkNlU0lJMkk1VE9pemozLWZHa0hiMTloTzNSdlctRjhiU1JIOU1BYlBNQzRIeE1HS1lTZlFocHBrZDFrVkVudjd0eThLZXI3bnlKQTJPbUR5eFFDQ3JNRVNMLXI1T29aNTBaUQ?oc=5",
       "source": "Vietnam.vn",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "8BitDo’s new aluminum keyboard is a shiny tribute to the Nintendo GameCube",
-      "category": "Tehnologie",
-      "published": "2026-12-16T16:00:00+00:00",
-      "url": "https://www.theverge.com/tech/1056978/8bitdo-retro-68he-gaming-keyboard-magnetic-switch-machined-aluminum",
-      "source": "The Verge",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Photoshop and Lightroom will let you disable generative AI",
-      "category": "Tehnologie",
-      "published": "2026-12-16T15:45:27+00:00",
-      "url": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
-      "source": "The Verge",
       "status": "roșu",
       "words": 0
     },
@@ -1050,15 +1131,6 @@
       "words": 0
     },
     {
-      "title": "Dario Amodei, persona dell’anno per il TIME e Ceo di una delle più grandi aziende AI, ha detto che lui non è che proprio capisce né sa come funzioni l’AI",
-      "category": "Inteligență artificială",
-      "published": "2026-12-16T15:35:43+00:00",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9hWHNEeWZ5elhDeHNNdDIwekhqWVVhUjUxN05xQ29WX2hxYWJNUVZ4T2R3SklnX3U2X2VxdGRrejhRMnVlRno3R3RzM2pZem1aLTJuYlhqWUJKVjZtSnFtWm9HZFIzYnZsVnJ5UlUzRWZPYzVrMDEw?oc=5",
-      "source": "Rivista Studio",
-      "status": "roșu",
-      "words": 0
-    },
-    {
       "title": "Press remarks by President António Costa ahead of the EU-India Leaders’ meeting",
       "category": "Unione europea",
       "published": "2026-12-16T15:35:00+00:00",
@@ -1068,11 +1140,29 @@
       "words": 0
     },
     {
+      "title": "Doi români au înghesuit 20 de vietnamezi în compartimente ascunse în dubele lor și au încercat să-i bage în Marea Britanie - StiriDiaspora",
+      "category": "Diaspora",
+      "published": "2026-12-16T15:23:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQNGZ4QlFfVUtFTnhzZUdiUmVqMXlBTGl5SHRTNDJ4VklFaTRXNlV5amxBZHdSVG1rMWkxTEJ6aEtwQWZsQ2xvcUw2VnR0WEFjYTkzaGVhQ2ItMDF5SlZ1RTM5Q2NoNTNycEFQSlBkREh4V1BHOFljVDRIT0szamt4SVF1S3c0V1VKS0E2YmVkWGVfbmh2QlRwVUNIb2hhdDNWZVFXc2k4S1N5TzE3X0hjRmFLMGdsWWpuYmN0enYtaDFmMzRNY01xOVZ3V3g2SzdwWk5KelFjS1lLVV9CTVBqSnNSSDJ4NUF3eW9oSEtBTlYtYkR4THc?oc=5",
+      "source": "StiriDiaspora",
+      "status": "roșu",
+      "words": 0
+    },
+    {
       "title": "Fotovoltaico e biodiversità, come Reden integra gli impianti nel territorio",
       "category": "Mediu și climă",
       "published": "2026-12-16T15:17:39+00:00",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPbnB5VTJGX1MzQlhmdlNGM19GUVp3dHV6dEdHWmZTa2YwcTJjT2R4b3JmbGphZ3BCVkhNem5DWWFtQ1E3cXlBTFdCNldteFBDXzhJYjY5Z3ZEVmtFNzZtZU8xclI3dng0dngtc3hkLUtaNFduZGI5Tlg5SVNqRjU5eUExVkZPOElyVGxQampiTE1rbmlKYXhiSWVTLWtTMDBJdHJV?oc=5",
       "source": "QualEnergia.it",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "NATO Secretary General meets the Prime Minister of Finland - North Atlantic Treaty Organization | NATO",
+      "category": "NATO e sicurezza",
+      "published": "2026-12-16T15:16:23+00:00",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPU3Yzd2RLOEpjSmcxVjg4aHlKS0NOM0hoOVVsSDFUOWFDWHRXUGN1LVdLQmNPMkM0QXJUZi1IRkpMR29Nay1xbWp4c0JqcnZRSXlnbG92YUJZOWZSdG5QSGJTNjNucmo0RXFxMzlOU2l2SmloTTNBNnZ5YVZpOWFQeFFpR0d2WlpsYlFickl4czc5WFdEa0k0djlNWTNVVVdzdGRxYk9VdnFENXJfT1BZZjgycWlXUzUtQmYyMkQzN1hJa0dLRldOd01Ya050UQ?oc=5",
+      "source": "NATO",
       "status": "roșu",
       "words": 0
     },
@@ -1091,15 +1181,6 @@
       "published": "2026-12-16T14:19:50+00:00",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRXVJVzhRTXg4VkhzT3d2bDZTNUh3WDBFYUphUjEycktwQWpyRjA1WkpQdUxZelNvNU1pWjNCdERFY2xQRFMzUm5qV3JhdERCOEptOFlBeFFnRmRkRVFsZWtudFVmWEJ6TlFnVDJJT0tRU01qLTJkTG1iWUVqNFV3MkZiWVRyckRLdmFBOTVYZDJUZ210bmtHekYzdzRLVEZCSThBVnRWSQ?oc=5",
       "source": "Vietnam.vn",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Schillaci: “In manovra 4 miliardi in più per la sanità, il Mef cerca le coperture. Ancora troppi esami inutili, fino al 20%”. E sul riparto del Fondo sanitario: “Le Regioni trovino un accordo”",
-      "category": "Sănătate",
-      "published": "2026-12-16T14:11:12+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxNSDFocERRU0ZtMTIya3ZxWXQwbkIwOG0wczFuZF83ZzZ2cXFFT2Y2eWVYTWZWY1pJM29vbWRXUC1YdXctUFd0RGlmT1N6b0F0djNOUzROQlhiVU5hb1BDamdIekpXWG5seDBvdDB1eUpZdkZFQ3NaeTlZc0VkLWw4Q0pidHlDUERGLU1La0d0U2lLTy1JZS1VNGlpczE2UHo2bVpOcEoxbU83OUUwT3RubTR0VzRTY1pwLUpMNThGbzhjSGZ2a3lOdmdIeWNRdnlLWURtZlRlLUM0MEp6Y0hxaU90dU92OXZXM2NIMW50VnhRWmZqZmtQNUwyNm9OZENSbnl3dU9MNGF2amcyOGV2OG01T0llejlXV3YyaVlpUzFUWVppV3dYeElIYmNrLVNlVElfR254a2pJVGtYN0dpekJaSQ?oc=5",
-      "source": "Quotidiano Sanità",
       "status": "roșu",
       "words": 0
     },
@@ -1131,7 +1212,7 @@
       "words": 0
     },
     {
-      "title": "Alfa all’Arena di Verona, cosa cambia tra i due live?",
+      "title": "Alfa torna all’Arena di Verona con due concerti diversi. Cambieranno palco e scaletta",
       "category": "Muzică",
       "published": "2026-12-16T13:50:04+00:00",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRXowVXZnUEtxRHlqRmwwalgwX3ljVmh6NkVOakZueHRTdTdzRGZCc2JkaHlhZWFJUGRQb01JQlY4RmI0dkViZXNTdkZsMTdnZl9YLWV6S0MzM1NjQzlhdkhkNS0wLVpHUmNHS1RJTlNSY0UyVEpRXzFfejM1LUwyUlJ0VUsxcllk?oc=5",
@@ -1266,6 +1347,24 @@
       "words": 0
     },
     {
+      "title": "From AI to global conflicts, Guterres reflects on a ‘decade of extremes’",
+      "category": "Istituzioni",
+      "published": "2026-12-16T12:00:00+00:00",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169015",
+      "source": "ONU",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Security Council LIVE: How do we make peace last?",
+      "category": "Istituzioni",
+      "published": "2026-12-16T12:00:00+00:00",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169013",
+      "source": "ONU",
+      "status": "roșu",
+      "words": 0
+    },
+    {
       "title": "Ukraine: War and cold forced nearly 4 million to flee",
       "category": "Istituzioni",
       "published": "2026-12-16T12:00:00+00:00",
@@ -1316,15 +1415,6 @@
       "published": "2026-12-16T11:20:50+00:00",
       "url": "https://www.europarl.europa.eu/news/it/press-room/20261210IPR49335/",
       "source": "Parlamento europeo",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Articole corelate – Pagina 414 - Rotalianul – Revista românului din Italia",
-      "category": "Diaspora",
-      "published": "2026-12-16T11:15:33+00:00",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQaW85cW1QakY5SVNVUjlsbHFvM1pybjFUdjNzZjFPNFNUb0FZR0p1RF9EaWkwX050UUY1MXUyRHdVSDN4RFA1Vm12YnNJeWhad0k0TTJKUS1kRC1tNkVqNHRCWWdWcklLTUxiWGdwd01DSHJWdlczOVBJNm9lLVhFMkJ6blE?oc=5",
-      "source": "Rotalianul – Revista românului din Italia",
       "status": "roșu",
       "words": 0
     },
@@ -1410,15 +1500,6 @@
       "words": 0
     },
     {
-      "title": "Il cervello delle donne merita una medicina su misura",
-      "category": "Sănătate",
-      "published": "2026-12-16T09:30:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNYWlVdFZxNlJuYlZqTGZMbVY2NnJTemRrR29weUotdWdaNUUwblV1NDAzb3RJVk1hLVFFTEJseXpEdWhUNHlsQVV2VHNoUzJHLXBFUkRGSXQ0Zk8tV0k3M24zdlA3TTczSFMydTFYLTB2V2VOaHMzcUJMSjZ5QjhRd3JaNTBxUmljcGhpS2c1ZHdxUGs3cGFXWHdMeXRNc0tLVnlIQmF6S0dDSy0xVTBBQ2pxMA?oc=5",
-      "source": "Mondosanità",
-      "status": "roșu",
-      "words": 0
-    },
-    {
       "title": "10 laureați ai Premiilor APLER pentru anul editorial 2025",
       "category": "Cultură și cărți",
       "published": "2026-12-16T09:05:02+00:00",
@@ -1433,87 +1514,6 @@
       "published": "2026-12-16T08:59:44+00:00",
       "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPMUxhX1BjcDlsZGN6X2ZPMFNCLWJkSnM2SkpYVFcxaHdWNWU3SFIzbEIwZWptSF9QVllDUFJTSGhCYktYSk11WDJacG1wRHAxNjNhN0YtYjY4OHRqSnpsMTV3NTVkc0JidThVTS04bWw0UEtmUTVLa3BfRENJOHpFdzdQRjNXLWd6T1NtbW9WNFRTdGFLSm1tQTNwNFd4U05vbnE2MGZDOXQ2RS04WlRUUVJEU0FLbzNrTmZDX2dsMzZ2aTF5bkdkTXNQamlsV1RSVkZ5cW5JRzNUUQ?oc=5",
       "source": "INPS",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "La Francia tira la cinghia: cosa succede all’economia quando le famiglie smettono di spendere",
-      "category": "Economie și consumatori",
-      "published": "2026-12-16T08:54:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9vVnFpN2FPUnFZaGtDNFRpZjV6NktSNGRmdVVCN3pfQmhEWF9tNGxyOFlBdXF0SkZYUHZN?oc=5",
-      "source": "Howl.Link",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "TgAmbiente 16 dicembre: bonifiche, crisi climatica e transizione energetica, le nuove sfide ambientali per l’Italia",
-      "category": "Mediu și climă",
-      "published": "2026-12-16T08:25:21+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNSHowY2pIMnpxaVFwVVlFOVZ1cXM3ZFhKdTczVWFMUzMzbi1qbXZmVTdQZXE5eWZ3S0Q3Z3VxTTM0Q0EtSWpQLUJHbFFRbGtXWGd0Z0dPMjFQMUxrSTZjQS1WMEVEbU5CY2dDSy1YcDdHbDlZT19UTE1oQl9nS3FPRm42MEh1SGZqSEc5NG1zY2J4aTlha0pSNVRwOWc1N05lWWc?oc=5",
-      "source": "GreenPlanner Magazine",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Contracte piață de predicție The Cong Viettel vs Hoang Anh Gia Lai",
-      "category": "Sport",
-      "published": "2026-12-16T07:23:54+00:00",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9Ob2szR3FTdXEyTHMtUlVTalZLdjZiaHdWel8xQXVuX3I1TkV3WWZXOU9qNnVpOFZmNkUzUFMyX0JuTUdXa0Ytb0hkd3R6d1VrRXQtZ3UxaDFmbl9NTHBpYUs5SURTMUhQdDROeg?oc=5",
-      "source": "懂球帝",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Contracte piață de predicție Kasem Bundit University vs BEC Tero Sasana",
-      "category": "Sport",
-      "published": "2026-12-16T07:23:41+00:00",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9oZVRtVXF2ZTY5SXlLaG1xSjlyRGdhNHVYX3VOOWVtVnpvV05sbnJKdGN1RS1PbnJzU3hzNmNWZU5sMGJxb1BZU2xiZVRtQlhGYUpKSXhIM2hOMEo1T3lPVFhxOU1acUEyaC1ZWQ?oc=5",
-      "source": "懂球帝",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "O româncă a furat 7.800 de euro și bijuterii de la bătrâna pe care o îngrijea în Austria. A ascuns banii în hârtie igienică - StiriDiaspora",
-      "category": "Diaspora",
-      "published": "2026-12-16T07:05:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQUGk3SkxLNl94Y1g2eVcyRXBrd01rWElCT3p5QTlrM3lGRlN4S1BqMGliUVZtZmVjdVJkZVU0Mml1bEtaVGMtbHR5RDBRMU9tVlRvRUpmUm9MM1cwYU5JUVk1WDNuT0RGVEFxMTBwY2JJMUVqUGVEWWVaODFUbjg1cUFDcjBxVnZiSTZCcmFsYTR0SUJwMHk3a0k1ZUdDQWlYenJSUU1fU3hRX05YYkswT0U0TllvREZYaU5vREtvZmR6eUdFSzU5aDhSZVhLOThsektHRlRWdWJoa2dLazB4Q0NKWVoxMFVOZ09yaTJLVzY4Wk9rQ2c?oc=5",
-      "source": "StiriDiaspora",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Contract Special Terms and Conditions (STC) - North Atlantic Treaty Organization | NATO",
-      "category": "NATO e sicurezza",
-      "published": "2026-12-16T03:48:42+00:00",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPdHlPRW1ZSE9OTU5ta0ZOdVlzUHpEODE5dVVmdDhOblV1T2hwbVd4QlB3Y2IxSTdteWZ5dFVtMUdZTFhsN2c0dVF5N1hjQXJXNXNaZklsNVZGQzVHX1hYbzFWTlJrMFhiVWxraUVfbVo3VThibUp4TW1aU3F3WGVnd3hJczNrWXY5STljU3doSGlpRHp3bnNaTXgwY3RrMVhGTnR6R2pqZ1pHTE9CSEJUUWtWZEhpS2dhdmZZNWFYVQ?oc=5",
-      "source": "NATO",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Il cambiamento climatico preoccupa gli italiani: cresce la domanda di energie rinnovabili",
-      "category": "Mediu și climă",
-      "published": "2026-12-16T02:27:36+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNcUdKeUJ6X04xY3g2YW9xejRqZkNIUlllcGJ3Umx3OVRlam5haWJsTHk2YmIxVDM4Nm8wdC1fak1XSjFwN2dhWnBQeUxQSFhrT1VoS3Z4MlNIZkNBREpSbWxkV2VQdklDVEhSTFZ1RUVkVTF1MG5QZ2ZXTnhQV0stb1g5b1ZKUGQ4b1phamt0dzJXOWJEX3phM1daZFVjU2VZbmQ2Mkd2QWNhUXkwVUxtdFRSVWRzUkoxMlE?oc=5",
-      "source": "la notizia",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "„Dacă îți refaci viața, te omor!” Coșmarul unei românce din Italia, nevoită să fugă de acasă de frica soțului - Rotalianul – Revista românului din Italia",
-      "category": "Diaspora",
-      "published": "2026-12-15T20:18:34+00:00",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNczl2WXNJaFlKUTBXQU9USlpydmlqUTdvS3J3cExsck9qYm5wUF9sNkF2NXNEcTBxd2VIcm5IMWozaDJ2WE1RZnpWRktEXy1lOWpnbERqSXlhUU95UnNJNkYzODc1MDBBMTd3Xy1iUUw1Z3hLb3l4elZmd0YxZkJ1bG53MXZzclA3cGQtSGhQcHpwSXBGS2QwRFRHWGJkSVYyYjI5RHZnTENuU2NDdF92OGhZNG00Sy14Ymt5NnN0X1k0VC0zVldv?oc=5",
-      "source": "Rotalianul – Revista românului din Italia",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Româncă întoarsă din Italia pentru a petrece sărbătorile acasă, ucisă de iubitul ei. Doi copii au rămas fără mamă - Rotalianul – Revista românului din Italia",
-      "category": "Diaspora",
-      "published": "2026-12-15T19:23:04+00:00",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQenRzQXhNWUJYQ2JkalczUGlvRmlqWVhDX2JTbHZzaDZXRXV1RVpxVUw5bUNlVEE2U1J6R2pORmxucFpGd1Y2UHdDRTVCWDNKc3doVExrNnpsdlppaF9PTnV0UjNLNDRSb2dFMnlxQ19nY1NMb3g2eDVXY1gwX2FVQzZhck9KMEs5UGM1STAyT2h3Z2hHU3JFbW1UVnN4SEtKQ3k2Rmw5Ul9neFRLOGtFcTQybU85WU9kb3c3MlRhVjRDQkh2TktISEhoM0tjVHJH?oc=5",
-      "source": "Rotalianul – Revista românului din Italia",
       "status": "roșu",
       "words": 0
     }
