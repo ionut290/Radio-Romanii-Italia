@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T16:29:10.683643+00:00",
+  "updated_at": "2026-12-17T20:45:09.577071+00:00",
   "success_sources": 2,
   "sources": [
     {
@@ -11,7 +11,7 @@
     {
       "source": "commissione_europea",
       "status": "ok",
-      "found": 41
+      "found": 42
     }
   ],
   "items": [
@@ -133,6 +133,27 @@
       "italian_audio_candidate": false,
       "language_status": "ITALIANO_NON_LISTATO",
       "language_checked_at": "2026-12-17T09:39:29.850224+00:00",
+      "language_probe_version": 3
+    },
+    {
+      "id": "886bcded55bc34a80b",
+      "source_id": "commissione_europea",
+      "source": "Commissione europea",
+      "title": "European Commission President Ursula von der Leyen in Belgrade, Serbia",
+      "source_url": "https://audiovisual.ec.europa.eu/en/media/video/I-299792",
+      "published_at": "2026-12-17",
+      "language_hint": "und",
+      "italian_audio_in_player_verified": false,
+      "italian_audio_download_option_verified": false,
+      "audio_evidence": "",
+      "audio_italiano_verificato": false,
+      "diritti_verificati": false,
+      "status": "DA_VERIFICARE",
+      "languages_declared": "Original English",
+      "italian_version_available": false,
+      "italian_audio_candidate": false,
+      "language_status": "ITALIANO_NON_LISTATO",
+      "language_checked_at": "2026-12-17T20:45:09.577071+00:00",
       "language_probe_version": 3
     },
     {
@@ -2940,30 +2961,9 @@
       "language_status": "ITALIANO_NON_LISTATO",
       "language_checked_at": "2026-12-08T23:29:15.531257+00:00",
       "language_probe_version": 3
-    },
-    {
-      "id": "0449bd86b2d4eb95f4",
-      "source_id": "commissione_europea",
-      "source": "Commissione europea",
-      "title": "Employment, Social Policy, Health and Consumer Affairs Council (Health)",
-      "source_url": "https://audiovisual.ec.europa.eu/en/media/video/I-299087",
-      "published_at": "2026-12-08",
-      "language_hint": "und",
-      "italian_audio_in_player_verified": false,
-      "italian_audio_download_option_verified": false,
-      "audio_evidence": "",
-      "audio_italiano_verificato": false,
-      "diritti_verificati": false,
-      "status": "DA_VERIFICARE",
-      "languages_declared": "Original",
-      "italian_version_available": false,
-      "italian_audio_candidate": false,
-      "language_status": "ITALIANO_NON_LISTATO",
-      "language_checked_at": "2026-12-08T23:29:15.531257+00:00",
-      "language_probe_version": 3
     }
   ],
   "italian_versions": [],
-  "language_checks_this_run": 4,
+  "language_checks_this_run": 1,
   "disclaimer": "Candidate da fonti ufficiali: il titolo o la lingua del feed NON verifica audio italiano o licenze."
 }
