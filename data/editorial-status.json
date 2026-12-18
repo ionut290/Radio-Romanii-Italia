@@ -1,19 +1,19 @@
 {
-  "news_updated_at": "2026-12-18T12:19:11.742508+00:00",
+  "news_updated_at": "2026-12-18T12:54:00.469256+00:00",
   "editorial_updated_at": "2026-12-18T09:03:15.091328+01:00",
-  "translations_updated_at": "2026-12-18T05:58:07.315019+00:00",
+  "translations_updated_at": "2026-12-18T12:51:58.199543+00:00",
   "feed_total": 120,
   "feed_extended_400": 0,
   "feed_missing_body": 120,
   "feed_short_body": 0,
   "editorial_total": 28,
   "archived_editorials": 589,
-  "translation_records": 20,
+  "translation_records": 18,
   "pending_total": 125,
   "pending_filtered_out": 113,
   "editorial_verde": 0,
-  "editorial_galben": 37,
-  "editorial_rosu": 38,
+  "editorial_galben": 40,
+  "editorial_rosu": 34,
   "pending": [
     {
       "title": "66.000 de tone de petrol adus cu acte false în România. Fost director Oil Terminal, reținut de DIICOT - StiriDiaspora",
@@ -618,39 +618,255 @@
   ],
   "recent_news": [
     {
-      "title": "Noi fabrici românești de alimente, 1.000 de noi angajați. Carmistin investește 150 de milioane de euro în doua noi fabrici de producție a cărnii",
+      "title": "O navă a luat foc în Marea Neagră, în zona Bara Sulina. Operațiune de salvare, acum în desfășurare",
       "category": "România",
-      "published": "2026-12-18T12:15:11+00:00",
-      "url": "https://www.economica.net/grupul-carmistin-investeste-1501-milioane-de-euro-in-doua-noi-fabrici-de-productie-a-carnii-va-angaja-1-000-de-oameni-in-urmatorii-trei-ani_1006356.html",
+      "published": "2026-12-18T12:54:04+00:00",
+      "url": "https://hotnews.ro/o-nava-a-luat-foc-in-marea-neagra-in-zona-bara-sulina-operatiune-de-salvare-acum-in-desfasurare-2436326",
+      "source": "HotNews",
+      "status": "galben",
+      "words": 0
+    },
+    {
+      "title": "Ucraina susține că femei au participat la atacuri ale armatei ruse în Donbas. Mărturiile unui oficial de la Kiev",
+      "category": "România",
+      "published": "2026-12-18T12:53:24+00:00",
+      "url": "https://www.digi24.ro/stiri/externe/ue/ucraina-sustine-ca-femei-au-participat-la-atacuri-ale-armatei-ruse-in-donbas-marturiile-unui-oficial-de-la-kiev-4086439",
+      "source": "Digi24",
+      "status": "galben",
+      "words": 0
+    },
+    {
+      "title": "Ordonanța „trenuleț”, aviz negativ de la Consiliul Economic și Social: Guvernul se întrunește în ședință de la ora 16:00",
+      "category": "România",
+      "published": "2026-12-18T12:52:45+00:00",
+      "url": "https://www.digi24.ro/stiri/actualitate/politica/sedinta-de-guvern-pentru-adoptarea-ordonantei-trenulet-ce-masuri-de-austeritate-ar-urma-sa-fie-prelungite-in-2027-4085745",
+      "source": "Digi24",
+      "status": "galben",
+      "words": 0
+    },
+    {
+      "title": "Gommone di migranti naufraga al largo di Lampedusa, almeno 15 vittime",
+      "category": "Italia",
+      "published": "2026-12-18T12:52:25+00:00",
+      "url": "https://www.ilsole24ore.com/art/gommone-migranti-naufraga-largo-lampedusa-almeno-15-vittime-AJhhAEqC",
+      "source": "Il Sole 24 Ore",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "De la gena ascunsă din creier la noi piste pentru boli autoimune: ce a descoperit AI în două luni. Reacția sceptică a cercetătorilor",
+      "category": "România",
+      "published": "2026-12-18T12:49:27+00:00",
+      "url": "https://adevarul.ro/stil-de-viata/tehnologie/de-la-gena-ascunsa-din-creier-la-noi-piste-pentru-2580196.html",
+      "source": "Adevărul",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Hidroelectrica depinde de ploaie: 98% din curent vine din apă. Ce face cel mai mare producător de energie al României când râurile seacă",
+      "category": "România",
+      "published": "2026-12-18T12:49:16+00:00",
+      "url": "https://adevarul.ro/economie/hidroelectrica-depinde-de-ploaie-98percent-din-curent-2580171.html",
+      "source": "Adevărul",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Rapina al bar Ariosto di Calerno: il video",
+      "category": "Italia",
+      "published": "2026-12-18T12:49:05+00:00",
+      "url": "https://www.ilrestodelcarlino.it/video/rapina-al-bar-ariosto-di-calerno-il-video-ilvuke57",
+      "source": "Il Resto del Carlino",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "German states back commission to assess possible AfD ban",
+      "category": "Mondo",
+      "published": "2026-12-18T12:44:35+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Gommone con migranti a bordo contro la scogliera a Lampedusa, almeno 14 morti",
+      "category": "Italia",
+      "published": "2026-12-18T12:44:10+00:00",
+      "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/18/gommone-con-migranti-a-bordo-contro-la-scogliera-a-lampedusa-almeno-14-morti_96342136-aa0e-4895-a866-eb2905301958.html",
+      "source": "ANSA",
+      "status": "galben",
+      "words": 0
+    },
+    {
+      "title": "Pensii și alocații mai mari de la 1 ianuarie 2027. Când crește salariul minim la 4.600 de lei: lista măsurilor anunțate de Claudiu Manda",
+      "category": "România",
+      "published": "2026-12-18T12:42:47+00:00",
+      "url": "https://adevarul.ro/politica/pensii-si-alocatii-mai-mari-de-la-1-ianuarie-2027-2580209.html",
+      "source": "Adevărul",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "A murit Dan Marin, campionul mondial prezentat drept „terorist” în decembrie 1989",
+      "category": "România",
+      "published": "2026-12-18T12:42:36+00:00",
+      "url": "https://adevarul.ro/sport/a-murit-dan-marin-campionul-mondial-prezentat-2580212.html",
+      "source": "Adevărul",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Producția de zahăr din Uniunea Europeană atinge un minim istoric după secetă / Peste 20% din fabrici s-au închis în ultimii 10 ani",
+      "category": "România",
+      "published": "2026-12-18T12:40:51+00:00",
+      "url": "https://www.g4media.ro/productia-de-zahar-din-uniunea-europeana-atinge-un-minim-istoric-dupa-seceta-peste-20-din-fabrici-s-au-inchis-in-ultimii-10-ani.html",
+      "source": "G4Media",
+      "status": "galben",
+      "words": 0
+    },
+    {
+      "title": "Comvex obține 15 mil. de euro fonduri nerambursabile pentru terminalul de 63 de mil. de euro în Portul Constanța",
+      "category": "România",
+      "published": "2026-12-18T12:40:11+00:00",
+      "url": "https://www.economica.net/comvex-terminal-constanta_1006387.html",
       "source": "Economica.net",
       "status": "roșu",
       "words": 0
     },
     {
-      "title": "China instalează 27 de oglinzi pe un munte pentru a ajuta la construcția celui mai înalt baraj din lume",
+      "title": "Recorder prezintă noi dovezi despre prezența lui Lucian Pahonțu la baricada de la Intercontinental, unde au fost uciși 48 de oameni, iar peste 1.000 au fost bătuți și arestați",
       "category": "România",
-      "published": "2026-12-18T12:15:03+00:00",
-      "url": "https://www.digi24.ro/stiri/externe/mapamond/china-instaleaza-27-de-oglinzi-pe-un-munte-pentru-a-ajuta-la-constructia-celui-mai-inalt-baraj-din-lume-4086185",
-      "source": "Digi24",
+      "published": "2026-12-18T12:39:49+00:00",
+      "url": "https://www.libertatea.ro/stiri/recorder-noi-documente-dosarul-revolutiei-lucian-pahontu-baricada-intercontinental-jes0r2b",
+      "source": "Libertatea",
       "status": "galben",
       "words": 0
     },
     {
-      "title": "Salariul minim brut crește la 4.600 de lei de la 1 iulie 2027. Proiectul de Hotărâre de Guvern, pus în dezbatere publică",
+      "title": "Condamnarea primită de tânărul care plănuia asasinarea familiei regale britanice și atentate asupra civililor. Cum a fost prins",
       "category": "România",
-      "published": "2026-12-18T12:14:45+00:00",
-      "url": "https://economedia.ro/salariul-minim-brut-creste-la-4-600-de-lei-de-la-1-iulie-2027-proiectul-de-hotarare-de-guvern-pus-in-dezbatere-publica.html",
-      "source": "Economedia",
+      "published": "2026-12-18T12:39:47+00:00",
+      "url": "https://adevarul.ro/stiri-externe/europa/condamnarea-primita-de-tanarul-care-planuia-2580205.html",
+      "source": "Adevărul",
       "status": "roșu",
       "words": 0
     },
     {
-      "title": "Explozie într-un bloc din Sectorul 6 al Capitalei. O femeie de aproximativ 70 de ani a suferit arsuri și a fost transportată la spital",
+      "title": "Criză zahăr – Secetă gravă şi 23 de fabrici închise în ultimul deceniu. Producţia din Europa scade la cel mai mic nivel din ultimii aproape 40 de ani, fermierii renunţă la sfeclă",
       "category": "România",
-      "published": "2026-12-18T12:12:35+00:00",
-      "url": "https://www.digi24.ro/stiri/actualitate/explozie-intr-un-bloc-din-sectorul-6-al-capitalei-o-femeie-de-aproximativ-70-de-ani-a-suferit-arsuri-si-a-fost-transportata-la-spital-4086275",
-      "source": "Digi24",
+      "published": "2026-12-18T12:39:40+00:00",
+      "url": "https://www.economica.net/criza-zahar-seceta-grava-si-23-de-fabrici-inchise-in-ultimul-deceniu-productia-din-europa-scade-la-cel-mai-mic-nivel-din-ultimii-aproape-40-de-ani-fermierii-renunta-la-sfecla_1006391.html",
+      "source": "Economica.net",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Prorogata al 2 maggio 2027 la mostra a Roma che racconta la Tomba François",
+      "category": "Cultură și cărți",
+      "published": "2026-12-18T12:36:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxORW9KcUtHbzVlQ0ZfREJaU3c4TE1CV3VWMFNVZU5jd05zaTBUSkRFVTdyTlJnUENvT1JvdnV1aGFQbXQwZy04anplOEZnVWlyYVByQkdsWWUtdjFSRTFkRTlfdUxTeWdtOVJUdWsxUjdyVU0xUDR2ME12WEw3RkUzQ0YzcVNaNmlGVVhRUC1HZDdHYzRWUWhUUmdIWkRHZkVnd2ljeU9MS2NlTlgtdVpBTVc5U1BaMmRwdV9HelhjdnpZNEJUazNNUzc3TW5FUEhqUW9Ibkg0aHU4SFNHbDBOQ1ZZVi1mdWlwSlFBcUJzOWdLWkhjd0JOeUtHbHF4V1k0ZXlZ0gGIAkFVX3lxTE5JX0JYVlhEc0tpNTMxSnpKNVZOU1VqWkk1d3RTT1p4dzhMNVZTY1VmNjlXamdiYUs4NDlsWFdfeEFwVGNuUzBtN2t5bmU1ZVV",
+      "source": "ANSA",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Pochettino seeks ‘whole package’ in January to save Man Utd from relegation",
+      "category": "Mondo",
+      "published": "2026-12-18T12:31:23+00:00",
+      "url": "https://www.aljazeera.com/sports/2026/12/18/pochettino-seeks-whole-package-in-january-to-save-man-utd-from-relegation?traffic_source=rss",
+      "source": "Al Jazeera English",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Japan embarks on largest postwar military buildup",
+      "category": "Mondo",
+      "published": "2026-12-18T12:31:00+00:00",
+      "url": "https://www.dw.com/en/japan-embarks-on-largest-postwar-military-buildup/a-80261392?maca=en-rss-en-all-1573-xml-mrss",
+      "source": "Deutsche Welle",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Putin defends war. Days later, Ukraine hits his prized Crimea bridge",
+      "category": "Mondo",
+      "published": "2026-12-18T12:30:46+00:00",
+      "url": "https://www.aljazeera.com/news/2026/12/18/russia-pounds-ukraines-cities-as-its-forces-struggle-on-the-battlefield?traffic_source=rss",
+      "source": "Al Jazeera English",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Si chiude alla Borsa di Milano la Conferenza degli ambasciatori d’Italia, focus finale su export e diplomazia finanziaria - Ministero degli Affari Esteri e della Cooperazione Internazionale",
+      "category": "Istituzioni",
+      "published": "2026-12-18T12:30:28+00:00",
+      "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxQblZ5QWxWT3lBQUs2MzdVb1pYWVpEZktseGREdVlYTmhONjJqcWRWY2xfZ0FpYmdOYVVLaDhuMGFpVndtV3VmUENCbzJ3Y0tmR2lIWFRkRWpWeVdJek9ybXI3Z2FVTTVucEZFUUtXdHVXMzlTNHVEYXRzdjgyTGhzUERlaEhvdnFtMjU1dVMyYmdhVFVMTGRBMk14UmJYUlNZc3NUWFM4SEw2MHJVSk80Z2VCY3ZfWlp1bHVPa3UxMWJMdlEtYkl6MS03T3lSMFFGY05BZkh0SmwyLUJsZnZVdjZxaTBVQ2FueWp4eDl3OTkzV19ydE9Wb3haOWJsUlR3ODgzX1FORzdMZmx5S2FMRVRhZHRncWJEbXotSw?oc=5",
+      "source": "Ministero degli Esteri",
       "status": "galben",
+      "words": 0
+    },
+    {
+      "title": "Houthi rebels tighten siege of key Yemeni city, Taiz",
+      "category": "Mondo",
+      "published": "2026-12-18T12:30:26+00:00",
+      "url": "https://www.france24.com/en/tv-shows/the-observers/20261218-houthi-rebels-tighten-siege-yemen-taiz",
+      "source": "France 24",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "++ Aggredita dal pitbull di famiglia, 52enne muore a Latina ++",
+      "category": "Italia",
+      "published": "2026-12-18T12:30:16+00:00",
+      "url": "https://www.ansa.it/sito/notizie/flash/2026/12/18/-aggredita-dal-pitbull-di-famiglia-52enne-muore-a-latina-_3ff3ad1e-59a2-4941-991f-9e7dae07da46.html",
+      "source": "ANSA",
+      "status": "galben",
+      "words": 0
+    },
+    {
+      "title": "A cultural stroll through Paris with rapper Oli and mentalist Charlie Haid",
+      "category": "Mondo",
+      "published": "2026-12-18T12:28:33+00:00",
+      "url": "https://www.france24.com/en/tv-shows/paris-des-arts/20261218-a-cultural-stroll-through-paris-with-rapper-oli-and-mentalist-charlie-haid",
+      "source": "France 24",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "German states approve step toward possible ban of far-right AfD",
+      "category": "Mondo",
+      "published": "2026-12-18T12:25:32+00:00",
+      "url": "https://www.politico.eu/article/german-states-approve-step-toward-a-possible-ban-of-far-right-afd-intensifying-long-running-debate/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+      "source": "POLITICO Europe",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Enlargement: EU and Albania provisionally close negotiations on trans-European networks",
+      "category": "Unione europea",
+      "published": "2026-12-18T12:25:00+00:00",
+      "url": "https://www.consilium.europa.eu/it/press/press-releases/2026/12/18/enlargement-eu-and-albania-provisionally-close-negotiations-on-trans-european-networks/",
+      "source": "Consiglio dell'UE",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "A Castelfranco Veneto è stata fatta esplodere una bomba da 227 kg della seconda guerra mondiale",
+      "category": "Italia",
+      "published": "2026-12-18T12:23:31+00:00",
+      "url": "https://www.today.it/citta/video-esplosione-bomba-castelfranco-veneto.html",
+      "source": "Today",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Month-old baby girl dies from cold in Gaza amid Israel’s ongoing blockade",
+      "category": "Mondo",
+      "published": "2026-12-18T12:17:57+00:00",
+      "url": "https://www.aljazeera.com/news/2026/12/18/month-old-baby-girl-dies-from-cold-in-gaza-amid-israels-ongoing-blockade?traffic_source=rss",
+      "source": "Al Jazeera English",
+      "status": "roșu",
       "words": 0
     },
     {
@@ -663,33 +879,6 @@
       "words": 0
     },
     {
-      "title": "Rusia a recrutat sute de asiatici în 2026 folosind metode înșelătoare / Viitorii mercenari, atrași cu oferte de muncă de 2.500 de dolari pe lună și forțați apoi să semneze contracte cu armata rusă",
-      "category": "România",
-      "published": "2026-12-18T12:09:51+00:00",
-      "url": "https://www.g4media.ro/rusia-a-recrutat-sute-de-asiatici-in-2026-folosind-metode-inselatoare-viitorii-mercenari-atrasi-cu-oferte-de-munca-de-2-500-de-dolari-pe-luna-si-fortati-apoi-sa-semneze-contracte-cu-armata-rusa.html",
-      "source": "G4Media",
-      "status": "galben",
-      "words": 0
-    },
-    {
-      "title": "Greșelile de management care pot reduce profitul companiilor cu 40%. Ce ar trebui să schimbe antreprenorii în 2027",
-      "category": "România",
-      "published": "2026-12-18T12:09:38+00:00",
-      "url": "https://economedia.ro/greselile-de-management-care-pot-reduce-profitul-companiilor-cu-40-ce-ar-trebui-sa-schimbe-antreprenorii-in-2027.html",
-      "source": "Economedia",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Un pachet care conținea ciocolată a declanșat o operațiune a poliției în vecinătatea apartamentului Angelei Merkel",
-      "category": "România",
-      "published": "2026-12-18T12:08:48+00:00",
-      "url": "https://www.digi24.ro/stiri/externe/ue/un-pachet-care-continea-ciocolata-a-declansat-o-operatiune-a-politiei-in-vecinatatea-apartamentului-angelei-merkel-4086339",
-      "source": "Digi24",
-      "status": "galben",
-      "words": 0
-    },
-    {
       "title": "UN votes on terms of peacekeepers’ exit. What that means for Lebanon",
       "category": "Mondo",
       "published": "2026-12-18T12:07:17+00:00",
@@ -699,56 +888,11 @@
       "words": 0
     },
     {
-      "title": "România, cel mai mare declin al lucrărilor de construcţii din UE, în octombrie – date Eurostat",
-      "category": "România",
-      "published": "2026-12-18T12:07:00+00:00",
-      "url": "https://www.economica.net/romania-cel-mai-mare-declin-al-lucrarilor-de-constructii-din-ue-in-octombrie-date-eurostat_1006369.html",
-      "source": "Economica.net",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Consiliul Economic şi Social a dat aviz negativ pe Ordonanţa „trenuleţ”. Ce măsuri fiscale și bugetare sunt contestate",
-      "category": "România",
-      "published": "2026-12-18T12:06:59+00:00",
-      "url": "https://economedia.ro/consiliul-economic-si-social-a-dat-aviz-negativ-pe-ordonanta-trenulet-ce-masuri-fiscale-si-bugetare-sunt-contestate.html",
-      "source": "Economedia",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Anunț privind lansarea procedurii competitive avand ca obiect: „Furnizarea de statii de reîncarcare pentru vehicule electrice usoare si grele, destinate amplasarii pe autostrazi, drumuri expres si drumuri nationale din R",
-      "category": "România",
-      "published": "2026-12-18T12:06:58+00:00",
-      "url": "https://adevarul.ro/economie/anunt-privind-lansarea-procedurii-competitive-2579976.html",
-      "source": "Adevărul",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "A murit Dan Marin, campion mondial alături de naționala masculină de handbal a României",
-      "category": "România",
-      "published": "2026-12-18T12:06:48+00:00",
-      "url": "https://www.g4media.ro/a-murit-dan-marin-campion-mondial-alaturi-de-nationala-masculina-de-handbal-a-romaniei.html",
-      "source": "G4Media",
-      "status": "galben",
-      "words": 0
-    },
-    {
       "title": "Freed captive leaves Israel, citing ‘civil war’ and ‘hatred’",
       "category": "Mondo",
       "published": "2026-12-18T12:06:21+00:00",
       "url": "https://www.aljazeera.com/news/2026/12/18/freed-captive-leaves-israel-citing-civil-war-and?traffic_source=rss",
       "source": "Al Jazeera English",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Revoluția din 1989: Sute de elevi timișoreni au participat la manifestările comemorative",
-      "category": "România",
-      "published": "2026-12-18T12:06:18+00:00",
-      "url": "https://www.romania-actualitati.ro/stiri/romania/revolutia-din-1989-sute-de-elevi-timisoreni-au-participat-la-manifestarile-comemorative-id239302.html",
-      "source": "Radio România Actualități",
       "status": "roșu",
       "words": 0
     },
@@ -780,15 +924,6 @@
       "words": 0
     },
     {
-      "title": "Guatemala: Council upholds restrictive measures for another year",
-      "category": "Unione europea",
-      "published": "2026-12-18T12:00:00+00:00",
-      "url": "https://www.consilium.europa.eu/it/press/press-releases/2026/12/18/guatemala-council-upholds-restrictive-measures-for-another-year/",
-      "source": "Consiglio dell'UE",
-      "status": "roșu",
-      "words": 0
-    },
-    {
       "title": "In 2026, we asked what TVs were really doing with our data",
       "category": "Tehnologie",
       "published": "2026-12-18T12:00:00+00:00",
@@ -798,20 +933,20 @@
       "words": 0
     },
     {
+      "title": "Guatemala: Council upholds restrictive measures for another year",
+      "category": "Unione europea",
+      "published": "2026-12-18T12:00:00+00:00",
+      "url": "https://www.consilium.europa.eu/it/press/press-releases/2026/12/18/guatemala-council-upholds-restrictive-measures-for-another-year/",
+      "source": "Consiglio dell'UE",
+      "status": "roșu",
+      "words": 0
+    },
+    {
       "title": "Rivian thinks it can shrink Tesla’s self-driving lead — here’s how",
       "category": "Tehnologie",
       "published": "2026-12-18T12:00:00+00:00",
       "url": "https://www.theverge.com/transportation/1057518/rivian-tesla-autonomous-driving-lidar-uber-d2-robotaxi-ai-day",
       "source": "The Verge",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "At least 14 migrants dead as dinghy hits rocks off Italian island",
-      "category": "Mondo",
-      "published": "2026-12-18T11:57:00+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
       "status": "roșu",
       "words": 0
     },
@@ -861,69 +996,6 @@
       "words": 0
     },
     {
-      "title": "“Frisco King”, Samuel L. Jackson se la spassa (noi un po’ meno)",
-      "category": "Italia",
-      "published": "2026-12-18T11:49:40+00:00",
-      "url": "https://www.today.it/film-serie-tv/paramount/frisco-king-recensione.html",
-      "source": "Today",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Droga in bicicletta e tentato furto in un negozio: due arresti",
-      "category": "Italia",
-      "published": "2026-12-18T11:49:06+00:00",
-      "url": "https://www.bolognatoday.it/cronaca/bologna-arresti-droga-san-donato-furto-negozio.html",
-      "source": "BolognaToday",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Cervia, notte di spaccate tra i locali del centro e Borgomarina",
-      "category": "Italia",
-      "published": "2026-12-18T11:46:29+00:00",
-      "url": "https://www.ilrestodelcarlino.it/ravenna/cronaca/cervia-notte-di-spaccate-tra-i-locali-del-centro-e-borgomarina-v33nfpoe",
-      "source": "Il Resto del Carlino",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "UN P5 'divided between themselves' amid deadlock for Secretary-General, says expert",
-      "category": "Mondo",
-      "published": "2026-12-18T11:44:32+00:00",
-      "url": "https://www.euronews.com/2026/12/18/un-p5-divided-between-themselves-amid-deadlock-for-secretary-general-says-expert",
-      "source": "Euronews English",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Il Cremlino sonda i russi sull’uso dell’atomica tattica in Ucraina: “E’ giusto usarla per vincere?”",
-      "category": "Italia",
-      "published": "2026-12-18T11:43:14+00:00",
-      "url": "https://www.repubblica.it/esteri/2026/12/18/news/putin_cremlino_sondaggio_russi_cosa_pensano_atomica_nucleare_tattico_ucraina_vincere_guerra-425806919/",
-      "source": "la Repubblica",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Intervento da record al Maggiore: protesi aortica costruita in sala operatoria",
-      "category": "Italia",
-      "published": "2026-12-18T11:42:49+00:00",
-      "url": "https://www.bolognatoday.it/salute/protesi-aorta-intervento-ospedale-maggiore-bologna.html",
-      "source": "BolognaToday",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "“Biglietti Wizz Air in calo in Italia, pronti prendere spazi dai vettori in crisi”: il piano Váradi - la Repubblica",
-      "category": "Italia",
-      "published": "2026-12-18T11:42:43+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOY0JBMmlERE42VnJkY3FCTUVsbVY3Q3pzNm0zWFZRQUNMNWUxQ0N0cjNwZ0MxaDk5S194SkpJa1VON3paSmI1WXFYeVZYd3J3UmY5UWJRdGh0QVk2QmhRZkJ1WExJSXdKRzVUaFVDTWV0QU8zS3hORXlqRmlzTkVRSlY2dlhtNk9ndkxwUlpFQ2R5MGh5RDRqVGZMWXc4bUNwMzg0RTRUOXZFQVBuY29sRDZlWi1Pa0VDbDd6UEZDWktSQQ?oc=5",
-      "source": "la Repubblica",
-      "status": "roșu",
-      "words": 0
-    },
-    {
       "title": "Dai modelli linguistici all’IA investigativa: la via europea",
       "category": "Inteligență artificială",
       "published": "2026-12-18T11:36:42+00:00",
@@ -942,30 +1014,12 @@
       "words": 0
     },
     {
-      "title": "From Trump to Reagan, Nixon to Roosevelt: a history of US veto overrides",
-      "category": "Mondo",
-      "published": "2026-12-18T11:35:05+00:00",
-      "url": "https://www.aljazeera.com/news/2026/12/18/from-trump-to-reagan-nixon-to-roosevelt-a-history-of-us-veto-overrides?traffic_source=rss",
-      "source": "Al Jazeera English",
-      "status": "roșu",
-      "words": 0
-    },
-    {
       "title": "Migranți: aproape 100.000 de copii și adolescenți au ajuns singuri în Italia pe mare în zece ani",
       "category": "Diaspora",
       "published": "2026-12-18T11:32:53+00:00",
       "url": "https://www.gazetaromaneasca.com/integrare/italia/migranti-aproape-100-000-de-copii-si-adolescenti-au-ajuns-singuri-in-italia-pe-mare-in-zece-ani/",
       "source": "Gazeta Românească",
       "status": "galben",
-      "words": 0
-    },
-    {
-      "title": "Iraqi PM to visit former Kataib Hezbollah stronghold Jurf al-Sakhar",
-      "category": "Mondo",
-      "published": "2026-12-18T11:31:50+00:00",
-      "url": "https://www.aljazeera.com/news/2026/12/18/iraqi-pm-to-visit-former-kataib-hezbollah-stronghold-jurf-al-sakhar?traffic_source=rss",
-      "source": "Al Jazeera English",
-      "status": "roșu",
       "words": 0
     },
     {
@@ -996,24 +1050,6 @@
       "words": 0
     },
     {
-      "title": "Photos: Qatar marks National Day with patriotic pride and public events",
-      "category": "Mondo",
-      "published": "2026-12-18T11:19:03+00:00",
-      "url": "https://www.aljazeera.com/gallery/2026/12/18/photos-qatar-marks-national-day-with-patriotic-pride-and-public-events?traffic_source=rss",
-      "source": "Al Jazeera English",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "German states approve commission to explore banning far-right AfD",
-      "category": "Mondo",
-      "published": "2026-12-18T11:19:00+00:00",
-      "url": "https://www.dw.com/en/german-states-approve-commission-to-explore-banning-far-right-afd/a-80261448?maca=en-rss-en-all-1573-xml-mrss",
-      "source": "Deutsche Welle",
-      "status": "roșu",
-      "words": 0
-    },
-    {
       "title": "One Health, One Rehabilitation: la Medicina Fisica e Riabilitativa per una visione globale e sostenibile della salute",
       "category": "Sănătate",
       "published": "2026-12-18T11:16:47+00:00",
@@ -1023,29 +1059,11 @@
       "words": 0
     },
     {
-      "title": "'Historic vote': Defying Trump, Republican Congress quickly overrides his Epstein veto",
-      "category": "Mondo",
-      "published": "2026-12-18T11:15:55+00:00",
-      "url": "https://www.france24.com/en/video/20261218-historic-vote-defying-trump-republican-congress-quickly-overrides-his-epstein-veto",
-      "source": "France 24",
-      "status": "roșu",
-      "words": 0
-    },
-    {
       "title": "Enlargement: EU and Moldova open negotiations on two remaining clusters",
       "category": "Unione europea",
       "published": "2026-12-18T11:15:00+00:00",
       "url": "https://www.consilium.europa.eu/it/press/press-releases/2026/12/18/enlargement-eu-and-moldova-open-negotiations-on-two-remaining-clusters/",
       "source": "Consiglio dell'UE",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Mangione faces sentencing over killing of US health care boss",
-      "category": "Mondo",
-      "published": "2026-12-18T11:12:37+00:00",
-      "url": "https://www.france24.com/en/video/20261218-mangione-faces-sentencing-over-killing-of-us-health-care-boss",
-      "source": "France 24",
       "status": "roșu",
       "words": 0
     },
@@ -1347,15 +1365,6 @@
       "words": 0
     },
     {
-      "title": "André Butzer da Giò Marconi a Milano, quattro tele monumentali e un cartellone",
-      "category": "Cultură și cărți",
-      "published": "2026-12-17T20:40:58+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQejdUX2FvNUh0Q1FmajBRa3BJcTE3bzIzM0RWYmZ2NGNla1dmTFZ3M1c5MzR4VHRkaElVby01QVNLeWp4MGtYN2lVXzJkQ3ZIaG1PNnJjbHh2WkI5bzZUVzBOcl9hcjhOUWh5SWdOaU94UHpuWWEtUGxaajFvNTRHaV9OZ2lZVEUybHhxLTB5bFpocjJpN3VjRklSTVYzWGpuR3NzUjRrNnQ?oc=5",
-      "source": "UniversiNet Magazine",
-      "status": "roșu",
-      "words": 0
-    },
-    {
       "title": "Prețuri aparent mai mici, riscuri pentru sănătate: Avertisment înaintea sărbătorilor",
       "category": "Economie și consumatori",
       "published": "2026-12-17T20:35:26+00:00",
@@ -1468,15 +1477,6 @@
       "category": "Unione europea",
       "published": "2026-12-17T16:43:00+00:00",
       "url": "https://www.consilium.europa.eu/it/press/press-releases/2026/12/17/simplification-council-greenlights-law-to-cut-red-tape-for-small-packaging-producers/",
-      "source": "Consiglio dell'UE",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Media advisory - Accession conferences with Ukraine, Republic of Moldova and Albania of 18 December 2026",
-      "category": "Unione europea",
-      "published": "2026-12-17T16:25:00+00:00",
-      "url": "https://www.consilium.europa.eu/it/press/press-releases/2026/12/17/media-advisory-accession-conferences-with-ukraine-republic-of-moldova-and-albania-of-18-december-2026/",
       "source": "Consiglio dell'UE",
       "status": "roșu",
       "words": 0
