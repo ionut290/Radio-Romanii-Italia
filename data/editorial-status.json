@@ -1,19 +1,19 @@
 {
-  "news_updated_at": "2026-12-19T00:56:46.700836+00:00",
+  "news_updated_at": "2026-12-19T01:23:05.539378+00:00",
   "editorial_updated_at": "2026-12-19T00:36:04.267307+01:00",
-  "translations_updated_at": "2026-12-18T22:02:49.985442+00:00",
+  "translations_updated_at": "2026-12-19T01:20:59.342294+00:00",
   "feed_total": 120,
   "feed_extended_400": 0,
   "feed_missing_body": 120,
   "feed_short_body": 0,
   "editorial_total": 24,
   "archived_editorials": 598,
-  "translation_records": 28,
+  "translation_records": 26,
   "pending_total": 125,
   "pending_filtered_out": 113,
   "editorial_verde": 0,
-  "editorial_galben": 32,
-  "editorial_rosu": 39,
+  "editorial_galben": 30,
+  "editorial_rosu": 40,
   "pending": [
     {
       "title": "66.000 de tone de petrol adus cu acte false în România. Fost director Oil Terminal, reținut de DIICOT - StiriDiaspora",
@@ -618,6 +618,24 @@
   ],
   "recent_news": [
     {
+      "title": "Una camera a 11mila euro a notte in bassa stagione: a vederlo non sembra, ma il miglior hotel al mondo è italiano",
+      "category": "Italia",
+      "published": "2026-12-19T02:01:00+00:00",
+      "url": "https://www.today.it/dossier/economia/miglior-albergo-al-mondo-2026-2027-splendido-portofino-prezzi-weekend.html",
+      "source": "Today",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Death toll from mudslide in Peruvian Andes rises to 21",
+      "category": "Mondo",
+      "published": "2026-12-19T01:08:07+00:00",
+      "url": "https://www.aljazeera.com/news/2026/12/19/death-toll-from-mudslide-in-peruvian-andes-rises-to-21?traffic_source=rss",
+      "source": "Al Jazeera English",
+      "status": "roșu",
+      "words": 0
+    },
+    {
       "title": "La caccia alla flotta ombra russa è arrivata davanti alle coste italiane: cosa sta succedendo nel Mediterraneo",
       "category": "Italia",
       "published": "2026-12-19T01:01:00+00:00",
@@ -627,11 +645,83 @@
       "words": 0
     },
     {
+      "title": "Piața imobiliară din România, între extreme. Ce surprize ascunde radiografia anului 2026",
+      "category": "România",
+      "published": "2026-12-19T01:00:25+00:00",
+      "url": "https://adevarul.ro/economie/piata-imobiliara-din-romania-intre-extreme-ce-2579623.html",
+      "source": "Adevărul",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "L’economia circolare entra al carcere di Bollate: detenuti al lavoro per il riciclo dei rifiuti - Il Giorno",
+      "category": "Italia",
+      "published": "2026-12-19T01:00:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQUmMwRS1fYnc4MHdyV19YazVDMENvQkQ5eFBTODQwYnhZLUNMTF8ycWtLNGctQ3VycEgwa2JNNy1sWGN1WGtqWG9EWkdwZDBHZU02anFEbmplZmVnSDd6U3JuTGloMTdtMDRNQmQ5TjhqRDZxSXl5YVdIb2hxNXhybjQ0TGhSUQ?oc=5",
+      "source": "Il Giorno",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "La sorpresa mentre sfalcia l’erba: spunta un sacchetto di banconote e sul fiume piovono euro. \"Abbiamo visto i soldi volare”",
+      "category": "Italia",
+      "published": "2026-12-19T01:00:00+00:00",
+      "url": "https://www.ilrestodelcarlino.it/modena/cronaca/sorpresa-sfalcia-erba-soldi-62655403",
+      "source": "Il Resto del Carlino",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Eterno, l’influencer di estrema destra: \"Andrò al cimitero islamico e brandirò la nostra croce cristana\"",
+      "category": "Italia",
+      "published": "2026-12-19T01:00:00+00:00",
+      "url": "https://www.ilrestodelcarlino.it/reggio-emilia/cronaca/eterno-cimitero-islamico-33ad03ac",
+      "source": "Il Resto del Carlino",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Kimi Antonelli, un predestinato: dal kart al titolo di F1, così ha conquistato tutti",
+      "category": "Italia",
+      "published": "2026-12-19T00:55:00+00:00",
+      "url": "https://www.ilrestodelcarlino.it/bologna/cronaca/kimi-antonelli-predestinato-kart-f1-c4rv2g0v",
+      "source": "Il Resto del Carlino",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Manovra: via libera al silenzio-assenso, ma fallisce l'ultimo blitz sul condono",
+      "category": "Italia",
+      "published": "2026-12-19T00:54:22+00:00",
+      "url": "https://www.ansa.it/sito/notizie/politica/2026/12/18/manovra-ok-della-commissione-allemendamento-sul-condono-ce-il-silenzio-assenso_0dd98c5d-e9e9-4b8c-ba69-a8831ec6bb98.html",
+      "source": "ANSA",
+      "status": "galben",
+      "words": 0
+    },
+    {
+      "title": "Trump threatens to pull US troops in meeting with South Korean leader",
+      "category": "Mondo",
+      "published": "2026-12-19T00:52:41+00:00",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/trump-threatens-to-pull-us-troops-in-meeting-with-south-korean-leader?traffic_source=rss",
+      "source": "Al Jazeera English",
+      "status": "roșu",
+      "words": 0
+    },
+    {
       "title": "Jerry Calà a Ferrara: “Porto libidine, leggerezza e... Vacanze di Natale”",
       "category": "Italia",
       "published": "2026-12-19T00:45:00+00:00",
       "url": "https://www.ilrestodelcarlino.it/ferrara/cronaca/jerry-cala-vacanze-natale-jh2heol2",
       "source": "Il Resto del Carlino",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Chile firefighters, forestry workers get long jail terms for fatal arson",
+      "category": "Mondo",
+      "published": "2026-12-19T00:43:17+00:00",
+      "url": "https://www.aljazeera.com/news/2026/12/19/chile-firefighters-forestry-workers-get-long-jail-terms-for-fatal-arson?traffic_source=rss",
+      "source": "Al Jazeera English",
       "status": "roșu",
       "words": 0
     },
@@ -708,6 +798,15 @@
       "words": 0
     },
     {
+      "title": "Iran war live: Tehran accuses US of arming dissidents, seizes weapons",
+      "category": "Mondo",
+      "published": "2026-12-19T00:00:00+00:00",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/19/iran-war-live-tehran-accuses-us-of-arming-dissidents-seizes-weapons?traffic_source=rss",
+      "source": "Al Jazeera English",
+      "status": "roșu",
+      "words": 0
+    },
+    {
       "title": "Banco Bpm, faro della Consob sulle nozze con Agricole Italia - la Repubblica",
       "category": "Italia",
       "published": "2026-12-19T00:00:00+00:00",
@@ -722,15 +821,6 @@
       "published": "2026-12-19T00:00:00+00:00",
       "url": "https://www.repubblica.it/economia/2026/12/19/news/dighe_nord_consulta_lega_idroelettrico_manovra-425809098/",
       "source": "la Repubblica",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Iran war live: Tehran accuses US of arming dissidents, seizes weapons",
-      "category": "Mondo",
-      "published": "2026-12-19T00:00:00+00:00",
-      "url": "https://www.aljazeera.com/news/liveblog/2026/12/19/iran-war-live-tehran-accuses-us-of-arming-dissidents-seizes-weapons?traffic_source=rss",
-      "source": "Al Jazeera English",
       "status": "roșu",
       "words": 0
     },
@@ -767,6 +857,15 @@
       "published": "2026-12-18T23:54:45+00:00",
       "url": "https://www.aljazeera.com/opinions/2026/12/18/sara-dutertes-impeachment-is-no-victory-for-philippine-democracy?traffic_source=rss",
       "source": "Al Jazeera English",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Linux app support fixes one of the Googlebooks’ biggest problems",
+      "category": "Tehnologie",
+      "published": "2026-12-18T23:47:42+00:00",
+      "url": "https://www.theverge.com/gadgets/1059753/googlebooks-linux-chrome-apps-lab",
+      "source": "The Verge",
       "status": "roșu",
       "words": 0
     },
@@ -816,15 +915,6 @@
       "words": 0
     },
     {
-      "title": "Manovra: via libera al silenzio-assenso, ma fallisce l'ultimo blitz sul condono",
-      "category": "Italia",
-      "published": "2026-12-18T23:10:04+00:00",
-      "url": "https://www.ansa.it/sito/notizie/politica/2026/12/18/manovra-ok-della-commissione-allemendamento-sul-condono-ce-il-silenzio-assenso_0dd98c5d-e9e9-4b8c-ba69-a8831ec6bb98.html",
-      "source": "ANSA",
-      "status": "galben",
-      "words": 0
-    },
-    {
       "title": "Live Manchester City - Hull City - Premier League: Punteggi & Highlights Calcio - 19/12/2026",
       "category": "Sport",
       "published": "2026-12-18T23:04:40+00:00",
@@ -843,24 +933,6 @@
       "words": 0
     },
     {
-      "title": "Adesso la Virtus inizia a fare paura. Edwards e Carr danno la spallata: Barcellona sconfitto 106-97",
-      "category": "Italia",
-      "published": "2026-12-18T23:03:04+00:00",
-      "url": "https://www.ilrestodelcarlino.it/bologna/sport/virtus/risultato-virtus-bologna-barcellona-snzu5vbh",
-      "source": "Il Resto del Carlino",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "UK PM wants to replace the unelected chamber with an elected Senate",
-      "category": "Mondo",
-      "published": "2026-12-18T23:00:36+00:00",
-      "url": "https://www.france24.com/en/tv-shows/spotlight/20261218-uk-pm-wants-to-replace-the-unelected-chamber-with-an-elected-senate",
-      "source": "France 24",
-      "status": "roșu",
-      "words": 0
-    },
-    {
       "title": "De ce vor angajații să plece de la locul de muncă. Aproape jumătate dintre cei care se simt excluși caută alt serviciu",
       "category": "România",
       "published": "2026-12-18T23:00:25+00:00",
@@ -870,65 +942,11 @@
       "words": 0
     },
     {
-      "title": "Luigi Mangione condannato a poco più di 35 anni di carcere",
-      "category": "Italia",
-      "published": "2026-12-18T23:00:21+00:00",
-      "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/18/luigi-mangione-condannato-a-poco-piu-di-35-anni-di-carcere_9cb06a4e-4ae6-4c49-a2ad-9f4ffc86cdfe.html",
-      "source": "ANSA",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Mourners honour Brooklyn subway station assault victim “Jacky”",
-      "category": "Mondo",
-      "published": "2026-12-18T22:59:22+00:00",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/aje-onl-nf_mourners-honour-brooklyn-subway-assault-victim-181226?traffic_source=rss",
-      "source": "Al Jazeera English",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Barcellona-Virtus 97-106, Mumbrù: \"Nel finale Carr ha preso la squadra in mano\". Le pagelle",
-      "category": "Italia",
-      "published": "2026-12-18T22:54:35+00:00",
-      "url": "https://www.bolognatoday.it/sport/basket/barcellona-virtus-97-106-mumbru-nel-finale-carr-ha-preso-la-squadra-in-mano-le-pagelle.html",
-      "source": "BolognaToday",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Villa Minozzo, grave dopo lo schianto fuori strada",
-      "category": "Italia",
-      "published": "2026-12-18T22:45:52+00:00",
-      "url": "https://www.ilrestodelcarlino.it/reggio-emilia/cronaca/villa-minozzo-grave-dopo-lo-schianto-fuori-strada-e3b0d37c",
-      "source": "Il Resto del Carlino",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Cuba’s GDP collapses, US imposes new sanctions: What we know",
-      "category": "Mondo",
-      "published": "2026-12-18T22:43:57+00:00",
-      "url": "https://www.aljazeera.com/news-analysis/2026/12/18/cubas-gdp-collapses-us-imposes-new-sanctions-what-we-know?traffic_source=rss",
-      "source": "Al Jazeera English",
-      "status": "roșu",
-      "words": 0
-    },
-    {
       "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
       "category": "Tehnologie",
       "published": "2026-12-18T22:37:33+00:00",
       "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
       "source": "The Verge",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "D’Alema e Renzi, la strana coppia insieme dopo 12 anni. E Bonaccini scherza: “Ora potrei unire anche il campo largo”",
-      "category": "Italia",
-      "published": "2026-12-18T22:31:12+00:00",
-      "url": "https://bologna.repubblica.it/cronaca/2026/12/18/news/modena_renzi_d_alema_libro_bonaccini_campo_largo-425809193/",
-      "source": "la Repubblica",
       "status": "roșu",
       "words": 0
     },
@@ -964,15 +982,6 @@
       "category": "România",
       "published": "2026-12-18T22:22:56+00:00",
       "url": "https://www.libertatea.ro/entertainment/vocea-romaniei-2026-antrenori-concurenti-eliminari-premiu-5838292",
-      "source": "Libertatea",
-      "status": "galben",
-      "words": 0
-    },
-    {
-      "title": "Moody’s a menținut ratingul Baa3, cu perspectivă negativă, pentru România: punctele forte economice și riscurile fiscale și politice evidențiate",
-      "category": "România",
-      "published": "2026-12-18T22:21:09+00:00",
-      "url": "https://www.libertatea.ro/stiri/raport-moodys-profil-credit-romania-deficite-riscuri-politice-7zdjzhm",
       "source": "Libertatea",
       "status": "galben",
       "words": 0
@@ -1059,15 +1068,6 @@
       "words": 0
     },
     {
-      "title": "Vampire Survivors’ new ‘time-waster’ party spinoff is free until Sunday",
-      "category": "Tehnologie",
-      "published": "2026-12-18T19:01:12+00:00",
-      "url": "https://www.theverge.com/games/1059335/vampire-survivors-party-poncle",
-      "source": "The Verge",
-      "status": "roșu",
-      "words": 0
-    },
-    {
       "title": "Chad Powers 3 È Ufficiale: Hulu Rinnova La Serie Di Glen Powell Per L’Ultima Stagione",
       "category": "Cinema și seriale",
       "published": "2026-12-18T18:57:02+00:00",
@@ -1082,6 +1082,15 @@
       "published": "2026-12-18T18:35:14+00:00",
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPbjZ1ak9EWTN4eXdSaFhGNGN2X2hib3puR3VBQUh1OF94eWI3UG8zd2lhd29Ba2VuNHFWdkdfQVduWEdEWXlWT182U1pSZUlEWVpsYkVDX0pNVXFrQm9PaExMYUt5UWd0dnZGcnctcGpucVA1TzNOQzFFdHViWHBlYm1nSTV1endHRmEwSDZQNlU0TFI5SW9WaUNrNGFnWXhXZkVlQVFid0g0MDl5SG5wUFNVM2o4amNIN0MxWFgzZ9IBxAFBVV95cUxOZHpMdGxLZWZTRExfQmpacVhkZERzSGZBOWFTRUk3Rk9Ec1dxZWR0ZG1qQW5Vd3YyMGd4SmNXTTlmQWlXWFplVlhVci1td2poRjNhMUhCU2lYRnUycUFUalJwRUszU1o1SFBscTE2NFJuQmtybVVxVC1WVUZ2U1Fza3RkcGdfdXRBMGpaTjRyaTBJR1d",
       "source": "Aktual24",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Intelligenza artificiale nell’industria: guida e casi",
+      "category": "Inteligență artificială",
+      "published": "2026-12-18T18:09:49+00:00",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPaWlVaDliejAyN00yUEtsYVpSMkRhME5Cck5LOUIzdUViR0NfY1N4dE5PdzdaeDJWMzFpUW4tT2h3ZURvOElKZHRkc3d5SE12enQtZVRPbmQ4Ni14b0pfc2J4ZGRaMXZfZXFIcktFdEZYbllrOFRoSGhRb3RaQjNqNWtKc0tyZ3FReUkxZ1YwMFFDTjdfVW5IS2VRMGgyX203UEhsRDZsSVp1T0xKZDFSLWVIQ1hrWDZaUER1UFRhMjFuRjV5Q1YyRnJ0dXRlRXFHT2RUNA?oc=5",
+      "source": "AI4Business",
       "status": "roșu",
       "words": 0
     },
@@ -1118,15 +1127,6 @@
       "published": "2026-12-18T18:00:00+00:00",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAzQXNid0NzTjU1bjFaclZOWDRWVG9kS2FNN0FXRE5sMG5vLS12OC1DS25QeUVCZ2lBU0R0cmc5M1pRSmJCc3d0aEhDdW51eGtpMnljUnEzWHFXbTFjRW9v?oc=5",
       "source": "CronacaPop",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Agenti AI e modello 231: come governare i rischi in azienda",
-      "category": "Inteligență artificială",
-      "published": "2026-12-18T17:56:42+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTW1BdXZBeEF5a3pEOUcwYmYtS0k5b1Y3UWZOOUtEMDhqS3lUaUlfTEN6NlZsV1NfVGE5cE4wOTAyeUJLTUtWUTBBVTFMVUxjekhxMmpnY01HWDgzaV92ZXhfN0xBWWUzdGtLQXRXRWFmWVM3c00yV2t2cmlKQjhnd3g5Mzk0ZmtYUU4xejFLT01OOHVBNzZhQjlyY2RXalZOWFFGUGdFU3pxSW9zb05JYlUtZWdIUXU5?oc=5",
-      "source": "Agenda Digitale",
       "status": "roșu",
       "words": 0
     },
@@ -1392,6 +1392,24 @@
       "words": 0
     },
     {
+      "title": "Internet Governance Forum closes with call for inclusive, accountable AI",
+      "category": "Istituzioni",
+      "published": "2026-12-18T12:00:00+00:00",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169032",
+      "source": "ONU",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Guterres urges continued UN reform as he presents final UN80 progress report",
+      "category": "Istituzioni",
+      "published": "2026-12-18T12:00:00+00:00",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169031",
+      "source": "ONU",
+      "status": "roșu",
+      "words": 0
+    },
+    {
       "title": "Afghanistan: ‘More and more children are going to die’ as clinics close",
       "category": "Istituzioni",
       "published": "2026-12-18T12:00:00+00:00",
@@ -1496,24 +1514,6 @@
       "published": "2026-12-18T10:13:16+00:00",
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOSi1jVzk3MWxfbFRhT2gxLUZidUw4aVBfM3lOZ2I4eWVIYkJGR0thS0pHdzRvVUdXRW1KRWgzWTdSakZqUkJPT2tWMFJONHExaFhRN2N2SHBYMWhqMmRKUGltTEstR05HZUVVVVpyb0pBazdSYkF3WXlaOXpuLWRYSQ?oc=5",
       "source": "Sky TG24",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Vietnam - Il Paese più sicuro per le donne che viaggiano da sole",
-      "category": "Călătorii",
-      "published": "2026-12-18T10:12:10+00:00",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOdlRnVW94R3BWNkxGa24tNWsxQy1KWDkzZHlBSHJ3T1hsczlELWlCQ2l6c3oxTENYVzhrX1pUaWdLVDJoeF9EOThoZ0FNTWthY2Q2bzRGclBISmxmU1FiQldmRGtpYVdUNUJBZEhSNTFnNjhWNEJRdWxORWI1R2hHN0EyVEVYQS1xanZfLUJB?oc=5",
-      "source": "Vietnam.travel",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "EU leaders mark signature of historic EU-India free trade agreement and showcase Europe's full support to Ukraine",
-      "category": "Unione europea",
-      "published": "2026-12-18T09:59:05+00:00",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ac_26_2883",
-      "source": "Commissione europea",
       "status": "roșu",
       "words": 0
     }
