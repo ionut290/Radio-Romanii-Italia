@@ -1,5 +1,5 @@
 {
-  "news_updated_at": "2026-12-19T19:46:38.126828+00:00",
+  "news_updated_at": "2026-12-19T20:31:01.576143+00:00",
   "editorial_updated_at": "2026-12-19T20:45:09.959398+01:00",
   "translations_updated_at": "2026-12-19T17:41:37.839766+00:00",
   "feed_total": 120,
@@ -12,8 +12,8 @@
   "pending_total": 125,
   "pending_filtered_out": 113,
   "editorial_verde": 0,
-  "editorial_galben": 24,
-  "editorial_rosu": 35,
+  "editorial_galben": 19,
+  "editorial_rosu": 41,
   "pending": [
     {
       "title": "66.000 de tone de petrol adus cu acte false în România. Fost director Oil Terminal, reținut de DIICOT - StiriDiaspora",
@@ -618,39 +618,201 @@
   ],
   "recent_news": [
     {
-      "title": "Rusia ar fi sabotat una dintre puținele fabrici de TNT din Europa, potrivit serviciilor secrete americane. 16 morți în Serbia",
+      "title": "Minune! O mare companie din industria auto face angajări în România. Continental caută oameni la Timișoara",
       "category": "România",
-      "published": "2026-12-19T19:43:59+00:00",
-      "url": "https://adevarul.ro/stiri-externe/europa/rusia-ar-fi-sabotat-una-dintre-putinele-fabrici-de-2580487.html",
-      "source": "Adevărul",
+      "published": "2026-12-19T20:25:28+00:00",
+      "url": "https://www.economica.net/minune-o-mare-companie-din-industria-auto-face-angajari-in-romania-continental-cauta-oameni-la-timisoara_1006760.html",
+      "source": "Economica.net",
       "status": "roșu",
       "words": 0
     },
     {
-      "title": "De ce nu este bine să slăbim prea repede. Dietele drastice pot duce la pierderea masei musculare",
+      "title": "La Romania: 'Droni russi contro tre navi mercantili'. Allerta nel Mar Nero",
+      "category": "Italia",
+      "published": "2026-12-19T20:20:19+00:00",
+      "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/19/romania-ad-attaccare-le-navi-mercantili-sono-stati-droni-russi.-il-presidente-dan_3097370b-40df-4bce-926d-71a848eea9aa.html",
+      "source": "ANSA",
+      "status": "galben",
+      "words": 0
+    },
+    {
+      "title": "Serviciile secrete americane atribuie Rusiei exploziile devastatoare de la fabrica de armament din Serbia (NYT)",
       "category": "România",
-      "published": "2026-12-19T19:43:00+00:00",
-      "url": "https://www.digi24.ro/stiri/actualitate/sanatate/de-ce-nu-este-bine-sa-slabim-prea-repede-dietele-drastice-pot-duce-la-pierderea-masei-musculare-4088011",
+      "published": "2026-12-19T20:16:44+00:00",
+      "url": "https://www.digi24.ro/stiri/externe/ue/serviciile-secrete-americane-atribuie-rusiei-exploziile-devastatoare-de-la-fabrica-de-armament-din-serbia-nyt-4087989",
       "source": "Digi24",
       "status": "galben",
       "words": 0
     },
     {
-      "title": "Donna morta a Benevento, gli investigatori stanno ascoltando il marito",
+      "title": "Donna uccisa a Benevento con colpi alla testa, ascoltato il marito",
       "category": "Italia",
-      "published": "2026-12-19T19:38:26+00:00",
+      "published": "2026-12-19T20:16:41+00:00",
       "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/19/donna-morta-a-benevento-gli-investigatori-stanno-ascoltando-il-marito_25d00123-651b-426c-9b3b-29a3970ff1a6.html",
       "source": "ANSA",
       "status": "roșu",
       "words": 0
     },
     {
-      "title": "Un important cercetător Google în inteligență artificială demisionează și avertizează că ne așteaptă un „Cernobîl cu AI”",
+      "title": "Nuova strage a Gaza, uccisa una famiglia in un campo rifugiati",
+      "category": "Italia",
+      "published": "2026-12-19T20:15:47+00:00",
+      "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/19/nuova-strage-a-gaza-uccisa-una-famiglia-in-un-campo-rifugiati_77b1e0f9-53ec-4394-bd3f-5e40d458d970.html",
+      "source": "ANSA",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Serie A: Roma-Juventus 0-1 DIRETTA e FOTO",
+      "category": "Italia",
+      "published": "2026-12-19T20:11:00+00:00",
+      "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/19/serie-a-roma-juventus-0-0-diretta-e-foto_3c30e99d-b3d1-42db-bc30-31fca60a0402.html",
+      "source": "ANSA",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Taxă turistică de 10 lei pe noapte pentru cei care se cazează în București, posibilă și în 2027. Mai multe categorii vor fi scutite de plată",
       "category": "România",
-      "published": "2026-12-19T19:35:56+00:00",
-      "url": "https://www.libertatea.ro/stiri/un-important-cercetator-google-in-inteligenta-artificiala-demisioneaza-si-avertizeaza-ca-ne-asteapta-un-cernobil-cu-ai-vy29ems",
-      "source": "Libertatea",
+      "published": "2026-12-19T20:07:20+00:00",
+      "url": "https://adevarul.ro/stiri-locale/bucuresti/taxa-turistica-de-10-lei-pe-noapte-pentru-cei-care-2580486.html",
+      "source": "Adevărul",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Melania Trump, după ce un republican a sugerat că dosarele Epstein ar conține „ceva foarte jenant” despre ea. „Învață să spui adevărul”",
+      "category": "România",
+      "published": "2026-12-19T20:06:26+00:00",
+      "url": "https://adevarul.ro/stiri-externe/sua/melania-trump-dupa-ce-un-republican-a-sugerat-ca-2580490.html",
+      "source": "Adevărul",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Turcii de la Defic Globe se extind în România: iau autorizațiile pentru încă două parcuri fotovoltaice",
+      "category": "România",
+      "published": "2026-12-19T20:05:50+00:00",
+      "url": "https://www.economica.net/turcii-de-la-defic-globe-se-extind-in-romania-iau-autorizatiile-pentru-inca-doua-parcuri-fotovoltaice_1006196.html",
+      "source": "Economica.net",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Cozonac, tobă și zacuscă, livrate peste hotare. Cum ajung produsele tradiționale românești pe mesele de Crăciun din SUA, Australia și Europa",
+      "category": "România",
+      "published": "2026-12-19T20:04:25+00:00",
+      "url": "https://adevarul.ro/stiri-interne/societate/cozonac-toba-si-zacusca-livrate-peste-hotare-2579942.html",
+      "source": "Adevărul",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Houthis claim strikes on Saudi power stations, urge port evacuations",
+      "category": "Mondo",
+      "published": "2026-12-19T20:02:06+00:00",
+      "url": "https://www.aljazeera.com/news/2026/12/19/houthis-claim-strikes-on-saudi-power-stations-urge-port-evacuations?traffic_source=rss",
+      "source": "Al Jazeera English",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "România și-a aflat adversara din barajul pentru CM 2027 de handbal feminin",
+      "category": "România",
+      "published": "2026-12-19T20:01:10+00:00",
+      "url": "https://www.digi24.ro/stiri/sport/handbal/romania-si-a-aflat-adversara-din-barajul-pentru-cm-2027-de-handbal-feminin-4088027",
+      "source": "Digi24",
       "status": "galben",
+      "words": 0
+    },
+    {
+      "title": "Il videomessaggio di Del Piero per Kimi Antonelli: \"Trionfo guadagnato e meritato\"",
+      "category": "Italia",
+      "published": "2026-12-19T20:01:05+00:00",
+      "url": "https://www.ilrestodelcarlino.it/video/il-videomessaggio-di-del-piero-per-kimi-antonelli-trionfo-guadagnato-e-meritato-jd0bmqno",
+      "source": "Il Resto del Carlino",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Spotify Wrapped: How much does it know about you?",
+      "category": "Mondo",
+      "published": "2026-12-19T20:00:48+00:00",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/spotify-wrapped-how-much-does-it-know-about-you?traffic_source=rss",
+      "source": "Al Jazeera English",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Baloane cu ţigări de contrabandă din Belarus au lovit un avion al Ryanair pe aeroportul lituanian Kaunas",
+      "category": "România",
+      "published": "2026-12-19T20:00:25+00:00",
+      "url": "https://www.economica.net/baloane-cu-tigari-de-contrabanda-din-belarus-au-lovit-un-avion-al-ryanair-pe-aeroportul-lituanian-kaunas_1006756.html",
+      "source": "Economica.net",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "„Exagerările lui Putin au atins noi limite”. Pe ce hartă se uită liderul de la Kremlin când proclamă succese răsunătoare pe front",
+      "category": "România",
+      "published": "2026-12-19T19:58:34+00:00",
+      "url": "https://hotnews.ro/exagerarile-lui-putin-au-atins-noi-limite-pe-ce-harta-se-uita-liderul-de-la-kremlin-cand-proclama-succese-rasunatoare-pe-front-2437534",
+      "source": "HotNews",
+      "status": "galben",
+      "words": 0
+    },
+    {
+      "title": "Rusia ar fi în spatele distrugerii fabricii sârbe de explozivi, cred serviciile secrete americane",
+      "category": "România",
+      "published": "2026-12-19T19:57:57+00:00",
+      "url": "https://www.economica.net/rusia-ar-fi-in-spatele-distrugerii-fabricii-sarbe-de-explozivi-cred-serviciile-secrete-americane_1006754.html",
+      "source": "Economica.net",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "De la Brexit la „Breturn”? Cum s-a apropiat Marea Britanie din nou de Europa în 2026",
+      "category": "România",
+      "published": "2026-12-19T19:57:04+00:00",
+      "url": "https://www.digi24.ro/stiri/externe/ue/de-la-brexit-la-breturn-cum-s-a-apropiat-marea-britanie-din-nou-de-europa-in-2026-4088013",
+      "source": "Digi24",
+      "status": "galben",
+      "words": 0
+    },
+    {
+      "title": "La Reggiana cade anche a Campobasso: chiusura amara per il 2026, finisce 1-0",
+      "category": "Italia",
+      "published": "2026-12-19T19:56:36+00:00",
+      "url": "https://www.ilrestodelcarlino.it/reggio-emilia/sport/campobasso-reggiana-risultato-partita-vvcaag9n",
+      "source": "Il Resto del Carlino",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Timiș: Un microbuz și un autoturism au intrat în coliziune pe A1, la Izvin",
+      "category": "România",
+      "published": "2026-12-19T19:55:29+00:00",
+      "url": "https://www.romania-actualitati.ro/stiri/romania/timis-un-microbuz-si-un-autoturism-au-intrat-in-coliziune-pea1-la-izvin-id239365.html",
+      "source": "Radio România Actualități",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Liverpool edge Tottenham Hotspur 2-1 thanks to Gakpo brace",
+      "category": "Mondo",
+      "published": "2026-12-19T19:53:00+00:00",
+      "url": "https://www.aljazeera.com/sports/2026/12/19/liverpool-edge-tottenham-hotspur-2-1-thanks-to-gakpo-brace?traffic_source=rss",
+      "source": "Al Jazeera English",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Why does London say Wallahi?",
+      "category": "Mondo",
+      "published": "2026-12-19T19:52:46+00:00",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/why-does-london-say-wallahi?traffic_source=rss",
+      "source": "Al Jazeera English",
+      "status": "roșu",
       "words": 0
     },
     {
@@ -663,11 +825,11 @@
       "words": 0
     },
     {
-      "title": "Trei ani cu suspendare pentru șoferul care a ucis cinci oameni la Sinești. Judecătorul: „Prezintă aptitudinea subiectivă de a se corija”",
-      "category": "România",
-      "published": "2026-12-19T19:31:22+00:00",
-      "url": "https://adevarul.ro/stiri-interne/evenimente/trei-ani-cu-suspendare-pentru-soferul-care-a-ucis-2580484.html",
-      "source": "Adevărul",
+      "title": "Rep50, la versione di Massimo Recalcati: “Nei nostri figli vediamo la fatica ad appassionarsi”",
+      "category": "Italia",
+      "published": "2026-12-19T19:29:30+00:00",
+      "url": "https://milano.repubblica.it/cronaca/2026/12/19/news/mostra_repubblica_50_massimo_recalcati_figli_fatica_appassionarsi_eros_desiderio-425811594/",
+      "source": "la Repubblica",
       "status": "roșu",
       "words": 0
     },
@@ -690,12 +852,12 @@
       "words": 0
     },
     {
-      "title": "Nicușor Dan, după briefingul de securitate de la MAI, la o zi după ce trei nave au fost lovite de drone în Marea Neagră: „Dronele sunt rusești, trimise din Peninsula Crimeea”",
-      "category": "România",
-      "published": "2026-12-19T19:25:51+00:00",
-      "url": "https://www.libertatea.ro/stiri/briefing-de-securitate-la-mai-dupa-ce-trei-nave-au-fost-atacate-in-marea-neagra-nicusor-dan-luca-niculescu-marian-neacsu-si-radu-oprea-printre-participanti-5nskw3s",
-      "source": "Libertatea",
-      "status": "galben",
+      "title": "Nico Paz risponde a Pulisic, Milan-Como 1-1. I rossoneri scivolano a -7 dalla Lazio",
+      "category": "Italia",
+      "published": "2026-12-19T19:22:55+00:00",
+      "url": "https://www.repubblica.it/sport/calcio/serie-a/2026/12/19/news/milan_como_gol_pulisic_nico_paz-425811563/",
+      "source": "la Repubblica",
+      "status": "roșu",
       "words": 0
     },
     {
@@ -708,12 +870,12 @@
       "words": 0
     },
     {
-      "title": "Taxa turistică de 10 lei pe noapte în București, pe masa CGMB pentru 2027. Studenții și elevii cazați în scop educațional ar putea fi scutiți de plată",
-      "category": "România",
-      "published": "2026-12-19T19:20:10+00:00",
-      "url": "https://www.libertatea.ro/lifestyle/taxa-turistica-bucuresti-2027-10-lei-noapte-scutiri-studenti-elevi-60tnqw4",
-      "source": "Libertatea",
-      "status": "galben",
+      "title": "Colpiti tre cargo in acque romene, Bucarest: “Sono stati i droni russi”",
+      "category": "Italia",
+      "published": "2026-12-19T19:19:32+00:00",
+      "url": "https://www.repubblica.it/esteri/2026/12/19/news/navi_romene_colpite_droni_russe-425811537/",
+      "source": "la Repubblica",
+      "status": "roșu",
       "words": 0
     },
     {
@@ -722,33 +884,6 @@
       "published": "2026-12-19T19:19:20+00:00",
       "url": "https://www.ilrestodelcarlino.it/bologna/cronaca/terra-luna-jerram-piazza-maggiore-ncw3jt2x",
       "source": "Il Resto del Carlino",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Donna di 41 anni trovata morta in casa a Benevento: si indaga per omicidio",
-      "category": "Italia",
-      "published": "2026-12-19T19:18:12+00:00",
-      "url": "https://www.today.it/cronaca/donna-41-anni-morta-benevento.html",
-      "source": "Today",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Serviciile secrete americane atribuie Rusiei exploziile devastatoare de la fabrica de armament din Serbia (NYT)",
-      "category": "România",
-      "published": "2026-12-19T19:17:55+00:00",
-      "url": "https://www.digi24.ro/stiri/externe/ue/serviciile-secrete-americane-atribuie-rusiei-exploziile-devastatoare-de-la-fabrica-de-armament-din-serbia-nyt-4087989",
-      "source": "Digi24",
-      "status": "galben",
-      "words": 0
-    },
-    {
-      "title": "Attacco hacker allo studio legale Chiomenti: «Incidente limitato e circoscritto»",
-      "category": "Italia",
-      "published": "2026-12-19T19:15:00+00:00",
-      "url": "https://www.ilsole24ore.com/art/attacco-hacker-gruppo-2027-dataleaks-studio-legale-chiomenti-AJAtGorC",
-      "source": "Il Sole 24 Ore",
       "status": "roșu",
       "words": 0
     },
@@ -762,101 +897,11 @@
       "words": 0
     },
     {
-      "title": "Serie A: Roma-Juventus 0-0 DIRETTA e FOTO",
-      "category": "Italia",
-      "published": "2026-12-19T19:11:07+00:00",
-      "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/19/serie-a-roma-juventus-0-0-diretta-e-foto_3c30e99d-b3d1-42db-bc30-31fca60a0402.html",
-      "source": "ANSA",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Un antibiotic descoperit într-un bulgăre de pământ ar putea deveni o armă puternică împotriva tuberculozei. Ce au aflat cercetătorii",
-      "category": "România",
-      "published": "2026-12-19T19:11:00+00:00",
-      "url": "https://www.libertatea.ro/stiri/antibiotic-tuberculoza-descoperit-sol-canada-saskemicina-studiu-nature-srgljj6",
-      "source": "Libertatea",
-      "status": "galben",
-      "words": 0
-    },
-    {
       "title": "Anglo American copper mine in Chile ordered to suspend operations after spill",
       "category": "Mondo",
       "published": "2026-12-19T19:07:20+00:00",
       "url": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Dentro Villa Albani Torlonia, gioiello settecentesco sfregiato da un intruso: oltre 600 opere d’arte",
-      "category": "Italia",
-      "published": "2026-12-19T19:06:52+00:00",
-      "url": "https://roma.repubblica.it/cronaca/2026/12/19/news/villa_albani_torlonia_irruzione_intruso_opere_d_arte-425811474/",
-      "source": "la Repubblica",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Un general ucrainean și alți doi ofițeri, uciși în drum spre un forum care nu exista. Cum ar fi fost păcăliți de ruși",
-      "category": "România",
-      "published": "2026-12-19T19:05:36+00:00",
-      "url": "https://adevarul.ro/stiri-externe/europa/un-general-ucrainean-si-alti-doi-ofiteri-ucisi-in-2580483.html",
-      "source": "Adevărul",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Șapte pompieri din Chile ce au provocat un incendiu devastator, în care au murit 138 de oameni, al doilea cel mai mortal incendiu de vegetație de pe glob, produs în 2024, condamnați la pedepse cu închisoarea de până la 3",
-      "category": "România",
-      "published": "2026-12-19T19:04:12+00:00",
-      "url": "https://www.g4media.ro/pompieri-chile-condamnati-incendiu-138-morti-ore-suplimentare.html",
-      "source": "G4Media",
-      "status": "galben",
-      "words": 0
-    },
-    {
-      "title": "Manovra, blitz del Mef nella notte: ridotti i fondi a sostegno dell’Agenzia per la cybersicurezza nazionale",
-      "category": "Italia",
-      "published": "2026-12-19T19:04:00+00:00",
-      "url": "https://www.ilsole24ore.com/art/manovra-blitz-mef-notte-ridotti-fondi-sostegno-dell-agenzia-la-cybersicurezza-nazionale-AJYDGnrC",
-      "source": "Il Sole 24 Ore",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "O carte rară a lui Copernic, furată dintr-o bibliotecă poloneză în urmă cu 28 de ani, a fost găsită la Londra",
-      "category": "România",
-      "published": "2026-12-19T19:03:28+00:00",
-      "url": "https://www.digi24.ro/stiri/externe/ue/o-carte-rara-a-lui-copernic-furata-dintr-o-biblioteca-poloneza-in-urma-cu-28-de-ani-a-fost-gasita-la-londra-4087981",
-      "source": "Digi24",
-      "status": "galben",
-      "words": 0
-    },
-    {
-      "title": "Va ataca Rusia Europa? Ce spun agențiile de spionaj despre riscul ca Putin să testeze limitele NATO",
-      "category": "România",
-      "published": "2026-12-19T19:02:40+00:00",
-      "url": "https://www.libertatea.ro/stiri/europa-rusia-risc-atac-limitat-nato-final-razboi-ucraina-fyj4rjx",
-      "source": "Libertatea",
-      "status": "galben",
-      "words": 0
-    },
-    {
-      "title": "Nuova strage a Gaza, uccisa una famiglia in un campo rifugiati",
-      "category": "Italia",
-      "published": "2026-12-19T19:02:08+00:00",
-      "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/19/nuova-strage-a-gaza-uccisa-una-famiglia-in-un-campo-rifugiati_77b1e0f9-53ec-4394-bd3f-5e40d458d970.html",
-      "source": "ANSA",
-      "status": "galben",
-      "words": 0
-    },
-    {
-      "title": "Il Cesena crolla a Padova e perde 2-0, è il quarto ko consecutivo",
-      "category": "Italia",
-      "published": "2026-12-19T18:58:57+00:00",
-      "url": "https://www.ilrestodelcarlino.it/cesena/sport/padova-cesena-risultato-partita-nycb6v08",
-      "source": "Il Resto del Carlino",
       "status": "roșu",
       "words": 0
     },
@@ -884,33 +929,6 @@
       "published": "2026-12-19T18:44:00+00:00",
       "url": "https://www.dw.com/en/france-hundreds-arrested-in-cost-of-living-protests-before-christmas/a-80266005?maca=en-rss-en-all-1573-xml-mrss",
       "source": "Deutsche Welle",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "At least 12 dead in Ecuador after catastrophic rains fuelled by El Niño",
-      "category": "Mondo",
-      "published": "2026-12-19T18:33:08+00:00",
-      "url": "https://www.theguardian.com/world/2026/dec/19/many-dead-ecuador-catastrophic-rains-el-nino",
-      "source": "The Guardian",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "🔴 Live: 73,000 people take to the streets across France amid high police presence",
-      "category": "Mondo",
-      "published": "2026-12-19T18:25:32+00:00",
-      "url": "https://www.france24.com/en/france/20261219-live-france-70-000-police-gendarmes-protests-october-17-unrest-demonstrations-cost-of-living-students",
-      "source": "France 24",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "China scraps ‘Dune’ premiere amid Dalai Lama-inspired costume controversy",
-      "category": "Mondo",
-      "published": "2026-12-19T18:04:30+00:00",
-      "url": "https://www.aljazeera.com/news/2026/12/19/china-scraps-dune-premiere-amid-dalai-lama-inspired-costume-controversy?traffic_source=rss",
-      "source": "Al Jazeera English",
       "status": "roșu",
       "words": 0
     },
@@ -947,15 +965,6 @@
       "published": "2026-12-19T17:59:49+00:00",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOQUdVeE1hZmZNbFNzOVFhX2NNR1lVcG96ODlJVDNZdjRJMEc4UVZPZ2o1UVVjNGlYX3c2T20zWlJtTE51V01HM01WR2JBUmlpbHJjWmpuNG9MT2VycDhyZy1Cb1Fpb1RkdEVBM0tvS0NNSkZ1cFJxelVrQ2ZlbkJncnJ0NERIS3ZKVHdWMUlER01LVkVZN3JvQXNiVWRtNzRUdVMydw?oc=5",
       "source": "Vietnam.vn",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "As the US slashes food aid, charities in its capital struggle to keep up",
-      "category": "Mondo",
-      "published": "2026-12-19T17:52:54+00:00",
-      "url": "https://www.aljazeera.com/news/2026/12/19/as-the-us-slashes-food-aid-charities-in-its-capital-struggle-to-keep-up?traffic_source=rss",
-      "source": "Al Jazeera English",
       "status": "roșu",
       "words": 0
     },
@@ -1070,7 +1079,7 @@
     {
       "title": "Legge di Bilancio 2027. Tajani: “Più risorse per l’export, rafforziamo la Farnesina e la rete all’estero” - Ministero degli Affari Esteri e della Cooperazione Internazionale",
       "category": "Istituzioni",
-      "published": "2026-12-19T14:23:17+00:00",
+      "published": "2026-12-19T14:25:33+00:00",
       "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPc29zQm8xSW90MnRtOTFPUXIyT2NHNzVNTjFFenNscHA0WC1lbDdVaEFDOGtKTXZpQ1hsRlNCbVdnWFowMUtMcFZpc2RET1VieVQweUk2OXpSVWRaQkoxcUlhM2d3X0ZINnZmcGczbWcwazhGUjIwazU4NTFVQkRZN0FXUUwtQ1YyTW9iZDE3MmZYMTdBOU0wR0dOaGppOXBNcVRFbXpKSUF5SzZGX3oyN1NhREdxd29PSzQzaHNGcXdQY19hSG9YSDBmWEk1WkE1cWVYUHoydEQxQU05Q05JNjE4MFJYa294OHF6bHVob01OeWFmNG5VZnNBVUowRk5j?oc=5",
       "source": "Ministero degli Esteri",
       "status": "roșu",
@@ -1505,15 +1514,6 @@
       "published": "2026-12-18T15:02:33+00:00",
       "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPRXNyLWlzcWEyMmo4WUNRS0dIU0U2ZWpKZmFILU5KbXdMZ2lKVkNSVERRUFN0WWIwMTU4Q3QwcUN5eFNrbXB3OExYdXEwZG5PQ0lmeDN4TWJTSU4zT3B4SnpqdlNRWHMyeDVZZjQ1eF9NVWUyV1d3OGJCNnJFYWZRdUUtWm1RZmgxcGxja0MzdmdCSEJJZVNlQXFEVERuWDJpcndNMlI5dFhZOU9VM3NXa2JqTG90NDZ4cXB3Rko4dWdXbkZ6NzktM21NMDl4Nm53T0RrdTJPQmpVdlhR?oc=5",
       "source": "Ministero degli Esteri",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Home Care Premium 2025: modifica del bando di concorso - INPS",
-      "category": "Istituzioni",
-      "published": "2026-12-18T14:14:23+00:00",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQM0l4Q2UwM1hIWTVXWXpSbm9XY1FVQ1VqWUw4Mk9zU0NRYTRPYVplRmZMQlpWdXdqYnVpQll6MktST2ZQUU5mNDlMN0NFNjZKek00Tm9jS3U5VDJPc3JoYW1IODd4Q3lPZGt2MV9iTUMxZjVHemxOR1JtRm9zbEZVaU5TX0poSi1laXZBTkx6OHhjcEFFNGhDRHEzR1k2VEJMbERBTDN3YTdJdmFOUE00LWlvakJNUjhvWGxGQ3lZT0ExaU9LdFk4YkZVU1ZtNHBjZUJWV0RR?oc=5",
-      "source": "INPS",
       "status": "roșu",
       "words": 0
     }
