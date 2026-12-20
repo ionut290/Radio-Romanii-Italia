@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-19T13:19:47.972623+00:00",
+  "updated_at": "2026-12-20T13:29:06.800216+00:00",
   "state": "leads_pending_manual_verification",
   "notice": "Not verified. Publication/observation date is NOT incident date for press aggregators. NEVER auto-publish to attack-monitor.json or editorial.json.",
   "sources": {
@@ -12,15 +12,16 @@
   "source_status": {
     "cspii": {
       "status": "ok",
-      "new_leads": 59
+      "new_leads": 58
     },
     "google_news": {
-      "status": "ok",
-      "new_leads": 140
+      "status": "error",
+      "error_type": "HTTPError",
+      "http_status": 503
     },
     "bbc_world": {
       "status": "ok",
-      "new_leads": 1
+      "new_leads": 4
     },
     "gdelt": {
       "status": "rate_limited",
@@ -29,6 +30,54 @@
     }
   },
   "items": [
+    {
+      "id": "lead-fcbf3c4c8d55fba4d0",
+      "date": "2026-12-20",
+      "date_kind": "article_publication_date_NOT_event_date",
+      "country": "",
+      "place": "",
+      "description_en": "Jordan executes three men over deadly church shooting",
+      "kind_hint": "unclassified_news_lead",
+      "review_state": "pending",
+      "attribution": "News headline to verify; no incident facts inferred.",
+      "source_id": "bbc_world",
+      "source_name": "BBC World RSS",
+      "publisher": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/cw144zz42exeo?at_medium=RSS&at_campaign=rss",
+      "event_date_confirmed": false
+    },
+    {
+      "id": "lead-7926aeb4532cfdf247",
+      "date": "2026-12-20",
+      "date_kind": "article_publication_date_NOT_event_date",
+      "country": "",
+      "place": "",
+      "description_en": "Serbia seeks international help to investigate factory explosion",
+      "kind_hint": "unclassified_news_lead",
+      "review_state": "pending",
+      "attribution": "News headline to verify; no incident facts inferred.",
+      "source_id": "bbc_world",
+      "source_name": "BBC World RSS",
+      "publisher": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss",
+      "event_date_confirmed": false
+    },
+    {
+      "id": "lead-2d478e5cc2f7d93b5e",
+      "date": "2026-12-20",
+      "date_kind": "article_publication_date_NOT_event_date",
+      "country": "",
+      "place": "",
+      "description_en": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
+      "kind_hint": "unclassified_news_lead",
+      "review_state": "pending",
+      "attribution": "News headline to verify; no incident facts inferred.",
+      "source_id": "bbc_world",
+      "source_name": "BBC World RSS",
+      "publisher": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss",
+      "event_date_confirmed": false
+    },
     {
       "id": "lead-ffe1f1a54dc051cd8d",
       "date": "2026-12-19",
@@ -443,6 +492,22 @@
       "source_name": "Google News search / it",
       "publisher": "SassariToday",
       "source_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVDQ3X1FGU2kxTW9nSndIREpINUIxSmdFSVJxWmhOY2piU194T2NITTBQdmE4QkNudzZFVXliNG10MVdqRENOdGJtaFZNR1VZS0NpNmZueXRSQW9SaXdDUlI3MzFPRENyX0ZXdkpYZktzcko1SG9rMUh3MFVGakpGM1Fnekw4eUxEY1dsMHZJRS1yTlM2c0Fnb0Q2WUQ?oc=5",
+      "event_date_confirmed": false
+    },
+    {
+      "id": "lead-52ce459fd88e12a7e5",
+      "date": "2026-12-19",
+      "date_kind": "article_publication_date_NOT_event_date",
+      "country": "",
+      "place": "",
+      "description_en": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
+      "kind_hint": "unclassified_news_lead",
+      "review_state": "pending",
+      "attribution": "News headline to verify; no incident facts inferred.",
+      "source_id": "bbc_world",
+      "source_name": "BBC World RSS",
+      "publisher": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
       "event_date_confirmed": false
     },
     {
@@ -3803,70 +3868,6 @@
       "source_name": "Google News search / es",
       "publisher": "julioastillero.com",
       "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBRV00wMFNLdWF5SWJEZndTUVlJMTdERmZXSWo1UmpucmhJR0dFSXJkMVJUeFRxc203V3ZmbE90TjRqS1B6cHRHLU8weHJZVFlvd19hS1dIeE15OVpvMzJRVW1yTERGNk1fbU0zMGxYVTAtRmtPeElfZWpueldOWm8?oc=5",
-      "event_date_confirmed": false
-    },
-    {
-      "id": "lead-4f4adbbd4fd3f73165",
-      "date": "2026-12-17",
-      "date_kind": "article_publication_date_NOT_event_date",
-      "country": "",
-      "place": "",
-      "description_en": "Margaret Bogdan uccisa a Tor Vergata nella rissa per l’oro scomparso: in carcere le cognate e le figlie - Fanpage",
-      "kind_hint": "unclassified_news_lead",
-      "review_state": "pending",
-      "attribution": "Search discovery only. Incident, date, actors and motives unverified.",
-      "source_id": "google_news_it",
-      "source_name": "Google News search / it",
-      "publisher": "Fanpage",
-      "source_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOMF85NXZhc3hsQnJvN3oweHBxVUdEblV0NzlVZ3JMS1ZISi16eWMzSnVMNEVoUXpLNVJTTlZuRWZZSzJfSFg2d0x3dEE4ZzFzTlpybEtUTzhTOEczQ0pNSm9vRDliVE8wTXY2bF9xOUpzMjREa0Jab1lnckhjb3h2QXBUcDNCemNJaURKRS12TW9ZZEMzQUFORHJveWNrNWpLWi1jR2dPam45RzNWMWZId3JIMkoxR0h0dGpvWlBXNXVkWmtJcjZXc0Nn?oc=5",
-      "event_date_confirmed": false
-    },
-    {
-      "id": "lead-4b7547b2cc21f4320c",
-      "date": "2026-12-17",
-      "date_kind": "article_publication_date_NOT_event_date",
-      "country": "",
-      "place": "",
-      "description_en": "Brescia ricorda Bianca Daller Gritti a 50 anni dall'attentato di P.le Arnaldo, un libro e un cortometraggio venerdì in Cattolica - QuiBrescia",
-      "kind_hint": "unclassified_news_lead",
-      "review_state": "pending",
-      "attribution": "Search discovery only. Incident, date, actors and motives unverified.",
-      "source_id": "google_news_it",
-      "source_name": "Google News search / it",
-      "publisher": "QuiBrescia",
-      "source_url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNa0ljS21BQ2xZQzR6Q29oMXp4cDRkamZKa09Eb0g4Q1UtRXdoT1gyZUJURlhRRjJoLUtCNW4ydUs3SEtDTy1OTFhJbTZqZ0dTTEZIcW0tLTRQZmxTTUpVQmVWUEVfdWREZ3Y1N0tVeDlZbkdIN045Mms2S2V6SV9tT3BZdE02Si1oNXNpN2pEd3JrU2xlNTVNSEs5U09HWTJsLXY5ZkQ1RHhhSTRxZ1BIQ1JiNjBxWUpBckU5WmtfLWEzRkhHai11UWJNVjZvZHUwb0dMOC05cjVDNklnWW45OWhPZ3RWaFp4dklIVGtTRXhYY1F6QktRU1RteTRaUXAzNHdXaHRmdmUzUFJZX3M3Y2dMZzg?oc=5",
-      "event_date_confirmed": false
-    },
-    {
-      "id": "lead-494b85a5d085aeebe6",
-      "date": "2026-12-17",
-      "date_kind": "article_publication_date_NOT_event_date",
-      "country": "",
-      "place": "",
-      "description_en": "La policía detiene a un hombre vinculado con el ataque armado contra un comunicador guatemalteco - Infobae",
-      "kind_hint": "unclassified_news_lead",
-      "review_state": "pending",
-      "attribution": "Search discovery only. Incident, date, actors and motives unverified.",
-      "source_id": "google_news_es",
-      "source_name": "Google News search / es",
-      "publisher": "Infobae",
-      "source_url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOeWxTMzhDdGl3bHpjNkQyanBROVZfWWR1RGtibUt5R2pNTVBjTmZfN1Vrb1lMNjlZdjhvQW1jRzhuMWVXV01FdkFpWHdzRFhPMmd5cldycVpubWY3a0NmcFQwbTVtRTZUVVdfRlJlU1JzMm0zdXUxMlh4c2xYSHJqaWcwOTRFMjhad0RCZ1VMS0l5b3Y1Q25XY1l1c2xCVy01WnZRcnY1NXBNckNaMDY3bEVCeTVTTDRNM0VNbEEyVFJNS21DbUl1Ulc1ZkJ3dTFfcGlBSnA4NGcwdw?oc=5",
-      "event_date_confirmed": false
-    },
-    {
-      "id": "lead-48f35a45335de01191",
-      "date": "2026-12-17",
-      "date_kind": "article_publication_date_NOT_event_date",
-      "country": "",
-      "place": "",
-      "description_en": "Violencia en Machala: dos asesinatos y un atentado explosivo en cuatro minutos - Diario Extra",
-      "kind_hint": "unclassified_news_lead",
-      "review_state": "pending",
-      "attribution": "Search discovery only. Incident, date, actors and motives unverified.",
-      "source_id": "google_news_es",
-      "source_name": "Google News search / es",
-      "publisher": "Diario Extra",
-      "source_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOTlU4czNXZlRwUXl6am5KdUsxMzljeTNaWm9JY0Fna05uV0ZmcGNDTFNRdUs0eEp2d1V5QnRJNXVLdGpwZzNSdzM3Q1BEdHF0ZFVfaVhZY01hQ19obWtGQmtid3dMUEZvMVExLUZHS09CQ3hYLWtWRlQtVUhjV3lOSC1DREdkTDJMZHA3SldGZWREQkxoRkNndHJSVERSVWRYTHFnMi1wZzZodVo1ZWE4YWZzU1R6Z9IBuwFBVV95cUxPWGVrOWpzNDV3VFRYLUxzYnJyZG1kY2NLQnpwQS02TlNoOTlOeUQ4UVJQQnNjSEluMzFVekEtakltUG52Rjg1Z2oweDFxNTVaUzdGaGRfM1JyaEZOaHR1UW9sRDFPdUxlVU40NDNkeTR4OWxMSUpPSk9WRzRFNkxTUGdRdTZiSEFabnFiZFdGQkJjZ2FnTEhzSFY2cjJSYmVwYTQtYmNxT3BEMnA0NU0zTHN4bXQySDJGa04w?oc=5",
       "event_date_confirmed": false
     }
   ]
