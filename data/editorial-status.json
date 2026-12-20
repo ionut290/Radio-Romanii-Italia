@@ -1,5 +1,5 @@
 {
-  "news_updated_at": "2026-12-20T23:26:51.042412+00:00",
+  "news_updated_at": "2026-12-20T23:51:12.231215+00:00",
   "editorial_updated_at": "2026-12-21T00:25:19.963631+01:00",
   "translations_updated_at": "2026-12-20T22:52:54.182026+00:00",
   "feed_total": 120,
@@ -12,8 +12,8 @@
   "pending_total": 125,
   "pending_filtered_out": 113,
   "editorial_verde": 0,
-  "editorial_galben": 22,
-  "editorial_rosu": 47,
+  "editorial_galben": 21,
+  "editorial_rosu": 48,
   "pending": [
     {
       "title": "66.000 de tone de petrol adus cu acte false în România. Fost director Oil Terminal, reținut de DIICOT - StiriDiaspora",
@@ -618,6 +618,15 @@
   ],
   "recent_news": [
     {
+      "title": "Un cont bancar te poate costa 60 sau 600 de lei pe an. Diferența stă într-un detaliu pe care mulți clienți îl ignoră",
+      "category": "România",
+      "published": "2026-12-20T23:36:25+00:00",
+      "url": "https://adevarul.ro/economie/un-cont-bancar-te-poate-costa-60-sau-600-de-lei-pe-2578904.html",
+      "source": "Adevărul",
+      "status": "roșu",
+      "words": 0
+    },
+    {
       "title": "Trump sued over renaming Lake Ontario ‘Lake America’ in a fit of pique",
       "category": "Mondo",
       "published": "2026-12-20T23:07:02+00:00",
@@ -840,15 +849,6 @@
       "url": "https://hotnews.ro/cat-cheltuieste-rusia-ca-sa-ti-influenteze-opinia-datele-unui-raport-asupra-masinariei-de-propaganda-si-dezinformare-ce-spunea-pacepa-2438225",
       "source": "HotNews",
       "status": "galben",
-      "words": 0
-    },
-    {
-      "title": "VIDEO Sute de mașini electrice chinezești în flăcări, într-un port din Spania",
-      "category": "România",
-      "published": "2026-12-20T21:34:00+00:00",
-      "url": "https://www.profit.ro/povesti-cu-profit/auto-transporturi/video-sute-de-masini-electrice-chinezesti-in-flacari-intr-un-port-din-spania-23073504?utm_source=Rss&utm_medium=Referral&utm_campaign=Cross",
-      "source": "Profit.ro",
-      "status": "roșu",
       "words": 0
     },
     {
@@ -1520,17 +1520,6 @@
   ],
   "radio_briefs": [
     {
-      "title": "16444 - Messaggio numero 4258 del 18-12-2026 | Dettaglio di Circolari, Messaggi e Normativa - INPS",
-      "category": "Istituzioni",
-      "published": "2026-12-18T23:40:02+00:00",
-      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPRUk0cnVQOUZCbjROVzV2cFFCT3M5alo1RTlvVEdVRG5UbjRoUTM4OGRrOTBoeElBWlg1OXh2UG1kZGZKQWxjWV95NkJCdl83SUt1RDFEdmU5dC1NdjNWd0JtWmhzRG5qNFVnT1ZjRERGTWxWUmZNamxjMmQ3X0NvNTZibC12T0E1bUQtWThIWXdsTGdMUUFCMTRoNUxsYVVVNl9RelJINlhaX0NTOTFWbno1YzZyNlhtZUpPVFhjeU9RQW8tb0NtZjBOSWhCTFFUZldQY0RrTzZONXhFaGM2RV93MWVhMWF4dnc2N3dORVc1U0xJ?oc=5",
-      "source": "INPS",
-      "status": "galben",
-      "words": 0,
-      "intro": "16444 - Messaggio numero 4258 del 18-12-2026 | Dettaglio di Circolari, Messaggi e Normativa INPS",
-      "question": "De ce poate fi utilă această informație pentru românii din Italia?"
-    },
-    {
       "title": "Italienii s-au convins de Cristi Chivu după Lecce - Inter 1-5! Ce notă a primit românul: „Ar fi fost cireașa de pe tort!” - Prosport",
       "category": "Diaspora",
       "published": "2026-12-19T00:18:00+00:00",
@@ -1573,6 +1562,17 @@
       "words": 33,
       "intro": "Un român și-a pierdut viața, iar un altul a fost rănit în urma unui accident rutier, în Italia.",
       "question": "Cum schimbă această informație viața comunității românești din Italia?"
+    },
+    {
+      "title": "Statement by President von der Leyen on the attacks by Russia on commercial vessels in the Black sea",
+      "category": "Unione europea",
+      "published": "2026-12-19T14:10:22+00:00",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2887",
+      "source": "Commissione europea",
+      "status": "galben",
+      "words": 0,
+      "intro": "European Commission Statement Brussels, 19 Dec 2026 I strongly condemn Russia's attacks on 3 commercial vessels in Romania's territorial waters.",
+      "question": "De ce poate fi utilă această informație pentru românii din Italia?"
     }
   ]
 }
