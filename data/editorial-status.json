@@ -1,19 +1,19 @@
 {
-  "news_updated_at": "2026-12-20T22:49:45.677051+00:00",
-  "editorial_updated_at": "2026-12-20T20:15:25.699106+01:00",
-  "translations_updated_at": "2026-12-20T19:21:28.165561+00:00",
+  "news_updated_at": "2026-12-20T23:26:51.042412+00:00",
+  "editorial_updated_at": "2026-12-21T00:25:19.963631+01:00",
+  "translations_updated_at": "2026-12-20T22:52:54.182026+00:00",
   "feed_total": 120,
   "feed_extended_400": 0,
   "feed_missing_body": 120,
   "feed_short_body": 0,
   "editorial_total": 14,
   "archived_editorials": 611,
-  "translation_records": 20,
+  "translation_records": 15,
   "pending_total": 125,
   "pending_filtered_out": 113,
   "editorial_verde": 0,
   "editorial_galben": 22,
-  "editorial_rosu": 48,
+  "editorial_rosu": 47,
   "pending": [
     {
       "title": "66.000 de tone de petrol adus cu acte false în România. Fost director Oil Terminal, reținut de DIICOT - StiriDiaspora",
@@ -618,20 +618,29 @@
   ],
   "recent_news": [
     {
+      "title": "Trump sued over renaming Lake Ontario ‘Lake America’ in a fit of pique",
+      "category": "Mondo",
+      "published": "2026-12-20T23:07:02+00:00",
+      "url": "https://www.theguardian.com/us-news/2026/dec/20/new-york-trump-lawsuit-lake-ontario-america-rename-order",
+      "source": "The Guardian",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "C'è solo l'Inter in scia della super Lazio. Il Napoli non vince più, ma Allegri resta",
+      "category": "Italia",
+      "published": "2026-12-20T22:53:19+00:00",
+      "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/20/ce-solo-linter-in-scia-della-super-lazio.-il-napoli-non-vince-piu_6be76246-f7f5-4cee-93b3-0e23c74da9e2.html",
+      "source": "ANSA",
+      "status": "galben",
+      "words": 0
+    },
+    {
       "title": "A murit fetița de 6 ani care a fost lovită de o mașină pe trecerea de pietoni, în timp ce traversa de mână cu învățătoarea",
       "category": "România",
       "published": "2026-12-20T22:44:56+00:00",
       "url": "https://www.digi24.ro/stiri/actualitate/a-murit-fetita-de-6-ani-care-a-fost-lovita-de-o-masina-pe-trecerea-de-pietoni-in-timp-ce-traversa-de-mana-cu-invatatoarea-4088911",
       "source": "Digi24",
-      "status": "galben",
-      "words": 0
-    },
-    {
-      "title": "C'è solo l'Inter in scia della super Lazio, il Napoli non vince più ma Allegri resta",
-      "category": "Italia",
-      "published": "2026-12-20T22:34:58+00:00",
-      "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/20/ce-solo-linter-in-scia-della-super-lazio-il-napoli-non-vince-piu_6be76246-f7f5-4cee-93b3-0e23c74da9e2.html",
-      "source": "ANSA",
       "status": "galben",
       "words": 0
     },
@@ -650,6 +659,24 @@
       "published": "2026-12-20T22:31:25+00:00",
       "url": "https://adevarul.ro/stiri-locale/hunedoara/pe-mine-ma-cheama-ioan-huniade-misterul-2580112.html",
       "source": "Adevărul",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Indian mine blast death toll rises to 50 as rescue enters final phase",
+      "category": "Mondo",
+      "published": "2026-12-20T22:28:58+00:00",
+      "url": "https://www.aljazeera.com/news/2026/12/20/indian-mine-blast-death-toll-rises-to-50-as-rescue-enters-final-phase?traffic_source=rss",
+      "source": "Al Jazeera English",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "De Laurentiis conferma Allegri in tv dall’aereo per Los Angeles. Prima un tweet contro Marin e Lang",
+      "category": "Italia",
+      "published": "2026-12-20T22:20:42+00:00",
+      "url": "https://www.repubblica.it/sport/calcio/serie-a/napoli/2026/12/20/news/de_laurentiis_conferma_allegri_telefonata_tv_los_angeles-425814032/",
+      "source": "la Repubblica",
       "status": "roșu",
       "words": 0
     },
@@ -996,15 +1023,6 @@
       "words": 0
     },
     {
-      "title": "Netanyahu mette a ferro e fuoco Israele e i suoi ultras lanciano la caccia all’arabo",
-      "category": "Italia",
-      "published": "2026-12-20T20:05:46+00:00",
-      "url": "https://www.repubblica.it/esteri/2026/12/20/news/israele_proteste_violente_netanyahu_e_suoi_ultras_lanciano_caccia_all_arabo-425813771/",
-      "source": "la Repubblica",
-      "status": "roșu",
-      "words": 0
-    },
-    {
       "title": "Macron expected to visit French UN peacekeepers in Lebanon on Monday",
       "category": "Mondo",
       "published": "2026-12-20T20:05:02+00:00",
@@ -1032,29 +1050,11 @@
       "words": 0
     },
     {
-      "title": "Beirut shooting leaves one person dead after Hezbollah rally",
-      "category": "Mondo",
-      "published": "2026-12-20T19:32:57+00:00",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/beirut-shooting-leaves-one-person-dead-after-hezbollah-rally?traffic_source=rss",
-      "source": "Al Jazeera English",
-      "status": "roșu",
-      "words": 0
-    },
-    {
       "title": "Moarte cumplită în Italia pentru un român de 26 de ani. A lăsat în urmă doi părinți îndurerați și o iubită în lacrimi - Rotalianul – Revista românului din Italia",
       "category": "Diaspora",
       "published": "2026-12-20T19:27:54+00:00",
       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQcEs3VDJjQjVzLXUxZkdQaGlFYy1nNE5fbzdSSVRVOVJXa2hjcFU3cjcxQVFKbEtNOEFLX3BvWGhwZWk0a0JWMXFDTVNKRWMtS3lTcDhXdjZMbmZQTnRjUTVITk9WUUVlUnRLemtUanpYcnlUQ0w2bWtlSUNGcHRrOXBsTUM0TTRDc0o5Ui1wc2w5ckMwYVM2VU9zbkZidFh6NTZOd0lFV3RXenpyQ1psS3lBM0R0cjNHYjNoMW9jc0cyRG4yQ2RFN3M0Y2h2SzVxQnZNVXoxZw?oc=5",
       "source": "Rotalianul – Revista românului din Italia",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Two killed after Hezbollah stages huge Beirut rally over disarmament plans",
-      "category": "Mondo",
-      "published": "2026-12-20T19:08:41+00:00",
-      "url": "https://www.euronews.com/2026/12/20/two-killed-after-hezbollah-stages-huge-beirut-rally-over-disarmament-plans",
-      "source": "Euronews English",
       "status": "roșu",
       "words": 0
     },
@@ -1073,6 +1073,15 @@
       "published": "2026-12-20T18:46:47+00:00",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOc3JUanc5RHRqS1RRT0lkTFVGR05qZDNxdVBLRV80bjBNU1Z3a0RwUHYtWU55WlBGNkstdjN3dXdINzk4Vnl1NmZuUEw2Q1JjV0tRdG5ScXFWUjk1d1ZleUVEdDM2cGxtc0Z5aVlXZktfcG9qYXlLSmFoemtlNXhtT3ZKajA?oc=5",
       "source": "Recenserie",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Prorogata al 2 maggio 2027 la mostra a Roma che racconta la Tomba François",
+      "category": "Cultură și cărți",
+      "published": "2026-12-20T18:42:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxORW9KcUtHbzVlQ0ZfREJaU3c4TE1CV3VWMFNVZU5jd05zaTBUSkRFVTdyTlJnUENvT1JvdnV1aGFQbXQwZy04anplOEZnVWlyYVByQkdsWWUtdjFSRTFkRTlfdUxTeWdtOVJUdWsxUjdyVU0xUDR2ME12WEw3RkUzQ0YzcVNaNmlGVVhRUC1HZDdHYzRWUWhUUmdIWkRHZkVnd2ljeU9MS2NlTlgtdVpBTVc5U1BaMmRwdV9HelhjdnpZNEJUazNNUzc3TW5FUEhqUW9Ibkg0aHU4SFNHbDBOQ1ZZVi1mdWlwSlFBcUJzOWdLWkhjd0JOeUtHbHF4V1k0ZXlZ0gGIAkFVX3lxTE5JX0JYVlhEc0tpNTMxSnpKNVZOU1VqWkk1d3RTT1p4dzhMNVZTY1VmNjlXamdiYUs4NDlsWFdfeEFwVGNuUzBtN2t5bmU1ZVV",
+      "source": "ANSA",
       "status": "roșu",
       "words": 0
     },
@@ -1104,6 +1113,15 @@
       "words": 0
     },
     {
+      "title": "Anthropic restricționează Claude în cercetarea de pre-antrenare a modelelor lingvistice mari",
+      "category": "Inteligență artificială",
+      "published": "2026-12-20T16:54:50+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE14dzAweU0ycWVndlJaWlJvdXdSb3F6MkpIQVREMktITjdRU2xWUXk0aUd3UUhid1NDOTVOTzlGMGMyN255V3hiam93d1E2YnhDWHpKYTZ6WjB4dE5MTUlDVlhpQQ?oc=5",
+      "source": "TRT Balkan BHSC",
+      "status": "roșu",
+      "words": 0
+    },
+    {
       "title": "Posso parlare con un operatore?",
       "category": "Inteligență artificială",
       "published": "2026-12-20T15:21:58+00:00",
@@ -1118,15 +1136,6 @@
       "published": "2026-12-20T14:56:05+00:00",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRFctUXJ6T1ROblQtT0lvMDkwUTVfSHFkX2FNTWJoTFZqNUQtQms3SmtXQ0tqUVViY0pRVEtlai1HZTZYcXN5TzJOb2NzN1dRSll5UFE2SmtTajRIb3RtZGR4ODBRV3hMVTRpNVF5R0c4XzlXU3dBdFhENUkxT09nQ3RHX0JjaTY5azFzcFJiRy1uN3VyMDU1aW1KOWZQdE14cTdHS09UdldUUQ?oc=5",
       "source": "Vietnam.vn",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Un cercetător de la Google DeepMind avertizează asupra riscului unui „Cernobîl al inteligenței artificiale”",
-      "category": "Inteligență artificială",
-      "published": "2026-12-20T14:50:08+00:00",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOOFF5b2tzSDBIdGNmTV9oM29jbjR4ZkVkZHNxalNobUJFWVE4NmJUaXdFbXpCbHhYZEo4Qm1Nc0hkR0hLZHMzRUlQZkJMckNsbS1zZHF5LUxEdTgyaUN1Q1JHU2NSUG9HVF9xQjVZdTIxSlI0ZEQ0TTZoLVlGa2dkaXZLLTR4NmpaVExkRFdmblE1Ny1QV0Y5aW1VM2JhOVVzOUNPZGRwc1hPX2hKSTlSYjhMZl9FZGdPX1FhX2dpUUpDbWdxWURDMlJnMW5mbHZRZmZ5M25tVmV6Wl9CR015Um9ld9IB6AFBVV95cUxPMGdyeV9QLVc0SFdYQ05hcGREb19OTDd6cDhrOVNnQnphVE1MUW54dWMxOFY2MmREQlktdklsN2NBTjQ3LU1DM3EteE9oTTMyLW4yM1FBcENQUDRUb3FLMnFFOFlmZTJ1MHR3N3RSeHM",
-      "source": "Mediafax",
       "status": "roșu",
       "words": 0
     },
@@ -1428,6 +1437,15 @@
       "words": 0
     },
     {
+      "title": "Amendment to Operation of a Retail Store Concession, at the Allied Joint Support and Enabling Command (JSEC) Headquarters, Ulm, Germany - shape.nato.int",
+      "category": "NATO e sicurezza",
+      "published": "2026-12-20T02:39:15+00:00",
+      "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxOZVpkZnRIbU0yVTZ4cVBIOGVYdUpQRWVaeVI3aXIxenNCaXVuOFRpOHZKMjZqcTlsdW1XYXlVWUE3Q1FVM3RxOHRXZ2hRTUhuUWd5ZVlBd1A5ODhFdGcwcngwYkpDeUFMd1FDdS1lck9WZm9pLXNxYkZDVXpNNWRYdHZMUHZncV9yNlBFajVGMnB0TzI2aTRuOEtMVWRYNThoMWpSWVdlWWs0Rk54X002cjJhVzNqaTZycHJMMXV4RkpES1B4ZzBtcGw0ZnZqeE9keUoyb0dGVGNNN1Eya0huNzVQQW96NUw4Qk1iRVFMbXAtbHp4RHF0d3VJNUxaVnFYNnU3UzBXVmg1Tms1RFpQb0txZks4MW9LblV5RjRQOA?oc=5",
+      "source": "NATO",
+      "status": "roșu",
+      "words": 0
+    },
+    {
       "title": "APPEL D OFFRES POUR LA FOURNITURE DE DALLES HEUGA, FORBO et QUICK STEP AU SHAPE - shape.nato.int",
       "category": "NATO e sicurezza",
       "published": "2026-12-20T02:29:12+00:00",
@@ -1498,38 +1516,9 @@
       "source": "Rotalianul – Revista românului din Italia",
       "status": "roșu",
       "words": 0
-    },
-    {
-      "title": "Roxana a fost găsită fără viață la 18 ani, în Italia. Mama ei crede că a fost ucisă și cere să se facă dreptate: „Mi-au trimis-o acasă ca pe un sac de cartofi” - Rotalianul – Revista românului din Italia",
-      "category": "Diaspora",
-      "published": "2026-12-19T17:28:21+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPcmVQRnZlMzg1SGNwblJpQ1BFcXZXc1hzVENrVTRXVlZESFdRcFp0a3NiVTF0Zk4zVzFNUDZtZU5QWmgwMHVhb0JCNUNnMzloV0dNYUwyXzQtV3BtS1B2NDR3YzAxT2haSTExelMxWk1xVGl2QTJoRHJkRlBYcGlWVHNYYk96ZlpMcXRDV0E2aldXX1g3Q08zNXJsOGNjNm1LOVpXdXZhVHlzR25FSGZnWWVnbExrdnZVM2YzbDZmY1ZhZUlzZjlteFhBUmRjZnBVT05UTXh3SldNakNtQ0NObFJENVRwdzY2OG84MjJYdElZNkkzUEwzd3lnelFpVHBRa2tXWEVmdWR1QQ?oc=5",
-      "source": "Rotalianul – Revista românului din Italia",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Tripodi alle celebrazioni per per l’800° anniversario della nascita di Carlo I d’Angiò - Ministero degli Affari Esteri e della Cooperazione Internazionale",
-      "category": "Istituzioni",
-      "published": "2026-12-19T14:55:53+00:00",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOVzNxci03ODVucGFWMDJINW41S1ZhSUNIWmJ2elVKdENBR3JrSzdlWEM5cUR2NzBPbHREYThBU0t5cjc5N0hJY2d1MVVRY1NPMDh3emNkdTlwR2paYmtGSURtTC1MM2hXRUYtQ21VbVJNb2NGLXQ0UjBmQlBvVDhrZng0QjRDeDZqdVNCZkJhNkZBUnpjZGk3N05QaXVpLWNienh6Q3p2bXpUb3ZkRE9MU3lwXzExY2pkWG1DR0FxajNiME0tbndNU3lGQWxlVVR0SFZaRGt0bUdBMmZ6OVVwMlBZS1lYOHNfM3VxVQ?oc=5",
-      "source": "Ministero degli Esteri",
-      "status": "roșu",
-      "words": 0
     }
   ],
   "radio_briefs": [
-    {
-      "title": "La caccia alla flotta ombra russa è arrivata davanti alle coste italiane: cosa sta succedendo nel Mediterraneo - Today",
-      "category": "Italia",
-      "published": "2026-12-18T19:33:50+00:00",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPQVZfRjBwclo5THR2eGQ1ZTZrSkFQYUZZZFpLUGEtYVRZNWJWTm9uTHJWUVNlMGJfaE9tWHhudE44a1NFYVpjeUt1Mko2aEp2R0hienhXaHpRWUVWdlBRTGhYUWxybVZyU3p1NmdOc1RNYm9nVUpubEd6MTZCdVVDRXc3MUZfQdIBhgFBVV95cUxQRThKcXRlMzlwYUQwRmUtQW1PWFJkeVQxLXl2dHRmSWtwYzdyRU1rVkJnY3B2NUlYRGFCaUt2NkQ1LUZiUktmNDFJWFhrYlhtQTVudno1SWVxM2xGbk9zWEpqb042U3gtM1R0MUVCaUJSQjVVYms3aGxLeWJ4dFVlYzQ4azJXZw?oc=5",
-      "source": "Today",
-      "status": "galben",
-      "words": 18,
-      "intro": "La caccia alla flotta ombra russa è arrivata davanti alle coste italiane: cosa sta succedendo nel Mediterraneo Today",
-      "question": "De ce poate fi utilă această informație pentru românii din Italia?"
-    },
     {
       "title": "16444 - Messaggio numero 4258 del 18-12-2026 | Dettaglio di Circolari, Messaggi e Normativa - INPS",
       "category": "Istituzioni",
@@ -1572,6 +1561,17 @@
       "status": "galben",
       "words": 22,
       "intro": "Tragedie înainte de Crăciun!",
+      "question": "Cum schimbă această informație viața comunității românești din Italia?"
+    },
+    {
+      "title": "Un român și-a pierdut viața, iar un altul a fost rănit în urma unui accident rutier, în Italia. Mașina a ieșit de pe șosea și a lovit un alt autoturism - Știrile KANAL D",
+      "category": "Diaspora",
+      "published": "2026-12-19T14:08:07+00:00",
+      "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPUWEtQjBMeVdQMk45WHN6UDE1dlNQclY4a3JnNS1kcV8tSE5GTWRMRTV4eUVCcW5fSkRTUXhmcjR0VHl3MGpXdnhQMlNFU1UzSlZoZmVxQ2Z2TjZyUEZ3dDVydF8xeHRoTF9PaDlia3psXzk5NlhINjVUMEdZa1JiOThBZjhXaXdGNklhbmxGeHp4dm1weFZldE43dUNpTVNWaUQ3czR6OGNhQS13RmhjellpbHNjblpRUXo0bTdWaXpKTWJfdXI1ZjFzRlNuVWdwVm9ya0Y3S2wxNjV5S01EOHdyRVcwMnU3c09SVzFhVzNHa1dPVF9NVkpObFhpU2RjaGxtTGN4NXhpTU04ZG95a2ZCczXSAacCQVVfeXFMTmZiY1FvaExDRU0wR2hMOTJOZU9XRVNDaE93Tmg0a1RzMXFSUlZ1WkE5SHV2UEJyVk9kUGJSbUh",
+      "source": "Știrile KANAL D",
+      "status": "galben",
+      "words": 33,
+      "intro": "Un român și-a pierdut viața, iar un altul a fost rănit în urma unui accident rutier, în Italia.",
       "question": "Cum schimbă această informație viața comunității românești din Italia?"
     }
   ]
