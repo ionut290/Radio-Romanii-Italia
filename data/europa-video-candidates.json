@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-19T06:55:46.437200+00:00",
+  "updated_at": "2026-12-21T19:46:56.713326+00:00",
   "success_sources": 2,
   "sources": [
     {
@@ -15,6 +15,27 @@
     }
   ],
   "items": [
+    {
+      "id": "22477b5188f9811691",
+      "source_id": "commissione_europea",
+      "source": "Commissione europea",
+      "title": "EC Midday press briefing of",
+      "source_url": "https://audiovisual.ec.europa.eu/en/media/video/I-299816",
+      "published_at": "2026-12-21",
+      "language_hint": "und",
+      "italian_audio_in_player_verified": false,
+      "italian_audio_download_option_verified": false,
+      "audio_evidence": "",
+      "audio_italiano_verificato": false,
+      "diritti_verificati": false,
+      "status": "DA_VERIFICARE",
+      "languages_declared": "Original English français",
+      "italian_version_available": false,
+      "italian_audio_candidate": false,
+      "language_status": "ITALIANO_NON_LISTATO",
+      "language_checked_at": "2026-12-21T19:46:56.713326+00:00",
+      "language_probe_version": 3
+    },
     {
       "id": "f0dfa8cb0e5c166cf6",
       "source_id": "commissione_europea",
@@ -859,7 +880,7 @@
       "id": "87fbcae89606286d82",
       "source_id": "commissione_europea",
       "source": "Commissione europea",
-      "title": "EC Midday press briefing of",
+      "title": "Midday press briefing from",
       "source_url": "https://audiovisual.ec.europa.eu/en/media/video/I-299696",
       "published_at": "2026-12-16",
       "language_hint": "und",
@@ -2459,7 +2480,7 @@
       "id": "9c92ede3241d54fdce",
       "source_id": "commissione_europea",
       "source": "Commissione europea",
-      "title": "EP Stockshot",
+      "title": "Pablo HERNANDEZ DE COS, European Central Bank (ECB) President proposed-candidate",
       "source_url": "https://audiovisual.ec.europa.eu/en/media/video/I-299241",
       "published_at": "2026-12-10",
       "language_hint": "und",
@@ -2940,30 +2961,9 @@
       "language_status": "ITALIANO_NON_LISTATO",
       "language_checked_at": "2026-12-12T11:50:09.343616+00:00",
       "language_probe_version": 3
-    },
-    {
-      "id": "4cebd86f0897c426a6",
-      "source_id": "commissione_europea",
-      "source": "Commissione europea",
-      "title": "Reveal of the Lithuanian Presidency of the European Union logo",
-      "source_url": "https://audiovisual.ec.europa.eu/en/media/video/I-299121",
-      "published_at": "2026-12-09",
-      "language_hint": "und",
-      "italian_audio_in_player_verified": false,
-      "italian_audio_download_option_verified": false,
-      "audio_evidence": "",
-      "audio_italiano_verificato": false,
-      "diritti_verificati": false,
-      "status": "DA_VERIFICARE",
-      "languages_declared": "Original",
-      "italian_version_available": false,
-      "italian_audio_candidate": false,
-      "language_status": "ITALIANO_NON_LISTATO",
-      "language_checked_at": "2026-12-13T04:19:04.345826+00:00",
-      "language_probe_version": 3
     }
   ],
   "italian_versions": [],
-  "language_checks_this_run": 0,
+  "language_checks_this_run": 1,
   "disclaimer": "Candidate da fonti ufficiali: il titolo o la lingua del feed NON verifica audio italiano o licenze."
 }
