@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-23T16:30:31.108651+00:00",
+  "updated_at": "2026-12-24T16:25:08.926564+00:00",
   "success_sources": 2,
   "sources": [
     {
@@ -1945,6 +1945,27 @@
       "language_probe_version": 3
     },
     {
+      "id": "5a40781856a6071d81",
+      "source_id": "commissione_europea",
+      "source": "Commissione europea",
+      "title": "The Story of Galileo (the satellite) - History in Short",
+      "source_url": "https://audiovisual.ec.europa.eu/en/media/video/I-299913",
+      "published_at": "2026-12-14",
+      "language_hint": "und",
+      "italian_audio_in_player_verified": false,
+      "italian_audio_download_option_verified": false,
+      "audio_evidence": "",
+      "audio_italiano_verificato": false,
+      "diritti_verificati": false,
+      "status": "DA_VERIFICARE",
+      "languages_declared": "English français Deutsch",
+      "italian_version_available": false,
+      "italian_audio_candidate": false,
+      "language_status": "ITALIANO_NON_LISTATO",
+      "language_checked_at": "2026-12-24T16:25:08.926564+00:00",
+      "language_probe_version": 3
+    },
+    {
       "id": "47d77063d43093e369",
       "source_id": "commissione_europea",
       "source": "Commissione europea",
@@ -2494,7 +2515,7 @@
       "italian_version_available": false,
       "italian_audio_candidate": false,
       "language_status": "ITALIANO_NON_LISTATO",
-      "language_checked_at": "2026-12-10T11:32:40.483630+00:00",
+      "language_checked_at": "2026-12-24T16:25:08.926564+00:00",
       "language_probe_version": 3
     },
     {
@@ -2515,7 +2536,7 @@
       "italian_version_available": false,
       "italian_audio_candidate": false,
       "language_status": "ITALIANO_NON_LISTATO",
-      "language_checked_at": "2026-12-10T11:32:40.483630+00:00",
+      "language_checked_at": "2026-12-24T16:25:08.926564+00:00",
       "language_probe_version": 3
     },
     {
@@ -2536,7 +2557,7 @@
       "italian_version_available": false,
       "italian_audio_candidate": false,
       "language_status": "ITALIANO_NON_LISTATO",
-      "language_checked_at": "2026-12-10T11:32:40.483630+00:00",
+      "language_checked_at": "2026-12-24T16:25:08.926564+00:00",
       "language_probe_version": 3
     },
     {
@@ -2578,7 +2599,7 @@
       "italian_version_available": false,
       "italian_audio_candidate": false,
       "language_status": "ITALIANO_NON_LISTATO",
-      "language_checked_at": "2026-12-10T11:32:40.483630+00:00",
+      "language_checked_at": "2026-12-24T16:25:08.926564+00:00",
       "language_probe_version": 3
     },
     {
@@ -2620,7 +2641,7 @@
       "italian_version_available": false,
       "italian_audio_candidate": false,
       "language_status": "ITALIANO_NON_LISTATO",
-      "language_checked_at": "2026-12-10T11:32:40.483630+00:00",
+      "language_checked_at": "2026-12-24T16:25:08.926564+00:00",
       "language_probe_version": 3
     },
     {
@@ -2641,7 +2662,7 @@
       "italian_version_available": false,
       "italian_audio_candidate": false,
       "language_status": "ITALIANO_NON_LISTATO",
-      "language_checked_at": "2026-12-10T11:32:40.483630+00:00",
+      "language_checked_at": "2026-12-24T16:25:08.926564+00:00",
       "language_probe_version": 3
     },
     {
@@ -2662,7 +2683,7 @@
       "italian_version_available": false,
       "italian_audio_candidate": false,
       "language_status": "ITALIANO_NON_LISTATO",
-      "language_checked_at": "2026-12-10T11:32:40.483630+00:00",
+      "language_checked_at": "2026-12-24T16:25:08.926564+00:00",
       "language_probe_version": 3
     },
     {
@@ -2940,30 +2961,9 @@
       "language_status": "ITALIANO_NON_LISTATO",
       "language_checked_at": "2026-12-24T01:51:26.270231+00:00",
       "language_probe_version": 3
-    },
-    {
-      "id": "b7c22ed75e8686cf75",
-      "source_id": "commissione_europea",
-      "source": "Commissione europea",
-      "title": "Court of Justice of the European Union",
-      "source_url": "https://audiovisual.ec.europa.eu/en/media/video/I-263459",
-      "published_at": "2026-12-09",
-      "language_hint": "und",
-      "italian_audio_in_player_verified": false,
-      "italian_audio_download_option_verified": false,
-      "audio_evidence": "",
-      "audio_italiano_verificato": false,
-      "diritti_verificati": false,
-      "status": "DA_VERIFICARE",
-      "languages_declared": "Original",
-      "italian_version_available": false,
-      "italian_audio_candidate": false,
-      "language_status": "ITALIANO_NON_LISTATO",
-      "language_checked_at": "2026-12-24T01:51:26.270231+00:00",
-      "language_probe_version": 3
     }
   ],
   "italian_versions": [],
-  "language_checks_this_run": 0,
+  "language_checks_this_run": 8,
   "disclaimer": "Candidate da fonti ufficiali: il titolo o la lingua del feed NON verifica audio italiano o licenze."
 }
