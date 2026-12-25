@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-24T14:53:54.840822+00:00",
+  "updated_at": "2026-12-25T14:51:04.095388+00:00",
   "state": "leads_pending_manual_verification",
   "notice": "Not verified. Publication/observation date is NOT incident date for press aggregators. NEVER auto-publish to attack-monitor.json or editorial.json.",
   "sources": {
@@ -12,15 +12,16 @@
   "source_status": {
     "cspii": {
       "status": "ok",
-      "new_leads": 53
+      "new_leads": 51
     },
     "google_news": {
-      "status": "ok",
-      "new_leads": 140
+      "status": "rate_limited",
+      "error_type": "HTTPError",
+      "http_status": 429
     },
     "bbc_world": {
       "status": "ok",
-      "new_leads": 0
+      "new_leads": 2
     },
     "gdelt": {
       "status": "rate_limited",
@@ -235,6 +236,22 @@
       "source_name": "Google News search / es",
       "publisher": "El Espectador",
       "source_url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQMEV6dkVqdDktUXA3V19IWkNNSFhSM3VxRXdTZHp3NFAwbzhNZmhDc0lnTWdibkRwWU9RU1poZG1pNXpsaGdUMzQ0cGVDZnpTdUxrXzdWcU1Ub2xhMTg5T0FiOUotUm1tN0pIMlYtOElrR044b0dXUktKWVd3TDNHS3o3OGR3S2tKRmxSOEZVWkRUVzVnVDdTWGlVWDlmNF9UQkg0a00xZXpQM1MwWGl1bDNYRzd0ZWNfUTFtYVEwTVdDd2FfRHfSAdoBQVVfeXFMUFRsSjNBUW5sRm00TEN5dUtEdWdMSmI5amJPa010UHJQYzJ6YndFMXhGMTFuRFN6LW40MllPVjlmYTUtZXhpcm50Q3ViUHNMRDhSbG1fRlVIVHdlNVJSanZVQnFNQ2M1bHRfTkhYZWpiMlgycENNeXhpc2U4SW92S3dPMWFFTFpJNDhfQTRHOF9UZ2EyYkU5dVV2ZFczU2s0UWFhd0d3M0JuQ0N3VVE2d28xYTV3aVg4R2dyZVdJVzhSVk51WFFNSlpVY2t6TGF3NDNISUItUGtsUmc?oc=5",
+      "event_date_confirmed": false
+    },
+    {
+      "id": "lead-d103cf607fa456cf42",
+      "date": "2026-12-24",
+      "date_kind": "article_publication_date_NOT_event_date",
+      "country": "",
+      "place": "",
+      "description_en": "At least 19 people killed in suicide bombing at Pakistan funeral",
+      "kind_hint": "unclassified_news_lead",
+      "review_state": "pending",
+      "attribution": "News headline to verify; no incident facts inferred.",
+      "source_id": "bbc_world",
+      "source_name": "BBC World RSS",
+      "publisher": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
       "event_date_confirmed": false
     },
     {
@@ -731,6 +748,22 @@
       "source_name": "Google News search / fr",
       "publisher": "Ouest-France",
       "source_url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPYkFtdDJLd080WUlBdDQ0WGZnbGtWMjJaUjlDOHpaZHNHOVVaV3NUaFFtZlFNS1ROQVpGQ01tYW8xanlYcWJQOFNhVGtZU2pQWnV4U0IzX3E0Q0s5Z19BSldWcXlKYzBfVE00d1lFMDdTdFlBYXZsMHJjRXV1NG5ocnpuOHVtQjFrdmVGMU1NXzJaSzJYSTUtX3FiUURnMGdweVg4WTNVT0JqMW11TFZfVVkwZDF1YUM2eFVGMk4zOUJJU0Z6bTh6TVI4LW42aWQwbE9IeHJENVdtcThpVWxTdmVNb1A1ZS03TnplNWdVUXQtU1VUNTVQSmxLN3dwVzNTVWlLX3RDSmljNFpFQ0RMNmFURF8tVE9Z?oc=5",
+      "event_date_confirmed": false
+    },
+    {
+      "id": "lead-8aa0073757b369fe15",
+      "date": "2026-12-24",
+      "date_kind": "article_publication_date_NOT_event_date",
+      "country": "",
+      "place": "",
+      "description_en": "Demand for cash jumps in Canada after cyber-attack warning",
+      "kind_hint": "unclassified_news_lead",
+      "review_state": "pending",
+      "attribution": "News headline to verify; no incident facts inferred.",
+      "source_id": "bbc_world",
+      "source_name": "BBC World RSS",
+      "publisher": "BBC News",
+      "source_url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
       "event_date_confirmed": false
     },
     {
@@ -3835,38 +3868,6 @@
       "source_name": "Google News search / it",
       "publisher": "Quotidiano Piemontese",
       "source_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQVmtDWF90SlRwczRqLS03a2MyWlBiT19QQVR2Zjg0aUlBcXQyZTRzc3lwN21RVWdVcmJVa3llYXhQVnRCTlhmRnFHVDJCRF9BYU9oN2c5V2pRUnBfdlhHRnFZZmtQVWI5UWozU1YwVEhqR2JUS1BJYWxEcXoySm9nSDk0c2xleDhQRWlfc20wTWFUb2dYQjZ2TTJ5VEpOemVYSjFoemxLOGJkWklzN0NobF8xdWVtX1Z0a3dpREtTNjg0Z1BobEpv?oc=5",
-      "event_date_confirmed": false
-    },
-    {
-      "id": "lead-0733238c79b190ded0",
-      "date": "2026-12-22",
-      "date_kind": "article_publication_date_NOT_event_date",
-      "country": "",
-      "place": "",
-      "description_en": "UAE Military Exercise Recreates Terror Attack On VIP Convoy, Shows Dramatic Helicopter Rescue - NDTV Profit",
-      "kind_hint": "unclassified_news_lead",
-      "review_state": "pending",
-      "attribution": "Search discovery only. Incident, date, actors and motives unverified.",
-      "source_id": "google_news_en",
-      "source_name": "Google News search / en",
-      "publisher": "NDTV Profit",
-      "source_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNaE9IUzVkLUtnSGt4VEwyaWh1WEVXQlFWRzhKVHRJVk1LbDJWcHExWDhTNUMzSnAwd3dEOHFsMXRXRExHSnZCTHktVlVuWlk3MmE3RzBVVGlQX1ZoYUJYcWhPT0dydmRrU21rcF9mZHJsMGlMMXlWQTJVU2tSWXdnc3hPbW9NLTJQUW5TNlB3Ym1DSUJSbnBZRURyUldReWFQZWZjLVBOVHMtUDh0MllqMGVmbmRoN3JMWXVtUnlMWWdhNlJoUkxwZjlRLVF5LUk?oc=5",
-      "event_date_confirmed": false
-    },
-    {
-      "id": "lead-05a44c4ff328ea8128",
-      "date": "2026-12-22",
-      "date_kind": "article_publication_date_NOT_event_date",
-      "country": "",
-      "place": "",
-      "description_en": "Iraní que murió en atentado dirigía el programa de armas químicas - ANSA Latina",
-      "kind_hint": "unclassified_news_lead",
-      "review_state": "pending",
-      "attribution": "Search discovery only. Incident, date, actors and motives unverified.",
-      "source_id": "google_news_es",
-      "source_name": "Google News search / es",
-      "publisher": "ANSA Latina",
-      "source_url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOY2VtQUJSVHE2ZldQVF96SFhjMnFubGtjdkVoTk5KTWxRUTVCb1kyMVlhZzhJcktmUzRycFh5UklwMjhjTnFRS3ByUFl2NVZ2WlV3RUVvVmRrbDdwZF9QTEw5cDJhbk1PbmQxMzZhSHB6Z254WVpFa095dzMxT0dsM0J1d1NWREIwQ1hnNENqUmt3Qkt2QXBQdE9NWU81Q2hycDFCeXZaTTVvbWVQaWg0YnNLRmpTUkQ3ZmxrT1YzeTNybWpXR2hqRlMwNHpPTE9udXJ5LW5DUmZ2Z05FSlU5NkVFUl9fWkdRWWVQejF3ZTVkRkYtb1ltcG5fWG9KMzlZUUxF0gGIAkFVX3lxTE0tYUNsamkxaXhwcXlkRU41UWFhaDlXaVUtaEpjZ3FOcGhRSk9CMzNubkJEZmRrZVpBSXpGQWZtMl9RV0czcVloQkxOSmhMbVlGbTg3bVN3VzI4SklOYjlyTHdEWEhMVlNPLVdJVkd2M0VCV29hWndmNGJwODJBUGlwZ3BJTnVISjlZZDZ4UXZ0eUkzNVdBRE0zOXpRMDNraVowdVpBbDdyZnpfOVRUWGJFSXBRblFyd2ZIU1NPcHBrSE90bVE5ZUlmNkZBeGZVeFdpTWFwZ0k0MnpxUGc1YWxqaER3QTdmWFhXNFk3elJLS3dMa2Y2UGlQUDJaMlhuQ2JTWlJzTUhYSA?oc=5",
       "event_date_confirmed": false
     }
   ]
