@@ -1,5 +1,5 @@
 {
-  "news_updated_at": "2026-12-26T07:02:23.629496+00:00",
+  "news_updated_at": "2026-12-26T07:12:26.952095+00:00",
   "editorial_updated_at": "2026-12-26T03:54:47.311333+01:00",
   "translations_updated_at": "2026-12-26T01:49:11.743049+00:00",
   "feed_total": 120,
@@ -12,8 +12,8 @@
   "pending_total": 125,
   "pending_filtered_out": 113,
   "editorial_verde": 0,
-  "editorial_galben": 37,
-  "editorial_rosu": 50,
+  "editorial_galben": 35,
+  "editorial_rosu": 51,
   "pending": [
     {
       "title": "66.000 de tone de petrol adus cu acte false în România. Fost director Oil Terminal, reținut de DIICOT - StiriDiaspora",
@@ -618,11 +618,101 @@
   ],
   "recent_news": [
     {
+      "title": "Premieră în Europa: Orașul care votează acordarea de drepturi albinelor, recunoscându-le drept fiinţe conştiente",
+      "category": "România",
+      "published": "2026-12-26T07:11:33+00:00",
+      "url": "https://hotnews.ro/premiera-in-europa-orasul-santangelo-limosano-din-italia-voteaza-acordarea-de-drepturi-albinelor-recunoscandu-le-drept-fiinte-constiente-capabile-sa-simta-2442320",
+      "source": "HotNews",
+      "status": "galben",
+      "words": 0
+    },
+    {
+      "title": "Retrospectiva medicală a anului 2026: Vaccinuri personalizate împotriva cancerului, terapii genice pentru surditate și diagnostice asistate de AI",
+      "category": "Sănătate",
+      "published": "2026-12-26T07:09:42+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNZGlnZzhqYmV0SDlPcDZqUk03Z21Ga2dOUUhpa0pYbEtETHVWTlJvUXB3c3c2Q3MwNUhoMGNXQk9YTXRoU2xxZGRlQ3kwSHQyNmdUb1E0Z3ZxQmZsVU5PZHJ5X2lhSzRNWVpZUl9raEJzV3IzUC1wVTJtSXhlbTFOR0VTRy11c2VkcFdTRmFNTHo2anVoQWM2QlZfcXFJQ0tYSlNDWHhmc1hEWGtiUkRFd3dHa3RvTVZMTWNJQVVZUm05bWZ2T2ttYkhLRVg3ZFcyT0VJWWRBUENXTVJWbVUwbE1HMWxyUXdVblVzX1d1LXhGa005eGFzUGlaTmhXaUtQeXNOZlNFUnVTM2s?oc=5",
+      "source": "Stiripesurse",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Sheikh Hasina postpones plan to return to Bangladesh",
+      "category": "Mondo",
+      "published": "2026-12-26T07:09:00+00:00",
+      "url": "https://www.dw.com/en/sheikh-hasina-postpones-plan-to-return-to-bangladesh/a-80297105?maca=en-rss-en-all-1573-xml-mrss",
+      "source": "Deutsche Welle",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Vinul zilei: un roșu sec din Barossa Valley, cu arome de fructe de pădure și prune, note de ciocolată și cafea și un final persistent. Un cupaj australian potrivit alături de carne sau brânzeturi",
+      "category": "România",
+      "published": "2026-12-26T07:05:00+00:00",
+      "url": "https://www.profit.ro/povesti-cu-profit/retail/vinul-zilei-un-rosu-sec-din-barossa-valley-cu-arome-de-fructe-de-padure-si-prune-note-de-ciocolata-si-cafea-si-un-final-persistent-un-cupaj-australian-potrivit-alaturi-de-carne-sau-branzeturi-23082876?utm_source=Rss&utm_medium=Referral&utm_campaign=Cross",
+      "source": "Profit.ro",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Zona seismică Vrancea a înregistrat zece cutremure de Crăciun",
+      "category": "România",
+      "published": "2026-12-26T07:02:46+00:00",
+      "url": "https://www.romania-actualitati.ro/stiri/romania/zona-seismica-vrancea-a-inregistrat-zece-cutremure-de-craciun-id239645.html",
+      "source": "Radio România Actualități",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "VIDEO | Finlanda a doborât o rachetă, „probabil” rusească, după ce a fost avertizată chiar de controlul aerian din Sankt Petersburg. Ambasadorul rus, convocat / Reacția României și a UE",
+      "category": "România",
+      "published": "2026-12-26T07:02:08+00:00",
+      "url": "https://economedia.ro/video-finlanda-a-doborat-o-racheta-probabil-ruseasca-dupa-ce-a-fost-avertizata-chiar-de-controlul-aerian-din-sankt-petersburg-ambasadorul-rus-convocat-reactia-romaniei-si-a-u.html",
+      "source": "Economedia",
+      "status": "roșu",
+      "words": 0
+    },
+    {
       "title": "Regizorul Denis Villeneuve explică de ce l-a ales pe Robert Pattinson pentru rolul lui James Bond",
       "category": "România",
       "published": "2026-12-26T07:00:57+00:00",
       "url": "https://www.g4media.ro/regizorul-denis-villeneuve-explica-de-ce-l-a-ales-pe-robert-pattinson-pentru-rolul-lui-james-bond.html",
       "source": "G4Media",
+      "status": "galben",
+      "words": 0
+    },
+    {
+      "title": "FOTO AI-ul începe să ia joburile mecanicilor. A fost lansat robotul care schimbă roțile",
+      "category": "România",
+      "published": "2026-12-26T07:00:00+00:00",
+      "url": "https://www.profit.ro/povesti-cu-profit/auto-transporturi/foto-ai-ul-incepe-sa-ia-joburile-mecanicilor-a-fost-lansat-robotul-care-schimba-rotile-23072363?utm_source=Rss&utm_medium=Referral&utm_campaign=Cross",
+      "source": "Profit.ro",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Hilary Swank a născut la 52 de ani cel de-al treilea copil: „Cel mai frumos cadou de Crăciun”",
+      "category": "România",
+      "published": "2026-12-26T06:59:01+00:00",
+      "url": "https://www.libertatea.ro/entertainment/hilary-swank-a-nascut-la-52-de-ani-cel-de-al-treilea-copil-cel-mai-frumos-cadou-de-craciun-mwp056b",
+      "source": "Libertatea",
+      "status": "galben",
+      "words": 0
+    },
+    {
+      "title": "Brazii de Crăciun, de sute de lei, abandonați pe străzi imediat după sărbători, în voia sorții",
+      "category": "România",
+      "published": "2026-12-26T06:54:56+00:00",
+      "url": "https://www.libertatea.ro/stiri/brazii-de-craciun-de-sute-de-lei-abandonati-pe-strazi-imediat-dupa-sarbatori-in-voia-sortii-vez6vtc",
+      "source": "Libertatea",
+      "status": "galben",
+      "words": 0
+    },
+    {
+      "title": "Finlanda a ridicat avioanele de vânătoare în seara de Crăciun, după ce un avion militar rusesc ar fi pătruns în spațiul său aerian: „Riscul unei escaladări neintenționate este real”",
+      "category": "România",
+      "published": "2026-12-26T06:49:01+00:00",
+      "url": "https://www.libertatea.ro/stiri/finlanda-avion-militar-rusesc-avioane-vanatoare-hornet-craciun-incalcare-spatiu-aerian-nato-7qx6kms",
+      "source": "Libertatea",
       "status": "galben",
       "words": 0
     },
@@ -699,15 +789,6 @@
       "words": 0
     },
     {
-      "title": "Raid internațional împotriva escrocheriilor online din Myanmar: 478 de arestări. Mii de oameni, ținuți în condiții de sclavie",
-      "category": "România",
-      "published": "2026-12-26T06:40:20+00:00",
-      "url": "https://www.digi24.ro/stiri/externe/mapamond/raid-international-impotriva-escrocheriilor-online-din-myanmar-478-de-arestari-mii-de-oameni-tinuti-in-conditii-de-sclavie-4095169",
-      "source": "Digi24",
-      "status": "galben",
-      "words": 0
-    },
-    {
       "title": "'Nave da guerra degli Usa al largo delle coste di Cuba'",
       "category": "Italia",
       "published": "2026-12-26T06:38:51+00:00",
@@ -726,56 +807,11 @@
       "words": 0
     },
     {
-      "title": "Am cumpărat de pe eMAG, de la o firmă din China, o boxă a unei mărci cunoscute: „Acest produs nu a fost fabricat de noi”, confirmă producătorul. Ce a urmat",
-      "category": "România",
-      "published": "2026-12-26T06:36:05+00:00",
-      "url": "https://hotnews.ro/am-cumparat-de-pe-emag-de-la-o-firma-din-china-o-boxa-a-unei-marci-cunoscute-acest-produs-nu-a-fost-fabricat-de-noi-confirma-producatorul-emag-a-retras-oferta-dar-modelul-a-rea-2419095",
-      "source": "HotNews",
-      "status": "galben",
-      "words": 0
-    },
-    {
       "title": "Nave da guerra Usa avvistata a 12 km da Cuba",
       "category": "Italia",
       "published": "2026-12-26T06:35:08+00:00",
       "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/25/pechino-agli-usa-cessi-le-minacce-di-ricorso-alla-forza-contro-cuba_d446ca55-bd2a-48a6-87df-1375163d8fa2.html",
       "source": "ANSA",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "De ce riscă „taxa de ieșire” să pună capăt statutului Italiei de paradis fiscal pentru ultra-bogați și cum a fost atenuată. „Sinucidere politică”",
-      "category": "România",
-      "published": "2026-12-26T06:34:52+00:00",
-      "url": "https://hotnews.ro/de-ce-risca-taxa-de-iesire-sa-puna-capat-statutului-italiei-de-paradis-fiscal-pentru-ultra-bogati-si-cum-a-fost-atenuata-sinucidere-politica-2442296",
-      "source": "HotNews",
-      "status": "galben",
-      "words": 0
-    },
-    {
-      "title": "De la „planul B” la escapade scurte: călătorii experimentați își mențin dorința de a călători, iar europenii revin spre vacanțe în 2027 în ciuda costului vieții",
-      "category": "România",
-      "published": "2026-12-26T06:31:50+00:00",
-      "url": "https://economedia.ro/de-la-planul-b-la-escapade-scurte-calatorii-experimentati-isi-mentin-dorinta-de-a-calatori-iar-europenii-revin-spre-vacante-in-2027-in-ciuda-costului-vietii.html",
-      "source": "Economedia",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Blocarea roților pentru mașinile aflate în parcările publice ar putea fi interzisă",
-      "category": "România",
-      "published": "2026-12-26T06:31:39+00:00",
-      "url": "https://hotnews.ro/blocarea-rotilor-pentru-masinile-aflate-in-parcarile-publice-ar-putea-fi-interzisa-2442302",
-      "source": "HotNews",
-      "status": "galben",
-      "words": 0
-    },
-    {
-      "title": "Accident pe Valea Oltului, în a doua zi de Crăciun. Un camion a blocat ambele sensuri de mers după ce a derapat",
-      "category": "România",
-      "published": "2026-12-26T06:31:15+00:00",
-      "url": "https://adevarul.ro/stiri-locale/ramnicu-valcea/accident-pe-valea-oltului-in-a-doua-zi-de-2581825.html",
-      "source": "Adevărul",
       "status": "roșu",
       "words": 0
     },
@@ -789,30 +825,12 @@
       "words": 0
     },
     {
-      "title": "Weekend trending în București, 26-27 decembrie: a doua zi de Crăciun cu Pantera, Omul cu Șobolani și „Dragostea durează 8 ani”",
-      "category": "România",
-      "published": "2026-12-26T06:27:21+00:00",
-      "url": "https://hotnews.ro/weekend-trending-in-bucuresti-26-27-decembrie-a-doua-zi-de-craciun-cu-pantera-omul-cu-sobolani-si-dragostea-dureaza-8-ani-2441945",
-      "source": "HotNews",
-      "status": "galben",
-      "words": 0
-    },
-    {
       "title": "War and inflation define uncertain future prospects for Iranians",
       "category": "Mondo",
       "published": "2026-12-26T06:26:45+00:00",
       "url": "https://www.aljazeera.com/news-analysis/2026/12/26/war-and-inflation-define-uncertain-future-prospects-for-iranians?traffic_source=rss",
       "source": "Al Jazeera English",
       "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Kievul a fost lovit de Rusia cu rachete la scurt timp după încheierea armistițiului de Crăciun: 11 oameni răniți",
-      "category": "România",
-      "published": "2026-12-26T06:25:39+00:00",
-      "url": "https://www.digi24.ro/stiri/externe/kievul-a-fost-lovit-de-rusia-cu-rachete-la-scurt-timp-dupa-incheierea-armistitiului-de-craciun-11-oameni-raniti-4095161",
-      "source": "Digi24",
-      "status": "galben",
       "words": 0
     },
     {
@@ -938,15 +956,6 @@
       "published": "2026-12-26T04:21:52+00:00",
       "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOQmQ5TlpDcWRJeVF2Qk1sVW9VV2tIWEFiZHdmdXVqVUR0VzFGNVEwZ0s0WTZBWWYyNl96NVlQNTN6VUxLOFllbHhLNXZSc192eVUzTkVSZFFIUUhiVGtzU0RvenZSWTJsWl9jdU9qdjYyVXFPUUY2RmJCQzI5UnNqa1ZqamQ5alNtZDB4YWVXbERRVElMX1FEajk1cmIxSmhObEJFN2F6VkNwNmlEdjYwREt6Q1MyclRuSk5nbGhQYUpFLThGTF9zbEZNM2xUN3laWlRVYWV5bVoyTm52ZFk3T2NhWnlTSWVrQkp2Y05BUXF2SmNWMXBKTDRR?oc=5",
       "source": "la Repubblica",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "More wild weather on way for Australia’s south-east as Queensland braces for cyclone",
-      "category": "Mondo",
-      "published": "2026-12-26T04:12:09+00:00",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/26/more-wild-weather-on-way-for-australias-south-east-as-queensland-braces-for-cyclone",
-      "source": "The Guardian",
       "status": "roșu",
       "words": 0
     },
@@ -1442,15 +1451,6 @@
       "published": "2026-12-25T06:34:59+00:00",
       "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQSUk2RDRhVmpvcEdSWDFvUDlNUk11RWRQUHJ5dXNlX3RIdUloc3c5UG1LQ0tOMlRYMUUtM2k1NzllcVlpWjItTDFNdHczS1NTMVl5ZmlwRjg1UVdHbFVzQnpXQ2lGRFpVYkNzeVJQdHNCYjE3XzhYQzBOTVNOSHhXcllfNUFzVm9FalJVaUE2OW1tMTNiLUtULXFTTlk3SmE3VFo0UlB2bjBxM0pobUEzcktGUF9hVzdzbnFEZFRNMlhGODFneHFpS3JNdFNwNUdmY2c?oc=5",
       "source": "TuttoSanità",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Liste d’attesa, organici, territorio e fragili: sanità, a Verona urgente un cambio di passo",
-      "category": "Sănătate",
-      "published": "2026-12-25T04:04:36+00:00",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPTmZGdVpmWU5iTXBhRmgxTllPX013d0RsbFYycnBpTGVtQ3B4X2J4Yi1QZVhxTEdHYW9jQVZHbnBKcnN0V0ZPZXg1OWk5eG14Rm1UNVRrcHJfbTZ2MDdrakR2SXdjS3AyMS1STXVrTlcxX0d4ZlVuRE5mbVByOVZiTHNnTEZZR3AtRmFnbm1tOGRnVG9TcTNSMXBIazlOYXlqUHFHaUtrRG42X1p2RDN5VTdjeTBhYlNIYVU3enh2eFZPR3Z0QkpxU21DdjFzdnIyTFU1ZlZMQ1BUMWZ2ZUFBdmVR0gHnAUFVX3lxTE1MSVJlaVVlU0hERHFhQmJtU09POWJfY2V3a2hKTzg0cVFoRXc5NE9oZmlfcGE1QlJGZUNQeng0bXo0Z2o1c0UzWXhtSHdobDBqbWdxaGZjWi00YWlKQlExQWh1MW1fX2Q3R3NPSVRPQjN",
-      "source": "L'Arena",
       "status": "roșu",
       "words": 0
     },
