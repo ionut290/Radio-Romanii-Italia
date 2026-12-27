@@ -21,6 +21,9 @@ TOPIC_SEARCHES = (
     ("Cinema și seriale", "cinema film serie tv uscite festival when:2d", "filme cinema seriale actori premiere when:2d"),
     ("Tehnologie", "tecnologia smartphone software cybersecurity innovazione when:2d", "tehnologie telefoane software securitate cibernetică when:2d"),
     ("Inteligență artificială", '"intelligenza artificiale" modelli AI aziende ricerca when:2d', '"inteligența artificială" modele AI cercetare when:2d'),
+    ("Robotică", "robotica robot umanoidi automazione when:2d", "robotică roboți automatizare when:2d"),
+    ("Spațiu și astronomie", "spazio astronomia NASA ESA telescopi when:2d", "spațiu astronomie NASA ESA telescoape when:2d"),
+    ("Securitate cibernetică", "cybersicurezza vulnerabilità sicurezza informatica when:2d", "securitate cibernetică vulnerabilități when:2d"),
     ("Educație", "scuola università istruzione formazione studenti when:2d", "educație școală universitate elevi studenți when:2d"),
     ("Știință", "scienza ricerca spazio astronomia scoperte when:2d", "știință cercetare descoperiri spațiu when:2d"),
     ("Sănătate", "salute medicina prevenzione ricerca sanitaria when:2d", "sănătate medicină prevenție cercetare when:2d"),
@@ -31,7 +34,7 @@ TOPIC_SEARCHES = (
     ("Economie și consumatori", "consumatori prezzi risparmio economia famiglie when:2d", "consumatori prețuri economii familie when:2d"),
 )
 MAX_PER_TOPIC = 4
-TOPIC_LIMITS = {"Tehnologie": 15, "Inteligență artificială": 15, "Știință": 15}
+TOPIC_LIMITS = {"Tehnologie": 15, "Inteligență artificială": 15, "Știință": 15, "Robotică": 10, "Spațiu și astronomie": 10, "Securitate cibernetică": 10}
 
 def topic_limit(category):
     return TOPIC_LIMITS.get(category, MAX_PER_TOPIC)
