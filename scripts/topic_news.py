@@ -31,6 +31,11 @@ TOPIC_SEARCHES = (
     ("Economie și consumatori", "consumatori prezzi risparmio economia famiglie when:2d", "consumatori prețuri economii familie when:2d"),
 )
 MAX_PER_TOPIC = 4
+TOPIC_LIMITS = {"Tehnologie": 15, "Inteligență artificială": 15, "Știință": 15}
+
+def topic_limit(category):
+    return TOPIC_LIMITS.get(category, MAX_PER_TOPIC)
+
 
 # Independent verified RSS as fallback when the generic news search is sparse.
 # Only headlines, publish dates and links are reused, not full article bodies.
@@ -80,7 +85,7 @@ def _fetch_topic(category, query, lang, now, headers):
             "summary": "",
             "image": "",
         })
-        if len(found) == 4:
+        if len(found) >= topic_limit(category):
             break
     return found
 
@@ -109,9 +114,10 @@ def collect_topic_news(now, seen_urls, headers):
         accepted = 0
         # Alternating outlets/languages prevents a single geography dominating.
         ro, it = results[category]["ro"], results[category]["it"]
-        for index in range(4):
+        limit = topic_limit(category)
+        for index in range(max(len(ro), len(it))):
             for bucket in (ro, it):
-                if index >= len(bucket) or accepted >= MAX_PER_TOPIC:
+                if index >= len(bucket) or accepted >= limit:
                     continue
                 article = bucket[index]
                 title_key = re.sub(r"[^\w]+", " ", article["title"].casefold()).strip()
@@ -121,9 +127,9 @@ def collect_topic_news(now, seen_urls, headers):
                 seen_titles.add(title_key)
                 output.append(article)
                 accepted += 1
-            if accepted >= MAX_PER_TOPIC:
+            if accepted >= limit:
                 break
-        if category == "Tehnologie" and accepted < MAX_PER_TOPIC:
+        if category == "Tehnologie" and accepted < limit:
             # Tech outlets continue to provide reliable dated headlines when
             # the broad Google News technology query produces zero entries.
             from expanded_news import _fetch_one
@@ -147,7 +153,7 @@ def collect_topic_news(now, seen_urls, headers):
                 seen_titles.add(title_key)
                 output.append(article)
                 accepted += 1
-                if accepted >= MAX_PER_TOPIC:
+                if accepted >= limit:
                     break
         print(f"RDI topic {category}: {accepted} titoli")
     return output
