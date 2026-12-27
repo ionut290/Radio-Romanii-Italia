@@ -55,7 +55,7 @@ updateRdiClock();setInterval(updateRdiClock,1000);
 let stories=[],index=0,started=false,tickerAnimation=null,nextTimer=null,sequence=0,photoTimer=null;
 function italianCategory(value){
  const raw=String(value||'').trim();
- const labels={'Actualitate':'Attualità','Știri':'Notizie','Stiri':'Notizie','România':'Romania','Evenimente':'Eventi','Politică':'Politica','Economie':'Economia','Sănătate':'Salute','Educație':'Istruzione','Cultură':'Cultura','Sport':'Sport','Diaspora':'Diaspora','Italia':'Italia','Externe':'Esteri','Internațional':'Internazionale','Internaţional':'Internazionale','Social':'Società','Tehnologie':'Tecnologia'};
+ const labels={'Actualitate':'Attualità','Știri':'Notizie','Stiri':'Notizie','România':'Romania','Evenimente':'Eventi','Politică':'Politica','Economie':'Economia','Sănătate':'Salute','Educație':'Istruzione','Cultură':'Cultura','Sport':'Sport','Diaspora':'Diaspora','Italia':'Italia','Externe':'Esteri','Internațional':'Internazionale','Internaţional':'Internazionale','Social':'Società','Tehnologie':'Tecnologia','Inteligență artificială':'Intelligenza artificiale'};
  return labels[raw]||raw||'Attualità';
 }
 // Only display verified Italian copy. Never expose untranslated Romanian or English
@@ -68,6 +68,11 @@ function italianStory(story,translationItems){
  if(translated&&typeof translated.title==='string'&&translated.title.trim()&&
     typeof translated.summary==='string'&&translated.summary.trim()){
   return {...story,title:translated.title,summary:translated.summary};
+ }
+ // Topic news without a verified Italian version must not be aired in another language.
+ if(['Tehnologie','Inteligență artificială'].includes(story.category)){
+  if(story.language==='it'||story.content_language==='it')return {...story,summary:story.summary||''};
+  return null;
  }
  // Already Italian, including trusted Italian news providers.
  const knownItalianSource=/^(?:ANSA|la Repubblica|Eunews|Diario FVG|Borsa Italiana|PMI\.it)(?:\b|$)/i;
