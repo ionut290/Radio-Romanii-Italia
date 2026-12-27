@@ -39,7 +39,7 @@ html,body,body *,body *::before,body *::after{cursor:none!important}
 const $=id=>document.getElementById(id);
 // The Chromium page on the server stays open for days. A small public build
 // marker makes it reload itself after a new YouTube layout is deployed.
-const RDI_YOUTUBE_BUILD='20261227-tech-news-visible-1';
+const RDI_YOUTUBE_BUILD='20261227-robotics-stock-1';
 async function refreshWhenDeployed(){
  try{
   const response=await fetch('./data/youtube-build.json?ts='+Date.now(),{cache:'no-store'});
@@ -215,7 +215,7 @@ function show(){
   box.append(clip,credit);
   clip.addEventListener('playing',()=>{clip.style.display='block';credit.style.display='block'},{once:true});
   clip.addEventListener('error',()=>{clip.style.display='none';credit.style.display='none'});
-  clip.src='https://radio-romanii-italia.duckdns.org/rdi-live-media/pixabay-88223.mp4';
+  clip.src='https://radio-romanii-italia.duckdns.org/rdi-live-media/pixabay-88223-720p.mp4';
   const playing=clip.play();if(playing?.catch)playing.catch(()=>{clip.style.display='none';credit.style.display='none'});
  }
  // Keep news moving even when the original article has a long summary.
