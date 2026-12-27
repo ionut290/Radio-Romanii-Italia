@@ -73,6 +73,7 @@ def _fetch_topic(category, query, lang, now, headers):
             continue
         found.append({
             "category": category,
+            "content_language": lang,
             "title": re.sub(r"\s+", " ", title)[:240],
             "url": link,
             "source": source[:90],
@@ -145,6 +146,7 @@ def collect_topic_news(now, seen_urls, headers):
                     continue
                 seen_urls.add(article["url"])
                 seen_titles.add(title_key)
+                article["content_language"] = "en"
                 output.append(article)
                 accepted += 1
                 if accepted >= MAX_PER_TOPIC:
