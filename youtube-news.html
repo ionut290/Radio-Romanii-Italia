@@ -195,12 +195,14 @@ function show(){
  fb.textContent=x.category==='Italia'?'🇮🇹':x.category==='România'?'🇷🇴':x.category==='Eventi'?'📅':'📰';
  // Publisher photos can block the Chromium instance used for the live stream.
  // Try the original once, then always load the RDI illustration stored with the story.
- const candidates=[x.image,x.fallbackImage].filter(url=>typeof url==='string'&&/^(https:\/\/|\/(?!\/)|\.\/(?!\/))/.test(url));
+ const stock=x.category==='Inteligență artificială'?{url:'https://images.pexels.com/photos/30530407/pexels-photo-30530407/free-photo-of-ai-chat-interface-on-computer-screen.jpeg?auto=compress&dpr=1&h=750&w=1260',credit:'Matheus Bertelli / Pexels'}:x.category==='Tehnologie'?{url:'https://images.pexels.com/photos/4508751/pexels-photo-4508751.jpeg?auto=compress&dpr=1&h=750&w=1260',credit:'Brett Sayles / Pexels'}:null;
+ const baseSource=$('source').textContent;
+ const candidates=[stock?.url,x.image,x.fallbackImage].filter(url=>typeof url==='string'&&/^(https:\/\/|\/(?!\/)|\.\/(?!\/))/.test(url));
  let candidate=0;
  const loadPhoto=()=>{
   const url=candidates[candidate++];
   if(!url){img.style.display='none';fb.style.display='flex';return;}
-  img.onload=()=>{img.style.display='block';fb.style.display='none';};
+  img.onload=()=>{img.style.display='block';fb.style.display='none';$('source').textContent=baseSource+(stock&&url===stock.url?' • Foto illustrativa: '+stock.credit:'');};
   img.onerror=loadPhoto;
   img.src=url;
  };
