@@ -60,6 +60,9 @@ def is_armed_conflict(item):
 
 
 CATEGORY_TOPICS = {
+    "robotică": "technology",
+    "spațiu și astronomie": "science",
+    "securitate cibernetică": "technology",
     "muzică": "music",
     "cinema și seriale": "cinema",
     "tehnologie": "technology",
