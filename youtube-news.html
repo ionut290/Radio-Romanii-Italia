@@ -39,7 +39,7 @@ html,body,body *,body *::before,body *::after{cursor:none!important}
 const $=id=>document.getElementById(id);
 // The Chromium page on the server stays open for days. A small public build
 // marker makes it reload itself after a new YouTube layout is deployed.
-const RDI_YOUTUBE_BUILD='20261227-news-normal-1';
+const RDI_YOUTUBE_BUILD='20261227-stock-it-ro-1';
 async function refreshWhenDeployed(){
  try{
   const response=await fetch('./data/youtube-build.json?ts='+Date.now(),{cache:'no-store'});
@@ -206,6 +206,8 @@ function show(){
  if(old){old.pause();old.removeAttribute('src');old.load();old.remove()}
  box.querySelector('.rdi-stock-credit')?.remove();
  const stockByCategory={
+  'Italia': ['pixabay-272520.mp4','TungArt7','Roma'],
+  'România': ['pixabay-6099.mp4','3593622','Bucarest'],
   'Robotică': ['pixabay-88223-720p.mp4','Digital_Expert'],
   'Inteligență artificială': ['pixabay-98916.mp4','Eartvideos'],
   'Spațiu și astronomie': ['pixabay-3374.mp4','Zibl'],
@@ -218,7 +220,7 @@ function show(){
   Object.assign(clip.style,{position:'absolute',inset:'0',width:'100%',height:'100%',objectFit:'contain',background:'#0a1935',display:'none'});
   const credit=document.createElement('div');credit.className='rdi-stock-credit';
   Object.assign(credit.style,{position:'absolute',bottom:'8px',left:'8px',padding:'4px 8px',background:'rgba(0,0,0,.8)',color:'#fff',fontSize:'12px',zIndex:'2',display:'none'});
-  credit.textContent='Immagini di repertorio • '+stock[1]+' / Pixabay';
+  credit.textContent='Immagini di repertorio'+(stock[2]?' • '+stock[2]:'')+' • '+stock[1]+' / Pixabay';
   box.append(clip,credit);
   clip.addEventListener('playing',()=>{clip.style.display='block';credit.style.display='block'},{once:true});
   clip.addEventListener('error',()=>{clip.style.display='none';credit.style.display='none'});
