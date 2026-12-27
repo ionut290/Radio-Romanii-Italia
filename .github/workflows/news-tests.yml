@@ -1,0 +1,21 @@
+name: News regression tests
+on:
+  push:
+    branches: [rdi-tech-news-expansion]
+  pull_request:
+    paths:
+      - 'scripts/**'
+      - 'tests/**'
+      - '.github/workflows/news-tests.yml'
+permissions:
+  contents: read
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m compileall -q scripts
+      - run: python -m unittest discover -s tests -p 'test_*news*.py' -v
