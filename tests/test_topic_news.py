@@ -8,7 +8,7 @@ from pathlib import Path
 from unittest.mock import patch
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
-from topic_news import TOPIC_SEARCHES, _fetch_topic, collect_topic_news, MAX_PER_TOPIC
+from topic_news import TOPIC_SEARCHES, _fetch_topic, collect_topic_news, MAX_PER_TOPIC, topic_limit
 from news_illustrations import make_svg, topic_for
 import xml.etree.ElementTree as ET
 
@@ -50,15 +50,15 @@ class TopicNewsTests(unittest.TestCase):
                  "url": f"https://example.com/{publisher.replace(' ', '-')}/{i}",
                  "source": publisher, "published": self.NOW.isoformat(),
                  "summary": "", "image": ""}
-                for i in range(3)
+                for i in range(8)
             ]
             return publisher, articles, None
         with patch("topic_news._fetch_topic", side_effect=empty_query), \
              patch("expanded_news._fetch_one", side_effect=tech_publisher):
             articles = collect_topic_news(self.NOW, set(), {})
         technology = [item for item in articles if item["category"] == "Tehnologie"]
-        self.assertEqual(len(technology), MAX_PER_TOPIC)
-        self.assertEqual(len({item["url"] for item in technology}), MAX_PER_TOPIC)
+        self.assertEqual(len(technology), topic_limit("Tehnologie"))
+        self.assertEqual(len({item["url"] for item in technology}), topic_limit("Tehnologie"))
 
     def test_rss_requires_source_https_and_fresh_date(self):
         recent = email.utils.format_datetime(self.NOW - dt.timedelta(hours=1))
@@ -93,14 +93,15 @@ class TopicNewsTests(unittest.TestCase):
                  "url": f"https://news.google.com/{category}/{lang}/{i}",
                  "source": "Ziar", "published": self.NOW.isoformat(),
                  "summary": "", "image": ""}
-                for i in range(3)
+                for i in range(8)
             ]
         already_seen = {"https://news.google.com/Muzică/ro/0"}
-        with patch("topic_news._fetch_topic", side_effect=fake_fetch):
+        with patch("topic_news._fetch_topic", side_effect=fake_fetch), \
+             patch("expanded_news._fetch_one", return_value=("mock", [], None)):
             items = collect_topic_news(self.NOW, already_seen, {})
         for category, _, _ in TOPIC_SEARCHES:
             group = [article for article in items if article["category"] == category]
-            self.assertLessEqual(len(group), MAX_PER_TOPIC)
+            self.assertLessEqual(len(group), topic_limit(category))
             self.assertTrue(any("/it/" in article["url"] for article in group))
             self.assertTrue(any("/ro/" in article["url"] for article in group))
         self.assertEqual(len(items), len({item["url"] for item in items}))
