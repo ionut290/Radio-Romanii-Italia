@@ -39,7 +39,7 @@ html,body,body *,body *::before,body *::after{cursor:none!important}
 const $=id=>document.getElementById(id);
 // The Chromium page on the server stays open for days. A small public build
 // marker makes it reload itself after a new YouTube layout is deployed.
-const RDI_YOUTUBE_BUILD='20261227-stock-it-ro-1';
+const RDI_YOUTUBE_BUILD='20261227-catalog-video-1';
 async function refreshWhenDeployed(){
  try{
   const response=await fetch('./data/youtube-build.json?ts='+Date.now(),{cache:'no-store'});
@@ -53,6 +53,47 @@ const clockDateFmt=new Intl.DateTimeFormat('it-IT',{timeZone:'Europe/Rome',day:'
 function updateRdiClock(){const now=new Date();$('rdiClockTime').textContent=clockTimeFmt.format(now);$('rdiClockDate').textContent=clockDateFmt.format(now)+' · ORA ITALIANA'}
 updateRdiClock();setInterval(updateRdiClock,1000);
 let stories=[],index=0,started=false,tickerAnimation=null,nextTimer=null,sequence=0,photoTimer=null;
+
+const rdiMediaBase='https://radio-romanii-italia.duckdns.org/rdi-live-media/';
+let rdiMediaCatalog=[];
+const rdiMediaCursor=new Map();
+const rdiMediaGroups={
+ 'Italia':['italy'],'România':['romania'],'Robotică':['robotics'],
+ 'Inteligență artificială':['ai'],'Spațiu și astronomie':['space'],
+ 'Securitate cibernetică':['cybersecurity'],'Tehnologie':['technology','computers','electronics'],
+ 'Știință':['science'],'Educație':['education'],'Economie și consumatori':['economy','finance'],
+ 'Mediu și climă':['environment','nature','climate','weather'],
+ 'Sănătate':['health'],'Sport':['sport'],'Călătorii':['tourism','trains','aviation'],
+ 'Muzică':['music'],'Cinema și seriale':['cinema'],'Cultură și cărți':['culture'],
+ 'Istituzioni':['institutions'],'Știri consulare':['consular'],'Drepturile muncitorilor':['work']
+};
+function rdiMediaEligible(item){
+ if(!item||item.status==='escluso_da_sfondo_generico')return false;
+ if(typeof item.file!=='string'||! /^(?:commons|pixabay|robotics)-[a-zA-Z0-9-]+\.(?:mp4|webm)$/.test(item.file))return false;
+ if(['commons-53931649.webm','pixabay-88223.mp4'].includes(item.file))return false;
+ const licence=String(item.license||'').trim();
+ if(!/^(?:CC BY (?:2\.0|3\.0|4\.0)|CC0|Public domain|Pixabay Content License)$/.test(licence))return false;
+ if(!item.source||!item.author)return false;
+ try{
+  const source=new URL(item.source);
+  if(source.protocol!=='https:'||!['commons.wikimedia.org','pixabay.com','www.pixabay.com'].includes(source.hostname))return false;
+  if(licence.startsWith('CC BY')){
+   const l=new URL(item.license_url);
+   if(l.protocol!=='https:'||l.hostname!=='creativecommons.org'||!l.pathname.startsWith('/licenses/by/'))return false;
+  }
+ }catch(e){return false}
+ return true;
+}
+async function refreshRdiMedia(){
+ try{
+  const res=await fetch(rdiMediaBase+'rdi-catalogo-video.json',{cache:'no-store',signal:AbortSignal.timeout(8000)});
+  if(!res.ok)throw Error('catalog unavailable');
+  const data=await res.json();
+  if(Array.isArray(data.videos))rdiMediaCatalog=data.videos.filter(rdiMediaEligible);
+ }catch(e){console.warn('Catalogo video non disponibile; uso le immagini esistenti.')}
+}
+refreshRdiMedia();setInterval(refreshRdiMedia,600000);
+
 function italianCategory(value){
  const raw=String(value||'').trim();
  const labels={'Actualitate':'Attualità','Știri':'Notizie','Stiri':'Notizie','România':'Romania','Evenimente':'Eventi','Politică':'Politica','Economie':'Economia','Sănătate':'Salute','Educație':'Istruzione','Cultură':'Cultura','Sport':'Sport','Diaspora':'Diaspora','Italia':'Italia','Externe':'Esteri','Internațional':'Internazionale','Internaţional':'Internazionale','Social':'Società','Tehnologie':'Tecnologia','Inteligență artificială':'Intelligenza artificiale','Știință':'Scienza','Robotică':'Robotica','Spațiu și astronomie':'Spazio e astronomia','Securitate cibernetică':'Sicurezza informatica'};
@@ -213,18 +254,36 @@ function show(){
   'Spațiu și astronomie': ['pixabay-3374.mp4','Zibl'],
   'Securitate cibernetică': ['pixabay-239788.mp4','Natures_Embrace']
  };
- const stock=stockByCategory[x.category];
+ const groups=rdiMediaGroups[x.category]||[];
+ const choices=rdiMediaCatalog.filter(item=>groups.includes(item.category));
+ const fallback=stockByCategory[x.category];
+ let media=null;
+ if(choices.length){
+  const pos=rdiMediaCursor.get(x.category)||0;
+  media=choices[pos%choices.length];rdiMediaCursor.set(x.category,pos+1);
+ }
+ const stock=media?[media.file,media.author,'']:fallback;
  if(stock){
   const clip=document.createElement('video');
   clip.className='rdi-stock-video';clip.muted=true;clip.defaultMuted=true;clip.playsInline=true;clip.loop=true;clip.preload='metadata';
   Object.assign(clip.style,{position:'absolute',inset:'0',width:'100%',height:'100%',objectFit:'contain',background:'#0a1935',display:'none'});
   const credit=document.createElement('div');credit.className='rdi-stock-credit';
-  Object.assign(credit.style,{position:'absolute',bottom:'8px',left:'8px',padding:'4px 8px',background:'rgba(0,0,0,.8)',color:'#fff',fontSize:'12px',zIndex:'2',display:'none'});
-  credit.textContent='Immagini di repertorio'+(stock[2]?' • '+stock[2]:'')+' • '+stock[1]+' / Pixabay';
+  Object.assign(credit.style,{position:'absolute',bottom:'8px',left:'8px',padding:'4px 8px',background:'rgba(0,0,0,.8)',color:'#fff',fontSize:'11px',lineHeight:'1.2',overflowWrap:'anywhere',zIndex:'2',display:'none'});
+  if(media){
+   const title=String(media.title||'').replace(/^File:/,'');
+   const changes=String(media.changes||'');
+   credit.textContent=['Immagini di repertorio',title,media.author,media.license,media.license_url,media.source,changes].filter(Boolean).join(' • ');
+  }else credit.textContent='Immagini di repertorio'+(stock[2]?' • '+stock[2]:'')+' • '+stock[1]+' / Pixabay';
   box.append(clip,credit);
-  clip.addEventListener('playing',()=>{clip.style.display='block';credit.style.display='block'},{once:true});
+  let unsuitable=false;
+  clip.addEventListener('loadedmetadata',()=>{
+   if(!clip.videoWidth||!clip.videoHeight||clip.videoWidth>1280||clip.videoHeight>720||clip.videoWidth<clip.videoHeight){
+    unsuitable=true;clip.pause();clip.style.display='none';credit.style.display='none';
+   }
+  });
+  clip.addEventListener('playing',()=>{if(!unsuitable){clip.style.display='block';credit.style.display='block'}},{once:true});
   clip.addEventListener('error',()=>{clip.style.display='none';credit.style.display='none'});
-  clip.src='https://radio-romanii-italia.duckdns.org/rdi-live-media/'+stock[0];
+  clip.src=rdiMediaBase+stock[0];
   const playing=clip.play();if(playing?.catch)playing.catch(()=>{clip.style.display='none';credit.style.display='none'});
  }
  // Keep news moving even when the original article has a long summary.
