@@ -39,7 +39,7 @@ html,body,body *,body *::before,body *::after{cursor:none!important}
 const $=id=>document.getElementById(id);
 // The Chromium page on the server stays open for days. A small public build
 // marker makes it reload itself after a new YouTube layout is deployed.
-const RDI_YOUTUBE_BUILD='20261227-priorita-tech-1';
+const RDI_YOUTUBE_BUILD='20261227-news-normal-1';
 async function refreshWhenDeployed(){
  try{
   const response=await fetch('./data/youtube-build.json?ts='+Date.now(),{cache:'no-store'});
@@ -136,13 +136,7 @@ async function load(){
     .map(x=>italianStory(x,translationData.items||{})).filter(Boolean)
     .filter(valid).filter(x=>!x.promotion&&!/^(publicitate|pubblicit[aà]|advertising|sponsorizat[ăa]?|promovare|activități și servicii)$/i.test(String(x.category||"").trim()));
   const todaysItems=displayItems.filter(x=>publicationDay(x)===today);
-  const priorityCategories=['Robotică','Inteligență artificială','Spațiu și astronomie','Securitate cibernetică'];
-  const regularItems=todaysItems.length?todaysItems:displayItems.filter(x=>publicationDay(x)===yesterday);
-  const recentPriority=displayItems.filter(x=>{
-   const age=Date.now()-Date.parse(x.published||'');
-   return priorityCategories.includes(x.category)&&Number.isFinite(age)&&age>=-3600000&&age<=48*3600000;
-  });
-  const selectedItems=[...regularItems,...recentPriority];
+  const selectedItems=todaysItems.length?todaysItems:displayItems.filter(x=>publicationDay(x)===yesterday);
   const seen=new Set();
   const incoming=selectedItems.filter(x=>{
     const key=x.category+'|'+x.title.trim().toLocaleLowerCase('ro');
@@ -161,17 +155,10 @@ async function load(){
    for(const group of buckets.values()){if(group.length)updated.push(group.shift())}
   }
   if(updated.length){
-   // Put one recent card per priority category at the front; preserve the rest.
-   const featured=[];
-   for(const category of priorityCategories){
-    const pos=updated.findIndex(item=>item.category===category&&(item.language==='it'||item.content_language==='it'));
-    if(pos>=0)featured.push(updated.splice(pos,1)[0]);
-   }
-   updated.unshift(...featured);
    const current=stories[index]?.title;
    stories=updated;
    if(current){const position=stories.findIndex(x=>x.title===current);index=position>=0?position:0;}
-   if(!started){const preferred=stories.findIndex(s=>s.category==='Robotică'&&(s.language==='it'||s.content_language==='it'));if(preferred>=0)index=preferred;started=true;show();}
+   if(!started){started=true;show();}
   }else{stories=[];index=0;started=false;clearTimeout(nextTimer);nextTimer=null;$('headline').textContent='Notizie momentaneamente non disponibili';$('summary').textContent='Torneremo con aggiornamenti da Romania, Italia e diaspora.';$('category').textContent='NOTIZIE';$('source').textContent='Radio Românii din Italia';$('tickerText').textContent='Aggiornamento delle notizie in corso';if(tickerAnimation){tickerAnimation.cancel();tickerAnimation=null;}$('photo').removeAttribute('src');$('photo').style.display='none';$('fallback').style.display='flex';}
  }catch(e){console.warn('News update failed',e)}
  finally{
