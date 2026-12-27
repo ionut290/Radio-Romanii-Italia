@@ -39,7 +39,7 @@ html,body,body *,body *::before,body *::after{cursor:none!important}
 const $=id=>document.getElementById(id);
 // The Chromium page on the server stays open for days. A small public build
 // marker makes it reload itself after a new YouTube layout is deployed.
-const RDI_YOUTUBE_BUILD='20261227-local-landscape-video-1';
+const RDI_YOUTUBE_BUILD='20261227-news-rotation-48h-1';
 async function refreshWhenDeployed(){
  try{
   const response=await fetch('./data/youtube-build.json?ts='+Date.now(),{cache:'no-store'});
@@ -52,7 +52,30 @@ const clockTimeFmt=new Intl.DateTimeFormat('it-IT',{timeZone:'Europe/Rome',hour:
 const clockDateFmt=new Intl.DateTimeFormat('it-IT',{timeZone:'Europe/Rome',day:'2-digit',month:'2-digit',year:'numeric'});
 function updateRdiClock(){const now=new Date();$('rdiClockTime').textContent=clockTimeFmt.format(now);$('rdiClockDate').textContent=clockDateFmt.format(now)+' · ORA ITALIANA'}
 updateRdiClock();setInterval(updateRdiClock,1000);
-let stories=[],index=0,started=false,tickerAnimation=null,nextTimer=null,sequence=0,photoTimer=null;
+let stories=[],index=-1,started=false,tickerAnimation=null,nextTimer=null,sequence=0,photoTimer=null;
+const seenNewsStorageKey='rdi-news-rotation-seen-v1';
+let seenNews=new Set();
+try{
+ const saved=JSON.parse(localStorage.getItem(seenNewsStorageKey)||'[]');
+ if(Array.isArray(saved))seenNews=new Set(saved.filter(x=>typeof x==='string').slice(-300));
+}catch{}
+function storyKey(story){return story?String(story.url||story.id||((story.category||'')+'|'+(story.title||''))).trim():'';}
+function markNewsSeen(story){
+ const key=storyKey(story);if(!key)return;
+ seenNews.delete(key);seenNews.add(key);
+ if(seenNews.size>300)seenNews.delete(seenNews.values().next().value);
+ try{localStorage.setItem(seenNewsStorageKey,JSON.stringify([...seenNews]));}catch{}
+}
+function nextUnseenIndex(items,current){
+ if(!items.length)return -1;
+ for(let offset=1;offset<=items.length;offset++){
+  const candidate=(current+offset)%items.length;
+  if(!seenNews.has(storyKey(items[candidate])))return candidate;
+ }
+ seenNews.clear();
+ try{localStorage.removeItem(seenNewsStorageKey);}catch{}
+ return (current+1)%items.length;
+}
 
 const rdiMediaBase='https://radio-romanii-italia.duckdns.org/rdi-live-media/';
 let rdiMediaCatalog=[];
@@ -99,10 +122,7 @@ function italianCategory(value){
  const labels={'Actualitate':'Attualità','Știri':'Notizie','Stiri':'Notizie','România':'Romania','Evenimente':'Eventi','Politică':'Politica','Economie':'Economia','Sănătate':'Salute','Educație':'Istruzione','Cultură':'Cultura','Sport':'Sport','Diaspora':'Diaspora','Italia':'Italia','Externe':'Esteri','Internațional':'Internazionale','Internaţional':'Internazionale','Social':'Società','Tehnologie':'Tecnologia','Inteligență artificială':'Intelligenza artificiale','Știință':'Scienza','Robotică':'Robotica','Spațiu și astronomie':'Spazio e astronomia','Securitate cibernetică':'Sicurezza informatica'};
  return labels[raw]||raw||'Attualità';
 }
-// Only display verified Italian copy. Never expose untranslated Romanian or English
-// headlines in the TV broadcast. The multilingual website remains unchanged.
-// Prefer Italian. Until the automated translation is available, show
-// confirmed Romanian-language articles in Romanian instead of an empty TV screen.
+// Prefer available Italian translations and keep other stories in their original language.
 function italianStory(story,translationItems){
  if(!story||typeof story.title!=='string')return null;
  const translated=(translationItems[story.id]||translationItems[story.url])?.it;
@@ -112,7 +132,7 @@ function italianStory(story,translationItems){
  }
  // Already Italian, including trusted Italian news providers.
  const knownItalianSource=/^(?:ANSA|la Repubblica|Eunews|Diario FVG|Borsa Italiana|PMI\.it)(?:\b|$)/i;
- if(story.category==='Italia'&&knownItalianSource.test(String(story.source||'')))return story;
+ if(knownItalianSource.test(String(story.source||'')))return story;
  if((story.language==='it'||story.content_language==='it')&&story.title)return story;
  // Romanian-only fallback: do not accidentally broadcast untranslated English.
  const source=String(story.source||'').toLowerCase();
@@ -121,9 +141,14 @@ function italianStory(story,translationItems){
  const romanianDomain=/https?:\/\/[^/]*\.(?:ro|md)(?:[/:?#]|$)/i;
  const isRomanian=story.content_language==='ro'||story.language==='ro'||romanianSources.test(source)||romanianDomain.test(url);
  if(isRomanian&&story.title)return {...story,rdiFallbackLanguage:'ro'};
- return null;
+ // Keep an untranslatable story in its original language instead of dropping it.
+ return {...story,rdiFallbackLanguage:story.content_language||story.language||'original'};
 }
 function valid(x){return x&&typeof x.title==='string'&&x.title.trim().length>8}
+function inNewsWindow(item,now){
+ const published=Date.parse(item.published||'');
+ return Number.isFinite(published)&&published>=now-48*60*60*1000&&published<=now+60*60*1000;
+}
 const feedCache=new Map();
 let loadInProgress=false,emptyRetry=null;
 async function readNewsFeed(path){
@@ -159,28 +184,14 @@ async function load(){
    source:x.source||'Eventi RDI',published:x.published||x.date||today,
    image:x.image||'',url:x.url||'',city:x.city||''
   }));
-  // Prefer publications dated today in Rome; fall back to yesterday only
-  // when no eligible stories from today are available.
-  const romeDay=new Intl.DateTimeFormat('en-CA',{timeZone:'Europe/Rome',year:'numeric',month:'2-digit',day:'2-digit'});
-  const yesterdayDate=new Date();
-  yesterdayDate.setDate(yesterdayDate.getDate()-1);
-  const yesterday=romeDay.format(yesterdayDate);
-  function publicationDay(x){
-    const raw=x&&x.published;
-    if(typeof raw!=='string'||!raw.trim())return '';
-    const value=raw.trim();
-    if(/^\d{4}-\d{2}-\d{2}$/.test(value))return value;
-    const stamp=new Date(value);
-    return Number.isNaN(stamp.getTime())?'':romeDay.format(stamp);
-  }
   const displayItems=[...(editorial.items||[]),...(news.items||[]),...events]
     .map(x=>italianStory(x,translationData.items||{})).filter(Boolean)
     .filter(valid).filter(x=>!x.promotion&&!/^(publicitate|pubblicit[aà]|advertising|sponsorizat[ăa]?|promovare|activități și servicii)$/i.test(String(x.category||"").trim()));
-  const todaysItems=displayItems.filter(x=>publicationDay(x)===today);
-  const selectedItems=todaysItems.length?todaysItems:displayItems.filter(x=>publicationDay(x)===yesterday);
+  const now=Date.now();
+  const selectedItems=displayItems.filter(x=>inNewsWindow(x,now));
   const seen=new Set();
   const incoming=selectedItems.filter(x=>{
-    const key=x.category+'|'+x.title.trim().toLocaleLowerCase('ro');
+    const key=(x.url||x.title.trim()).toLocaleLowerCase('ro');
     if(seen.has(key))return false;seen.add(key);return true;
   });
   // Round-robin among categories so no category or event gets buried behind dozens of headlines.
@@ -196,10 +207,10 @@ async function load(){
    for(const group of buckets.values()){if(group.length)updated.push(group.shift())}
   }
   if(updated.length){
-   const current=stories[index]?.title;
+   const current=storyKey(stories[index]);
    stories=updated;
-   if(current){const position=stories.findIndex(x=>x.title===current);index=position>=0?position:0;}
-   if(!started){started=true;show();}
+   index=current?stories.findIndex(x=>storyKey(x)===current):-1;
+   if(!started){started=true;index=nextUnseenIndex(stories,index);show();}
   }else{stories=[];index=0;started=false;clearTimeout(nextTimer);nextTimer=null;$('headline').textContent='Notizie momentaneamente non disponibili';$('summary').textContent='Torneremo con aggiornamenti da Romania, Italia e diaspora.';$('category').textContent='NOTIZIE';$('source').textContent='Radio Românii din Italia';$('tickerText').textContent='Aggiornamento delle notizie in corso';if(tickerAnimation){tickerAnimation.cancel();tickerAnimation=null;}$('photo').removeAttribute('src');$('photo').style.display='none';$('fallback').style.display='flex';}
  }catch(e){console.warn('News update failed',e)}
  finally{
@@ -219,7 +230,9 @@ function show(){
  if(!stories.length||window.rdiSpotActive||window.rdiGeoActive||window.rdiTgActive||window.rdiWeatherActive||window.rdiDjPromoActive||window.rdiPhilosophyActive||window.rdiStoriaActive||window.rdiTop3Active)return;
  if(window.rdiCameraActive||window.rdiLandscapeActive)return;
  if(window.rdiLicensedVideoActive)return;
+ if(index<0||index>=stories.length)index=nextUnseenIndex(stories,-1);
  const x=stories[index%stories.length];
+ markNewsSeen(x);
  $('category').textContent=italianCategory(x.category);
  $('headline').textContent=x.title;
  const displaySummary=tvExcerpt(x.summary);
@@ -326,7 +339,7 @@ function startTicker(brief=false){
  }));
  nextTimer=setTimeout(()=>{
   if(ticket!==sequence||!stories.length)return;
-  const nextNews=()=>{index=(index+1)%stories.length;show();};
+  const nextNews=()=>{index=nextUnseenIndex(stories,index);show();};
   // A fresh meteo update gets one 60-second visual slot between news cards.
   if(window.rdiWeatherBreak?.startIfDue(nextNews))return;
   // Daily philosophical interlude, visually separate from editorial news.
@@ -382,4 +395,5 @@ if(image.src!==next)image.src=next;
 update();setInterval(update,20000);
 })();
 </script></body></html>
+
 
