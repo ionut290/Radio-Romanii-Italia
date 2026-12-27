@@ -39,7 +39,7 @@ html,body,body *,body *::before,body *::after{cursor:none!important}
 const $=id=>document.getElementById(id);
 // The Chromium page on the server stays open for days. A small public build
 // marker makes it reload itself after a new YouTube layout is deployed.
-const RDI_YOUTUBE_BUILD='20261227-robotics-stock-1';
+const RDI_YOUTUBE_BUILD='20261227-robotics-first-1';
 async function refreshWhenDeployed(){
  try{
   const response=await fetch('./data/youtube-build.json?ts='+Date.now(),{cache:'no-store'});
@@ -158,7 +158,7 @@ async function load(){
    const current=stories[index]?.title;
    stories=updated;
    if(current){const position=stories.findIndex(x=>x.title===current);index=position>=0?position:0;}
-   if(!started){started=true;show();}
+   if(!started){const preferred=stories.findIndex(s=>s.category==='Robotică'&&(s.language==='it'||s.content_language==='it'));if(preferred>=0)index=preferred;started=true;show();}
   }else{stories=[];index=0;started=false;clearTimeout(nextTimer);nextTimer=null;$('headline').textContent='Notizie momentaneamente non disponibili';$('summary').textContent='Torneremo con aggiornamenti da Romania, Italia e diaspora.';$('category').textContent='NOTIZIE';$('source').textContent='Radio Românii din Italia';$('tickerText').textContent='Aggiornamento delle notizie in corso';if(tickerAnimation){tickerAnimation.cancel();tickerAnimation=null;}$('photo').removeAttribute('src');$('photo').style.display='none';$('fallback').style.display='flex';}
  }catch(e){console.warn('News update failed',e)}
  finally{
