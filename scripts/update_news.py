@@ -57,7 +57,7 @@ LIMIT = 18
 MAX_PER_CATEGORY = 35
 CATEGORY_LIMITS = {"Mondo": 12}  # Keep international stories without displacing the Italian/Romanian diaspora.
 MAX_PER_SOURCE = 18  # Prevent one newsroom from crowding out the others.
-MAX_TOTAL = 120
+MAX_TOTAL = 140
 ITALY_CONTEXT = ("italia", "italy", "italian", "romeni", "români", "diaspora", "roma", "milano", "torino", "bologna", "napoli", "sicilia", "trentino", "veneto", "inps", "consulat", "ambasada", "patronato", "permesso", "lavoro")
 CONSULAR_CONTEXT = ("românia", "româniei", "român", "romeni", "romeno", "rumeno", "ambasada", "consulat", "econsulat")
 items = []
@@ -223,8 +223,8 @@ print(f"Altri titoli raccolti da fonti verificate: {len(extra)}")
 
 # Dedicated culture, science and daily-life topics, balanced by language.
 # Existing diaspora and public-service reporting remains intact.
-from topic_news import TOPIC_SEARCHES, collect_topic_news
-CATEGORY_LIMITS.update({category: 4 for category, _, _ in TOPIC_SEARCHES})
+from topic_news import TOPIC_SEARCHES, collect_topic_news, topic_limit
+CATEGORY_LIMITS.update({category: topic_limit(category) for category, _, _ in TOPIC_SEARCHES})
 topic_items = collect_topic_news(now, seen, HEADERS)
 items.extend(topic_items)
 print(f"Nuovi titoli tematici raccolti: {len(topic_items)}")
@@ -378,3 +378,4 @@ output.write_text(json.dumps({
     "updated_at": now.isoformat(), "items": items
 }, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 print(f"Publicate {len(items)} știri.")
+
