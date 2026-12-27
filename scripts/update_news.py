@@ -55,7 +55,7 @@ WORKER_ITALY_TERMS = ("italia", "italy", "italian", "italien", "inps", "patronat
 HEADERS = {"User-Agent": "Mozilla/5.0 (compatible; RadioRomaniiItalia/1.1)"}
 LIMIT = 18
 MAX_PER_CATEGORY = 35
-CATEGORY_LIMITS = {"Mondo": 12}  # Keep international stories without displacing the Italian/Romanian diaspora.
+CATEGORY_LIMITS = {"Mondo": 180}  # Subject to the overall feed and per-source limits.
 MAX_PER_SOURCE = 18  # Prevent one newsroom from crowding out the others.
 MAX_TOTAL = 180
 ITALY_CONTEXT = ("italia", "italy", "italian", "romeni", "români", "diaspora", "roma", "milano", "torino", "bologna", "napoli", "sicilia", "trentino", "veneto", "inps", "consulat", "ambasada", "patronato", "permesso", "lavoro")
@@ -284,6 +284,27 @@ def is_recent(item):
         return False
 
 items = [item for item in items if is_recent(item)]
+# RSS country identifies the publisher, not necessarily where a story occurs.
+# Require an unambiguous geographic cue for country sections.
+# Mixed or unclear references stay in Mondo, with no country-specific video.
+_GEO_CUES = {
+    "Italia": r"italia|italiei|italy|italian[oaie]|italien[ei]|roma|rome|milano|milan|napoli|naples|torino|turin|bologna|venezia|venice|firenze|sicilia|sardegna|sardinia|lombardia|toscana|quirinale",
+    "România": r"românia|româniei|romania|romaniei|bucharest|bucurești|bucuresti|bucureșt[ie]|sighișoara|sighisoara|cluj|timișoara|timisoara|constanța|constanta|craiova|iași|iasi|brașov|brasov|marmația",
+    "Mondo": r"ucraina|ucrain[aei]|ukraine|kyiv|kiev|rusia|rusiei|russia|moscova|moscow|belarus|moldova|israel|gaza|palestina|germania|germaniei|germany|berlin|franța|franta|france|paris|spania|spaniei|spagna|spain|madrid|cuba|serbia|bulgaria|polonia|poland|china|beijing|japonia|giappone|japan|turcia|turchia|turkey|istanbul|sua|stati uniti|stati uniti d'america|united states|washington|regatul unit|regno unito|londra|london|iran|irak|iraq|ormuz",
+}
+_GEO_PATTERNS = {key: re.compile(r"(?<!\w)(?:" + pattern + r")(?!\w)", re.IGNORECASE) for key, pattern in _GEO_CUES.items()}
+def geographic_category(item):
+    title = str(item.get("title") or "")
+    matches = {key for key, pattern in _GEO_PATTERNS.items() if pattern.search(title)}
+    if not matches:
+        summary = str(item.get("summary") or "")
+        matches = {key for key, pattern in _GEO_PATTERNS.items() if pattern.search(summary)}
+    return next(iter(matches)) if len(matches) == 1 else "Mondo"
+
+for item in items:
+    if item.get("category") in ("Italia", "România"):
+        item["category"] = geographic_category(item)
+
 # Păstrăm doar știrile din ultimele 48 de ore, fără eliminare pe baza zilei calendaristice.
 items.sort(key=lambda x: x["published"], reverse=True)
 # Consular stories must concern Romania's missions or travel guidance for Italy.
@@ -378,3 +399,4 @@ output.write_text(json.dumps({
     "updated_at": now.isoformat(), "items": items
 }, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 print(f"Publicate {len(items)} știri.")
+
