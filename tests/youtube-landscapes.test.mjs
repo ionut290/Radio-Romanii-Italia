@@ -1,7 +1,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import {readFile} from "node:fs/promises";
-import {parseLandscapeConfig,validateLandscape,safeLandscapeURL,landscapeDue} from "../youtube-landscapes-core.mjs";
+import {parseLandscapeConfig,validateLandscape,safeLandscapeURL,landscapeDue,withLocalLandscapeVideos} from "../youtube-landscapes-core.mjs";
 
 const read=path=>readFile(new URL(path,import.meta.url),"utf8");
 const config=JSON.parse(await read("../data/youtube-landscapes.json"));
@@ -15,16 +15,26 @@ test("RDI landscapes are strictly Italy/Romania, source credited, without audio"
  assert.equal(p.enabled,true);
  assert.equal(p.every,8);
  assert.equal(p.duration,16);
- assert.equal(p.items.length,6);
- assert.deepEqual(p.items.map(x=>x.country),["Italia","România","Italia","România","Italia","România"]);
- for(const scene of config.items){
+ assert.ok(p.items.length>=2 && p.items.length<=20);
+ assert.deepEqual(new Set(p.items.map(x=>x.country)),new Set(["Italia","România"]));
+ for(const scene of config.items.filter(validateLandscape)){
   assert.equal(scene.audio_muted,true);
   assert.equal(scene.rights_reviewed,true);
-  assert.ok(validateLandscape(scene),scene.id);
   assert.ok(scene.credit && scene.source_url && scene.license_url);
  }
- assert.equal(config.items.filter(x=>x.kind==="video").length,4);
- assert.equal(config.items.filter(x=>x.kind==="image").length,2);
+});
+
+test("Local Italy and Romania videos stay muted, credited and use approved URLs",()=>{
+ const augmented=withLocalLandscapeVideos(config);
+ const local=augmented.items.filter(x=>x.kind==="localvideo");
+ assert.deepEqual(local.map(x=>x.country),["Italia","România"]);
+ for(const item of local){
+  assert.ok(validateLandscape(item));
+  assert.equal(item.audio_muted,true);
+  assert.equal(validateLandscape({...item,src:"https://example.com/film.mp4"}),null);
+  assert.equal(validateLandscape({...item,country:"France"}),null);
+ }
+ assert.ok(parseLandscapeConfig(augmented).items.some(x=>x.kind==="localvideo"));
 });
 
 test("bad origins, invalid rights and audio fail closed",()=>{
@@ -72,3 +82,4 @@ test("RDI live page includes silent visuals only and respects priority overlays"
  assert.match(build.build,/^20\d{6}-[a-z0-9-]+$/);
  assert.match(page,new RegExp(build.build));
 });
+

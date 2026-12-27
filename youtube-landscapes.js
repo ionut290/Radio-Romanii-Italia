@@ -2,7 +2,7 @@
  * Silent visual source only. No impact on AzuraCast/FFmpeg audio.
  * Spot and Geopolitica always take priority over scenery.
  */
-import {parseLandscapeConfig,landscapeDue} from "./youtube-landscapes-core.mjs";
+import {parseLandscapeConfig,landscapeDue,withLocalLandscapeVideos} from "./youtube-landscapes-core.mjs?v=20261227-local-video-1";
 (()=>{
   "use strict";
   const stage=document.getElementById("stage");
@@ -88,7 +88,7 @@ import {parseLandscapeConfig,landscapeDue} from "./youtube-landscapes-core.mjs";
     poster.addEventListener("error",()=>{if(active&&ticket===generation)finish();},{once:true});
     poster.src=item.poster;
     view.append(poster);
-    if(item.kind==="video"){
+    if(item.kind==="video"||item.kind==="localvideo"){
       const video=document.createElement("video");
       video.autoplay=true;video.muted=true;video.defaultMuted=true;
       video.volume=0;video.loop=true;video.playsInline=true;
@@ -118,7 +118,7 @@ import {parseLandscapeConfig,landscapeDue} from "./youtube-landscapes-core.mjs";
       const response=await fetch("./data/youtube-landscapes.json?ts="+Date.now(),
           {cache:"no-store",signal:AbortSignal.timeout(6000)});
       if(!response.ok)throw Error("config "+response.status);
-      const updated=parseLandscapeConfig(await response.json());
+      const updated=parseLandscapeConfig(withLocalLandscapeVideos(await response.json()));
       const signature=updated.items.map(item=>item.id).join("|");
       if(signature!==configSignature){deck=[];configSignature=signature;}
       cfg=updated;
@@ -156,3 +156,4 @@ import {parseLandscapeConfig,landscapeDue} from "./youtube-landscapes-core.mjs";
     });
   }
 })();
+
