@@ -81,6 +81,7 @@ def _fetch_topic(category, query, lang, now, headers):
             continue
         found.append({
             "category": category,
+            "language": lang,
             "title": re.sub(r"\s+", " ", title)[:240],
             "url": link,
             "source": source[:90],
