@@ -1,19 +1,19 @@
 {
-  "news_updated_at": "2026-12-29T11:40:48.270660+00:00",
-  "editorial_updated_at": "2026-12-29T09:11:36.459952+01:00",
+  "news_updated_at": "2026-12-29T16:31:46.499279+00:00",
+  "editorial_updated_at": "2026-12-29T14:51:36.069593+01:00",
   "translations_updated_at": "2026-12-29T10:04:11.650125+00:00",
   "feed_total": 180,
   "feed_extended_400": 0,
   "feed_missing_body": 180,
   "feed_short_body": 0,
-  "editorial_total": 22,
-  "archived_editorials": 707,
+  "editorial_total": 25,
+  "archived_editorials": 710,
   "translation_records": 26,
   "pending_total": 125,
   "pending_filtered_out": 113,
   "editorial_verde": 0,
-  "editorial_galben": 39,
-  "editorial_rosu": 55,
+  "editorial_galben": 49,
+  "editorial_rosu": 46,
   "pending": [
     {
       "title": "66.000 de tone de petrol adus cu acte false în România. Fost director Oil Terminal, reținut de DIICOT - StiriDiaspora",
@@ -618,7 +618,592 @@
   ],
   "recent_news": [
     {
-      "title": "Haiti: UN deputy chief calls for peace, security and early recovery",
+      "title": "Reacția lui Ciolacu, după ce a fost acuzat de AUR de înaltă trădare la Parchetul General: „Este cea mai bună veste a finalului de an”",
+      "category": "Mondo",
+      "published": "2026-12-29T16:29:31+00:00",
+      "url": "https://hotnews.ro/reactia-lui-ciolacu-dupa-ce-a-fost-acuzat-de-aur-de-inalta-tradare-la-parchetul-general-este-cea-mai-buna-veste-a-finalului-de-an-2445044",
+      "source": "HotNews",
+      "status": "galben",
+      "words": 0
+    },
+    {
+      "title": "Tajani: 'A Cuba 1.500 italiani, non si registrano criticità per la loro sicurezza'",
+      "category": "Mondo",
+      "published": "2026-12-29T16:25:44+00:00",
+      "url": "https://www.ansa.it/sito/notizie/politica/2026/12/29/tajani-a-cuba-1.500-italiani-non-si-registrano-criticita-per-la-loro-sicurezza_c66a45e1-aa41-4fe6-8376-06f15c14a392.html",
+      "source": "ANSA",
+      "status": "galben",
+      "words": 0
+    },
+    {
+      "title": "Ranucci ai pm: 'Lavitola mi disse che Salvini mi faceva spiare'",
+      "category": "Mondo",
+      "published": "2026-12-29T16:24:37+00:00",
+      "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/29/ranucci-ai-pm-lavitola-mi-disse-che-salvini-mi-faceva-spiare_3b31e046-476c-4df6-b6f4-36cc3978e8ae.html",
+      "source": "ANSA",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Finanțare de 740 de milioane de lei pentru infrastructura Capitalei / Pasajele Lujerului, Obor, Victoriei și Podul Băneasa intră în consolidare seismică",
+      "category": "Mondo",
+      "published": "2026-12-29T16:22:39+00:00",
+      "url": "https://www.g4media.ro/finantare-de-740-de-milioane-de-lei-pentru-infrastructura-capitalei-pasajele-lujerului-obor-victoriei-si-podul-baneasa-intra-in-consolidare-seismica.html",
+      "source": "G4Media",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Zelenski mulțumește României pentru contribuția de 56 de milioane de euro",
+      "category": "România",
+      "published": "2026-12-29T16:22:17+00:00",
+      "url": "https://www.romania-actualitati.ro/stiri/romania/zelenski-multumeste-romaniei-pentru-contributia-de-56-de-milioane-de-euro-id239774.html",
+      "source": "Radio România Actualități",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "O companie de iluminat din Sibiu estimează afaceri de 4 milioane de lei în 2026 și vizează un milion de euro în 2027",
+      "category": "Mondo",
+      "published": "2026-12-29T16:22:05+00:00",
+      "url": "https://economedia.ro/o-companie-de-iluminat-din-sibiu-estimeaza-afaceri-de-4-milioane-de-lei-in-2026-si-vizeaza-un-milion-de-euro-in-2027.html",
+      "source": "Economedia",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Ce daune au provocat atacurile aeriene americane din Havana, conform imaginilor din satelit",
+      "category": "Mondo",
+      "published": "2026-12-29T16:21:02+00:00",
+      "url": "https://www.libertatea.ro/stiri/daunele-provocate-de-atacurile-aeriene-americane-din-havana-conform-imaginilor-din-satelit-j3e20nh",
+      "source": "Libertatea",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Ceremonia de închidere a programului de studii de licență II în limba engleză la Școala de Ofițeri 1 a Armatei.",
+      "category": "Educație",
+      "published": "2026-12-29T16:19:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZDNNNUxLUkpSSHRjTXlITXBLVFhuTFg3T2x0MUlfU2ZJOC13cUZBZ2FtVUJkV3VERENnWEtSRk5mWDJsQjV2c2pqblFERWJUMGZubndQX2FJdktUbEY2WG1YQlQtNUhJdndDWFhRcUx5OGZLV0R5bjFFUXN5YmNZSEkzNFE3TU92dEw0S2JIblgxV2wxVXpFejhfLWZOa2FsdzZyVDJCOHZMX3ZPQkFVVnY3R3o?oc=5",
+      "source": "Vietnam.vn",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Deficitul bugetar a coborât la 4,40% din PIB în 11 luni",
+      "category": "Mondo",
+      "published": "2026-12-29T16:18:04+00:00",
+      "url": "https://www.romania-actualitati.ro/stiri/economie/deficitul-bugetar-a-coborat-la-4-40-din-pib-in-11-luni-id239773.html",
+      "source": "Radio România Actualități",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Statul român s-a opus tranzacțiilor de 50 de milioane de euro dintre firmele lui Ștefan Vuza. ASF va analiza informațiile semnalate de StartupCafe",
+      "category": "Mondo",
+      "published": "2026-12-29T16:17:19+00:00",
+      "url": "https://hotnews.ro/statul-roman-s-a-opus-tranzactiilor-de-50-de-milioane-de-euro-dintre-firmele-lui-stefan-vuza-asf-va-analiza-informatiile-semnalate-de-startupcafe-2445011",
+      "source": "HotNews",
+      "status": "galben",
+      "words": 0
+    },
+    {
+      "title": "FOTO Creatorul celebrului „I ❤️ NY”, Milton Glaser, expus la Timișoara. Afișele unei legende a designului mondial, într-o expoziție dedicată artei grafice",
+      "category": "România",
+      "published": "2026-12-29T16:17:17+00:00",
+      "url": "https://www.g4media.ro/foto-creatorul-celebrului-i-%e2%9d%a4%ef%b8%8f-ny-milton-glaser-expus-la-timisoara-afisele-unei-legende-a-designului-mondial-intr-o-expozitie-dedicata-artei-grafice.html",
+      "source": "G4Media",
+      "status": "galben",
+      "words": 0
+    },
+    {
+      "title": "Introduzione della lingua coreana nell'esame nazionale di selezione degli studenti meritevoli delle scuole superiori per l'anno accademico 2026-2027.",
+      "category": "Educație",
+      "published": "2026-12-29T16:17:01+00:00",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQWnRXQzFFakhpVDMydVp4NVRfS25hZkRiOTNKWXFDNW5FZnREZDVZcFBpTU5IcDFscDk0TDRfZjZvVGdVbWNKWkdnN2dLdUoxRW9WMzhoaWx1cDZjaHlFYXo2WGlXajEyVld2anpobEZRcjJkdnpiMTNBT2NxbjEtcW8wZy1VZXdPOUctV1NEREFRTEhvTlNiQ3JTa0JMRkJRT3FJc1V0MEtFaTdUNGc?oc=5",
+      "source": "Vietnam.vn",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "FOTO Batman Edition, o mașină specială a modelului electric 001 dezvoltată de Zeekr în colaborare cu DC Comics",
+      "category": "Mondo",
+      "published": "2026-12-29T16:16:00+00:00",
+      "url": "https://www.profit.ro/povesti-cu-profit/auto-transporturi/foto-batman-edition-o-masina-speciala-a-modelului-electric-001-dezvoltata-de-zeekr-in-colaborare-cu-dc-comics-23099064?utm_source=Rss&utm_medium=Referral&utm_campaign=Cross",
+      "source": "Profit.ro",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Rusia cere NATO să se retragă la granițele din 1997 și invocă „o nouă arhitectură de securitate”",
+      "category": "Mondo",
+      "published": "2026-12-29T16:15:57+00:00",
+      "url": "https://www.digi24.ro/stiri/externe/rusia-cere-nato-sa-se-retraga-la-granitele-din-1997-si-invoca-o-noua-arhitectura-de-securitate-4099241",
+      "source": "Digi24",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Rival leaders manoeuvre for power as Libya unity talks falter",
+      "category": "Mondo",
+      "published": "2026-12-29T16:15:34+00:00",
+      "url": "https://www.aljazeera.com/news-analysis/2026/12/29/rival-leaders-manoeuvre-for-power-as-libya-unity-talks-falter?traffic_source=rss",
+      "source": "Al Jazeera English",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Șase semne legate de somn care ar putea indica o depresie mai greu de tratat",
+      "category": "Mondo",
+      "published": "2026-12-29T16:15:07+00:00",
+      "url": "https://hotnews.ro/sase-semne-legate-de-somn-care-ar-putea-indica-o-depresie-mai-greu-de-tratat-2444859",
+      "source": "HotNews",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "La scommessa di Riccardo, parrucchiere bolognese che a 50 anni conquista New York: “Ognuno di noi ha una chance”",
+      "category": "Mondo",
+      "published": "2026-12-29T16:14:45+00:00",
+      "url": "https://www.ilrestodelcarlino.it/bologna/economia/riccardo-lupini-parrucchiere-new-york-m3t6n2tb",
+      "source": "Il Resto del Carlino",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Bologna sostiene gli studenti, 1 milione di euro ai fuorisede contro il carovita: quali sono gli obiettivi",
+      "category": "Italia",
+      "published": "2026-12-29T16:13:01+00:00",
+      "url": "https://www.ilrestodelcarlino.it/bologna/cronaca/soldi-studenti-fuorisede-carovita-qxd3ybvz",
+      "source": "Il Resto del Carlino",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "FNGCIMM și Libra Bank au semnat primul acord operațional de finanțare a IMM-urilor prin credite garantate și granturi",
+      "category": "Mondo",
+      "published": "2026-12-29T16:12:10+00:00",
+      "url": "https://www.economica.net/fngcimm-si-libra-bank-au-semnat-primul-acord-operational-de-finantare-a-imm-urilor-prin-credite-garantate-si-granturi_1009188.html",
+      "source": "Economica.net",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Fostul viceministru rus al apărării, condamnat la 13 ani și jumătate de închisoare pentru corupție și spălare de bani / Amendă de peste 6 milioane de dolari / Timur Ivanov a fost adjunct al lui Șoigu",
+      "category": "Mondo",
+      "published": "2026-12-29T16:11:46+00:00",
+      "url": "https://www.g4media.ro/fostul-viceministru-rus-al-apararii-condamnat-la-13-ani-si-jumatate-de-inchisoare-pentru-coruptie-si-spalare-de-bani-amenda-de-peste-6-milioane-de-dolari-timur-ivanov-a-fost-adjunct-al-lui-soigu.html",
+      "source": "G4Media",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Un bărbat din Alba a vrut să-și testeze detectorul defect și spune că a găsit două tezaure antice. Ce vechime au monedele",
+      "category": "Mondo",
+      "published": "2026-12-29T16:11:32+00:00",
+      "url": "https://www.libertatea.ro/stiri/un-barbat-din-alba-a-vrut-sa-si-testeze-detectorul-defect-si-spune-ca-a-gasit-doua-tezaure-antice-ce-vechime-au-monedele-q8wkfdf",
+      "source": "Libertatea",
+      "status": "galben",
+      "words": 0
+    },
+    {
+      "title": "Il ciclone di Capodanno: vento, pioggia e poi arriva il freddo artico con la neve fin quasi in pianura",
+      "category": "Mondo",
+      "published": "2026-12-29T16:10:41+00:00",
+      "url": "https://www.today.it/meteo/previsioni-maltempo-capodanno-2027.html",
+      "source": "Today",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Parchetul General cere ca cei doi procurori din Constanța cu brățări de monitorizare să nu poată profesa",
+      "category": "România",
+      "published": "2026-12-29T16:08:31+00:00",
+      "url": "https://hotnews.ro/parchetul-general-cere-ca-cei-doi-procurori-din-constanta-cu-bratari-de-monitorizare-sa-nu-poata-profesa-2444997",
+      "source": "HotNews",
+      "status": "galben",
+      "words": 0
+    },
+    {
+      "title": "Nessuno vuole lo storico palazzo della Rai, gli studi dove è nata la tv italiana valeva 12 milioni",
+      "category": "Italia",
+      "published": "2026-12-29T16:01:26+00:00",
+      "url": "https://www.today.it/citta/rai-vende-palazzo-della-radio-torino.html",
+      "source": "Today",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Cybersecurity, quanto siamo vulnerabili agli attacchi informatici",
+      "category": "Securitate cibernetică",
+      "published": "2026-12-29T15:58:05+00:00",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPS1hDbDNoUFk2R1JWRmVQVzgzRUk1b3hMbFRGWm91eUJOQzJHWU9FNFF6Z1NzNnZnUXJibWh1QllNdnppVjZndFNscE16elVTMnNubWVvTHVTa3lGNXhKWHJybkdoUnlueHlTTnJ0bXBSNVZPaWxLbEFGNDZEMFVJc0pGZUtsTG15TFdBUEEwenZaZlN3ckttbUI1SWlBR0N5Q0NSUERtRFdhM2h5TVhaZHhEVkVBMTk5S2FzYmlCY2Z6QlYxRjRHTVJCXzM?oc=5",
+      "source": "Il Mattino di Foggia",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Un olimpic român cu patru medalii internaționale studiază la Cambridge, dar nu vrea să se întoarcă în țară: „Decât dacă aș fi deja milionar”",
+      "category": "România",
+      "published": "2026-12-29T15:55:02+00:00",
+      "url": "https://www.libertatea.ro/educatie/andrei-vila-olimpic-roman-cambridge-patru-medalii-internationale-sdk0lgd",
+      "source": "Libertatea",
+      "status": "galben",
+      "words": 0
+    },
+    {
+      "title": "Volodimir Zelenski l-a sunat pe Nicuşor Dan după ce Guvernul României a alocat încă 56 de milioane de euro pentru sprijinirea Ucrainei prin mecanismul PURL",
+      "category": "România",
+      "published": "2026-12-29T15:51:46+00:00",
+      "url": "https://www.libertatea.ro/stiri/volodimir-zelenski-l-a-sunat-pe-nicusor-dan-dupa-ce-guvernul-romaniei-a-alocat-inca-56-de-milioane-de-euro-pentru-sprijinirea-ucrainei-prin-mecanismul-purl-lkvfx22",
+      "source": "Libertatea",
+      "status": "galben",
+      "words": 0
+    },
+    {
+      "title": "Zelenski l-a sunat pe Nicuşor Dan. „Am mulțumit României pentru sprijin. Cu aceşti bani vom putea achiziţiona rachete interceptoare din America”",
+      "category": "România",
+      "published": "2026-12-29T15:50:40+00:00",
+      "url": "https://hotnews.ro/zelenski-l-a-sunat-pe-nicusor-dan-am-multumit-romaniei-pentru-sprijin-cu-acesti-bani-vom-putea-achizitiona-rachete-interceptoare-din-america-2444973",
+      "source": "HotNews",
+      "status": "galben",
+      "words": 0
+    },
+    {
+      "title": "Google, hacker rubano il codice di due modelli AI Gemini",
+      "category": "Inteligență artificială",
+      "published": "2026-12-29T15:48:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZXlsOGtJblZIMnJIYS02bnZsWm1qX3NnU2M0LV83ZGJiOGhVNTFla085UHlBa3FReXFvbDB1LTg1bEY4N2FZSmhLcFpyeXlmVTlkcHhKeF94bUhxaUF2R3NhZjJmTl9CUndWMzQzNkpmdnZZN1lEU1phOGctb2dUNlNkZDlQZkZPV053X1FIZEUxWnpxSmU3TG1IMWM1Tm90UXNJX2ZRVFJ5UQ?oc=5",
+      "source": "la Repubblica",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Ministrul Muncii: Transparenţa salarială se va aplica şi pe piaţa muncii din România / ”Va exista o plată egală între femei şi bărbaţi care fac o muncă egală”",
+      "category": "România",
+      "published": "2026-12-29T15:45:11+00:00",
+      "url": "https://www.g4media.ro/ministrul-muncii-transparenta-salariala-se-va-aplica-si-pe-piata-muncii-din-romania-va-exista-o-plata-egala-intre-femei-si-barbati-care-fac-o-munca-egala.html",
+      "source": "G4Media",
+      "status": "galben",
+      "words": 0
+    },
+    {
+      "title": "FOTO Zelenski mulțumește public României pentru banii de interceptoare americane: Așteptăm și rachete anti-balistice!",
+      "category": "România",
+      "published": "2026-12-29T15:43:00+00:00",
+      "url": "https://www.profit.ro/stiri/politic/foto-zelenski-multumeste-public-romaniei-pentru-banii-de-interceptoare-americane-asteptam-si-rachete-anti-balistice-23099267?utm_source=Rss&utm_medium=Referral&utm_campaign=Cross",
+      "source": "Profit.ro",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Armata României monitorizează permanent situația din regiunea Mării Negre",
+      "category": "România",
+      "published": "2026-12-29T15:40:51+00:00",
+      "url": "https://www.romania-actualitati.ro/stiri/romania/armata-romaniei-monitorizeaza-permanent-situatia-din-regiunea-marii-negre-id239772.html",
+      "source": "Radio România Actualități",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Val de alerte de dronă în România: S-a ajuns la zece în mai puțin de 24 de ore",
+      "category": "România",
+      "published": "2026-12-29T15:34:23+00:00",
+      "url": "https://www.digi24.ro/stiri/actualitate/val-de-alerte-de-drona-in-romania-s-a-ajuns-la-zece-in-mai-putin-de-24-de-ore-4099209",
+      "source": "Digi24",
+      "status": "galben",
+      "words": 0
+    },
+    {
+      "title": "Solar Orbiter: il sorvolo di Venere lo porta dove nessuna sonda aveva mai guardato il Sole",
+      "category": "Știință",
+      "published": "2026-12-29T15:32:23+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOU3ZnVnJSd3VKa1U0S0k0N19zTW1nTzJKRTRUb0F3VDEzd3cyTmo0OUlIdUVXdGJlTVRWanEwV2dRX2lEU2ItUVdJa25ubEtIMko4UXd0cTcxQXV2U0J1NVl0eHg2dEFjWjY1VC1rcC1hakZ2Sk9oblFDT2FiUlVmRGNFVUxESmZlWHdPYnRoT05xNEZJVi1CbUxTQ1RmLVR3WEZjOUpENVpVRnN6bkU3elhSUTJYdkNxb04yakd0TGMzQQ?oc=5",
+      "source": "Passione Astronomia",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Euroderby da record all’Unipol Hall: sold out storico nella sfida tra Virtus e Milano",
+      "category": "Italia",
+      "published": "2026-12-29T15:30:49+00:00",
+      "url": "https://www.ilrestodelcarlino.it/bologna/sport/virtus/euroderby-da-record-allunipol-hall-sold-out-storico-nella-sfida-tra-virtus-e-milano-77516888",
+      "source": "Il Resto del Carlino",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Gli hacker hanno rubato a Google il codice di due versioni di Gemini",
+      "category": "Inteligență artificială",
+      "published": "2026-12-29T15:28:44+00:00",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTk5YUTlmRFhDSUlKT0NXSEpJT3pESklCMV9zeENPa2JhR3AyeVU1cFFUQTB2enNsUmo1d0lKd0xieG41X0J6eEtOUEliX2tsQko1TEZ3bkRNZHdVWmJKa1ZBMFZCOVRGYTdYRnktVEN3WlFMUXJ0WERJYkhhU1B0X1B2VGRuYS0xVXY3RFVKVmxzMkttNmxNX0pVdVRnaGs?oc=5",
+      "source": "Il Sole 24 ORE",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "CJ Cluj a luat o decizie în privința fostei fabrici de pantofi Clujana, simbol al luxului în perioada comunistă. Instituția anunță o transformare radicală susținută de bani europeni",
+      "category": "România",
+      "published": "2026-12-29T15:28:22+00:00",
+      "url": "https://www.economica.net/cj-cluj-a-luat-o-decizie-in-privinta-fostei-fabrici-de-pantofi-clujana-simbol-al-luxului-in-perioada-comunista-institutia-anunta-o-transformare-radicala-sustinuta-de-bani-europeni_1009171.html",
+      "source": "Economica.net",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "EXCLUSIV | Procurorul general Cristina Chiriac mărește din pix lefurile procurorilor cu 2% pe zi din salariul brut, retroactiv pentru perioada 2018-2022. Invocă „supremația dreptului Uniunii Europene” (DOCUMENT)",
+      "category": "România",
+      "published": "2026-12-29T15:27:07+00:00",
+      "url": "https://www.g4media.ro/procurorul-general-cristina-chiriac-mareste-din-pix-lefurile-procurorilor-cu-2-pe-zi-din-salariul-brut-retroactiv-pentru-perioada-2018-2022-invoca-suprematia-dreptului-uniunii-europene.html",
+      "source": "G4Media",
+      "status": "galben",
+      "words": 0
+    },
+    {
+      "title": "L'IA ha scoperto qualcosa di inquietante in una foto della NASA del 1968: quel puntino è (forse) la prima esplosione nucleare vista dallo spazio",
+      "category": "Știință",
+      "published": "2026-12-29T15:24:09+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxQYjlqMHpsTjlaYmhkMjdaQnVyeERrRkNxSFZBUHpacDNWQ2cyRXY1Vmgxc2xfOTE1YzFuWXA4MjV6VEZjbXhrRWEtdUVKWGNsd240WGdnZ05mQlpqVHdWZkFRQ1FQaEtSSlhuclNQY01YSlJaR2FjWkRxVUVmNUxWMkFRX2Z0TVNqcG15VWRVUERaalZERWhWMlV4Y1ZXVGcyM1Y2LUdSWWhUcXhRVV95emhPb2dMQWdMNWd0ZGlLUEVlcEFEOXUwWU52a2hFQXk5V0ZGMi1RZ1prMUN2SjJWc01VUHhoNjFaNlVJMDBCajBEdXpqX0F6d3VHMThxZ3NPM2NwWm9panBlRGs2QUxFeGZlUndUUXZUSG9OcUJldHJVQQ?oc=5",
+      "source": "greenMe",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "USA/Cuba: dichiarazione dell’Alto Rappresentante dell’Unione Europea - Ministero degli Affari Esteri e della Cooperazione Internazionale",
+      "category": "Istituzioni",
+      "published": "2026-12-29T15:19:09+00:00",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNZ2lVd0dubnRZTkE5eEY3LXBCd25hak1GU0h2MDRmZ3dzaGFqWG13bS1PeUYza1VtRHFoeEw4XzBMSzdmUWNhdnF4My1NZmppYjRja0xlSERhdm1MeXd4c0dGbXBEMWp4bC01dGxRY0c3LXRYcHlaSUZFZlNfREtraWNWY3NTNDRMUk5mMjNMSW1QcXItODdLNUdtS3RVVjROS1JkdWstZ0pHb3R2cmZlQU5xMTBzVGNIQS05T2t0LW1EVEg3YnZ6QnVJZWxVcXFWdkVLRg?oc=5",
+      "source": "Ministero degli Esteri",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Missione umanitaria della Farnesina. Conclusa la tappa in Etiopia, la missione prosegue in Sudan - Ministero degli Affari Esteri e della Cooperazione Internazionale",
+      "category": "Istituzioni",
+      "published": "2026-12-29T15:15:55+00:00",
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOLWR2bGtGdExqSmJJWENaanQyYVZXUXJfX1dfWTd4Z1FJOEprb28tT1M0b3NjVUpMWlVlSUJiYlRYV2t5eVRCZGxnZnVxLU02cWM3UjhHa1FBMWMxbDhBdzJFNUFKSGFhV20yRDVzdjRyelZEZ1E3cjhnWl8yYUtoU241WFFteGdLY3FuLWdLUnNldno2TUMzRlNHVlBkQklheTJpT1NERzhYNEdfLXk1WVVqSDVkZnZSa3NZbk5ZUi1mNWZZXzl6UzZ2VjJybDNyeVFxX1hpdWVZWHVPNkd0VjBUbUFlUHRBQVNHR1RHNWJtMUY2d2RKUzZUQQ?oc=5",
+      "source": "Ministero degli Esteri",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Președintele Nicușor Dan a promulgat bugetul de stat pe anul 2027",
+      "category": "România",
+      "published": "2026-12-29T15:15:30+00:00",
+      "url": "https://www.g4media.ro/presedintele-nicusor-dan-a-promulgat-bugetul-de-stat-pe-anul-2027.html",
+      "source": "G4Media",
+      "status": "galben",
+      "words": 0
+    },
+    {
+      "title": "Președintele Nicușor Dan a promulgat Legea bugetului de stat pe anul 2027",
+      "category": "România",
+      "published": "2026-12-29T15:11:10+00:00",
+      "url": "https://www.digi24.ro/stiri/presedintele-nicusor-dan-a-promulgat-legea-bugetului-de-stat-pe-anul-2027-4099175",
+      "source": "Digi24",
+      "status": "galben",
+      "words": 0
+    },
+    {
+      "title": "Rimini, la sfida della sostenibilità",
+      "category": "Mediu și climă",
+      "published": "2026-12-29T15:08:39+00:00",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5qeDJPU096Y1EyY3hLNk5WVlh4ZEhsUFBZY09EV2I1Z0hrdjNOdjVpNjE3VG5FR19IN1BvSW5ELTZsOGN3ZmswMzNFanhGakdIOE9KSUVKaEZrcWFBV2x2LVJxeW5wUWc1UDJ1Sw?oc=5",
+      "source": "Il Ponte",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Google rivela il furto di codice di Gemini 4 da un ambiente di test cloud",
+      "category": "Inteligență artificială",
+      "published": "2026-12-29T15:07:04+00:00",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPV3hZRDdvSUVxeFVZaUNtSTlkdEJiaDk1UHc5azZFa3QtVFoyNDdONHFMQ1RyOHNyaGp5WjBnYUxvYlF2eEMtNHNaSjgxbE9LRlpjeFJqOXRBa3lPQkV1TEhDN0wzSG9yV1dGdURPYlFEZlNKdTlqWVQxTGZVZ3dERXVYM0ZFRE5rYWs2QUg0cUU0emNRbnlJ?oc=5",
+      "source": "Unite.AI",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "MApN avertizează asupra intensificării atacurilor cu drone în apropierea României. 10 misiuni de poliție aeriană și 13 mesaje RO-Alert în patru zile",
+      "category": "România",
+      "published": "2026-12-29T15:07:04+00:00",
+      "url": "https://hotnews.ro/mapn-avertizeaza-asupra-intensificarii-atacurilor-cu-drone-in-apropierea-romaniei-10-misiuni-de-politie-aeriana-si-13-alerte-ro-alert-in-patru-zile-2444921",
+      "source": "HotNews",
+      "status": "galben",
+      "words": 0
+    },
+    {
+      "title": "Zelenski l-a sunat pe Nicușor Dan după ajutorul de 56 de milioane de euro: „Aşteptăm livrări de rachete antibalistice din România”",
+      "category": "România",
+      "published": "2026-12-29T15:02:17+00:00",
+      "url": "https://www.digi24.ro/stiri/actualitate/zelenski-l-a-sunat-pe-nicusor-dan-dupa-ajutorul-de-56-de-milioane-de-euro-asteptam-livrari-de-rachete-antibalistice-din-romania-4099153",
+      "source": "Digi24",
+      "status": "galben",
+      "words": 0
+    },
+    {
+      "title": "CCR a respins sesizarea AUR pe Legea bugetului de stat pentru 2027, iar Nicușor Dan a promulgat legea",
+      "category": "România",
+      "published": "2026-12-29T15:00:46+00:00",
+      "url": "https://www.libertatea.ro/stiri/ccr-decizie-sesizare-aur-legea-bugetului-de-stat-2027-guvern-niculescu-txz0w2y",
+      "source": "Libertatea",
+      "status": "galben",
+      "words": 0
+    },
+    {
+      "title": "Come un’azienda italiana vuole portare agenti IA sicuri nelle imprese",
+      "category": "Inteligență artificială",
+      "published": "2026-12-29T14:43:37+00:00",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOZy02Y1laOFRDT0ZMaFkwZUp5VnhNaDdOYzF2REQzN2VQRWZSU25Oa29DSTA1YmpXS0JXdEk2MkhSTHFQYnAyQjdNNWs3N2pCcGlnUXdiaERmRExNNXFiQ29DRmVVd3VadXQxYlZpQTAyc1hsQUp6cDBHN00xRzh6ODdqdw?oc=5",
+      "source": "Forbes Italia",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Australia-UE, Farrell promette prezzi più bassi",
+      "category": "Economie și consumatori",
+      "published": "2026-12-29T14:34:34+00:00",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOWTNFbWNldjdZMjNDS2dqbnpXLV91NU9pYUpTdE83SzdTQ3lqUVBZNmRPNEZqaERGaTFlVmc0bEtIbEhRZFBsZHNHVEc1anRVQjROcnNBNHJXOGpaS1E2UWRma0tBQm00WUZROWRGZHRpdGdidFUxdmN4QVB0ZlI0bTNvdTJWQQ?oc=5",
+      "source": "Allora! Italian Australian News",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Alexandra Ușurelu revine la Teatrul Național București cu un nou concert, \"Cântări Curate\"",
+      "category": "Muzică",
+      "published": "2026-12-29T14:15:27+00:00",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQMC1ZZ2lfNHBZaGtuSkdmX0dYUEJnbzRMYkQ2MEw1dFp3MmhNaHhtdzVkVTJBOGlmendXYi05aEU0enFOX18xc0otYXIyNmp3WC15UjVIazB0bTQ3X1U1VUhIWjhpeUxlOUk3WTJSdUJTajRwRXBCMUNIUWtEM3hQMQ?oc=5",
+      "source": "InfoMusic",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "L’IA sviluppa altra IA e accelera l’innovazione! Il caso Anthropic e le conseguenze per l’industria",
+      "category": "Inteligență artificială",
+      "published": "2026-12-29T14:15:15+00:00",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdUhhY1A5NUlONU5sYTNZV1BYS2F5c1RwYmpBZEFvV0M4bFlkM2VaZ2lPZVVrS2R5c1lYTUtrdmpRYndpc2w2dHpnNzdyM0x3WWo0al80YmxrR3NhVDBtS1Y3TUl2aDVZVHltSGZKSC1ab1ZVLWRtTjFJYzB4ckRiZUo2RjV0TWV1aGpybDZsTXRpck9QRF9XRVVjZnctVGRvWlpleEJ5U3FhMGp6MUR0N0FB?oc=5",
+      "source": "Industria Italiana",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Architetti: è morto Piero Castiglioni, protagonista del design italiano",
+      "category": "Italia",
+      "published": "2026-12-29T14:11:00+00:00",
+      "url": "https://www.ilsole24ore.com/art/architetti-e-morto-piero-castiglioni-protagonista-design-italiano-AJtd0tzC",
+      "source": "Il Sole 24 Ore",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "The Aeon Pro is an elite controller for the gamer who has everything else",
+      "category": "Tehnologie",
+      "published": "2026-12-29T14:00:00+00:00",
+      "url": "https://www.theverge.com/tech/1059344/steelseries-aeon-pro-xbox-pc-controller-review",
+      "source": "The Verge",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "A new app tries to redefine your relationship with phone calls",
+      "category": "Tehnologie",
+      "published": "2026-12-29T14:00:00+00:00",
+      "url": "https://www.theverge.com/tech/1062735/catch-app-phone-calls-clicks",
+      "source": "The Verge",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "PlayStation has been training AI on your personal data for months",
+      "category": "Tehnologie",
+      "published": "2026-12-29T13:57:14+00:00",
+      "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+      "source": "The Verge",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Fino a 500 euro senza ISEE, nuovo bonus strumenti musicali per gli studenti dei licei musicali e dei conservatori nel 2027",
+      "category": "Educație",
+      "published": "2026-12-29T13:42:28+00:00",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPa2I3bTZ6UkQ3OXdEYnhTSjQ5aW85a1BSaDV0MmNNc1VscTNFcXBJSzRSbGZIOWk4XzdSVzNPcFNNNEJvQ0libUJCdTN3VkJZemRDVzU4Qy1FYWZDNXlib3RIV1ptRjg3MzRtYWNLVUtsTkU4NDVvc1ZXOEx2Zms4WXhZUC1lOXRVVlNieDRtWU0yY0QyUG5mYXZOTnBCMDZpRk14ZHFvRE1mYWRHekJtZmxDYlkyMEtTUzA3Zks2LTV4VE82MmhxTy04QzZ5b1Z0TnpDUHZjYXdVTDJBaDZVc2FGS1BUb3dT?oc=5",
+      "source": "Orizzonte Scuola Notizie",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Robotica și tehnologiile medicale, printre cele patru direcții de cercetare de la Clujana",
+      "category": "Robotică",
+      "published": "2026-12-29T13:28:03+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPTUYyeFlERzBuc1k0R2ppakdsRWU3YzVORVkwR1hBYjRfMm5qZldCZWhoQ0NaaXE0bGpPWDZsQUhneFlWNnFXZjNRTUdvaGpOSnJ2RmtBNzd3RjhpMmduaFVIdXdEZEVQdFQ2VDFMWEpCSHFjb1MwbjRDTGNwNWctN1R3dE9RZDlJTFU4NkEwTmViMnktZk9KTU01a3FQeGtVYmxMMHo4ckJzN1E?oc=5",
+      "source": "Media9",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Spari in periferia a Roma, un morto e un ferito",
+      "category": "Italia",
+      "published": "2026-12-29T13:06:34+00:00",
+      "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/29/spari-in-periferia-a-roma-un-morto-e-un-ferito_4a3f4384-22d5-41c8-854f-d400fbb46e65.html",
+      "source": "ANSA",
+      "status": "galben",
+      "words": 0
+    },
+    {
+      "title": "Claude’s office suite is a logical step toward workplace slopification",
+      "category": "Tehnologie",
+      "published": "2026-12-29T13:00:00+00:00",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+      "source": "The Verge",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "A guide to Congress’ big plans for Big Tech",
+      "category": "Tehnologie",
+      "published": "2026-12-29T13:00:00+00:00",
+      "url": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
+      "source": "The Verge",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Mercato software 2027: l’AI spinge le acquisizioni",
+      "category": "Inteligență artificială",
+      "published": "2026-12-29T12:59:35+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPUHAyMENORGNyNkMtVFBsS0hxY2FVX3FRaWRYRDJLcy1VY1d3SV9yLTBraTB2ZmI5ZWdvSjZlMjFqN1NJVUFZQkNRYWI1ZFY3WTlKeW54QUlLbkIzZ2dJTGQ3ekNPVVlnM0JONlZCTTFfYVZnUlVzemQ4OFRSYnhoZk00VlUwYlpJd0E?oc=5",
+      "source": "Data Manager Online",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Prime Video: tutte le nuove uscite di gennaio 2027",
+      "category": "Cinema și seriale",
+      "published": "2026-12-29T12:57:38+00:00",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9ycklYSnJoQVVfenczQUhEcU9Yc1BJTUFiQndCNmVrYUQ4ZDR1ZTRQUnA1VnpvamljM1l4a1JaT082SDFKdXZCc2NLZ1pvY1kwSnAzaTBwamV6YkJOZUVLRElxS0w3OGg2WFppLWk1WDhHNnlsQW9va09XVQ?oc=5",
+      "source": "Lost in Cinema",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Mircea Cărtărescu vine la Constanța. Întâlnire-eveniment cu cititorii, la Biblioteca Județeană",
+      "category": "Cultură și cărți",
+      "published": "2026-12-29T12:41:37+00:00",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNYUdCWVJmRHNCbG53X2tLWlctdmg2eFNaSjQtaUUtWlJUNXF4ckhWZjU2VzlxOF9ObDB1RVVuREFsX1U1a0dkTVNWRjhhY2tVQ2pKaDMzdzZ1UGMwd1NnaUYyY2lyTUFSblBYRUk0MWxpSnhfdVR2SWpWWjVCbHo0MVpieGVxMFJfYnhRNkhpQVc1eXdxUkFZNy1CbGlXM0cxMzBtRkJacFdsT2xieXVSMFMzSUtqR0lGYVZxNzV4NTlhX3ZqeElIbEh5ZXVzcDNjZHNNSG9NT2hJX2FU?oc=5",
+      "source": "CugetLiber.ro",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Security Council LIVE: US attack on Cuba",
+      "category": "Istituzioni",
+      "published": "2026-12-29T12:00:00+00:00",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169085",
+      "source": "ONU",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Haitians want ‘future with hope’: UN deputy chief",
       "category": "Istituzioni",
       "published": "2026-12-29T12:00:00+00:00",
       "url": "https://news.un.org/feed/view/en/story/2026/12/1169084",
@@ -627,70 +1212,43 @@
       "words": 0
     },
     {
-      "title": "Trecerea cu bacul la Isaccea, întreruptă din cauza atacurilor ruseşti",
-      "category": "Mondo",
-      "published": "2026-12-29T11:39:36+00:00",
-      "url": "https://www.romania-actualitati.ro/stiri/trecerea-cu-bacul-la-isaccea-intrerupta-din-cauza-atacurilor-rusesti-id239755.html",
-      "source": "Radio România Actualități",
+      "title": "The movies we couldn’t stop talking about in 2026",
+      "category": "Tehnologie",
+      "published": "2026-12-29T12:00:00+00:00",
+      "url": "https://www.theverge.com/entertainment/1055966/2026-movies-best-most-important",
+      "source": "The Verge",
       "status": "roșu",
       "words": 0
     },
     {
-      "title": "Cod rutier – Lege pentru trotinetele electrice. Ce e interzis, ce e obligatoriu (proiect)",
-      "category": "Mondo",
-      "published": "2026-12-29T11:39:13+00:00",
-      "url": "https://www.economica.net/cod-rutier-lege-pentru-trotinetele-electrice-ce-e-interzis-ce-e-obligatoriu-proiect_1009021.html",
-      "source": "Economica.net",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Permis obligatoriu și RCA pentru trotinetele electrice de mare putere: Ce prevede proiectul de lege",
-      "category": "Mondo",
-      "published": "2026-12-29T11:36:27+00:00",
-      "url": "https://www.digi24.ro/stiri/permis-obligatoriu-si-rca-pentru-trotinetele-electrice-de-mare-putere-ce-prevede-proiectul-de-lege-4098757",
-      "source": "Digi24",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "„V-ați îngrășat ca un porc și nu v-au tăiat”. George Simion, derapaj la adresa unui deputat PSD, în plenul Camerei Deputaților",
-      "category": "Mondo",
-      "published": "2026-12-29T11:34:46+00:00",
-      "url": "https://adevarul.ro/politica/v-ati-ingrasat-ca-un-porc-si-nu-v-au-taiat-2582523.html",
-      "source": "Adevărul",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Cel mai mare cont din Pilonul II de pensii a depăşit 4 milioane de lei",
-      "category": "Mondo",
-      "published": "2026-12-29T11:33:42+00:00",
-      "url": "https://hotnews.ro/cel-mai-mare-cont-din-pilonul-ii-de-pensii-a-depasit-4-milioane-de-lei-2444731",
-      "source": "HotNews",
+      "title": "În Italia intră în vigoare interdicția UE privind monacolinele din orez roșu fermentat",
+      "category": "Diaspora",
+      "published": "2026-12-29T11:45:32+00:00",
+      "url": "https://www.gazetaromaneasca.com/integrare/italia/italia-ue-monacoline-orez-rosu-fermentat-interdictie-29-decembrie-2026/",
+      "source": "Gazeta Românească",
       "status": "galben",
       "words": 0
     },
     {
-      "title": "Capodanno da 500 milioni di euro tra mare, montagna e città d’arte: quanto si spende e cosa vedere",
-      "category": "Mondo",
-      "published": "2026-12-29T11:33:28+00:00",
-      "url": "https://www.ilrestodelcarlino.it/emilia-romagna/cosa-fare/capodanno-mare-montagna-quanto-si-spende-whvvim74",
-      "source": "Il Resto del Carlino",
-      "status": "roșu",
+      "title": "INPS anunță date diferite pentru plata pensiilor din ianuarie la poștă și la bancă",
+      "category": "Diaspora",
+      "published": "2026-12-29T11:45:23+00:00",
+      "url": "https://www.gazetaromaneasca.com/integrare/italia/inps-italia-calendar-pensii-ianuarie-2027-posta-banca-4-5/",
+      "source": "Gazeta Românească",
+      "status": "galben",
       "words": 0
     },
     {
-      "title": "Ce prevede legea care modifică regulile de ridesharing și care a pornit scandalul dintre George Simion și deputatul Adrian Solomon",
-      "category": "Mondo",
-      "published": "2026-12-29T11:33:16+00:00",
-      "url": "https://www.digi24.ro/stiri/actualitate/politica/ce-prevede-legea-care-modifica-regulile-de-ridesharing-si-care-a-pornit-scandalul-dintre-george-simion-si-deputatul-adrian-solomon-4098743",
-      "source": "Digi24",
-      "status": "roșu",
+      "title": "Italia aplică amenzi de circa 218 milioane de euro în dosarul cablurilor de cupru",
+      "category": "Diaspora",
+      "published": "2026-12-29T11:45:12+00:00",
+      "url": "https://www.gazetaromaneasca.com/observator/actualitate/italia-agcm-cabluri-cupru-joasa-tensiune-amenzi-218-milioane/",
+      "source": "Gazeta Românească",
+      "status": "galben",
       "words": 0
     },
     {
-      "title": "Cartea de identitate pe hârtie, prelungită până la sfârșitul lui 2027. Dar pentru SPID nu mai este valabilă: ce trebuie să facă străinii",
+      "title": "Buletinul italian pe hârtie, prelungit până la sfârșitul lui 2027. Dar pentru SPID nu mai este bun: ce trebuie să facă românii",
       "category": "Diaspora",
       "published": "2026-12-29T11:32:51+00:00",
       "url": "https://www.gazetaromaneasca.com/integrare/italia/cartea-de-identitate-pe-hartie-prelungita-pana-la-sfarsitul-lui-2027-dar-pentru-spid-nu-mai-este-valabila-ce-trebuie-sa-faca-strainii/",
@@ -699,119 +1257,11 @@
       "words": 0
     },
     {
-      "title": "Lactate românești în marile lanțuri de magazine din afara țării. Artesana se pregătește să-și pună brandul pe rafturile străinilor și vizează afaceri de peste 100 milioane de lei",
-      "category": "Mondo",
-      "published": "2026-12-29T11:31:46+00:00",
-      "url": "https://www.economica.net/lactate-romanesti-in-marile-lanturi-de-magazine-din-afara-tarii-artesana-se-pregateste-sa-si-puna-brandul-pe-rafturile-strainilor-si-vizeaza-afaceri-de-peste-100-milioane-de-lei1009013_1009013.html",
-      "source": "Economica.net",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Attacco Usa a Cuba, Pechino: 'A rischio la pace nei Caraibi e in tutta l'America Latina'. Mosca: 'Manteniamo il dialogo' - IL LIVEBLOG",
-      "category": "Mondo",
-      "published": "2026-12-29T11:31:26+00:00",
-      "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/29/attacco-usa-a-cuba-pechino-a-rischio-la-pace-nei-caraibi-e-in-tutta-lamerica_7f63c098-bd66-4184-93f7-65ab48b68f13.html",
-      "source": "ANSA",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Bilanț ANOFM: 130.034 de români s-au angajat în primele 11 luni / Unde au fost cele mai multe angajări",
-      "category": "Mondo",
-      "published": "2026-12-29T11:30:54+00:00",
-      "url": "https://economedia.ro/bilant-anofm-130-034-de-romani-s-au-angajat-in-primele-11-luni-unde-au-fost-cele-mai-multe-angajari.html",
-      "source": "Economedia",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Lago di Garda, tornano i collegamenti speciali per le festività",
-      "category": "Mondo",
-      "published": "2026-12-29T11:30:00+00:00",
-      "url": "https://www.today.it/speciale/navigazione-laghi/collegamenti-festivita-natale.html",
-      "source": "Today",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Finlanda va cumpăra un sistem radar antidrone de 80 de milioane de euro",
-      "category": "Mondo",
-      "published": "2026-12-29T11:29:30+00:00",
-      "url": "https://www.g4media.ro/finlanda-va-cumpara-un-sistem-radar-antidrone-de-80-de-milioane-de-euro.html",
-      "source": "G4Media",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Thousands protest worldwide against US strikes on Cuba",
-      "category": "Mondo",
-      "published": "2026-12-29T11:29:02+00:00",
-      "url": "https://www.france24.com/en/video/20261229-thousands-protest-worldwide-against-us-strikes-on-cuba",
-      "source": "France 24",
-      "status": "roșu",
-      "words": 0
-    },
-    {
       "title": "Crescută în Italia, departe de tată și de frați, Mariana a ajuns să compună piese pentru Jennifer Lopez. Acum vrea să cânte la Eurovision pentru țara natală - Rotalianul – Revista românului din Italia",
       "category": "Diaspora",
       "published": "2026-12-29T11:28:54+00:00",
       "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQYjlsRmw1T2FwWEtEZURiallOQVJuWFVpZ1B4czV3cXdwVVpZeWVfSGNzWDFaTE9LYXVXcmVGdFJqdDJGTEowM3F0WVlNM0JXSzdjMHQ2dlZobm55QVlWcWNyN041ejhEOUNrNHFhdFFUOGJDcFlpcmI2RXJWdGtqaG0yZEpyZnhWUmZUVjF2UEx0V3ZvSUZxcmVWTm12MmQwc3hRQmpLZURYZXBCY2ZQS1A2dU9RQ2ZVNWxRRjdweVVQdk1zek0tNEZ6Y2Z2VjRZZkJXVlNFMG56MGlCdHZ0Q1lFYWRHc2E1Tmo1OHdpeHo0b19xSVlENVJCZHFEZDR6ZUd5RGc4cEM?oc=5",
       "source": "Rotalianul – Revista românului din Italia",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Ucraina e Russia annunciano uno scambio di 700 prigionieri questa settimana",
-      "category": "Mondo",
-      "published": "2026-12-29T11:28:51+00:00",
-      "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/29/ucraina-e-russia-annunciano-uno-scambio-di-700-prigionieri-questa-settimana_fb4a7756-2f86-4c2e-bdc3-87de1b9b99d5.html",
-      "source": "ANSA",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Putin admits 'responsibility' for missile entering Finland",
-      "category": "Mondo",
-      "published": "2026-12-29T11:28:48+00:00",
-      "url": "https://www.france24.com/en/video/20261229-putin-admits-responsibility-for-missile-entering-finland",
-      "source": "France 24",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Bebe Vio scrive per l'ANSA: 'L'anno che vorrei? Imparare a correre e una visita di Mattarella...'",
-      "category": "Mondo",
-      "published": "2026-12-29T11:27:54+00:00",
-      "url": "https://www.ansa.it/sito/notizie/sport/2026/12/29/bebe-vio-scrive-per-lansa-lanno-che-vorrei-imparare-a-correre_ce46b7c7-f059-408c-bd45-d344d2b5594d.html",
-      "source": "ANSA",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Șeful Agenției pentru Pescuit și Acvacultură, Costel Marius Petre, este cercetat penal pentru că a folosit o diplomă falsă ca să obțină postul. Era numit în funcție de o săptămână",
-      "category": "România",
-      "published": "2026-12-29T11:27:31+00:00",
-      "url": "https://www.g4media.ro/seful-agentiei-pentru-pescuit-si-acvacultura-costel-marius-petre-este-cercetat-penal-pentru-ca-a-folosit-o-diploma-falsa-ca-sa-obtina-postul.html",
-      "source": "G4Media",
-      "status": "galben",
-      "words": 0
-    },
-    {
-      "title": "Proiectul privind Ziua Naţională de Comemorare a Victimelor Legionarilor nu a putut fi adoptat. USR acuză AUR că și-a retras cartelele",
-      "category": "Mondo",
-      "published": "2026-12-29T11:25:40+00:00",
-      "url": "https://www.digi24.ro/stiri/actualitate/politica/proiectul-privind-ziua-nationala-de-comemorare-a-victimelor-legionarilor-nu-a-putut-fi-adoptat-usr-acuza-aur-ca-si-a-retras-cartelele-4098737",
-      "source": "Digi24",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Simion, derapaj în Parlament: „V-aţi îngrăşat ca un porc și de Crăciun văd că nu v-am tăiat\". Replica lui Solomon, vizat de atac",
-      "category": "Mondo",
-      "published": "2026-12-29T11:24:03+00:00",
-      "url": "https://www.digi24.ro/stiri/actualitate/politica/simion-derapaj-in-parlament-v-ati-ingrasat-ca-un-porc-si-de-craciun-vad-ca-nu-v-am-taiat-replica-lui-solomon-vizat-de-atac-4098719",
-      "source": "Digi24",
       "status": "roșu",
       "words": 0
     },
@@ -825,48 +1275,12 @@
       "words": 0
     },
     {
-      "title": "România ocupă locul 47 în lume la sport, într-o ierarhie alcătuită după alte criterii decât medaliile obținute",
-      "category": "România",
-      "published": "2026-12-29T11:14:01+00:00",
-      "url": "https://adevarul.ro/sport/romania-ocupa-locul-47-in-lume-la-sport-intr-o-2582516.html",
-      "source": "Adevărul",
-      "status": "roșu",
-      "words": 0
-    },
-    {
       "title": "Anthropic removes Claude feature that silently scanned your devices",
       "category": "Tehnologie",
       "published": "2026-12-29T11:11:29+00:00",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
       "source": "The Verge",
       "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Pro TV aduce un nou format internațional în România. Cum va fi emisiunea „Marea Scotoceală”",
-      "category": "România",
-      "published": "2026-12-29T11:06:19+00:00",
-      "url": "https://hotnews.ro/pro-tv-aduce-un-nou-format-international-in-romania-ce-provocare-ii-asteapta-pe-romanii-care-se-inscriu-2444701",
-      "source": "HotNews",
-      "status": "galben",
-      "words": 0
-    },
-    {
-      "title": "Spari in periferia a Roma, un morto e un ferito",
-      "category": "Italia",
-      "published": "2026-12-29T11:03:24+00:00",
-      "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/29/spari-in-periferia-a-roma-un-morto-e-un-ferito_4a3f4384-22d5-41c8-854f-d400fbb46e65.html",
-      "source": "ANSA",
-      "status": "galben",
-      "words": 0
-    },
-    {
-      "title": "Efecte ale unei investigații de presă: Lege schimbată la final de decembrie, care privește Uber și Bolt. Peste 100.000 de români au ecusoane Bolt sau Uber în România",
-      "category": "România",
-      "published": "2026-12-29T11:02:48+00:00",
-      "url": "https://hotnews.ro/efecte-ale-unei-investigatii-de-presa-lege-schimbata-la-final-de-decembrie-care-priveste-uber-si-bolt-peste-100-000-de-romani-au-ecusoane-bolt-sau-uber-in-romania-2444695",
-      "source": "HotNews",
-      "status": "galben",
       "words": 0
     },
     {
@@ -885,15 +1299,6 @@
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPWVVlWVM4enVmRktSYjNKX195VEpOendjQlZzcjRBZ0VseE1ibm9ianlCd2JYVGVSS3M1TDcwNGFuSS00WVN1S2p3OXR4MkxOMlRDSFVvMkhUR0EyMUR5YnBpR1k1OVB4MzVCQi0tLXJKUzJYLUZDa0k3V2hLUFFoV2t4UmFxczhlYVBaQnlSUXZ2Qm5nX0w1ejRUMGM?oc=5",
       "source": "Startmag",
       "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "VIDEO: Bianca Andreescu, mesaj în limba română: Va juca în premieră la Transylvania Open de la Cluj-Napoca",
-      "category": "România",
-      "published": "2026-12-29T10:51:49+00:00",
-      "url": "https://www.g4media.ro/video-bianca-andreescu-mesaj-in-limba-romana-va-juca-in-premiera-la-wta-transylvania-open-de-la-cluj-napoca.html",
-      "source": "G4Media",
-      "status": "galben",
       "words": 0
     },
     {
@@ -924,37 +1329,10 @@
       "words": 0
     },
     {
-      "title": "Manelistul Jean de la Craiova, chemat astăzi la ANAF, în cadrul operațiunii de verificare a veniturilor artiștilor",
-      "category": "România",
-      "published": "2026-12-29T10:33:35+00:00",
-      "url": "https://economedia.ro/manelistul-jean-de-la-craiova-chemat-astazi-la-anaf-in-cadrul-operatiunii-de-verificare-a-veniturilor-artistilor.html",
-      "source": "Economedia",
-      "status": "roșu",
-      "words": 0
-    },
-    {
       "title": "Informativa del Ministro Tajani al Senato sulla situazione a Cuba - Ministero degli Affari Esteri e della Cooperazione Internazionale",
       "category": "Istituzioni",
-      "published": "2026-12-29T10:28:50+00:00",
+      "published": "2026-12-29T10:35:45+00:00",
       "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQaFJWeGczVXhXR3REUGd5YTBxcG1vVnZBY0tMMmdFeXJIbURxZ0QwaGN1UXBwdXNMaGcwOGxBUk42VGZWRjVNZjZxZ1B2VFVQSW8xY2t6T1Q1bzBEYml5cko2YktQenlXSC1SR2hndURzbE5nVFRhTFNBUkRhRFJ5S3M2R2d6MmtMclhaZ3VGNFplcVY2dFJROXhteW1YYU9GWlExWmhUdC1GZUNQTmIwNTdzTXZTazVwSDNQd0Q2LVQyWEJaYThxMlVJVkFpSVNxei16ZXBVOUlaUU0?oc=5",
-      "source": "Ministero degli Esteri",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "De ce îşi iau românii maşini electrice – Preţurile mari la carburanţi sau protecţia mediului (analiză EY România)",
-      "category": "România",
-      "published": "2026-12-29T10:21:56+00:00",
-      "url": "https://www.economica.net/de-ce-isi-iau-romanii-masini-electrice-preturile-mari-la-carburanti-sau-protectia-mediului-analiza-ey-romania_1008990.html",
-      "source": "Economica.net",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "USA/Cuba: dichiarazione dell’Alto Rappresentante dell’Unione Europea - Ministero degli Affari Esteri e della Cooperazione Internazionale",
-      "category": "Istituzioni",
-      "published": "2026-12-29T10:20:08+00:00",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNZ2lVd0dubnRZTkE5eEY3LXBCd25hak1GU0h2MDRmZ3dzaGFqWG13bS1PeUYza1VtRHFoeEw4XzBMSzdmUWNhdnF4My1NZmppYjRja0xlSERhdm1MeXd4c0dGbXBEMWp4bC01dGxRY0c3LXRYcHlaSUZFZlNfREtraWNWY3NTNDRMUk5mMjNMSW1QcXItODdLNUdtS3RVVjROS1JkdWstZ0pHb3R2cmZlQU5xMTBzVGNIQS05T2t0LW1EVEg3YnZ6QnVJZWxVcXFWdkVLRg?oc=5",
       "source": "Ministero degli Esteri",
       "status": "roșu",
       "words": 0
@@ -978,15 +1356,6 @@
       "words": 0
     },
     {
-      "title": "Incident de securitate cibernetică la Carrefour România. Compania a informat clienții că este posibil să fi fost extrase anumite date cu caracter personal",
-      "category": "România",
-      "published": "2026-12-29T10:09:56+00:00",
-      "url": "https://www.g4media.ro/incident-de-securitate-cibernetica-la-carrefour-romania-compania-a-informat-clientii-ca-este-posibil-sa-fi-fost-extrase-anumite-date-cu-caracter-personal.html",
-      "source": "G4Media",
-      "status": "galben",
-      "words": 0
-    },
-    {
       "title": "Addizionale sui diritti di imbarco: indicazioni per i gestori - INPS",
       "category": "Istituzioni",
       "published": "2026-12-29T10:08:21+00:00",
@@ -1001,6 +1370,15 @@
       "published": "2026-12-29T10:08:00+00:00",
       "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPQmxEYU5zR1JObnFEakswOTgyY2VTRUt1bklqUFU0OEhOUkMwNEdkaV9pbmFWUTVBY3VJaTUwTGJJQVN3c2hlR0Z4YnlRak1ZZHJGOTdwejBxS3pfQm9uaU1WR0tzVmxsbXNKMGZBbUJ4REpEZy1WOFY0dmk3eFBoNlkyYklPTlVoYThueWVxUy12Z3RPYnNuOW90SWNDT1VLbUdkWUJoSTRMUUY2TjYwWlNpdDJGOWV5cXVzRGR4NkpUSnhVblJQYTRMSTFqa0dpRkZ3TWNFelJIRjdhVGg1cXNWNmd3VGRKWmsxbg?oc=5",
       "source": "StiriDiaspora",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Invitation for bid nr. 2027/0012 for the procurement of 1 (one) Contractor to support the Director of Enablement Office of the NATO Defense College (NDC) under the Director of Enablement (DOE) guidance – NATO Defense Col",
+      "category": "NATO e sicurezza",
+      "published": "2026-12-29T09:56:07+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxPQjQ0bVBxV2ZWeUdFbzFqek4xZE1lQ0tRNFJfbGZzTFR4Q2ZwMWVQakwxY1g4eDYwMy1hdk9DZWZ4SHdoYjJFaTZTZjhCZFIxak0tdks0cEN5a0JfTzJWR3hKTVpreWhlQXBHbnRRb25yenBheVd3XzJvREtDT0tsRnJQbE0tMkg3M0xBNWZ3X19XZ1ZlY1lES1NDckpDRFoyQXc5elBGSE1iOHVTREVSZElFQ0lzbVFsaGtlMDl2M09PNkVhUm1YMmJ0NHQ3bXRFNHVBVHhtcFo0NFBDend0anpKSWxTdXl3YlI3cjFXdTRMd3hoMV8xd2x6b1ZUcFhEQ0dWNnlmdmRPU2xiQ1p2dTJEVjhaQ1M5RHRCNkJJZmZWLTZQR1Zaa1haOVNwdHktSWFJMGozWnNwdEpDUlpseHJsS2xvRWRC?oc=5",
+      "source": "NATO",
       "status": "roșu",
       "words": 0
     },
@@ -1023,15 +1401,6 @@
       "words": 0
     },
     {
-      "title": "Revelion 2027: Stațiunile balneare au întrecut Valea Prahovei la rezervări. De la 847 de lei în Mamaia, până la peste 10.000 de lei în Poiana Brașov",
-      "category": "România",
-      "published": "2026-12-29T09:51:58+00:00",
-      "url": "https://www.economica.net/revelion-2027-statiunile-balneare-au-intrecut-valea-prahovei-la-rezervari-de-la-847-de-lei-in-mamaia-pana-la-peste-10-000-de-lei-in-poiana-brasov_1008961.html",
-      "source": "Economica.net",
-      "status": "roșu",
-      "words": 0
-    },
-    {
       "title": "Votează cele mai remarcabile momente importante din viața literară și artistică a anului 2026.",
       "category": "Cultură și cărți",
       "published": "2026-12-29T09:44:26+00:00",
@@ -1050,29 +1419,11 @@
       "words": 0
     },
     {
-      "title": "Când codul poștal al unui tânăr îi poate decide salariul. România își irosește propriul capital uman",
-      "category": "România",
-      "published": "2026-12-29T09:42:08+00:00",
-      "url": "https://hotnews.ro/cand-codul-postal-al-unui-tanar-ii-poate-decide-salariul-romania-isi-iroseste-propriul-capital-uman-2444575",
-      "source": "HotNews",
-      "status": "galben",
-      "words": 0
-    },
-    {
-      "title": "Michelin România și Euromaster România își relochează birourile în clădirea BC din YUNITY Park. Este cea mai mare tranzacție de relocare de birouri din ultimii trei ani",
-      "category": "România",
-      "published": "2026-12-29T09:39:44+00:00",
-      "url": "https://economedia.ro/michelin-romania-si-euromaster-romania-isi-relocheaza-birourile-in-cladirea-bc-din-yunity-park-este-cea-mai-mare-tranzactie-de-relocare-de-birouri-din-ultimii-trei-ani.html",
-      "source": "Economedia",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Premieră pe Autostrada A1 București–Pitești: o simigerie deschisă non-stop, de tip drive-through, a fost inaugurată la kilometrul 80",
-      "category": "România",
-      "published": "2026-12-29T09:30:32+00:00",
-      "url": "https://adevarul.ro/stiri-locale/pitesti/premiera-pe-autostrada-a1-bucuresti-pitesti-o-2582470.html",
-      "source": "Adevărul",
+      "title": "AI di frontiera, l’Europa rilancia la sfida a Usa e Cina con Domyn",
+      "category": "Inteligență artificială",
+      "published": "2026-12-29T09:30:54+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSDExak85NzdMbjZCYV9idjBTTklnczEzenEyV05pSUlEdkhUOG1GVGRydXNiRVczekd4UE1xRE1YVXROdFRPTW9JQnl5YjE4dGhoY3N6aU1uYVpqQ1NGbENxWllXRGdhV0tOejN6eG5WUUJkYVo3Nmc2cFlobVBLMER3RUJYdDJKdk9NU0NxYmtPZGpGNUxzeWw4MG0tdEFsalNiMDVLcGhLSmdOY2VZOXNfUVNpdjZ5?oc=5",
+      "source": "AI4Business",
       "status": "roșu",
       "words": 0
     },
@@ -1086,21 +1437,12 @@
       "words": 0
     },
     {
-      "title": "Incendiul în care a ars terasa Argo din Mamaia a izbucnit de la o petardă aruncată de un copil ucrainean de 12 ani",
-      "category": "România",
-      "published": "2026-12-29T09:22:50+00:00",
-      "url": "https://www.g4media.ro/incendiul-in-care-a-ars-terasa-argo-din-mamaia-a-izbucnit-de-la-o-petarda-aruncata-de-un-copil-ucrainean-de-12-ani.html",
-      "source": "G4Media",
-      "status": "galben",
-      "words": 0
-    },
-    {
-      "title": "O casă ca un mic palat fermecător, încântător loc în care se aduna crema vieții muzicale a Bucureștiului",
-      "category": "România",
-      "published": "2026-12-29T09:22:47+00:00",
-      "url": "https://hotnews.ro/o-casa-ca-un-mic-palat-fermecator-incantator-loc-in-care-se-se-aduna-crema-vietii-muzicale-a-bucurestiului-2444601",
-      "source": "HotNews",
-      "status": "galben",
+      "title": "Kit di sicurezza per agenti: prima di lasciare che un agente IA agisca in autonomia",
+      "category": "Inteligență artificială",
+      "published": "2026-12-29T09:22:37+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE41dk1LS1oxYk9FbjdMbEFyTUZCaHhXSDBEbmR2Z0pUdXB0Y29qRmlqaEpHaTdxRnJuUjNscUlKdXg3SnlFU2VBUU9McG96VTZXa1hkNXBtWUZUb0F3Y0V0WEw4SnlaUQ?oc=5",
+      "source": "FourWeekMBA",
+      "status": "roșu",
       "words": 0
     },
     {
@@ -1109,24 +1451,6 @@
       "published": "2026-12-29T09:22:00+00:00",
       "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQck0ySGdvRGpoYWFPdjlteWMwRENZOU1LMkQxaWJMX3ZfaXFMMERfMnNYb3lFSEtMcUR5dEQyVERJdHlFalMtNTRWUHRxWkRBN1lrQ09ST3htTVF0bHFpbHRDR1dGWFlnbEFoZmpaSTIwRDAwd3R5UmJ6bnUtTnB0VmI5eG1HQmt6cnozbk5Gc0lhNjd2U1FXajdDVkpNR3JGWXc3aVdXWGsxSjVvSVRZeDRlblBKUkFlSmhCWnMyTDlHTG1pWmwtT1FQNTRPR2RhYUxrTUZuUzhSb2RrUTVQc3Y4ODZMa1NtLW9kNlhjYXV4dHh1NE9HUnRSOWJJNWczVkVkemM4NA?oc=5",
       "source": "StiriDiaspora",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Luca Niculescu, după ce Guvernul a alocat 25 de milioane de lei pentru sport: Statul român își îndeplinește o datorie",
-      "category": "România",
-      "published": "2026-12-29T09:19:50+00:00",
-      "url": "https://www.digi24.ro/stiri/actualitate/politica/luca-niculescu-dupa-ce-guvernul-a-alocat-25-de-milioane-de-lei-pentru-sport-statul-roman-isi-indeplineste-o-datorie-4098561",
-      "source": "Digi24",
-      "status": "galben",
-      "words": 0
-    },
-    {
-      "title": "Ștergerea de datorii la fosta EximBank a statului român prin darea în plată a activelor a fost pusă pe hold. Se voia limitarea la termocentrale. De ce are nevoie Craiova de asta",
-      "category": "România",
-      "published": "2026-12-29T09:17:00+00:00",
-      "url": "https://www.profit.ro/povesti-cu-profit/energie/stergerea-de-datorii-la-fosta-eximbank-a-statului-roman-prin-darea-in-plata-a-activelor-a-fost-pusa-pe-hold-se-voia-limitarea-la-termocentrale-de-ce-are-nevoie-craiova-de-asta-23097744?utm_source=Rss&utm_medium=Referral&utm_campaign=Cross",
-      "source": "Profit.ro",
       "status": "roșu",
       "words": 0
     },
@@ -1149,15 +1473,6 @@
       "words": 0
     },
     {
-      "title": "Peste 20.000 de monumente istorice din România vor fi scanate 3D. Proiect de 16,5 milioane de lei",
-      "category": "România",
-      "published": "2026-12-29T09:02:46+00:00",
-      "url": "https://www.digi24.ro/stiri/actualitate/peste-20-000-de-monumente-istorice-din-romania-vor-fi-scanate-3d-proiect-de-165-milioane-de-lei-4098517",
-      "source": "Digi24",
-      "status": "galben",
-      "words": 0
-    },
-    {
       "title": "Expert.ai, cinque big dell'informazione rinnovano contratti per 1,6 milioni in Nord America",
       "category": "Inteligență artificială",
       "published": "2026-12-29T09:00:00+00:00",
@@ -1172,15 +1487,6 @@
       "published": "2026-12-29T08:57:30+00:00",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNVlhMLWNmaGhkdmxzNElRclFwMGNCR2NqQTlYNUhJVlNPQUFZeUVMNHdoV19VYWVXYU5mTnN0TkxPdUdzQ0pHTG53RWhaTTdpQ0pfYlNBQTVnRllOR21EekpQRENZZlBCZGZTNFVZbWRhWHJvZS01RFBtejNScXFlTnZ1MW5WcVl5VF85VE5HdldKeTI4U2N1WjU5c2tvT1M4SngyQXlueDNGRC1ZQkFBNmdR?oc=5",
       "source": "Il Sole 24 ORE",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Prognoza Meteo ANM pentru Revelion 2027 și primele Săptămâni din România - iDevice.ro",
-      "category": "România",
-      "published": "2026-12-29T08:55:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOdktySWNnZWFwRmwxb183cm5WWlZUYy1KMnhhNy1nMUUzeTFKTTd0d1VYdm1fWlA0cnQwWEhWS3NnR3N1VkFDVjVOZmVRQ3BYZ0d3bkVxVWozWnBESkRBOUx5YjNxLWlYb2UxNFJvemlqbi1aeXJkYU9lRU1ZbjVlYk16elpYcHNYZlVHZWJyV2xmWlF3Z25Ebkt6dDJid2hkcFE?oc=5",
-      "source": "iDevice.ro",
       "status": "roșu",
       "words": 0
     },
@@ -1208,312 +1514,6 @@
       "published": "2026-12-29T08:45:00+00:00",
       "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNdGRoeDZCc1lvd1ZobllIMUtRcWt6QzJrU01mczdnSGJqWVZRSVNCc3VoOXg1UXNZVW43eS1ROXFMQkl0Y0t5RkU4UVdicmFpZnVUaTdjZGVhX2RIYnVWRnRRZVUzZGtTcTg2OTl1Vng1MldKYks4Z2R5eHBoSHlkU192TGhLVE5rYXRROG93MldyVTFfYlhNMkhnTzNvYzFBMjRFYUNjbnk4Rzdkc1R0U291SExUd1VicWdzLTkzeVJud1FwazJ6OUNDQ1FfdHZfZXlZcTE4VnFfSkp3a1ZLVmctSDYyTEZBSDNOdDk5d1ZkTTE4M1NsWUE4YUdwS1hVeXdJeQ?oc=5",
       "source": "StiriDiaspora",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Esame nazionale per studenti meritevoli delle scuole superiori 2026-2027: aggiunta della lingua coreana come materia, misure di sicurezza rafforzate.",
-      "category": "Educație",
-      "published": "2026-12-29T08:43:28+00:00",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcVhEaklyRFMtTUo1WHpBOXE3Z1RtenZqaDJpcFhRanhrWVh6SmE5dkwxd1pBenlxNEtOUlVuSXJNS0hKWm9wZEJ4Tzh5X3QzdVcydlBoWmRSb3ZnU3Uwc1lpWUtKVlJpdFNwblpKVWlqS2lLRkw2MjVVUnBEOUlqN08wajY3TTRDV216QXpQb3ExeTdaM1Boek9CeEprSHMzWVlVT3pQd2dtaWNxWEI4?oc=5",
-      "source": "Vietnam.vn",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "AgiBot presenta NORA, un concept di umanoide per l’intrattenimento e il commercio al dettaglio",
-      "category": "Robotică",
-      "published": "2026-12-29T08:41:03+00:00",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPaVFvbEVlRGFXYUo4c1psNEl6TC1td1g2SHA2SjktcWowLTRzcktfdVpucHR5NldMeTBNRDZpMW1vZVZXZUVzMWlOd0duUkZQcmNqWkQ3bDlzQmUwY2U2N1pMcFFvU3B2OTN3Nzdzdnh6NkI0TE9UbEFqdHhtb3Nkb0tqUmVGTDJ1TVB4dXoyR3NfU0tu?oc=5",
-      "source": "Unite.AI",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Australia-UE, Farrell promette prezzi più bassi",
-      "category": "Economie și consumatori",
-      "published": "2026-12-29T08:34:33+00:00",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOWTNFbWNldjdZMjNDS2dqbnpXLV91NU9pYUpTdE83SzdTQ3lqUVBZNmRPNEZqaERGaTFlVmc0bEtIbEhRZFBsZHNHVEc1anRVQjROcnNBNHJXOGpaS1E2UWRma0tBQm00WUZROWRGZHRpdGdidFUxdmN4QVB0ZlI0bTNvdTJWQQ?oc=5",
-      "source": "Allora! Italian Australian News",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "James Webb compie 5 anni: dal lancio di Natale alla CO2 di un altro pianeta",
-      "category": "Știință",
-      "published": "2026-12-29T08:32:19+00:00",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNbEJjelhGN3I4Ny1SaV9aRGtsR2xwTnhUVE9SMzJNV1o4ZFpCQjJYbFR6SWZwWnBGeWw1RF94ekdSLURQal9oUjBLYkdSOXFHT0VrTlNIVXU1YWVlcy00LXh4TV9fUU5NTzJ5cGY3M1c0Q2kxLVV0Zk1fRkw0N1FkbHFaNXU0RjlZbV9SS3M4Ync4eVZnc2VmSUsxbFVvX05vOEVJQkZYenVtTllKYXc?oc=5",
-      "source": "Passione Astronomia",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Arriva a Roma per una vacanza col fidanzato, ma viene costretta a prostituirsi",
-      "category": "Italia",
-      "published": "2026-12-29T08:28:58+00:00",
-      "url": "https://www.today.it/citta/costringe-fidanzata-prostituirsi-arrestato-roma.html",
-      "source": "Today",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Costituzione italiana: quando è entrata in vigore e come è organizzata - UniversiNet Magazine",
-      "category": "Italia",
-      "published": "2026-12-29T08:08:15+00:00",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOWjQyTlVtLVBsUWRaaWYzLXJqSU1kNkVsYUl2N0pCLWlTWnR4c2tzblJyaDdaeFpoaUxNd0tDa0wzSXdSY0ZXTmlkSlhBbGtwLWZ0b2ZsTnpLcUJVZ1Q2aGFqNkd3bGxybTl1NWM0TFhfaDRCLWVuMlBfSTFuVHZtdk44Zk5GcXVPeWVYa3p4X1pXNE0?oc=5",
-      "source": "UniversiNet Magazine",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "135 studenti di Ca Mau hanno partecipato all'esame nazionale di selezione degli studenti meritevoli delle scuole superiori.",
-      "category": "Educație",
-      "published": "2026-12-29T08:03:59+00:00",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNU29UMEdiYlk2MGxfRExfUG9Rak5kYkItc2ZueEhzeE1vSEx0RUFZZXpKMVNmYWdkWi1DODNuMWY0ZTZ4YXo1STdlb2tHNnJjX2JfazRtbVhabjRsRlJFNm5CM1VuRmltSm9Jc1hTR3AtZWMxUTNJdVJvY1lnb29kNFNGb1NqcXNQNDlYemNEN3YyWDdVLXRUcw?oc=5",
-      "source": "Vietnam.vn",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Best of 2026, i migliori film e serie tv",
-      "category": "Cinema și seriale",
-      "published": "2026-12-29T08:01:39+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQQnRwa2pMb0U0WGdBLTZTQkNqTm5tUVVTRkRZOXdQSFNVTEVPdkNOejdiY0ExM0VyVmprOXR0eVNEa3prN1AzVnludFpuQk5MU25oYS1sRWNpMTV5M1ZwRi1VRS1WZmxhSzkzYllEcVpuS2tiT3lhTGluYkF6OUJEMFFPNVhZNkVNR3B4TkJRejhGTVYwTEZkOGthRTR6NXpzZFJN?oc=5",
-      "source": "Cinecittà News",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Tajani: «Ora si tratti per la transizione a Cuba ma l’invasione russa non è paragonabile» (La Stampa) - Ministero degli Affari Esteri e della Cooperazione Internazionale",
-      "category": "Istituzioni",
-      "published": "2026-12-29T07:53:30+00:00",
-      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOVTlITXgtWnlIVUstTkZiM2ZaZ3pkOGYxMUxYZEhEWkZ3VF9FS1kwUU1JRkVzNUdqY0xTSW1SckFpbWcwN0NSeTRPSHVKMjNuMUdXNThtUGtSOF93bmd2LXQ4NHNPbnRyTlg3YktWZllLcE0tMEpBT0VSblJjd1UybUZhUnA3Sm1NVENVbE1QWjdpT0M4b3Z3R2NsVHNhTnAtdTFZdERmRUxST2Z3Q2tiWkIyMjJGLTFPY25FX2dxRS16ZUV3QkNGamxVVWFqS0E1dHlWZVAxWW9kZXJla1pyT05raTFlbTR6ZThORC1JcERqQ1BtRzhhRHRLTEk?oc=5",
-      "source": "Ministero degli Esteri",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Universitatea Oxford. Protagonista din „Harry Potter”, Emma Watson, a absolvit un master în scriere creativă",
-      "category": "Educație",
-      "published": "2026-12-29T07:49:17+00:00",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPX0ZYMHNwMUtudEQ4OHhzTHdZeHg3N1UxX3hQeHI0WHJDTElFeTJLYmdqcnZhUzFLYUpKVjZ3aUQ0dzBjY1NzamltUmpmSWxNTk8zNm5Ham1pTzZmelBwamVFRi1TQWR0cGhhTVA4QWU4YWNOTVUxVGlsUHpQeDFPWUF0RFZPZnBzck8wWHZ6eW50aXFq?oc=5",
-      "source": "Tribuna Învățământului",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Adaptive Intelligence, come evitare che solo i dipendenti imparino dall’AI",
-      "category": "Inteligență artificială",
-      "published": "2026-12-29T07:41:40+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNdnhiVDZidkJHZjNFdlB4MUtxbUNkQ1Z0YUs1SjNBRTBzRmRqaW0tbDJtX2xRcmdhNnRZRnJ6WDJtVklqZlhjQ1FpX2Y4X01pNVI4U1JuVWNock82TjZnMXEzNDBWdllKTTBSeExFQU1nTk5LY3JFTjEyR05vVGlJZmMtZldLZm9wNnliNE5iRnF4QVBCNzhVMUg3NkNpZnRnTkctWWxqWGVpUWVBVExOSEtOamh1NDUtQlhQZGlhVmpqVVRJZ2lhNjdqcw?oc=5",
-      "source": "Agenda Digitale",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Google limitează Gemini în fața riscurilor de securitate: inteligența artificială poate deveni o amenințare pentru criptarea datelor",
-      "category": "Securitate cibernetică",
-      "published": "2026-12-29T07:33:32+00:00",
-      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQbUFzRUU4aUNNaXhBWEVVYndPSXF6dGxEY1A3QzhDTlNZUFVMbjBjeVNhT0xBcnlYc3NVMmEzX29LMEpmaU1lMUFER2lOQ2o5WDNrNGFLLTFKd0J5QUhheGtLZ1l0VlVqSFplOElRSmIzMy12cW50dWJ4TExvbkJXU1NvMEY2NS1rN084ZVU5OGxwTXd1ZWdFZDFyczFidTRmTC1tLVZ0d3lramFROEZaV2R2cEVoek9UOHNvZVJ0REo5T1lkbXFSVHhQTWNYeVNYV05yWFRjSHdjQ0dZdVVWQWxzR3pUVTdSc3Fabm53?oc=5",
-      "source": "Playtech.ro",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Tânărul care a lovit două fete pe trecerea de pietoni și a omorât o bătrână s-ar fi inspirat din jocul GTA 6 - StiriDiaspora",
-      "category": "Diaspora",
-      "published": "2026-12-29T07:32:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNd2ZIZlp2SHBaNnJnYnN4ekV4YlVaU2pXSWw3MjQxWU5uWU1CSGJ6QXUzamEwaXVaUldieHNMQmZUV0Z0TlpaQmdDZjAtSC0wdW1NVW85OC0wTnFISWZrWWFSZ0tFTURiNS1qeUhCamlFczBRenE4Sy0xclN1R3NpZzVTaWFLNm9sOGlWUzdzaUh1ZzFIdUpEdzdLV29nejJuUEVxR3lfMkJJRFpVa2NlZzN0SExobDJ0YnlyWDYwa29DSTZ6NmpmTnFpaWZpNGc1eHk0ejFLWDNUM2R3ZUdOTi1Zcw?oc=5",
-      "source": "StiriDiaspora",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Valsa Group un match dentro-fuori. Contro la ‘bestia nera’ Piacenza per la final four di Coppa Italia",
-      "category": "Italia",
-      "published": "2026-12-29T07:31:10+00:00",
-      "url": "https://www.ilrestodelcarlino.it/modena/cronaca/valsa-group-un-match-dentro-fuori-712a3fdc",
-      "source": "Il Resto del Carlino",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "OpenAI lancia un'AI specializzata nell'hacking: trova falle, prende il controllo dei dispositivi e le corregge",
-      "category": "Securitate cibernetică",
-      "published": "2026-12-29T07:13:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPdWpJMVpyaFk5LXoyYWtsaHQyNmRjcW5pOVlENWhIUzBzZURPWWV0b0J5QS1MVlV5OHlGXzVzWkxLaDk2dE1SSTdFVFZ4Ukl6Vm9naklISFBUZVQ0SEpFSXJOd2FieGVmdlYzX2tHUWdFN1lGdUhDOVJiWndwVGp6M3NXRnRHdW5zZERycHFqdnRvVkpQVzJuZERfT2tZN011LXlhY2JUSzNjRWg3TjNaRFpOTFRYQTdfUVRLVHdNa1JfcUUyajFGNnB4VkNvQmxxUXhXLTRWTQ?oc=5",
-      "source": "Red Hot Cyber",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Adversarial Cognitive Operations as a Strategic Threat to NATO's Extended Deterrence Architecture - Joint Warfare Centre",
-      "category": "NATO e sicurezza",
-      "published": "2026-12-29T07:10:11+00:00",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOcHVBQm0wQWZUMjdvajRCVzdaZkRKczFSd2pzSzlVRVJWT2Q2RFNYTXlWdWVxX2NOajFjSTZTeHZlWGxMZkdqYWYzdUkyNDd0WWNwX2Q2c3BtaU1YTU5tY3BBRTJ0OGRmNUhNZEc5MVJNNGxwV251eVRGbHpaTnQtcUdHTG8zOXR4cGxQc3c4RzdlZVdCU1hHSEc2NU0?oc=5",
-      "source": "NATO",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Da Artemis II alla Via Lattea, le migliori foto spaziali del 2026",
-      "category": "Spațiu și astronomie",
-      "published": "2026-12-29T07:02:19+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQazRpQ3FWREExSTR6M285Q0ViUzZCeXFmS2dfeUtNelB5ZU83M2NHMjZ4NXF1NnYwOTNIZW8tSjIyVFh3UUxFdWZYN1lYVFFHRVN4YnVNUDNEWFJ2ZjluU1N4MDJXSkc1NFpnbkpHREZTWGl2dHczSTIxNnRsT3FMeW5Jd1RRTXJ6c0pWb3lTYkJUX0dObWJNSVFjZmRjZFgyakE2RHpVWnpISDZKeDNlVUdkdW9tdTZDY0dnbjJuUHpvdzF4MmNvNjU3enNvcXNXRURJLUJ1bkFpdVktY1FQT1hfM3BVbmFhamtUSm94YXBJMG0xWEZ4UlFXUC03MFZneTc5c25Dd3ZVd9IBjwJBVV95cUxQVGJobVFfdDBoUVYzcTZnWEZnWUt1MEpRazlhSVdfSDVjTHNOS1otTTdGeWNzZmFNSG9RRnBDVWsxOGNNMVBhM09",
-      "source": "ANSA",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Cum folosesc oamenii de știință IA?",
-      "category": "Inteligență artificială",
-      "published": "2026-12-29T07:01:53+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9ubzMwMS1ITTNoUG4zQkdEaTZQZ1ZER21STFRhbl9pakt5aXVYdUZHVUVEYUh4ZG1BSld2S016UGxHRDFaWHRHQUlwSTUzVWZ2OUdhSVFfTGUxVUdyVTg4WXhHZ19kLUtvcjN1dDhEa2JsRXFIbDNlNUN3?oc=5",
-      "source": "Vietnam.vn",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Le aziende sono alla ricerca di modi per applicare l'intelligenza artificiale in modo efficace.",
-      "category": "Inteligență artificială",
-      "published": "2026-12-29T07:00:26+00:00",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBXS2llYmhHZS1rc2sySTJGRzRXOHN5ZU1ramFiVDJiRFVuTWJWRXdJSGZSSEpPNUhoTUR6RDNXeVAtV2FUd3drRHNDRjBTazAzWWxucDBOQnlGSm5oUTZtemd5ZlA1ekJEZ05ZR2FvSlB3TEJxaGFF?oc=5",
-      "source": "Vietnam.vn",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "O româncă din Germania prinsă la volanul unui Porsche cu o alcoolemie record. Polițiștii nu știau cum a reușit să se țină pe picioare - StiriDiaspora",
-      "category": "Diaspora",
-      "published": "2026-12-29T06:59:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQQWNfMUxIVm1KYXJEeE80ek5VRTZwdkNHdENfbEhTSkxqWGtaTmRaOGdoWGg1N2NvRXJFY0Q0aC1JRldFZmppTGRxUEtoajRjVkRCcHliTWJGR3FkZzRwNkpUTGl2RGtqTG5qNC1FY18yUUtIX2pnamMtMkl4TXI3dHRwRDZudDFfZUVFMVFfTTQ4R3NYYVdlWU14Wm5GT3BWaENldUptRW9nc3NYQy0zQWw3dGRJd0FYZllNNVRVMGs5Z1U3UG1NTkpVaFU1d0tBc0NYYVlvNFA5OTJobDc4X3puWDRYMWN5T0t3WnBRNWhYejVvLWxYY21LQ01WLVhHcmJB?oc=5",
-      "source": "StiriDiaspora",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Festival di Salute a Padova: benessere e prevenzione",
-      "category": "Sănătate",
-      "published": "2026-12-29T06:57:51+00:00",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQaDhBZmxwNGgxR3phbHVqeEY1SWRLU2g2SFpQeldYTmE5MUNOdzdPOGxmdmFOOXF3TExCZlVObU5UTGZ0akVHUXlkN3plLWFXTkRkZkNZdEhLMFdOQXlhVXlNclp3czhXLTlONng3ellyamFzNjVlcmc0aUltMlJ2N3JwVDFaVWcxcjFPTGdFVlNLbWl2emh2SFFfQ3ZJN2YwX1ZlVkxYSTNscmlLZ2Z1WXcxZWt6djRRWjhQbWhXdkRrR1FhVF9NZFc2aU0td21yWjdBLTYtc253bHVDNFZPbW1yMUh3ZGc?oc=5",
-      "source": "SuperAbile - Inail",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "O badantă și bătrâna de 98 de ani pe care o îngrijea, găsite moarte în Italia. Una avea o pernă pe față, cealaltă era acoperită cu o pătură - StiriDiaspora",
-      "category": "Diaspora",
-      "published": "2026-12-29T06:38:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPZDg1R1dxRzBvMUxkZ3Z5RjBTSlFyaXBOY0FyMllzMVBOVEZBdW1BMEVlLVdfbEpybXFtMkpSRlV2TnprR2ZLa1Mta2lWaktFSVEwRVphdWdMWXFDWUdIZmkxZ3hYYjA0aUNqZTNiRk9RdFJ0RWd1MW1NYlNqM1h5S1h3R0QzSjhXLTVxdHBqdkdiU3RVdjlORUdWTjN4LW5MUXE3QVItX2FVMk42dm0tOGhiLWplY3kzZFlneVVrUWpjcG8tUUk0aW5EeWFDeElaMWk0OHBuOGt4S3ViV1d1SGwxTkdjSWxHbTNYVUhFQy1BNVdlam42YURhU1NvWXNyMUZuSTJNdTA?oc=5",
-      "source": "StiriDiaspora",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "River, il trailer ufficiale del film [HD]",
-      "category": "Cinema și seriale",
-      "published": "2026-12-29T06:30:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOQzg2TFhsVHRZUUhyd2U5bEcwVy05TW1oWUM5TnpCa1d4NTBjRng5S2I2NGRuYUVoLWJaZDM0dHQ0MW5KLTZOanJzUnJ2MXphYy1UOVhDTXVQWUgzQVU5SE9oRkdVRXZjNW1SdHZ2OVZOaDJUa3V3Ykd6Z2Nua0VqcnVBODbSAWBBVV95cUxQQ2lOeDR6WU1ZaUxTTTdWZk5xbmtyX09ubjVSb2swS3FDZW1DRTdQRGI3cm80X3gwOGd0VWRweTNtS3llNFBKUEpNQW5kMWlxeFRrNzFEaDRVM3E4VHdaZFM?oc=5",
-      "source": "MYmovies",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Fiți precauți când adresați întrebări inteligenței artificiale despre probleme de sănătate.",
-      "category": "Inteligență artificială",
-      "published": "2026-12-29T05:51:10+00:00",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1PWkNyZllibjNzTjlPbkdBYnBPa2JIZG5CdG0wWFB4N0M5eGI5TDdCcHdpSExhTkF2cXQ2YjBKZ2pPVU4tZ2lreVpiX1hpX3ZCV0RndkFWdXAyQnJncmM2RVVxTC1zZHRKX0plb0htd0NSRDczX1JaMQ?oc=5",
-      "source": "Vietnam.vn",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Google blinda Gemini: nuove restrizioni contro gli attacchi alla crittografia",
-      "category": "Inteligență artificială",
-      "published": "2026-12-29T05:45:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPN0hucmFtTnVxb2xDZ0ZOc1hWbU1qQ2NMZGszQk1pd1NTNy1rTVZ6LUphTFFRX2RzcW53WW5LcFJyQUs5czVNcFAtNFVEZ3JnMTg3TWNZSFdidGpydU0wQ1hTeFBadW5janBLVzJUazF6QkF1dUJQMTYwX00yLUlNeHBnU09YZ3RIX0pQM0ZtTjhfQ3hKa2JSMjF0MS1fcm1hT2F5NE5YQzE?oc=5",
-      "source": "DigiTech.News",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "L’intelligenza artificiale ridisegna la professione legale: sei trend per il 2027",
-      "category": "Inteligență artificială",
-      "published": "2026-12-29T05:35:44+00:00",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMS1idWJvYkczTnNPdU4wNnZ3Mnpkd0hwejdreHBCZnZJelJuRVM4RzQ5NG9LMmdFRUJna1ZsYUl1dHQyNWt0RDk5dmk0cTZnMXpralk0bjZiakNRRWUwaW50SGl5RWJiQ2hreWttMzdkOGg3a21RUy1hR0dGdU1UYVJTS1RNNzd2ZU5GQkJDOG1Fc1IyZ2thamFpSGxzNkhSSmNDbmZXOWlURlUt?oc=5",
-      "source": "Il Giornale delle PMI",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Și vești bune la final de an: Natura își revine în locuri în care părea că a pierdut definitiv lupta. Marile reușite din 2026",
-      "category": "Mediu și climă",
-      "published": "2026-12-29T05:33:41+00:00",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPUVJYZzA1N3I2cnE3U0p0SEE2amtPemxRSWZxRXBJc0k5d0J5SnBNUGdfUFlVcGFPZ1B3Q1pFNGlvU0FXMERUcW5BbTJxSWp1RDZ3eW1OQXB6bW5VZkZWRTVIdzRWM3VMYWtqR1JTTEYxYnhxU3MxYXRNNVhUZ0xBZ2hDWmw3NHVIaHJEWTAwMTg3dnM0ZmZGdFdORlZBZkIwOVdUVnZjU2tWZ3NzVlFYNWdSSkJkTlRSZjZQemhnVko0TUc3aHRDTUdDeE1RUjUxelNBWlNTTzFVT0JYR1JLblY4cUxSQUdPcVJxNw?oc=5",
-      "source": "Spotmedia.ro",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "La corsa all'intelligenza artificiale apre un nuovo fronte.",
-      "category": "Inteligență artificială",
-      "published": "2026-12-29T05:30:45+00:00",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1TUGxFMW1jNTJjWC1MSFI2eERSN0ZrcmZrUFdhZEowRFBmeXdBWGlCYk40UTJJUV8tQm0yYzJWb1QtQVNEaUFhUjZDRE85UXZVcGd3Q0ZOSEFOMjFWOG80YVBlb3k2NmtVY3NwdA?oc=5",
-      "source": "Vietnam.vn",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Salariile badantelor din Italia vor crește de la 1 ianuarie 2027,... - Rotalianul – Revista românului din Italia",
-      "category": "Diaspora",
-      "published": "2026-12-29T04:51:35+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9NaUZzdGpKMC13YWNHSVN1VXB2SlpkbjdQTGJvTTBqSElQa1laRmpIV0FpQ2ZSY1FfZnF6aFZPM3pqczhUa2RvN0NpNDJaU2hudVRfcWxPbw?oc=5",
-      "source": "Rotalianul – Revista românului din Italia",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Le Prime Pagine di Sportpress24 - Martedi 29 Dicembre 2026",
-      "category": "Sport",
-      "published": "2026-12-29T04:41:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQc202aXd5cU5CRE43ZHBYaHd3RjczV2N1WnlNNGR5N0JOS2c3NlNtTVQ2YnQ5UktwTFM2ZFhyNzM4cUk5NjkxRlVpLUVtRnJKY0t1NUdjZ25kbHktUVBSNWdzaDJBcXh0LWFoenc3YmVxekxfVUJhRVB6S2JRdHFIcjEzOXJ0a2tXUVFncXItWTFsc3ZXREtNUktNdmFudw?oc=5",
-      "source": "SportPress24",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "16455 - Messaggio numero 4353 del 28-12-2026 | Dettaglio di Circolari, Messaggi e Normativa - INPS",
-      "category": "Istituzioni",
-      "published": "2026-12-29T04:05:38+00:00",
-      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPeVpDeDRCWDEtWVlyMlViM3FfQ3lZdGpLbU9JX010SFV2UWN6Y3B3d2xTVXEtSjJXQXBLbHRReUxSZ29yaExVTTRDNC03RHh1NUFKcFBJNTcxemFWdXEwNFMyUjYzMl9EVkowUE1KRExWSFJndTdCeDNxUGJMWUpaakRJRF9xdzJkU21HV3RaTGw2em9hc2s2a1NQVVV2OG15bHh2X0M1OGlPYTlDZXBBSG9FWlZOdFEtblpQQUV6cG5WQ2tiZjBhQTk1cG5DWlNHVXZUbE5ZNzYtUTJQT2lEcHFsbGV5bXV1WmZkMDNYSG5oTGho?oc=5",
-      "source": "INPS",
-      "status": "galben",
-      "words": 0
-    },
-    {
-      "title": "16456 - Messaggio numero 4354 del 28-12-2026 | Dettaglio di Circolari, Messaggi e Normativa - INPS",
-      "category": "Istituzioni",
-      "published": "2026-12-29T04:05:37+00:00",
-      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOTVlMUHFCUWFmeTJhdVNVVU9abUFSX0o5SWRxQl8xaXJUVVVlMnpUeWJ5bVd5bFViTzRiSkI0S2JHaFgzUmdSRm9YZDQ1a3pPUUI5ZE9hdVBaRW52TVRfTGtGS1MxeXlZUWVyUkFRQmZ0QmpHdWxsQlgtT3drWnEzZllUTDJBejZFMUJ2YVdBME11RlB1TDhuWmYxeEtURDkxZWVKZk5DWmhaWlMwaWVmcHo2NFctUkwwNlk2YkdLRHBDd0Z6VE1nbUJ1NmZxSUFUcEx2WklxOFFZckw0a0hwREtWQWhvVmtmNGRMaHpyZEFDemxv?oc=5",
-      "source": "INPS",
-      "status": "galben",
-      "words": 0
-    },
-    {
-      "title": "Cybersecurity in Italia: 459 incidenti a novembre, nel 2027 la priorità è chiudere le porte esposte",
-      "category": "Securitate cibernetică",
-      "published": "2026-12-29T03:34:09+00:00",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQN1hmNjRJZy1Pbjhxckw0RzRaazRDTi15dkZWYllPOXl0R2FfV0hMYU1KRnMtZmZGME1mRHJISHpJaVJzTkl0Vkd6OWtaUGtvdF96TmlQQzFqNHBqWExTMFpaTS1BQ1BxS2hzRnY2czRHNm1oQXZKSlBGNFJtODAwbDRtaHVBQzQyMUwxSUpLSTliS3Y1R2NzZVd3ajJuTTFXbVo5U1llU2JFUGhtV3czNURGa1VIZDFlWXktRWpNTkVSU0xtRUMzWWlFWUJ3dDdMV3Zr?oc=5",
-      "source": "datamagazine.it",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Tu Vu ha a cuore la salute delle persone.",
-      "category": "Sănătate",
-      "published": "2026-12-29T03:22:44+00:00",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE01a2dZaW9odU4wWE9HcDBoS1Z4VXRPeFduZUloQVBkNTgzUm1NSzUzc2xqZ3NhZ1JmdEVQbDFlUlUxTDZhcXBZZGU4aWVxYTFubm5GYVdYdnFlY0VUeEFHVUwweTZKZE4yYmlfbHdZU0RNaUtMY2c?oc=5",
-      "source": "Vietnam.vn",
       "status": "roșu",
       "words": 0
     }
