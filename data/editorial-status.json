@@ -1,19 +1,19 @@
 {
-  "news_updated_at": "2026-12-30T19:27:39.773101+00:00",
-  "editorial_updated_at": "2026-12-30T18:54:28.814990+01:00",
+  "news_updated_at": "2026-12-30T20:46:27.094252+00:00",
+  "editorial_updated_at": "2026-12-30T21:44:33.516238+01:00",
   "translations_updated_at": "2026-12-30T18:44:08.666435+00:00",
   "feed_total": 180,
   "feed_extended_400": 0,
   "feed_missing_body": 180,
   "feed_short_body": 0,
   "editorial_total": 21,
-  "archived_editorials": 724,
+  "archived_editorials": 727,
   "translation_records": 30,
   "pending_total": 125,
   "pending_filtered_out": 113,
   "editorial_verde": 0,
-  "editorial_galben": 40,
-  "editorial_rosu": 44,
+  "editorial_galben": 41,
+  "editorial_rosu": 49,
   "pending": [
     {
       "title": "66.000 de tone de petrol adus cu acte false în România. Fost director Oil Terminal, reținut de DIICOT - StiriDiaspora",
@@ -618,12 +618,255 @@
   ],
   "recent_news": [
     {
-      "title": "În ultima ședință din an, Guvernul a dat undă verde pentru mai multe angajări la stat",
+      "title": "Kievul, lăsat în beznă de atacurile Rusiei. Cea mai mare parte a capitalei ucrainene a rămas fără curent, înaintea noului armistițiu",
       "category": "Mondo",
-      "published": "2026-12-30T19:26:31+00:00",
-      "url": "https://hotnews.ro/in-ultima-sedinta-din-an-guvernul-a-dat-unda-verde-pentru-mai-multe-angajari-la-stat-2446000",
+      "published": "2026-12-30T20:44:08+00:00",
+      "url": "https://hotnews.ro/kievul-lasat-in-bezna-de-atacurile-rusiei-cea-mai-mare-parte-a-capitalei-ucrainene-a-ramas-fara-curent-inaintea-noului-armistitiu-2446033",
       "source": "HotNews",
       "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Somali pirates hijack fishing vessel amid resurgence in piracy off Horn of Africa",
+      "category": "Mondo",
+      "published": "2026-12-30T20:43:24+00:00",
+      "url": "https://www.euronews.com/2026/12/30/somali-pirates-hijack-fishing-vessel-amid-resurgence-in-piracy-off-horn-of-africa",
+      "source": "Euronews English",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Dan Neculăescu: Interesul NATO pentru regiunea Mării Negre a crescut",
+      "category": "Mondo",
+      "published": "2026-12-30T20:42:52+00:00",
+      "url": "https://www.romania-actualitati.ro/stiri/politica/dan-neculaescu-interesul-nato-pentru-regiunea-marii-negre-a-crescut-id239835.html",
+      "source": "Radio România Actualități",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Luca Niculescu, avertisment pentru cei care vor să-i demită Guvernul. „O criză politică știm când începe, nu știm când se termină”",
+      "category": "Mondo",
+      "published": "2026-12-30T20:42:38+00:00",
+      "url": "https://adevarul.ro/politica/luca-niculescu-avertisment-pentru-cei-care-vor-2582933.html",
+      "source": "Adevărul",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Guvernul plafonează comisioanele pentru serviciile solicitate de clienţii cu credite şi modifică regulile de creditare",
+      "category": "Mondo",
+      "published": "2026-12-30T20:42:12+00:00",
+      "url": "https://www.digi24.ro/stiri/economie/finante-economie/guvernul-plafoneaza-comisioanele-pentru-serviciile-solicitate-de-clientii-cu-credite-si-modifica-regulile-de-creditare-4100931",
+      "source": "Digi24",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Noi reguli la interviurile de angajare. Ce s-ar putea schimba pentru românii care își caută un loc de muncă",
+      "category": "Mondo",
+      "published": "2026-12-30T20:40:21+00:00",
+      "url": "https://www.digi24.ro/stiri/actualitate/politica/noi-reguli-la-interviurile-de-angajare-ce-s-ar-putea-schimba-pentru-romanii-care-isi-cauta-un-loc-de-munca-4100769",
+      "source": "Digi24",
+      "status": "galben",
+      "words": 0
+    },
+    {
+      "title": "ISU Tulcea le cere locuitorilor să stabilească din timp locuri sigure de adunare pentru familie în caz de atac aerian / Autoritățile anunță exerciții de simulare pentru situații extreme",
+      "category": "Mondo",
+      "published": "2026-12-30T20:38:19+00:00",
+      "url": "https://www.g4media.ro/isu-tulcea-le-cere-locuitorilor-sa-stabileasca-din-timp-locuri-sigure-de-adunare-pentru-familie-in-caz-de-atac-aerian-autoritatile-anunta-exercitii-de-simulare-pentru-situatii-extreme.html",
+      "source": "G4Media",
+      "status": "galben",
+      "words": 0
+    },
+    {
+      "title": "Majoritatea italienilor preferă să sărbătorească Anul Nou în țară",
+      "category": "Mondo",
+      "published": "2026-12-30T20:37:39+00:00",
+      "url": "https://www.romania-actualitati.ro/stiri/life-style/majoritatea-italienilor-prefera-sa-sarbatoreasca-anul-nou-in-tara-id239834.html",
+      "source": "Radio România Actualități",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Prognoza meteo pentru noaptea de Revelion / Temperaturi mult peste mediile perioadei / 15 grade Celsius în București",
+      "category": "România",
+      "published": "2026-12-30T20:34:52+00:00",
+      "url": "https://www.g4media.ro/prognoza-meteo-pentru-noaptea-de-revelion-temperaturi-mult-peste-mediile-perioadei-15-grade-celsius-in-bucuresti.html",
+      "source": "G4Media",
+      "status": "galben",
+      "words": 0
+    },
+    {
+      "title": "Luca Niculescu, avertisment pentru cei care amenință cu moțiunea de cenzură: „Să se gândească de două ori”",
+      "category": "Mondo",
+      "published": "2026-12-30T20:34:49+00:00",
+      "url": "https://www.digi24.ro/stiri/actualitate/politica/luca-niculescu-avertisment-pentru-cei-care-ameninta-cu-motiunea-de-cenzura-sa-se-gandeasca-de-doua-ori-4100919",
+      "source": "Digi24",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Între Rusia și Ucraina ar trebui să intre vigoare un armistițiu de 48 de ore pentru Anul Nou",
+      "category": "Mondo",
+      "published": "2026-12-30T20:33:43+00:00",
+      "url": "https://www.romania-actualitati.ro/stiri/in-lume/intre-rusia-si-ucraina-ar-trebui-sa-intre-vigoare-un-armistitiu-de-48-de-ore-pentru-anul-nou-id239833.html",
+      "source": "Radio România Actualități",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Superstiții de Revelion. Ce trebuie să ai asupra ta la miezul nopții pentru a atrage norocul și banii în 2027",
+      "category": "Mondo",
+      "published": "2026-12-30T20:31:21+00:00",
+      "url": "https://adevarul.ro/stil-de-viata/magazin/superstitii-de-revelion-ce-trebuie-sa-ai-asupra-2582931.html",
+      "source": "Adevărul",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Posibilitatea compensării medicamentelor se menține pentru pensionarii cu venituri mici",
+      "category": "Mondo",
+      "published": "2026-12-30T20:30:09+00:00",
+      "url": "https://www.romania-actualitati.ro/stiri/romania/posibilitatea-compensarii-medicamentelor-se-mentine-pentru-pensionarii-cu-venituri-mici-id239832.html",
+      "source": "Radio România Actualități",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Il corteo per Lethicia, uccisa a Bologna: 300 persone in piazza Maggiore: “Un’altra sorella è stata ammazzata, siamo stanche”",
+      "category": "Italia",
+      "published": "2026-12-30T20:29:14+00:00",
+      "url": "https://www.ilrestodelcarlino.it/bologna/cronaca/corteo-per-lethicia-d08c7wt3",
+      "source": "Il Resto del Carlino",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Ilie Bolojan, avertisment la comemorarea lui I.G. Duca: „Extremismul începe cu vorbe agresive și se hrănește din tăcerea celor care nu-l condamnă”",
+      "category": "Mondo",
+      "published": "2026-12-30T20:27:31+00:00",
+      "url": "https://www.g4media.ro/ilie-bolojan-avertisment-la-comemorarea-lui-i-g-duca-extremismul-incepe-cu-vorbe-agresive-si-se-hraneste-din-tacerea-celor-care-nu-l-condamna.html",
+      "source": "G4Media",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "New Ukraine peace talks possible in January, Kremlin says",
+      "category": "Mondo",
+      "published": "2026-12-30T20:26:15+00:00",
+      "url": "https://www.aljazeera.com/news/2026/12/30/new-ukraine-peace-talks-possible-in-january-kremlin-says?traffic_source=rss",
+      "source": "Al Jazeera English",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Cuba’s foreign minister criticizes Trump’s ‘Shield of Americas’ meeting as ‘buying complicity’",
+      "category": "Mondo",
+      "published": "2026-12-30T20:25:54+00:00",
+      "url": "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates",
+      "source": "The Guardian",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Citrix e CISA: 8 falle sfruttate, allarme UniFi e ASUS",
+      "category": "Securitate cibernetică",
+      "published": "2026-12-30T20:18:02+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSHRNU2dVMHJXWWVfT3BCM0prTkJsNzdVVERIRDZXNl9TdnlKTWs2cUtXcG9WVGQ1UldGdzhCS2Nrb0p5QVpUQkEwdmdFOGlleWVxV2dLbkJuQWhRaUItcGhWdUJNYmdFV2xYU2dPQUYxcDVOZW1GZ1QxRzR4WWFfRkF2UnZNRlJJYkYwbXdyVmhfV0VqWFUyQnhPSmFmdG1wb3ZF?oc=5",
+      "source": "Matrice Digitale",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Țintele probabile ale atacurilor cibernetice în 2027 în România, după Dedeman, Mobexpert și Cadastru – analiză",
+      "category": "România",
+      "published": "2026-12-30T20:06:12+00:00",
+      "url": "https://www.economica.net/tintele-probabile-ale-atacurilor-cibernetice-in-2027-in-romania-dupa-dedeman-mobexpert-si-cadastru-analiza_1008658.html",
+      "source": "Economica.net",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "România ar putea avea a doua cea mai mare creștere economică din Europa în 2027. Investițiile europene, principalul motor",
+      "category": "România",
+      "published": "2026-12-30T20:04:53+00:00",
+      "url": "https://www.economica.net/romania-ar-putea-avea-a-doua-cea-mai-mare-crestere-economica-din-europa-in-2027-investitiile-europene-principalul-motor_1007977.html",
+      "source": "Economica.net",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "România importă de 14 ori mai mult pește decât exportă, deși are ieșire la mare și Delta Dunării. Ce specii ajung cel mai des pe mesele românilor",
+      "category": "România",
+      "published": "2026-12-30T20:01:25+00:00",
+      "url": "https://adevarul.ro/economie/romania-importa-de-14-ori-mai-mult-peste-decat-2582796.html",
+      "source": "Adevărul",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Noi dezvăluiri în cazul badantei și al pensionarei găsite moarte în Italia. Un bărbat este anchetat pentru dublu omor - Rotalianul – Revista românului din Italia",
+      "category": "Diaspora",
+      "published": "2026-12-30T19:59:25+00:00",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOQWE3WkRNVzNvRFNUcE1TU1F5cW4tVVFqakdPdTBqNndwTnYtU3ZfVmZNV0dRRk0wZEpaNkExLWp5LUc5SVRhbUF4Mk54UG9zelc4aFBRWWRvOU9lSjZ2WU5rQmFZckJBaDJjbzNETTk4WEhtaXBtSGhYX2JGOUU5ejJHbmpVMzVQa2Rqbjh6YjNyLW5oTWgtTnIwUDlJZHFyekZRcW56RFRncHdxTVdwdmJ5T3ZLNU10VVBfS2FFLXkxdHo0cFdJV2F2RkluQkxnUGR0bDNDSQ?oc=5",
+      "source": "Rotalianul – Revista românului din Italia",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Posibilă incursiune de drone în apropierea graniței României. Mesaj RO-ALERT transmis în Tulcea",
+      "category": "România",
+      "published": "2026-12-30T19:57:27+00:00",
+      "url": "https://www.digi24.ro/stiri/actualitate/posibila-incursiune-de-drone-in-apropierea-granitei-romaniei-mesaj-ro-alert-transmis-in-tulcea-4100895",
+      "source": "Digi24",
+      "status": "galben",
+      "words": 0
+    },
+    {
+      "title": "Bologna: Lethicia Willians uccisa a botte e bruciata, indagato il proprietario di casa",
+      "category": "Italia",
+      "published": "2026-12-30T19:55:52+00:00",
+      "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/30/giovane-uccisa-a-bologna-probabilmente-e-stata-picchiata-a-morte_05b6a238-7cfc-4d1b-93d0-c466c0c3afc8.html",
+      "source": "ANSA",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Dr.Max, atacat cibernetic. Mesajul transmis clienților de cel mai mare lanț farmaceutic din România",
+      "category": "România",
+      "published": "2026-12-30T19:54:57+00:00",
+      "url": "https://hotnews.ro/cel-mai-mare-lant-farmaceutic-din-romania-atacat-cibernetic-mesajul-transmis-de-companie-clientilor-2446016",
+      "source": "HotNews",
+      "status": "galben",
+      "words": 0
+    },
+    {
+      "title": "Experiment Digi24: Trenul sau mașina? Cine a ajuns primul de la București la Brașov, în plin haos pe Valea Prahovei",
+      "category": "România",
+      "published": "2026-12-30T19:38:34+00:00",
+      "url": "https://www.digi24.ro/stiri/actualitate/social/experiment-digi24-trenul-sau-masina-cine-a-ajuns-primul-de-la-bucuresti-la-brasov-in-plin-haos-pe-valea-prahovei-4100807",
+      "source": "Digi24",
+      "status": "galben",
+      "words": 0
+    },
+    {
+      "title": "Dall’Italia una candidatura per la gara Ue sulle grandi Gigafactory dell’Ia",
+      "category": "Italia",
+      "published": "2026-12-30T19:38:00+00:00",
+      "url": "https://www.ilsole24ore.com/art/l-italia-invia-candidatura-la-gara-ue-grandi-gigafactory-dell-ia-AJ3gmE1C",
+      "source": "Il Sole 24 Ore",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Capodanno da tutto esaurito in italia, allarme botti e fuochi illegali",
+      "category": "Italia",
+      "published": "2026-12-30T19:33:39+00:00",
+      "url": "https://www.ansa.it/canale_viaggi/notizie/news/2026/12/30/tassa-di-soggiorno-vale-132-miliardi-nel-2026-oltre-7-milioni-e-mezzo_656897c3-872f-4a31-a8e4-58761da4ba51.html",
+      "source": "ANSA",
+      "status": "galben",
       "words": 0
     },
     {
@@ -636,20 +879,11 @@
       "words": 0
     },
     {
-      "title": "Cuba’s foreign minister criticizes Trump’s ‘Shield of Americas’ meeting as ‘buying complicity’",
-      "category": "Mondo",
-      "published": "2026-12-30T19:23:55+00:00",
-      "url": "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates",
-      "source": "The Guardian",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Cuban president vows never to surrender as world leaders condemn Trump’s airstrike",
-      "category": "Mondo",
-      "published": "2026-12-30T19:22:49+00:00",
-      "url": "https://www.theguardian.com/world/2026/dec/30/cuban-president-vows-never-to-surrender-as-world-leaders-condemn-trumps-airstrike",
-      "source": "The Guardian",
+      "title": "Italiano di 32 anni ucciso dalla polizia a Berlino: \"Minacciava gli agenti con un coltello\"",
+      "category": "Italia",
+      "published": "2026-12-30T19:20:59+00:00",
+      "url": "https://www.today.it/cronaca/matteo-schiavi-ucciso-polizia-berlino.html",
+      "source": "Today",
       "status": "roșu",
       "words": 0
     },
@@ -663,24 +897,6 @@
       "words": 0
     },
     {
-      "title": "O adolescentă de 16 ani, suspectată că a incendiat trei mașini în Ploiești, a fost reținută de poliție. Șase autoturisme au ars într-o oră și jumătate",
-      "category": "Mondo",
-      "published": "2026-12-30T19:16:15+00:00",
-      "url": "https://www.libertatea.ro/stiri/o-adolescenta-de-16-ani-este-suspectata-ca-a-incendiat-trei-masini-in-ploiesti-6-autoturisme-au-ars-intr-o-ora-si-jumatate-hy11f30",
-      "source": "Libertatea",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Alexandru Rogobete a reacționat față de cazurile de gripă, după ce managerul de la „Matei Balș” a spus pentru Libertatea că „următoarele săptămâni vor fi grele”",
-      "category": "Mondo",
-      "published": "2026-12-30T19:15:45+00:00",
-      "url": "https://www.libertatea.ro/stiri/alexandru-rogobete-a-reactionat-despre-cazurile-de-gripa-dupa-ce-managerul-de-la-matei-bals-a-spus-pentru-libertatea-ca-urmatoarele-saptamani-vor-fi-grele-3dygb5v",
-      "source": "Libertatea",
-      "status": "roșu",
-      "words": 0
-    },
-    {
       "title": "Blocul Rosenthal de pe Calea Victoriei din București intră în etapa de consolidare",
       "category": "România",
       "published": "2026-12-30T19:15:15+00:00",
@@ -690,56 +906,20 @@
       "words": 0
     },
     {
-      "title": "Inspecția Muncii lansează o platformă online de comunicare a documentelor în relația cu cetățeni și angajatori",
-      "category": "Mondo",
-      "published": "2026-12-30T19:14:00+00:00",
-      "url": "https://www.profit.ro/profitul-tau/inspectia-muncii-lanseaza-o-platforma-online-de-comunicare-a-documentelor-in-relatia-cu-cetateni-si-angajatori-23103523?utm_source=Rss&utm_medium=Referral&utm_campaign=Cross",
-      "source": "Profit.ro",
+      "title": "Bologna in piazza per Lethicia: \"Non c'entra niente il folle o il raptus, è patriarcato\" VIDEO",
+      "category": "Italia",
+      "published": "2026-12-30T19:12:11+00:00",
+      "url": "https://www.bolognatoday.it/attualita/corteo-non-una-di-meno-lethicia.html",
+      "source": "BolognaToday",
       "status": "roșu",
       "words": 0
     },
     {
-      "title": "Guvernul a adoptat „Ordonanța Trenuleț 2” / Dan Cărbunaru anunță că actul normativ nu conține majorări salariale",
-      "category": "Mondo",
-      "published": "2026-12-30T19:09:59+00:00",
-      "url": "https://www.g4media.ro/guvernul-a-adoptat-ordonanta-trenulet-2-dan-carbunaru-anunta-ca-actul-normativ-nu-contine-majorari-salariale.html",
-      "source": "G4Media",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Bancnota comemorativă dedicată lui Eugeniu Carada a câștigat un concurs internațional",
-      "category": "Mondo",
-      "published": "2026-12-30T19:07:24+00:00",
-      "url": "https://adevarul.ro/stiri-interne/societate/bancnota-comemorativa-dedicata-lui-eugeniu-carada-2582920.html",
-      "source": "Adevărul",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "„Care e diferența dintre dumneavoastră și Bolojan?” / Angajații din Guvern îl acuză pe premierul Niculescu că menține austeritatea",
-      "category": "Mondo",
-      "published": "2026-12-30T19:04:23+00:00",
-      "url": "https://economedia.ro/care-e-diferenta-dintre-dumneavoastra-si-bolojan-angajatii-din-guvern-il-acuza-pe-premierul-niculescu-ca-mentine-austeritatea.html",
-      "source": "Economedia",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "General NATO: Putin va trimite încă 4.000 de soldați în Kaliningrad, pentru a le arăta oligarhilor și mafiei sale că deține „un anumit control”",
-      "category": "Mondo",
-      "published": "2026-12-30T19:02:55+00:00",
-      "url": "https://www.libertatea.ro/stiri/general-nato-putin-va-trimite-inca-4000-de-soldati-in-kaliningrad-pentru-a-arata-oligarhilor-si-mafiei-sale-ca-detine-un-anumit-control-4xk326b",
-      "source": "Libertatea",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Trump non molla su Cuba: 'Pronto a nuovi raid se servirà'",
-      "category": "Mondo",
-      "published": "2026-12-30T19:02:49+00:00",
-      "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/30/trump-non-molla-su-cuba-pronto-a-nuovi-raid-se-servira_eda35ac6-2463-4754-b6a3-34d5d3a9cf49.html",
-      "source": "ANSA",
+      "title": "Italiano di 32 anni ucciso dalla polizia a Berlino: “Aveva minacciato gli agenti”",
+      "category": "Italia",
+      "published": "2026-12-30T19:02:44+00:00",
+      "url": "https://milano.repubblica.it/cronaca/2026/12/30/news/italiano_32_anni_ucciso_polizia_berlino_bergamo_minacciato_agenti_arma_matteo_schiavi-425836716/",
+      "source": "la Repubblica",
       "status": "roșu",
       "words": 0
     },
@@ -753,47 +933,20 @@
       "words": 0
     },
     {
-      "title": "Armata Cubei, de la forță a Războiului Rece la un arsenal „ponosit” și improvizat, bazat pe echipamente sovietice vechi",
-      "category": "Mondo",
-      "published": "2026-12-30T19:00:24+00:00",
-      "url": "https://www.libertatea.ro/stiri/armata-cubei-arsenal-sovietic-avioane-mig-drone-iran-rusia-0ekx3tt",
-      "source": "Libertatea",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Estrazioni Lotto e 10eLotto di oggi, mercoledì 30 dicembre 2026: i numeri vincenti di stasera, in diretta",
-      "category": "Mondo",
-      "published": "2026-12-30T19:00:00+00:00",
-      "url": "https://www.today.it/lotto-superenalotto/estrazioni-oggi-mercoledi-30-dicembre-2026.html",
-      "source": "Today",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Bologna: Lethicia uccisa a botte e bruciata, indagato il proprietario di casa",
-      "category": "Italia",
-      "published": "2026-12-30T18:56:27+00:00",
-      "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/30/giovane-uccisa-a-bologna-probabilmente-e-stata-picchiata-a-morte_05b6a238-7cfc-4d1b-93d0-c466c0c3afc8.html",
-      "source": "ANSA",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Trump says the US made billions in Venezuela. Is Cuba next?",
-      "category": "Mondo",
-      "published": "2026-12-30T18:56:01+00:00",
-      "url": "https://www.aljazeera.com/news/2026/12/30/trump-says-the-us-made-billions-in-venezuela-is-cuba-next?traffic_source=rss",
-      "source": "Al Jazeera English",
-      "status": "roșu",
-      "words": 0
-    },
-    {
       "title": "Baschet: Final de an cu victorie pentru U BT Cluj-Napoca în Eurocup",
       "category": "România",
       "published": "2026-12-30T18:55:42+00:00",
       "url": "https://www.romania-actualitati.ro/stiri/sport/baschet-final-de-an-cu-victorie-pentru-u-bt-cluj-napoca-in-eurocup-id239829.html",
       "source": "Radio România Actualități",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Spataro: “L’arresto di Abu Omar un messaggio dell’Egitto all’Italia dopo il caso Regeni”",
+      "category": "Italia",
+      "published": "2026-12-30T18:54:09+00:00",
+      "url": "https://www.repubblica.it/cronaca/2026/12/30/news/spataro_intervista_abu_omar_arresto_egitto-425836681/",
+      "source": "la Repubblica",
       "status": "roșu",
       "words": 0
     },
@@ -816,15 +969,6 @@
       "words": 0
     },
     {
-      "title": "Ucraina anunță recucerirea a trei sate de lângă granița cu Rusia, cu ajutorul voluntarilor latino-americani",
-      "category": "Mondo",
-      "published": "2026-12-30T18:52:32+00:00",
-      "url": "https://adevarul.ro/stiri-externe/in-lume/ucraina-anunta-recucerirea-a-trei-sate-de-langa-2582916.html",
-      "source": "Adevărul",
-      "status": "roșu",
-      "words": 0
-    },
-    {
       "title": "Atac cibernetic la unul dintre cele mai mari lanțuri de farmacii din România. Ce date au accesat atacatorii și la ce trebuie să fie atenți clienții",
       "category": "România",
       "published": "2026-12-30T18:52:25+00:00",
@@ -843,56 +987,11 @@
       "words": 0
     },
     {
-      "title": "Executivul a aprobat, pentru 2027, un nou contingent de lucrători străini pe piaţa muncii din România. Numărul stabilit de Guvern",
-      "category": "România",
-      "published": "2026-12-30T18:42:29+00:00",
-      "url": "https://www.digi24.ro/stiri/actualitate/executivul-a-aprobat-pentru-2027-un-nou-contingent-de-lucratori-straini-pe-piata-muncii-din-romania-numarul-stabilit-de-guvern-4100833",
-      "source": "Digi24",
-      "status": "galben",
-      "words": 0
-    },
-    {
-      "title": "Oferte de Revelion în Cluj: De la intrarea de 50 de lei în club până la cine festive de 950 de lei de persoană",
-      "category": "România",
-      "published": "2026-12-30T18:32:21+00:00",
-      "url": "https://www.g4media.ro/oferte-de-revelion-in-cluj-de-la-intrarea-de-50-de-lei-in-club-pana-la-cine-festive-de-950-de-lei-de-persoana.html",
-      "source": "G4Media",
-      "status": "galben",
-      "words": 0
-    },
-    {
       "title": "Trump signs ban on prediction market gambling involving war and death",
       "category": "Tehnologie",
       "published": "2026-12-30T18:25:25+00:00",
       "url": "https://www.theverge.com/news/1063637/death-bets-prediction-market-law",
       "source": "The Verge",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Palatul Parlamentului și Palatul Cotroceni vor fi iluminate pe 31 decembrie în culorile drapelului Uniunii Europene",
-      "category": "România",
-      "published": "2026-12-30T18:10:46+00:00",
-      "url": "https://www.digi24.ro/stiri/actualitate/palatul-parlamentului-si-palatul-cotroceni-vor-fi-iluminate-pe-31-decembrie-in-culorile-drapelului-uniunii-europene-4100765",
-      "source": "Digi24",
-      "status": "galben",
-      "words": 0
-    },
-    {
-      "title": "DECIZIE Mai puțini muncitori non-UE în România. Guvernul a redus cu 10.000 numărul celor acceptați în 2027. Peste 168.000 de lucrători străini sunt încă în țară, dublu față de acum 3 ani",
-      "category": "România",
-      "published": "2026-12-30T18:08:00+00:00",
-      "url": "https://www.profit.ro/stiri/social/decizie-mai-putini-muncitori-non-ue-in-romania-guvernul-a-redus-cu-10-000-numarul-celor-acceptati-in-2027-peste-168-000-de-lucratori-straini-sunt-inca-in-tara-dublu-fata-de-acum-3-ani-23103024?utm_source=Rss&utm_medium=Referral&utm_campaign=Cross",
-      "source": "Profit.ro",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "DECIZIE Guvernul aduce trupele americane la ghișeu. Va rambursa accize militarilor dislocați în România",
-      "category": "România",
-      "published": "2026-12-30T18:04:00+00:00",
-      "url": "https://www.profit.ro/taxe-si-consultanta/decizie-guvernul-aduce-trupele-americane-la-ghiseu-va-rambursa-accize-militarilor-dislocati-in-romania-23103126?utm_source=Rss&utm_medium=Referral&utm_campaign=Cross",
-      "source": "Profit.ro",
       "status": "roșu",
       "words": 0
     },
@@ -924,20 +1023,20 @@
       "words": 0
     },
     {
-      "title": "Schimbări la STB din ianuarie 2027: turnicheți la tramvai și acces doar pe ușa din față noaptea. Prețul biletului ar putea crește",
-      "category": "România",
-      "published": "2026-12-30T17:44:34+00:00",
-      "url": "https://www.libertatea.ro/stiri/schimbari-stb-ianuarie-2027-turnicheti-tramvai-scumpire-bilet-5-lei-amenzi-duble-dg4kfbm",
-      "source": "Libertatea",
-      "status": "galben",
-      "words": 0
-    },
-    {
       "title": "MoonFall, la NASA prepara tre droni a razzo per esplorare il Polo Sud della Luna",
       "category": "Știință",
       "published": "2026-12-30T17:32:38+00:00",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTHdrcTJneHZQdVMzSnRtazA4UXZidG1GYWt6TjdVajZ2cjBmWGhpVndPSHp0Qk42NFRoVEtoNU0wNHFqc3BtbDJCMmFlc1kzMHM5LXJNUFh3dkxQVVZwLXZ0T0I0RkNuR1JmOHd3YklqU2VhTnlvRHRsajBBYm4wMzRzV25wSk9heDdISldXcEtUNTI1ZjZNcW5NdzNDU255N1Z1V0xsU3lERkppWF9yekFXSXc?oc=5",
       "source": "Passione Astronomia",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Un tânăr român din Italia a plecat pe jos în jurul lumii pentru a-și ajuta mama bolnavă de cancer. „Încerc să-i ofer mai mult timp” - Rotalianul – Revista românului din Italia",
+      "category": "Diaspora",
+      "published": "2026-12-30T17:28:31+00:00",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQaXhTV3hBZUZ5Zk44bXpGWF9wOFg5VUdIR0x2dUpIZ21FWUZlQk1GNzdYT3NNdzhrdm1RYlVMZUt0S2VsVWNkS1FBcmxjVzh6ZkVLeUhZa3ppQ0c3YVM2U29vcXU5UHdkdU5jZ0ZrWHpLZ0JreTNtV0dfWVdsci1qM0h2eU9MdzJ6anFFdmdSUkhyWHhHWV9MeUZnSy1OOExYRjB6cmJUTGpTWXNldmZnZ0ZZZ0NWVFNQallUVktJbmdIMVBWN3E2bDZodHd0dkhLeGFJTE56ZW83ZTZuTnlrVGd6NFQ5TUU?oc=5",
+      "source": "Rotalianul – Revista românului din Italia",
       "status": "roșu",
       "words": 0
     },
@@ -957,24 +1056,6 @@
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9rbkNiWDJzNGdBNlh1OWItcFFOcGloWjFiU1I4RVRZcTNMYlE1QmlCSFZrNDZGdkhVZ24tQnlVRE55akE0ck9QQnB6UTNvQmEtRzItWEhOM3cybkhmSTNPY1lJT1AzbkJRUnRvNlNVRXNSazVudi1sX1dFTQ?oc=5",
       "source": "Unite.AI",
       "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Capodanno da tutto esaurito in italia, allarme botti e fuochi illegali",
-      "category": "Italia",
-      "published": "2026-12-30T17:22:31+00:00",
-      "url": "https://www.ansa.it/canale_viaggi/notizie/news/2026/12/30/tassa-di-soggiorno-vale-132-miliardi-nel-2026-oltre-7-milioni-e-mezzo_656897c3-872f-4a31-a8e4-58761da4ba51.html",
-      "source": "ANSA",
-      "status": "galben",
-      "words": 0
-    },
-    {
-      "title": "Dan Neculăescu: Avem mai multe misiuni NATO pe Marea Neagră. Aliaţii continuă să vină în România cu capabilităţi",
-      "category": "România",
-      "published": "2026-12-30T17:18:15+00:00",
-      "url": "https://www.digi24.ro/stiri/actualitate/politica/dan-neculaescu-avem-mai-multe-misiuni-nato-pe-marea-neagra-aliatii-continua-sa-vina-in-romania-cu-capabilitati-4100739",
-      "source": "Digi24",
-      "status": "galben",
       "words": 0
     },
     {
@@ -1095,15 +1176,6 @@
       "words": 0
     },
     {
-      "title": "Un anno dopo, Bologna ricorda Alessandro Ambrosio con una targa",
-      "category": "Italia",
-      "published": "2026-12-30T15:00:18+00:00",
-      "url": "https://www.bolognatoday.it/cronaca/alessandro-ambrosio-targa-stazione.html",
-      "source": "BolognaToday",
-      "status": "roșu",
-      "words": 0
-    },
-    {
       "title": "15 previziuni despre inteligența artificială în 2027. Șeful Microsoft AI, Mustafa Suleyman, prezintă...",
       "category": "Inteligență artificială",
       "published": "2026-12-30T14:59:13+00:00",
@@ -1122,11 +1194,11 @@
       "words": 0
     },
     {
-      "title": "Una candela per Lethicia uccisa a Bologna: video",
-      "category": "Italia",
-      "published": "2026-12-30T14:52:04+00:00",
-      "url": "https://www.ilrestodelcarlino.it/video/una-candela-per-lethicia-uccisa-a-bologna-video-oi6t8xlj",
-      "source": "Il Resto del Carlino",
+      "title": "Expert vietnamez se clasează în Top 100 în clasamentul global de securitate cibernetică.",
+      "category": "Securitate cibernetică",
+      "published": "2026-12-30T14:48:04+00:00",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNTmxjUVpUTFdHSTJwalQycjZDeGI4aDBnNXUtMlFwcW9zUjkxUHUwNUdYY2pkckhzanQ2TC1vLV9KM0xxN2hGMUZjV3A0bUc3aWt1MXVJeUdtRlhGLVBjN3hGcHJoYnNHQVVxQlpFVk5MZUNjMVdCbGRnVENJeUhCU2tDWlpHUlNfaDU0d1FjLWU3Zw?oc=5",
+      "source": "Vietnam.vn",
       "status": "roșu",
       "words": 0
     },
@@ -1136,15 +1208,6 @@
       "published": "2026-12-30T14:45:03+00:00",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQejlmMGRyZFFhN25LOHVjMXhCbDdmR2pibHl3dk5xT1ZiWGF0N1pCeWFPbGhRRVpWVG5GVjNBZkxQMVBUSnBkOW5iR3NJaThKaFNDc3cyT3V5QWp5d2dYNVNSZ1RFdURrVzkzSWVWbWVxMUhqVXdMLXFId0xsYXlrZHpGQzQteUJBQlFtOG90MFdPYlZvWm1yWkJDWTF5d0p1RUZVNWVBdkIyNmNvZkE?oc=5",
       "source": "ZOOMSud",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Prodi riceve Zanni, sul tavolo il futuro dell’abitare a Bologna",
-      "category": "Italia",
-      "published": "2026-12-30T14:33:39+00:00",
-      "url": "https://www.bolognatoday.it/politica/prodi-zanni-casa-elezioni.html",
-      "source": "BolognaToday",
       "status": "roșu",
       "words": 0
     },
@@ -1203,15 +1266,6 @@
       "words": 0
     },
     {
-      "title": "Voragine di 15 metri in strada a Roma, evacuata una palazzina",
-      "category": "Italia",
-      "published": "2026-12-30T14:21:27+00:00",
-      "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/30/voragine-di-15-metri-in-strada-a-roma-evacuata-una-palazzina_3cb84f67-9e94-4442-84ff-7787ce3a0914.html",
-      "source": "ANSA",
-      "status": "roșu",
-      "words": 0
-    },
-    {
       "title": "Colle: nasce il festival del welfare culturale con una mostra su Pinocchio",
       "category": "Cultură și cărți",
       "published": "2026-12-30T14:18:54+00:00",
@@ -1244,15 +1298,6 @@
       "published": "2026-12-30T14:08:00+00:00",
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZHFYUWpDS0NZUU1hNHFjVnFYSjhDRzhrVUd5TnJxNHBVd191S2Vyc0hJLV9lcU0xMkVySG9xa1ZKNEQwTVRNTG5uMTE2emxnQWc5YmpYdXpRT0hTYWlJSjZZcjJRTE5pUzBHTnZtSkpmRWpZVTdLUzZ4OEp6WjZPclQxeU5PS21ITnhJM2U2anlaeTdROEtKVmV6eTE5VHM3RThZcXhoMy1kTXVFMTlEaFVkSkRqVkVPLVNDMA?oc=5",
       "source": "Invezz",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Dalla strage di Crans-Montana al caso Fakir: il 2026 di Bologna in 12 storie che hanno segnato la città",
-      "category": "Italia",
-      "published": "2026-12-30T14:04:05+00:00",
-      "url": "https://www.ilrestodelcarlino.it/bologna/cronaca/2026-bologna-12-storie-cwz2a9f2",
-      "source": "Il Resto del Carlino",
       "status": "roșu",
       "words": 0
     },
@@ -1302,20 +1347,20 @@
       "words": 0
     },
     {
+      "title": "Pensioni 2027: i nuovi importi - INPS",
+      "category": "Istituzioni",
+      "published": "2026-12-30T13:38:07+00:00",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNV2VPdVdtanllbFc3WFNYR0hVNGNMd2RPU2VKSEk2dDVTVGpFbU5xcWJKUjdsRzE4R1NEQ1ZJTmVBTVRGN1BzUks0TF93cjNhU3VqUnppY21nZ2g5Q0lLMkkzeEE0Q1Zod0tGMUFUeWtHcHo1czI2SGkwYmQ1bUFBV1ZIdFpXbTJLbE1pSnBnWTd2UmoxRU9wbVpJR2otdEhsVy03bXhZN2lhVVRJQk1YVHlsVWhJZw?oc=5",
+      "source": "INPS",
+      "status": "roșu",
+      "words": 0
+    },
+    {
       "title": "QNAP a plătit 202.560 de dolari pentru raportarea vulnerabilităților; Ce merită să verificați dacă aveți un NAS acasă?",
       "category": "Securitate cibernetică",
       "published": "2026-12-30T13:33:00+00:00",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPTS1HOFhuRkVIcEZaendfUDBsYV8wUmxXM3JINHpIUlVzQ1FUczRGNHVNU0JSLWY3ek8zZW5FY2NaQk14TmVmenM1M3ZRWkcyclp4V3hVTF95Q3NNVThCeDZiWmdDN1h6OE5zVFBQa3J0MUFJb01zbzFIcEZOT2V2YXpCNlR4VmRjY0ZQZUxoZnNLVU9UYmFqczVETkpEeHpFWmx0Rw?oc=5",
       "source": "Mobilissimo.ro",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Diecimila militari nelle strade italiane, almeno 25 in ogni capoluogo: cosa cambia da gennaio",
-      "category": "Italia",
-      "published": "2026-12-30T13:30:06+00:00",
-      "url": "https://www.today.it/politica/militari-strade-sicure-2027.html",
-      "source": "Today",
       "status": "roșu",
       "words": 0
     },
@@ -1401,20 +1446,20 @@
       "words": 0
     },
     {
-      "title": "Ebola outbreak surpasses 14,000 cases and 7,000 deaths in DR Congo",
-      "category": "Istituzioni",
-      "published": "2026-12-30T12:00:00+00:00",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169090",
-      "source": "ONU",
-      "status": "roșu",
-      "words": 0
-    },
-    {
       "title": "Italia, cresce la sfiducia nel futuro. Quasi un italiano su due prevede una recessione nel 2027",
       "category": "Economie și consumatori",
       "published": "2026-12-30T12:00:00+00:00",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE83aU5vM19EUWZzcmNnMVI0MVdodHpuS0xFSHpfa1Y5UGRTYUlnaUZKbXZydlkwZW1jZmFLdU95NXpJc1BQQ1I1RWlUYzlmRVBYeTRJYnJOMFVFSE00bFFQOUVXdjc0ME1z?oc=5",
       "source": "Euroborsa",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Ebola outbreak surpasses 14,000 cases and 7,000 deaths in DR Congo",
+      "category": "Istituzioni",
+      "published": "2026-12-30T12:00:00+00:00",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169090",
+      "source": "ONU",
       "status": "roșu",
       "words": 0
     },
@@ -1455,6 +1500,15 @@
       "words": 0
     },
     {
+      "title": "Le 15 nuove Serie TV più attese del 2027: i titoli da non perdere",
+      "category": "Cinema și seriale",
+      "published": "2026-12-30T11:57:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQbzZWZERIR0JiNXdLSm9HOWpjOGkyTzg5MVpxU3ozRmpNTGNrWGE3c1pEUmZkVklGa1pMUlhCS09hTDFQY3g0MmpoQTBrZ04tbEI3ZVM2U2hKakNiZ21aVFczR2R0RlFTYjJrYzJFRUVxVHV2ZGlSTGM0aVFxTThZdTh5UWh0cVZGb3VYcHRleFBUdnBLaWNXTnZJX0JEMGpvNnRTR0JodlI1aXRuVFNvTDl3?oc=5",
+      "source": "ComingSoon.it",
+      "status": "roșu",
+      "words": 0
+    },
+    {
       "title": "Alexandra Căpitănescu, dublă câștigătoare la Eurovision Awards 2026, gala de final de an",
       "category": "Muzică",
       "published": "2026-12-30T11:56:57+00:00",
@@ -1462,96 +1516,9 @@
       "source": "InfoMusic",
       "status": "roșu",
       "words": 0
-    },
-    {
-      "title": "RoboSense lansează camera SC1 pentru antrenarea și implementarea roboților",
-      "category": "Robotică",
-      "published": "2026-12-30T11:55:03+00:00",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZnYySzZwSS0xRGpRcDlQT1lPX0U4bmpzY3Y5LXJ2eWlDXzRTUEFhVkhuZkRxWEE2cGJFVFFIZzBpcjhHd3A1UktSZkdDVWZsdWRCTlJXdGxYNkNOUzdvZGxfT3l0MGZiRnNuaVdSVXdadTBuWmk2RUNWekdUV2RYQmRTamhwUF9oQVNCX0N6VXZVUQ?oc=5",
-      "source": "Unite.AI",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "RoboSense lancia la fotocamera SC1 per l’addestramento e l’impiego dei robot",
-      "category": "Robotică",
-      "published": "2026-12-30T11:55:03+00:00",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQMDZZSjNhTW9NUV9JUmpvb3VKcm5yRGtzNG1NZ2lJME9VLTNOaGpqNnhOWDBHYk0wMmV5cFRZMUpkR0JXUzZyVHlwWkkwbVpMUGRtYWVzTzIzSG1QWmtBYV96Y0pSbVlFaXBZYWt5c3NnczRWeGlyWGZCeU1MX2U5dDlMcGtIMTZlZ2xkWjJwOHYzQQ?oc=5",
-      "source": "Unite.AI",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Toscana programează al doilea tren de 200 km/h pentru zona Arezzo",
-      "category": "Diaspora",
-      "published": "2026-12-30T11:50:34+00:00",
-      "url": "https://www.gazetaromaneasca.com/integrare/italia/toscana-al-doilea-tren-regional-arezzo-firenze-30-decembrie/",
-      "source": "Gazeta Românească",
-      "status": "galben",
-      "words": 0
-    },
-    {
-      "title": "Legambiente a numărat 350 de fenomene meteo extreme în Italia în 2026",
-      "category": "Diaspora",
-      "published": "2026-12-30T11:50:22+00:00",
-      "url": "https://www.gazetaromaneasca.com/observator/actualitate/italia-legambiente-350-fenomene-meteo-extreme-2026-bilant/",
-      "source": "Gazeta Românească",
-      "status": "galben",
-      "words": 0
-    },
-    {
-      "title": "Senatul Italiei a aprobat definitiv bugetul pe 2027",
-      "category": "Diaspora",
-      "published": "2026-12-30T11:50:12+00:00",
-      "url": "https://www.gazetaromaneasca.com/observator/actualitate/italia-senat-aprobare-definitiva-buget-2027-29-decembrie/",
-      "source": "Gazeta Românească",
-      "status": "galben",
-      "words": 0
-    },
-    {
-      "title": "Quanto scenderà la bolletta della luce nel 2027: tra sei e 15 euro all’anno per la riduzione di pedaggi e oneri",
-      "category": "Economie și consumatori",
-      "published": "2026-12-30T11:45:06+00:00",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPM0JhaElTVGpLVW5nMDY4WFk4WG5SQTNnbHdGdkpCRWpxdjRESmZiemVqS3RELWV2aW1NakJ0Y000dDdnUnFkYTh2anA1Sy1XekhXdjdfVHBUaE9uWlMydTBSZGFiajBpaXYxTUhBVWk3UzJqckRaMUR4YUwwQTV1aDM1bXp4eVFCSGh3d2hSSXdXUUNnN2tpN1N1R2g0X1d2UktkMDhWR29fczU4akx6V2NDTWxYOTNqUy1YcU51SXpCQ1otRGxTaUZNbkNXUUgxUGhPRnJFZmt1Y0daS2tzZDJB0gHnAUFVX3lxTFB6TnNzYWtZenFUODNNWDBnMXJUbFJXcDVmemdrTVNrWlJySk1BWFlEb04wNmVPdmdSY3NReE1ORzJPbG53YlZuY0cySFZDemU2UXZEZXpDNWZmOVh1TURIQVlETng0NlQ1M3B1UmNGODN",
-      "source": "Demócrata",
-      "status": "roșu",
-      "words": 0
     }
   ],
   "radio_briefs": [
-    {
-      "title": "Două românce, de 23 și 30 de ani, arestate la Roma după ce au furat haine dintr-un magazin de pe Via del Corso - StiriDiaspora",
-      "category": "Diaspora",
-      "published": "2026-12-28T14:16:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPVlExNkZNWDJvVVFGUG9TdjVPamVLODN1WEl3MkNpTURIMzZCZDlVanVqVDhXVk56OS1NNktZREJjT2t2TDVGWjFwc2JXd1pCU04zNWF5akl0YjlnU1BIRmtSb21Oc1FiNlFaaDYwRElaWENIRHlyTTQzdkRrZFBNMjA3MDlfZk1xa0Z2R0tPeGpjQzRhYk52R3E1c2ZCX3F3aUZJY0ZEekxjRy1ldGJwRmlkR29sYXVjaFFqWGhON2ZLZzlXN2hRbFpsVHNxbnAxWUhBZzczSUdRWmRGMV82SjY1Yw?oc=5",
-      "source": "StiriDiaspora",
-      "status": "galben",
-      "words": 24,
-      "intro": "Două românce, de 23 și 30 de ani, arestate la Roma după ce au furat haine dintr-un magazin de pe Via del Corso StiriDiaspora",
-      "question": "Cum schimbă această informație viața comunității românești din Italia?"
-    },
-    {
-      "title": "Termini Imerese, incendio in un’abitazione: i Vigili del Fuoco salvano un cane e un gatto - Quotidiano di Palermo",
-      "category": "Italia",
-      "published": "2026-12-28T19:00:06+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQem1QVjdFdi1oYkdlWmpsX3dwSEpsWUVHdVNhcnJmbHdpZGhVNl9vVm0zODQ5QkdKa3BQOFdtel9ESUF6MHFqcVhfNVp4SGw5Q3hmdVRUM1d2M3JGUndzR1JRMFhPTW1YSEV4YW82Y2VoRjE5V2daNXdPWGpXSkx5Q2JrTkZqd2d6STBLSHFjMzhlNEZkZkdfcThkTXAxeUpnQnVzN3hvRlBCa0MtUk8yYXFrTGlRZ0s1UVE?oc=5",
-      "source": "Quotidiano di Palermo",
-      "status": "galben",
-      "words": 18,
-      "intro": "Termini Imerese, incendio in un’abitazione: i Vigili del Fuoco salvano un cane e un gatto Quotidiano di Palermo",
-      "question": "De ce poate fi utilă această informație pentru românii din Italia?"
-    },
-    {
-      "title": "A Gratteri torna l’antica magia di “A’ Vecchia”: il ricco programma di eventi - Quotidiano di Palermo",
-      "category": "Italia",
-      "published": "2026-12-28T19:04:51+00:00",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNGItaFhySEpsMlJ2LTl5aHZ4OThXQk5QaU1aZzZFWlRVM1owV01IQmxTcVQxalJyRWhFNzBOaklkWWRDN2VTck1CZGg3azJUYUJ5UHB2M3V5WnJkdGxYM2E1V1FmSy0yRlB5UFhZSVpjaDMtY3hKRVVUMkp2bjBHUlJ3MElCSnV5aTFqLUp4QlF4Zmt1YjhEX3dHUWFObFJhMnJhUGVYWQ?oc=5",
-      "source": "Quotidiano di Palermo",
-      "status": "galben",
-      "words": 16,
-      "intro": "A Gratteri torna l’antica magia di “A’ Vecchia”: il ricco programma di eventi Quotidiano di Palermo",
-      "question": "De ce poate fi utilă această informație pentru românii din Italia?"
-    },
     {
       "title": "Lavoro, Uil Fp Sicilia: «Stipendi di inizio 2027 in bilico, certezze su contratti e risorse» - Quotidiano di Palermo",
       "category": "Italia",
@@ -1564,6 +1531,28 @@
       "question": "De ce poate fi utilă această informație pentru românii din Italia?"
     },
     {
+      "title": "Comerțul România - Italia și riscurile din Marea Neagră. Roberto Musneci: Nu s-a conștientizat! Ajutorul pentru Ucraina, o cafea de cetățean - DCNews",
+      "category": "Diaspora",
+      "published": "2026-12-29T10:39:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZXFhQzFNc21wSW9EaEljdUZOdjVtQmFCZGZaZDBuRTZjUFQ1UTlrMXFhOTFHbVpjZDNtcjhUX0NtVE5NeVFQTmpMUF96cm1GWnVFQ0wxTVdpNzNkbmk4ZEJhck5lU0lCdDJmOXRhX0NSYmZYR19ZU0picXZkNm56UEpTQXRVQ0gtRWFhMzFSV1NKRmM?oc=5",
+      "source": "DCNews",
+      "status": "galben",
+      "words": 22,
+      "intro": "Comerțul România - Italia și riscurile din Marea Neagră.",
+      "question": "Cum schimbă această informație viața comunității românești din Italia?"
+    },
+    {
+      "title": "VIDEO - Relațiile economice româno-italiene. Roberto Musneci, la interviurile DC NEWS - DCNews",
+      "category": "Diaspora",
+      "published": "2026-12-29T10:39:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNUTZHSC1NbTI3alBzcjg1TmVsYTY0SmsyUTFueWNHb1pMVnQ1ZGFVRnZXSzVMeHJYaUdsY2JjTjVWNUk5VHV3RlQ2STE1R3NBSkpVenVqd3hhUm9ZeWNKZVZpZVZjdlFiRTVvbnZ4Y084cDRSSG9SdjFlWnVOcEhRQ1FNTV9QZFBkYzh6VkFmQ1g2aTFCQVNmSnFB?oc=5",
+      "source": "DCNews",
+      "status": "galben",
+      "words": 12,
+      "intro": "VIDEO - Relațiile economice româno-italiene.",
+      "question": "Cum schimbă această informație viața comunității românești din Italia?"
+    },
+    {
       "title": "Viale Regione, nuovi divieti per i lavori del tram: ecco il tratto interessato - Quotidiano di Palermo",
       "category": "Italia",
       "published": "2026-12-29T10:45:20+00:00",
@@ -1573,6 +1562,17 @@
       "words": 16,
       "intro": "Viale Regione, nuovi divieti per i lavori del tram: ecco il tratto interessato Quotidiano di Palermo",
       "question": "De ce poate fi utilă această informație pentru românii din Italia?"
+    },
+    {
+      "title": "Italia aplică amenzi de circa 218 milioane de euro în dosarul cablurilor de cupru - Gazeta Românească Italia",
+      "category": "Diaspora",
+      "published": "2026-12-29T11:45:12+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOamNIRDBGUXZ3ZktDMUVtNmF0UjFlQ0ZhWmRiUXRCNlJEZHNiTnBDRGlqTmZLS1VLU0ZuMGFqWHV0T0JKQjNUSEV3b3RTUG5YZUVYVHFlb3doaXh6TFRtbFppa3I0U3ZYTUJGTm8waS0tSGFOZFhoVUtaenRVcXh4U24xb2lUYWVRSkZfZURfNEpsNXItc3NiRGVZa0E3VWwtdXdRalY1LWVTNGtVbXFHMUp1SWQ4Qm90?oc=5",
+      "source": "Gazeta Românească Italia",
+      "status": "galben",
+      "words": 17,
+      "intro": "Italia aplică amenzi de circa 218 milioane de euro în dosarul cablurilor de cupru Gazeta Românească Italia",
+      "question": "Cum schimbă această informație viața comunității românești din Italia?"
     }
   ]
 }
