@@ -1,18 +1,12 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30T22:26:46.670110+00:00",
+  "generated_at": "2026-12-31T18:38:59.916552+00:00",
   "live_enabled": false,
   "playback_mode": "STAGING_ONLY",
   "timezone": "Europe/Rome",
   "daily_time": "18:00",
   "ready_videos": [],
   "daily_schedule": [
-    {
-      "date": "2026-12-31",
-      "starts_at": "2026-12-31T18:00:00+01:00",
-      "video_id": "",
-      "status": "NESSUN_VIDEO_APPROVATO"
-    },
     {
       "date": "2027-01-01",
       "starts_at": "2027-01-01T18:00:00+01:00",
@@ -52,6 +46,12 @@
     {
       "date": "2027-01-07",
       "starts_at": "2027-01-07T18:00:00+01:00",
+      "video_id": "",
+      "status": "NESSUN_VIDEO_APPROVATO"
+    },
+    {
+      "date": "2027-01-08",
+      "starts_at": "2027-01-08T18:00:00+01:00",
       "video_id": "",
       "status": "NESSUN_VIDEO_APPROVATO"
     }
