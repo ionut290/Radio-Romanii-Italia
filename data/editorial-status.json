@@ -1,5 +1,5 @@
 {
-  "news_updated_at": "2027-01-01T16:48:13.297770+00:00",
+  "news_updated_at": "2027-01-01T18:00:43.389086+00:00",
   "editorial_updated_at": "2027-01-01T16:45:14.649125+01:00",
   "translations_updated_at": "2027-01-01T09:50:33.133093+00:00",
   "feed_total": 180,
@@ -12,8 +12,8 @@
   "pending_total": 125,
   "pending_filtered_out": 113,
   "editorial_verde": 0,
-  "editorial_galben": 41,
-  "editorial_rosu": 53,
+  "editorial_galben": 43,
+  "editorial_rosu": 52,
   "pending": [
     {
       "title": "66.000 de tone de petrol adus cu acte false în România. Fost director Oil Terminal, reținut de DIICOT - StiriDiaspora",
@@ -618,21 +618,255 @@
   ],
   "recent_news": [
     {
-      "title": "Și în capitala Coreei de Nord s-a sărbătorit intrarea în 2027 cu focuri de artificii și dansuri în Piața Kim Il Sung, în timp ce dictatorul Kim Jong Un a transmis că „noul an va fi plin de viață, reflectând măreția popor",
+      "title": "Marcia per la pace a Bologna, un appello corale contro la violenza: “Rifiutiamo la logica della guerra”",
+      "category": "Italia",
+      "published": "2027-01-01T17:59:14+00:00",
+      "url": "https://www.ilrestodelcarlino.it/bologna/cronaca/marcia-pace-zuppi-lepore-pghxy7mb",
+      "source": "Il Resto del Carlino",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "'Vite calpestate da piedi stolti', Milano ricorda le vittime di Crans",
+      "category": "Italia",
+      "published": "2027-01-01T17:56:47+00:00",
+      "url": "https://www.ansa.it/sito/notizie/cronaca/2027/01/01/vite-calpestate-da-piedi-stolti-milano-ricorda-le-vittime-di-crans_4ef95038-d6dc-4784-9704-5cd4bf8b750d.html",
+      "source": "ANSA",
+      "status": "galben",
+      "words": 0
+    },
+    {
+      "title": "Tragedia nella notte di Capodanno: si sporge dal balcone e precipita per 10 metri, muore a 49 anni",
       "category": "Mondo",
-      "published": "2027-01-01T16:47:18+00:00",
-      "url": "https://www.g4media.ro/si-in-capitala-coreei-de-nord-s-a-sarbatorit-intrarea-in-2027-cu-focuri-de-artificii-si-dansuri-in-piata-kim-il-sung-in-timp-ce-dictatorul-kim-jong-un-a-transmis-ca-noul-an-va-fi-plin-de-via.html",
+      "published": "2027-01-01T17:52:37+00:00",
+      "url": "https://www.ilrestodelcarlino.it/ancona/cronaca/tragedia-nella-notte-di-capodanno-si-sporge-dal-balcone-e-precipita-per-10-metri-muore-a-49-anni-mvqyto2w",
+      "source": "Il Resto del Carlino",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Disoccupazione record tra i bancari svizzeri: Credit Suisse e intelligenza artificiale rivoluzionano il mercato del lavoro",
+      "category": "Mondo",
+      "published": "2027-01-01T17:51:00+00:00",
+      "url": "https://www.ilsole24ore.com/art/svizzera-disoccupazione-record-i-bancari-pesano-crollo-credit-suisse-e-l-intelligenza-artificiale-AJ0lPW2C",
+      "source": "Il Sole 24 Ore",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Două adolescente de 14 și 15 ani au dispărut dintr-un centru de plasament din Tulcea. Poliția cere ajutorul populației",
+      "category": "Mondo",
+      "published": "2027-01-01T17:47:44+00:00",
+      "url": "https://adevarul.ro/stiri-locale/tulcea/doua-adolescente-de-14-si-15-ani-au-disparut-2583239.html",
+      "source": "Adevărul",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Eșec la Curtea Supremă pentru guvernatorul Californiei. Nu va putea comuta condamnările la moarte",
+      "category": "Mondo",
+      "published": "2027-01-01T17:46:26+00:00",
+      "url": "https://hotnews.ro/esec-la-curtea-suprema-pentru-guvernatorul-californiei-nu-va-putea-comuta-condamnarile-la-moarte-2447238",
+      "source": "HotNews",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Val de gripă în România. Pediatru: „Copiii sub 5 ani sunt cei mai expuși complicațiilor severe”. Cum trebuie să procedeze părinții",
+      "category": "România",
+      "published": "2027-01-01T17:44:46+00:00",
+      "url": "https://www.digi24.ro/stiri/actualitate/sanatate/val-de-gripa-in-romania-pediatru-copiii-sub-5-ani-sunt-cei-mai-expusi-complicatiilor-severe-cum-trebuie-sa-procedeze-parintii-4102619",
+      "source": "Digi24",
+      "status": "galben",
+      "words": 0
+    },
+    {
+      "title": "Cuba relying on China to develop drones, US intel assessment claims: Report",
+      "category": "Mondo",
+      "published": "2027-01-01T17:42:13+00:00",
+      "url": "https://www.aljazeera.com/news/2027/1/1/cuba-relying-on-china-to-develop-drones-us-intel-assessment-claims-report?traffic_source=rss",
+      "source": "Al Jazeera English",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Un nou atac cibernetic la un lanț de magazine din România: Animax. „Anumite date au fost accesate și extrase fără autorizare”",
+      "category": "România",
+      "published": "2027-01-01T17:41:28+00:00",
+      "url": "https://www.libertatea.ro/stiri/animax-atac-cibernetic-date-personale-clienti-program-fidelizare-avertisment-nyw6egc",
+      "source": "Libertatea",
+      "status": "galben",
+      "words": 0
+    },
+    {
+      "title": "Comandanţii forţelor navale din Ucraina,Turcia,România şi Bulgaria, întâlnire pe tema securității la Marea Neagră, pe 7 ianurie",
+      "category": "Mondo",
+      "published": "2027-01-01T17:39:13+00:00",
+      "url": "https://www.g4media.ro/comandantii-fortelor-navale-din-ucrainaturciaromania-si-bulgaria-intalnire-pe-tema-securitatii-la-marea-neagra-pe-7-ianurie.html",
+      "source": "G4Media",
+      "status": "galben",
+      "words": 0
+    },
+    {
+      "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
+      "category": "Mondo",
+      "published": "2027-01-01T17:37:50+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "China vrea o inteligență artificială sub „control uman”. Ce prevede proiectul său de lege, publicat integral în ajunul Anului Nou",
+      "category": "Mondo",
+      "published": "2027-01-01T17:36:08+00:00",
+      "url": "https://www.libertatea.ro/stiri/china-pregateste-o-lege-pentru-ca-inteligenta-artificiala-sa-ramana-sub-control-uman-jvymhc6",
+      "source": "Libertatea",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Antonella Elia, il messaggio per il 2027 durante la chemio: \"Che il bene prevalga sul male\"",
+      "category": "Mondo",
+      "published": "2027-01-01T17:35:00+00:00",
+      "url": "https://www.today.it/storie/personaggi/antonella-elia-capodanno-foto.html",
+      "source": "Today",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "La șase luni după descinderile DIICOT, Viorel Pașca spune că autoritățile îi trimit în continuare oameni fără adăpost. Cum a fost Revelionul la Dumbrava",
+      "category": "Mondo",
+      "published": "2027-01-01T17:34:49+00:00",
+      "url": "https://adevarul.ro/stiri-interne/societate/la-sase-luni-dupa-descinderile-diicot-viorel-2583238.html",
+      "source": "Adevărul",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Rescues continue as 72 die in two avalanches in Indian-administered Kashmir",
+      "category": "Mondo",
+      "published": "2027-01-01T17:33:51+00:00",
+      "url": "https://www.aljazeera.com/news/2027/1/1/rescues-continue-as-72-die-in-two-avalanches-in-indian-administered-kashmir?traffic_source=rss",
+      "source": "Al Jazeera English",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Cuba admite că producea drone în complexul bombardat de SUA, dar susține că acestea aveau scop defensiv",
+      "category": "Mondo",
+      "published": "2027-01-01T17:33:15+00:00",
+      "url": "https://adevarul.ro/stiri-externe/in-lume/cuba-admite-ca-producea-drone-in-complexul-2583236.html",
+      "source": "Adevărul",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Mamelodi Sundowns, două tragedii în șase luni: Fotbalistul Arthur Sales a murit după o accidentare gravă la cap suferită la un antrenament",
+      "category": "Mondo",
+      "published": "2027-01-01T17:30:12+00:00",
+      "url": "https://www.g4media.ro/mamelodi-sundowns-doua-tragedii-in-sase-luni-fotbalistul-arthur-sales-a-murit-dupa-o-accidentare-grava-la-cap-suferita-la-un-antrenament.html",
       "source": "G4Media",
       "status": "roșu",
       "words": 0
     },
     {
-      "title": "Digitalizarea documentelor medicale începe de astăzi. Medicii se tem de blocaje: „Specificațiile au fost trimise târziu”",
+      "title": "INTERVIU. „Pentru țări precum România, care nu sunt superputeri, solidaritatea și sprijinul reciproc vor fi singurele mijloace de supraviețuire”, spune un scriitor francez de succes",
+      "category": "România",
+      "published": "2027-01-01T17:30:09+00:00",
+      "url": "https://hotnews.ro/interviu-pentru-tari-precum-romania-care-nu-sunt-superputeri-solidaritatea-si-sprijinul-reciproc-vor-fi-singurele-mijloace-de-supravietuire-spune-un-scriitor-francez-de-succes-2447174",
+      "source": "HotNews",
+      "status": "galben",
+      "words": 0
+    },
+    {
+      "title": "Tempesta Eric, blackout in Francia per i venti da uragano e Italia verso il ciclone: le zone a rischio - Virgilio",
+      "category": "Italia",
+      "published": "2027-01-01T17:29:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQTWE1RWYzUFl2Vi1qak11R3RNQXdHRVVNZXpvcUw5WnZwOU0yN1A3YWNaMlNpUWdQaDNsSmVUbl9qYnM1dG5WTG4tbkJWQllCaWRPRVd4NzZuRlVzYlRjTFNEZFJiUUl5cmxhMWU0SldGRkVpUS1uYWRhX0Y0YWNUbDZPVUJsX0NwWjY5cGdfYXFxdjNKR1pScTEzNUQwY1ZLZjdFM1lwM19JQXZTbEU1dGc5S1pINlh5MjRjWDcxVENiWXppS0J1WTlUejhZUXJfeWM4cW92WdIB3AFBVV95cUxQWGNydk5PREhJbnlPekV5bHctZDcwOTI4OWR0S1FILWs3Z25xNkpXX3d1OU5iSnl4OWRxOGlYSVUzZW5RNkphU0tpdmpWS1lTMXBENnlxQ1I3U1puRlZCTGEtQldaT0ozd1Y4M1NHT29iQjg0a2RXN1VHLXR",
+      "source": "Virgilio",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Ghinion pentru Edi Iordănescu în primul meci din 2027. Watford a primit gol în minutul 3 și a ratat egalarea",
       "category": "Mondo",
-      "published": "2027-01-01T16:46:30+00:00",
-      "url": "https://www.digi24.ro/stiri/actualitate/sanatate/digitalizarea-documentelor-medicale-incepe-de-astazi-medicii-se-tem-de-blocaje-specificatiile-au-fost-trimise-tarziu-4102577",
+      "published": "2027-01-01T17:23:23+00:00",
+      "url": "https://adevarul.ro/sport/ghinion-pentru-edi-iordanescu-in-primul-meci-din-2583237.html",
+      "source": "Adevărul",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Cuba recunoaşte că fabrica drone în complexul bombardat de SUA, dar susţine că erau „defensive”",
+      "category": "Mondo",
+      "published": "2027-01-01T17:22:02+00:00",
+      "url": "https://www.digi24.ro/stiri/externe/cuba-recunoaste-ca-fabrica-drone-in-complexul-bombardat-de-sua-dar-sustine-ca-erau-defensive-4102603",
       "source": "Digi24",
       "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Edi Iordănescu începe anul cu o înfrângere la Watford: eșec la limită cu QPR acasă",
+      "category": "Mondo",
+      "published": "2027-01-01T17:18:53+00:00",
+      "url": "https://www.g4media.ro/edi-iordanescu-incepe-anul-cu-o-infrangere-la-watford-esec-la-limita-cu-qpr-acasa.html",
+      "source": "G4Media",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "È Ousaid il primo nato nelle Marche del 2027: il vagito del piccolo all’ospedale Santa Croce di Fano",
+      "category": "Mondo",
+      "published": "2027-01-01T17:16:44+00:00",
+      "url": "https://www.ilrestodelcarlino.it/fano/cronaca/ousaid-primo-nato-marche-2027-ut9dnwmm",
+      "source": "Il Resto del Carlino",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Autostrade più care, scatta l'aumento dei pedaggi del 2,1%",
+      "category": "Mondo",
+      "published": "2027-01-01T17:15:58+00:00",
+      "url": "https://www.ansa.it/sito/notizie/economia/aziende/2027/01/01/scatta-laumento-dei-pedaggi-autostradali-da-oggi-21-_f7f7b832-7224-4113-a576-a0719ea62d9e.html",
+      "source": "ANSA",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "L’abbraccio di Milano alle vittime di Crans. Le famiglie: “41 vite calpestate da piedi ingiusti”",
+      "category": "Italia",
+      "published": "2027-01-01T16:58:55+00:00",
+      "url": "https://milano.repubblica.it/cronaca/2027/01/01/news/concerto_milano_vittime_crans_commemorazione_famiglie_vittime_feriti-425839987/",
+      "source": "la Repubblica",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+      "category": "Tehnologie",
+      "published": "2027-01-01T16:56:47+00:00",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+      "source": "The Verge",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Allarme hacker in Italia, home banking bloccato fino al 4 gennaio: quali sono le banche coinvolte",
+      "category": "Italia",
+      "published": "2027-01-01T16:56:44+00:00",
+      "url": "https://it.euronews.com/2027/01/01/allarme-hacker-in-italia-home-banking-bloccato-fino-al-4-gennaio-quali-sono-le-banche-coin",
+      "source": "Euronews",
+      "status": "galben",
+      "words": 0
+    },
+    {
+      "title": "A sunat la Poliția Locală din cauza gălăgiei din noaptea de Revelion și a fost amendat cu 400 de lei. Judecător: „Este plauzibil să fi fost difuzată muzică la intensitate ridicată”",
+      "category": "România",
+      "published": "2027-01-01T16:49:57+00:00",
+      "url": "https://www.libertatea.ro/stiri/a-sunat-la-politia-locala-din-cauza-galagiei-din-noaptea-de-revelion-si-a-fost-amendat-cu-400-de-lei-judecator-este-plauzibil-sa-fi-fost-difuzata-muzica-la-intensitate-ridicata-6tv9y27",
+      "source": "Libertatea",
+      "status": "galben",
       "words": 0
     },
     {
@@ -645,69 +879,6 @@
       "words": 0
     },
     {
-      "title": "TAG Heuer, divizia de ceasuri a grupului LVMH, își consolidează investițiile în motorsport în 2027 sub conceptul „Heroes of Speed”",
-      "category": "Mondo",
-      "published": "2027-01-01T16:33:46+00:00",
-      "url": "https://www.economica.net/tag-heuer-anunta-planurile-2027_1009791.html",
-      "source": "Economica.net",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "La carpa di 32 chili è il gigante del lago, pescata e rilasciata in acqua alle Ghiarine",
-      "category": "Mondo",
-      "published": "2027-01-01T16:33:39+00:00",
-      "url": "https://www.ilrestodelcarlino.it/ravenna/cronaca/carpa-gigante-lago-e7183a32",
-      "source": "Il Resto del Carlino",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Ce îi așteaptă pe profesori în 2027: normă didactică mărită, salarii înghețate și drepturi amânate",
-      "category": "Mondo",
-      "published": "2027-01-01T16:33:37+00:00",
-      "url": "https://adevarul.ro/stiri-interne/educatie/ce-ii-asteapta-pe-profesori-in-2027-norma-2582606.html",
-      "source": "Adevărul",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Cum arată cea mai scumpă casă din lume. Miliardarul care locuiește într-un zgârie-nori cu 27 de etaje și are 600 de angajați",
-      "category": "Mondo",
-      "published": "2027-01-01T16:32:20+00:00",
-      "url": "https://adevarul.ro/stil-de-viata/magazin/cum-arata-cea-mai-scumpa-casa-din-lume-2583230.html",
-      "source": "Adevărul",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Cele două regiuni europene care tocmai au încetat să existe",
-      "category": "Mondo",
-      "published": "2027-01-01T16:31:28+00:00",
-      "url": "https://hotnews.ro/cele-doua-regiuni-europene-care-tocmai-au-incetat-sa-existe-2447204",
-      "source": "HotNews",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "MAI prezintă bilanțul persoanelor rănite de Revelion din cauza artificiilor. Accidente auto mai puține, însă tot au murit 4 oameni",
-      "category": "Mondo",
-      "published": "2027-01-01T16:30:22+00:00",
-      "url": "https://www.digi24.ro/stiri/actualitate/mai-prezinta-bilantul-persoanelor-ranite-de-revelion-din-cauza-artificiilor-accidente-auto-mai-putine-insa-tot-au-murit-4-oameni-4102573",
-      "source": "Digi24",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Tendințe AI în 2027: roboți umanoizi, asistenți autonomi și dispozitive noi / Poate apărea inteligența artificială generală în 2027?",
-      "category": "Mondo",
-      "published": "2027-01-01T16:29:09+00:00",
-      "url": "https://www.g4media.ro/tendinte-ai-in-2027-roboti-umanoizi-asistenti-autonomi-si-dispozitive-noi-poate-aparea-inteligenta-artificiala-generala-in-2027.html",
-      "source": "G4Media",
-      "status": "roșu",
-      "words": 0
-    },
-    {
       "title": "Dominic Fritz, la Nădlac: Aici am intrat pentru prima dată în România, în 2003, și am dat șpagă. Ne-au cerut 20 de euro, am dat doar 10",
       "category": "România",
       "published": "2027-01-01T16:28:36+00:00",
@@ -717,83 +888,20 @@
       "words": 0
     },
     {
-      "title": "Reuniune la Istanbul pe 7 ianuarie: comandanții forțelor navale din România, Ucraina, Turcia și Bulgaria discută securitatea la Marea Neagră",
-      "category": "Mondo",
-      "published": "2027-01-01T16:26:07+00:00",
-      "url": "https://www.economica.net/securitatea-marea-neagra-reuniune-navala-istanbul-7-ianuarie_1009803.html",
-      "source": "Economica.net",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "43 de persoane rănite de Revelion din cauza articolelor pirotehnice / 38 au ajuns la spital",
-      "category": "Mondo",
-      "published": "2027-01-01T16:25:04+00:00",
-      "url": "https://www.g4media.ro/43-de-persoane-ranite-de-revelion-din-cauza-articolelor-pirotehnice-38-au-ajuns-la-spital.html",
-      "source": "G4Media",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Pope Leo calls for peace and salvation in New Year's message",
-      "category": "Mondo",
-      "published": "2027-01-01T16:24:00+00:00",
-      "url": "https://www.dw.com/en/pope-leo-calls-for-peace-and-salvation-in-new-year-s-message/a-80332013?maca=en-rss-en-all-1573-xml-mrss",
-      "source": "Deutsche Welle",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
-      "category": "Mondo",
-      "published": "2027-01-01T16:22:45+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Prima zi a anului, cu o misiune neobișnuită pentru pompierii din Bistrița. Au scos un cățeluș dintr-un tomberon semiîngropat",
-      "category": "Mondo",
-      "published": "2027-01-01T16:21:39+00:00",
-      "url": "https://adevarul.ro/stiri-locale/bistrita/prima-zi-a-anului-cu-o-misiune-neobisnuita-pentru-2583228.html",
-      "source": "Adevărul",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Furtuna Eric lovește Franța și Marea Britanie în prima zi din 2027: cod roșu de inundații, rafale de 140 km/h, pene de curent și trenuri anulate",
-      "category": "Mondo",
-      "published": "2027-01-01T16:21:37+00:00",
-      "url": "https://www.libertatea.ro/stiri/furtuna-eric-loveste-franta-si-marea-britanie-in-prima-zi-din-2027-cod-rosu-de-inundatii-pene-de-curent-si-rafale-de-140-kmh-hpd8q4q",
-      "source": "Libertatea",
-      "status": "galben",
-      "words": 0
-    },
-    {
-      "title": "Capodanno a Fano con RTL 102.5, piazza sold out: in 10mila alla festa in diretta nazionale",
-      "category": "Mondo",
-      "published": "2027-01-01T16:20:57+00:00",
-      "url": "https://www.ilrestodelcarlino.it/fano/cronaca/capodanno-a-fano-con-rtl-1025-piazza-sold-out-in-10mila-alla-festa-in-diretta-nazionale-e0d3517d",
-      "source": "Il Resto del Carlino",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Bilanț MAI de Revelion: 227 de șoferi au rămas fără permis, iar 43 de persoane au fost rănite de artificii",
-      "category": "Mondo",
-      "published": "2027-01-01T16:18:40+00:00",
-      "url": "https://www.economica.net/mai-43-raniti-articole-pirotehnice-revelion-2027_1009797.html",
-      "source": "Economica.net",
-      "status": "roșu",
-      "words": 0
-    },
-    {
       "title": "Un bărbat din Iași a murit după ce s-ar fi împușcat cu un asomator pentru animale, în prima zi a anului",
       "category": "România",
       "published": "2027-01-01T16:17:57+00:00",
       "url": "https://adevarul.ro/stiri-interne/evenimente/un-barbat-din-iasi-a-murit-dupa-ce-s-ar-fi-2583227.html",
       "source": "Adevărul",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Rave in corso a Bologna dopo il tentato sgombero. La polizia a distanza identifica chi esce",
+      "category": "Italia",
+      "published": "2027-01-01T16:10:32+00:00",
+      "url": "https://bologna.repubblica.it/cronaca/2027/01/01/news/rave_bologna_continua_dopo_tentato_sgombero_polemiche-425839910/",
+      "source": "la Repubblica",
       "status": "roșu",
       "words": 0
     },
@@ -807,12 +915,12 @@
       "words": 0
     },
     {
-      "title": "A sunat la Poliția Locală din cauza gălăgiei din noaptea de Revelion și a fost amendat cu 400 de lei. Judecător: „Este plauzibil să fi fost difuzată muzică la intensitate ridicată”",
-      "category": "România",
-      "published": "2027-01-01T16:00:12+00:00",
-      "url": "https://www.libertatea.ro/stiri/a-sunat-la-politia-locala-din-cauza-galagiei-din-noaptea-de-revelion-si-a-fost-amendat-cu-400-de-lei-judecator-este-plauzibil-sa-fi-fost-difuzata-muzica-la-intensitate-ridicata-6tv9y27",
-      "source": "Libertatea",
-      "status": "galben",
+      "title": "- North Atlantic Treaty Organization | NATO",
+      "category": "NATO e sicurezza",
+      "published": "2027-01-01T16:04:27+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE82STA0WFNmTENpUEg1TzY1S3d1TmREZ1VZN19lbDJ4QzJDdXhtUTl3VjhkcVRpd0tWWmY5bUR5ZG5fVU8tdFIyekJ1am5jOEZnTFFKLUFn?oc=5",
+      "source": "NATO",
+      "status": "roșu",
       "words": 0
     },
     {
@@ -858,6 +966,15 @@
       "url": "https://www.g4media.ro/zeci-de-apeluri-la-dispeceratul-salvamont-care-au-vizat-zonele-de-munte-in-ultimele-24-de-ore.html",
       "source": "G4Media",
       "status": "galben",
+      "words": 0
+    },
+    {
+      "title": "La Curia di Bologna difende don Enrico, il parroco in crociera. “Tutto lecito, ma Zuppi perplesso”",
+      "category": "Italia",
+      "published": "2027-01-01T15:34:34+00:00",
+      "url": "https://bologna.repubblica.it/cronaca/2027/01/01/news/parroco_crociera_enrico_petrucci_curia_bologna_zuppi-425839816/",
+      "source": "la Repubblica",
+      "status": "roșu",
       "words": 0
     },
     {
@@ -951,24 +1068,6 @@
       "words": 0
     },
     {
-      "title": "Nașterea în apă nu mai e un moft: ce spun marile ghiduri medicale, cine are voie să o facă și unde există bazine speciale în România",
-      "category": "România",
-      "published": "2027-01-01T14:42:06+00:00",
-      "url": "https://www.libertatea.ro/stiri/nasterea-in-apa-nu-mai-e-un-moft-ce-spun-marile-ghiduri-medicale-cine-are-voie-sa-o-faca-si-unde-exista-bazine-speciale-in-romania-22ffvl6",
-      "source": "Libertatea",
-      "status": "galben",
-      "words": 0
-    },
-    {
-      "title": "Premiul cel mare la Loto 6/49, cât și cel de la Joker, câștigate în urma tragerilor de Anul Nou. Unde au fost jucate biletele norocoase",
-      "category": "România",
-      "published": "2027-01-01T14:39:09+00:00",
-      "url": "https://hotnews.ro/premiul-cel-mare-la-loto-6-49-cat-si-cel-de-la-joker-castigate-in-urma-tragerilor-de-anul-nou-2447128",
-      "source": "HotNews",
-      "status": "galben",
-      "words": 0
-    },
-    {
       "title": "\"Circondata e molestata da tre uomini a Capodanno\": la denuncia di una ragazza irlandese a Milano",
       "category": "Italia",
       "published": "2027-01-01T14:35:57+00:00",
@@ -992,15 +1091,6 @@
       "published": "2027-01-01T14:29:09+00:00",
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOcTFleWI4YTJscDZmVFZHbmljMDJDbENvMDg2Xy1RMjhOLUVzZ2JVSnV2cUdQMHR1RXR0MnNMckJJQllHMmN2YzlMMGJTVDF0a0M1aGhRMml2UW5iM0JGbG9nUnBPbEpna0JKbS14dzN3NndGLUlSc0ZVV0pVQWlCbzVKOU1ubDFnWnd2WWFfVHVKRVJLZVJwb3Z5T29NaUN5MW5jank2eXBaSDY3TU5RLWxUbDFTYTNMZ2dnUQ?oc=5",
       "source": "Euronews.com",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "România, la 20 de ani de la aderarea la UE: Cum s-a schimbat țara în două decenii - Stiri.md",
-      "category": "România",
-      "published": "2027-01-01T14:26:15+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNZHBrWnIxUkxKMkdtbXF2dTZRSzNuNUZVUUpTcmZJaG9Idkg5d1lobVFHd1NyX28zcFpaaG9VVy1rN19BcjIxVkhoX1dWX3dwaXZPdVFTUXlxcDVCTGp6NEZRV0d2LVJXY0g4Nl95cW1vVS1BTk43X2FJWkN5VWtra0tPS0JmTmpLMkx6UWRseFV5YXdldlRkSkRzQ3lzRHZVV2xQekpKYklPaGVQdENNRFEzTWtSN3FoTWc?oc=5",
-      "source": "Stiri.md",
       "status": "roșu",
       "words": 0
     },
@@ -1212,6 +1302,15 @@
       "words": 0
     },
     {
+      "title": "Revista românului din Italia – Pagina 132 - Rotalianul – Revista românului din Italia",
+      "category": "Diaspora",
+      "published": "2027-01-01T11:25:53+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB5YjJvOEVRdXFqVDhEcFRtTEd1aXpIZmFjTXNUdkY0dE1fSmNkVnZvLXZLbjVMNmZ2ZUh5ejhLM3p0c2xiSjVCenNuQllYQmg3TUJ6ckJLTVNHdms3dlZ4azFkQ0poUQ?oc=5",
+      "source": "Rotalianul – Revista românului din Italia",
+      "status": "roșu",
+      "words": 0
+    },
+    {
       "title": "Roma, Robinio Vaz è sparito. L’allenatore dell’Hull City: \"Non so dove sia, non lo vedo dal 19 dicembre\"",
       "category": "Italia",
       "published": "2027-01-01T11:15:57+00:00",
@@ -1241,7 +1340,7 @@
     {
       "title": "Missione umanitaria della Farnesina in Sudan ed Etiopia - Ministero degli Affari Esteri e della Cooperazione Internazionale",
       "category": "Istituzioni",
-      "published": "2027-01-01T10:56:12+00:00",
+      "published": "2027-01-01T10:59:26+00:00",
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNQUMzSHVYNzVFUllFMVZJNXVydUNhQmZGUkhHcFJUZC1iOVVxMWVTUHpUUzJuMGtSTGhrcHI5RnhDbzFkLThFTE1ZRmpNZ2s1bnByTVZIWnBoZUxPenRoaExLWU9MRWk0UDlvdkR1cmYzVDh5a1VFVnl1V2EzMzlaaTlDMlc3ZWdEcWtuNkFsUzFsVjRZNmZrd1g4M1RONDg0aklWUXVSOXR0Z3B6UDNsNmk1OEc4SjRwcXREX2ZfemlRUGR2REdR?oc=5",
       "source": "Ministero degli Esteri",
       "status": "roșu",
@@ -1311,6 +1410,15 @@
       "words": 0
     },
     {
+      "title": "Master italiano e master’s degree: chiamiamoli col loro nome - UniversiNet Magazine",
+      "category": "Italia",
+      "published": "2027-01-01T09:44:30+00:00",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNM0h2Qk9lZUZSLUZXNXRickt3M3pJak1JejZFNGJzYW9YNDZHeHhBb1ZmOXhOVUh0bGZTWnNkM0x0blFiSG5oRDJIMWJOdW1xQ2QwZ3VhVTNrenZ6WmFoX0gzX3BOMlpCMnhLbGFwVnNNN1dGUktsdmw4bEhEbUFxYWZ2am1EZFE?oc=5",
+      "source": "UniversiNet Magazine",
+      "status": "roșu",
+      "words": 0
+    },
+    {
       "title": "Sport in tv oggi venerdì 1° gennaio: Europei di scherma e Quattro Trampolini, Sportface su Prime Video e Samsung TV",
       "category": "Sport",
       "published": "2027-01-01T09:44:08+00:00",
@@ -1329,47 +1437,11 @@
       "words": 0
     },
     {
-      "title": "Master Lo Stato digitale Roma Tre: costi, borse, scadenza - UniversiNet Magazine",
-      "category": "Italia",
-      "published": "2027-01-01T09:29:29+00:00",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNbk5KUU5nWTNEMl9ORzk2SWtsRmkzQ1lDelh6NG5QMjVaYVB0Y2hqcUotcGZsYWd3LUM0dnpOckxrd0xvaXNGaTBGMVZ6ZmR3enNUVTA5ZWgzMnB1MDZGanNjX2ZmakJFQVVrZVRfX3FTZS12emxBSC13WnVPOEYtaHl1b3V1V0ItOHViN1hTOHcydE1oa0E?oc=5",
-      "source": "UniversiNet Magazine",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Crans, la lettera delle famiglie italiane: “Non abbiamo avuto la forza di tornare in quei luoghi”",
-      "category": "Italia",
-      "published": "2027-01-01T09:14:03+00:00",
-      "url": "https://milano.repubblica.it/cronaca/2027/01/01/news/crans_cerimonia_commemorazione_lettera_famiglie_italiane-425839213/",
-      "source": "la Repubblica",
-      "status": "roșu",
-      "words": 0
-    },
-    {
       "title": "Uscite gennaio 2027: film e serie TV da non perdere",
       "category": "Cinema și seriale",
       "published": "2027-01-01T09:11:39+00:00",
       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE54VnBkVG82UkRPQTB5OEhROWRQbF9LaE1EVHdzYzBjV1VkN01PdzItVWtEWUdsNTVvMGwtZmhvZEQzajJJNjZXTTFoaUpobUhUVkJHSk5YUDA2LVp1ZEp6ZEtrSnNfVnhkcklXWlZhYmZaaGtyeWJCeWlRLTY?oc=5",
       "source": "nss magazine",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Rave ex Stamoto: “Mano pesante sulla pelle di Bologna”, Coalizione Civica fuori dal coro",
-      "category": "Italia",
-      "published": "2027-01-01T09:05:00+00:00",
-      "url": "https://www.bolognatoday.it/politica/rave-stamoto-coalizione-civica.html",
-      "source": "BolognaToday",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Il doppio Capodanno di Paola e Chiara, fra Milano e Palermo: \"Siamo atterrate, aspettateci\"",
-      "category": "Italia",
-      "published": "2027-01-01T09:02:08+00:00",
-      "url": "https://milano.repubblica.it/cronaca/2027/01/01/news/paola_chiara_capodanno_milano_palermo_concerto-425839188/",
-      "source": "la Repubblica",
       "status": "roșu",
       "words": 0
     },
@@ -1419,15 +1491,6 @@
       "words": 0
     },
     {
-      "title": "Crans-Montana, un anno dopo. Giovanni e il ricordo che resta a Bologna",
-      "category": "Italia",
-      "published": "2027-01-01T08:20:00+00:00",
-      "url": "https://www.bolognatoday.it/attualita/crans-montana-giovanni-tamburi-un-anno.html",
-      "source": "BolognaToday",
-      "status": "roșu",
-      "words": 0
-    },
-    {
       "title": "Memoria, sonno, emozioni: il cervello si protegge a ogni età",
       "category": "Sănătate",
       "published": "2027-01-01T08:00:01+00:00",
@@ -1446,74 +1509,11 @@
       "words": 0
     },
     {
-      "title": "Bănci din Italia își suspendă serviciile digitale de teama atacurilor cibernetice",
-      "category": "Italia",
-      "published": "2027-01-01T07:56:56+00:00",
-      "url": "https://hotnews.ro/banci-din-italia-isi-suspenda-serviciile-digitale-de-teama-atacurilor-cibernetice-2446972",
-      "source": "HotNews",
-      "status": "galben",
-      "words": 0
-    },
-    {
       "title": "OpenAI publică o serie despre tensori în 29 de părți, susținând că oferă o demonstrație a Marii Ipoteze a lui Riemann",
       "category": "Inteligență artificială",
       "published": "2027-01-01T07:55:04+00:00",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQeVRlRVhjbGhFVnRKSkUyWW03NGNPRHhWcTFuZkxvbElxSVlkdzBCdTV1bG1QOG1SdEFiWWVvQVdhd3dSNFk1OEwxQVBaaC1IVjl5bzlhdFpxLUtGQkJxdENSR2wwOVRvV1hPNWNPV2EwcTE1cEo1MXpEMEtCVUZycEN3dU1URFo5WTV4dWRTVVRWQQ?oc=5",
       "source": "Unite.AI",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "La tassa di soggiorno vale 1,3 miliardi: Bologna batte Rimini, è al top in Emilia-Romagna",
-      "category": "Italia",
-      "published": "2027-01-01T07:51:25+00:00",
-      "url": "https://www.ilrestodelcarlino.it/emilia-romagna/economia/tassa-soggiorno-quanto-vale-d41wuk3g",
-      "source": "Il Resto del Carlino",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Grande successo e forte interesse per la mostra Ispirazioni al MArRC: arriva la proroga",
-      "category": "Cultură și cărți",
-      "published": "2027-01-01T07:13:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPeE9zNDR6OTBYenQzdl9ma1p2VUF2eEh4bzFuUHVYYlVEQjZfaEw1alZWX1pnR1ViUHlTQzdZZ1dUa3FuUkVNdEJmck82UGhLREJqMEpSbm1fbGctVk11MjNLcXUxOG5hcnEzWGV4dlk4RUhJN1MycWdMQmpmX1NmeDg5TGVHQTc3c1REUDNQUnhFZw?oc=5",
-      "source": "ReggioToday",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Perché il nuovo anno comincia proprio il 1° gennaio? Cosa c’è da sapere sul Capodanno",
-      "category": "Știință",
-      "published": "2027-01-01T07:02:39+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQaVpZazVjblJpbGU5bElWX2xvck9KNFNQZDEwNjBNUW9iLWJCTk9nVUsxTko3UzhqOHhUZjRxQkd0Y0lrZFpsWUREeFdLRzFzS2FrTVFyYUp4Y0h0NDRhYW1NY0p3SDdrN1NOXzFPZ1dMREYyeDFWeFcydUNlVUJyX01CTFdRYU5rbWRhUnZQVVJZNE05cVltejJmYUIyNGpSUzRUVU1BZWdneFVTQ3Z2Z3lSZEhOVWR5?oc=5",
-      "source": "Passione Astronomia",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Vulnerabilitate iPhone downp0ur: 350 de milioane de dispozitive care nu au fost actualizate la iOS 27.3 riscă să își compromită contul.",
-      "category": "Securitate cibernetică",
-      "published": "2027-01-01T06:54:47+00:00",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQMi1ndmYyU1NaTW1GdXBJUXYyNGlwTmN3eUY3Y0lGZVRoOWt3VXlISF81NlhDRjBsRktySzM3WHZzRVBlSFpSckpWaGhiWUl6R0lzWl9lUHdSV2dVMEljdER1a3dkbEkxZWFOcWJPNUpEWUR1bndXay1laTBGUEpjcUtIc3VzRjlEVVRYOEprU3k0RmFXOHpXZTdxYjVzVmNiVEwzQ0t3T2RYQ3U5QVRKZmhvNV8ySmM?oc=5",
-      "source": "Vietnam.vn",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Multe bănci din Italia au decis să-și închidă aplicațiile mobile și de internet banking până pe 4 ianuarie, de teama atacurilor - StiriDiaspora",
-      "category": "Diaspora",
-      "published": "2027-01-01T06:39:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNMGJPVmJuLUNtNWRaMmNzbmMxd1NkM0RSdUhDVUFsNTBVTGdMSHZDREZXMk5qYTdiUVNhU1ROUHZkNEhuMHpGZUx4VW9FOXA0TXEtQUVCSGc3NXFSMnRFR1d4VElzak0tTE0tTkxhTF9CWHpUTUdRTERKdnIyZlFtY0lUWXl2RjlJWHBXWTBtSUg0ZVBLbFZjSVBHMU9mSkZmMG1EdXJieVBOS3lncmNadWRUcTRMcmxUVFR4QnVmYmlFUFkxSHRybTA1dWx0QVpoWVp6Um9qNHRvT25jY0trTVE5Y2VTejY2THdManY5bkNPcG1SSHJlRlUwWQ?oc=5",
-      "source": "StiriDiaspora",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "La salita di gennaio 2027: la luce potrebbe costare il 43% in più e la benzina perde parte del suo sconto",
-      "category": "Economie și consumatori",
-      "published": "2027-01-01T06:36:14+00:00",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNT2JhbTFBdG1kVEt2OE01U2Z2czkxbjRpT2F0VWFWaFdVNHJjREp2cGp1M29McVhlZm9xTXhXY1ZySm5VdUNVRUxsR3JmbzNEX3JZUlhVb1RMODFFemtUSUwtVTU2Q2ZMOFRwNUxKd3lzMGdGamlfNGoyLVItYXE3Znp4ek5Qc3BiMjZUbm1zblJ6NXlCbkpyT05waGc2V0J2ZkRpak91Vmk1TXBfQlIwVmVzbzlkcm1rR1o1Nk9jaWNYODNNMENpeTIzVmVJQzhRMzZmR2NRTm7SAd4BQVVfeXFMUDdvNENvbnFnVllNTnEtQmJWYS02SW0zUVhOWjZVRWszbk9PRUJ5RjdkWjhkWi1IakJ4TXJiQlBMQ3Z2UC14blJqNjBHUmJGY3BUcUVJeWhmUmhvVDVxRS12Z3FnanVWZXRPbGY3UWJyajNtRDJVenVmSmh",
-      "source": "Demócrata",
       "status": "roșu",
       "words": 0
     }
