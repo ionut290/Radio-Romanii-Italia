@@ -1,19 +1,19 @@
 {
-  "news_updated_at": "2027-01-01T09:51:03.072749+00:00",
+  "news_updated_at": "2027-01-01T10:17:18.373048+00:00",
   "editorial_updated_at": "2027-01-01T07:37:26.752868+01:00",
-  "translations_updated_at": "2027-01-01T02:12:09.172316+00:00",
+  "translations_updated_at": "2027-01-01T09:50:33.133093+00:00",
   "feed_total": 180,
   "feed_extended_400": 0,
   "feed_missing_body": 180,
   "feed_short_body": 0,
   "editorial_total": 29,
   "archived_editorials": 751,
-  "translation_records": 40,
+  "translation_records": 29,
   "pending_total": 125,
   "pending_filtered_out": 113,
   "editorial_verde": 0,
-  "editorial_galben": 42,
-  "editorial_rosu": 52,
+  "editorial_galben": 44,
+  "editorial_rosu": 50,
   "pending": [
     {
       "title": "66.000 de tone de petrol adus cu acte false în România. Fost director Oil Terminal, reținut de DIICOT - StiriDiaspora",
@@ -618,11 +618,182 @@
   ],
   "recent_news": [
     {
+      "title": "„A fost o decizie politică, informală, ca România să nu treacă la euro”. Fost comisar european, despre „o hotărâre conştientă” a politicienilor",
+      "category": "România",
+      "published": "2027-01-01T10:14:30+00:00",
+      "url": "https://hotnews.ro/a-fost-o-decizie-politica-informala-ca-romania-sa-nu-treaca-la-euro-fost-comisar-european-despre-o-hotarare-constienta-a-politicienilor-2447024",
+      "source": "HotNews",
+      "status": "galben",
+      "words": 0
+    },
+    {
+      "title": "Ce nu e bine să faci pe 1 ianuarie, de Sfântul Vasile. Obiceiurile prin care românii credeau că își pot feri casa de ghinion",
+      "category": "Mondo",
+      "published": "2027-01-01T10:13:13+00:00",
+      "url": "https://adevarul.ro/stiri-interne/societate/ce-nu-e-bine-sa-faci-pe-1-ianuarie-de-sfantul-2583170.html",
+      "source": "Adevărul",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Lituania preia preşedinţia UE. Priorități: consolidarea capacităților de apărare şi procesul de aderare a Ucraina",
+      "category": "Mondo",
+      "published": "2027-01-01T10:11:39+00:00",
+      "url": "https://www.g4media.ro/lituania-preia-presedintia-ue-prioritati-consolidarea-capacitatilor-de-aparare-si-procesul-de-aderare-a-ucraina.html",
+      "source": "G4Media",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Generația Z visează la o tinerețe pe care nu a apucat să o trăiască. De ce a devenit atât de fascinată de anii 2010",
+      "category": "Mondo",
+      "published": "2027-01-01T10:11:30+00:00",
+      "url": "https://adevarul.ro/stiri-externe/in-lume/generatia-z-viseaza-la-o-tinerete-pe-care-nu-a-2583135.html",
+      "source": "Adevărul",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Lituania preia preşedinţia UE, concentrându-şi preocupările pe apărare şi Ucraina",
+      "category": "Mondo",
+      "published": "2027-01-01T10:09:04+00:00",
+      "url": "https://www.economica.net/lituania-preia-presedintia-ue-concentrandu-si-preocuparile-pe-aparare-si-ucraina_1009734.html",
+      "source": "Economica.net",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Erica Martinelli parla per la prima volta di Alberto Ravagnani: \"Ha conosciuto i miei genitori. Se sono gelosa? Sì\"",
+      "category": "Mondo",
+      "published": "2027-01-01T10:09:00+00:00",
+      "url": "https://www.today.it/gossip/vip/erica-martinelli-verita-alberto-ravagnani.html",
+      "source": "Today",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Search operation underway after avalanche buries village in Kashmir amid conflicting reports over death toll",
+      "category": "Mondo",
+      "published": "2027-01-01T10:07:24+00:00",
+      "url": "https://www.euronews.com/2027/01/01/search-operation-underway-after-avalanche-buries-village-in-kashmir-amid-conflicting-repor",
+      "source": "Euronews English",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "More than 40 dead and dozens missing in Kashmir avalanche that buried village",
+      "category": "Mondo",
+      "published": "2027-01-01T10:06:43+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Dal Sei Nazioni all'America's Cup a Napoli. Ecco tutti gli appuntamenti sportivi del 2027",
+      "category": "Sport",
+      "published": "2027-01-01T10:06:13+00:00",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOVHRDZUJVU3ctdUp5am40RFRSZEU2S3RIT1BjZU50OG8yckdsNzhjbmRvZk9JOEVsMndJNlBvYnFOd0lOUHJZZDEwRl9FUHpBZW5vVm5tUWJpUVg2bTFWUkxxaVNKV3AwLU8xRUE4bEZuZGZJTmRMMUdaRlZoQUpvbkFzaFBQX3FuTFFUazJJM29wUUV0UC1qcUpURGFXbWFBenV6ZXRKdXUybW9WUVBuaWZtV2NsYmJDS3IxbER4Q0oxNll5ODE0ZnFUSUhPZ0JJbU9aclpjdUQ0RmRsUU1LOHpNQkhGNHcxdjBZOHVqWTBXVDdWQXgydw?oc=5",
+      "source": "Giornale di Sicilia",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "De ce elevii din Chitila spun că merg la școală „ca-n America”. Povestea unei investiții europene de top",
+      "category": "România",
+      "published": "2027-01-01T10:04:13+00:00",
+      "url": "https://www.digi24.ro/stiri/actualitate/de-ce-elevii-din-chitila-spun-ca-merg-la-scoala-ca-n-america-povestea-unei-investitii-europene-de-top-4102007",
+      "source": "Digi24",
+      "status": "galben",
+      "words": 0
+    },
+    {
+      "title": "Si chiama Adem il primo nato a Bologna nel 2027",
+      "category": "Italia",
+      "published": "2027-01-01T10:02:57+00:00",
+      "url": "https://www.ilrestodelcarlino.it/bologna/cronaca/primo-nato-2027-kjvncfbs",
+      "source": "Il Resto del Carlino",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Moment de cotitură pentru UE, care a oprit total achiziția de GNL rusesc. Mai există o singură rută pentru gazul Moscovei, dar doar până în toamnă",
+      "category": "Mondo",
+      "published": "2027-01-01T10:01:28+00:00",
+      "url": "https://hotnews.ro/moment-de-cotitura-pentru-ue-care-a-oprit-total-achizitia-de-gnl-rusesc-mai-exista-o-singura-ruta-pentru-gazul-moscovei-dar-doar-pana-in-toamna-2447004",
+      "source": "HotNews",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Grecia devine prima țară din UE care interzice rețelele sociale copiilor sub 15 ani. Ce platforme sunt vizate",
+      "category": "Mondo",
+      "published": "2027-01-01T10:01:23+00:00",
+      "url": "https://adevarul.ro/stiri-externe/europa/grecia-devine-prima-tara-din-ue-care-interzice-2583165.html",
+      "source": "Adevărul",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Crans-Montana, la cerimonia a un anno dalla strage. Il presidente svizzero: 'Per i risarcimenti non aspettare i processi",
+      "category": "Italia",
+      "published": "2027-01-01T10:01:14+00:00",
+      "url": "https://www.ansa.it/sito/notizie/cronaca/2027/01/01/crans-montana-la-cerimonia-a-un-anno-dalla-strage.-il-presidente-svizzero-per-i-risarcimenti_deff658f-e7f6-4f1a-9e63-556438928e87.html",
+      "source": "ANSA",
+      "status": "galben",
+      "words": 0
+    },
+    {
+      "title": "La ce s-au uitat românii de Revelion, Pro TV sau Antena 1? Cine a câștigat bătălia audiențelor",
+      "category": "Mondo",
+      "published": "2027-01-01T10:00:28+00:00",
+      "url": "https://adevarul.ro/showbiz/tv/la-ce-s-au-uitat-romanii-de-revelion-pro-tv-sau-2583167.html",
+      "source": "Adevărul",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "România împlinește 20 de ani în UE. Mesajele liderilor politici. Nicușor Dan: „Este momentul să facem un pas mai departe”",
+      "category": "România",
+      "published": "2027-01-01T10:00:22+00:00",
+      "url": "https://www.digi24.ro/stiri/actualitate/romania-implineste-20-de-ani-in-ue-mesajele-liderilor-politici-nicusor-dan-este-momentul-sa-facem-un-pas-mai-departe-4102071",
+      "source": "Digi24",
+      "status": "galben",
+      "words": 0
+    },
+    {
+      "title": "New Year protests erupt in Berlin over house evictions",
+      "category": "Mondo",
+      "published": "2027-01-01T09:57:56+00:00",
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-protests-erupt-in-berlin-over-house-evictions?traffic_source=rss",
+      "source": "Al Jazeera English",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Ideologul lui Putin, Aleksandr Dughin, prezice un 2027 „letal” și împarte lumea cu SUA. „Voi luați Cuba, noi balticele. Sau altceva”",
+      "category": "Mondo",
+      "published": "2027-01-01T09:52:40+00:00",
+      "url": "https://www.digi24.ro/stiri/externe/ideologul-lui-putin-aleksandr-dughin-prezice-un-2027-letal-si-imparte-lumea-cu-sua-voi-luati-cuba-noi-balticele-sau-altceva-4101885",
+      "source": "Digi24",
+      "status": "roșu",
+      "words": 0
+    },
+    {
       "title": "Decreto sanità. Scudo penale per i medici, più telemedicina e risorse per i farmaci innovativi. Nuove regole anche per dispositivi medici e personale. La bozza attesa in Cdm a gennaio",
       "category": "Sănătate",
       "published": "2027-01-01T09:49:46+00:00",
       "url": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxNT2gtdF9OZlowX19oRjM3aUR3dEVsdHpNdHhackJJMVFSQkU5YTRoRU51Y3d1M0NiR2hETHdLZEV0czg3WHFQbTYweUhVUE9lMUhBTXgtN3RSZHRwM2YyZFVXUFVic2lLM3J0NTNib3ZmcjQ1T1F1M29hZFJOaXpBVWpMUUpDN25OV1IwTmt1MDNxb2dxak5uM09wRVJvWHNKcDVTYmpORWtSbF8tN1FtRjJDYllCYXAtSHdob0QyQkl5Z1FMVnJ2R0tLYU9aZkMxZEJvZG16WW85ck12ZWt6M1huMXNGUUxPMUxOT1g0VFFJSlMycEQ3TmJDVnBOUHNjSDhXekNBekFZUjRzYzBaLUdUM2tyV3V2Z0poZmVScU5vQzNrWEhobXU4NWJwTnlQLUtYZkhNc21TeU40dkw0Z2NfSUpPdTFVWDhfbV9zVGJ2emc?oc=",
       "source": "Quotidiano Sanità",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Ce să mănânci după Revelion ca să nu agravezi mahmureala. Alimentele care pot intensifica greața și durerile de cap",
+      "category": "Mondo",
+      "published": "2027-01-01T09:46:28+00:00",
+      "url": "https://adevarul.ro/stil-de-viata/bucatarie/ce-sa-mananci-dupa-revelion-ca-sa-nu-agravezi-2583160.html",
+      "source": "Adevărul",
       "status": "roșu",
       "words": 0
     },
@@ -645,15 +816,6 @@
       "words": 0
     },
     {
-      "title": "România împlinește 20 de ani în UE. Mesajele liderilor politici. Nicușor Dan: „Este momentul să facem un pas mai departe”",
-      "category": "România",
-      "published": "2027-01-01T09:43:14+00:00",
-      "url": "https://www.digi24.ro/stiri/actualitate/romania-implineste-20-de-ani-in-ue-mesajele-liderilor-politici-nicusor-dan-este-momentul-sa-facem-un-pas-mai-departe-4102071",
-      "source": "Digi24",
-      "status": "galben",
-      "words": 0
-    },
-    {
       "title": "Trump dezgroapă o lege anticomunistă din perioada Războiului Rece, după lovitura sa în Cuba",
       "category": "Mondo",
       "published": "2027-01-01T09:42:07+00:00",
@@ -672,38 +834,11 @@
       "words": 0
     },
     {
-      "title": "Groundbreaking law to create ‘smoke-free’ generation in the UK comes into force",
+      "title": "Mattarella: 'Conflitti di inusitata drammaticità e minacce nucleari'",
       "category": "Mondo",
-      "published": "2027-01-01T09:41:06+00:00",
-      "url": "https://www.aljazeera.com/news/2027/1/1/groundbreaking-law-to-create-smoke-free-generation-in-the-uk-comes-into-force?traffic_source=rss",
-      "source": "Al Jazeera English",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Trump reactivează Comunist Control Act după atacul asupra Cubei, stârnind controverse",
-      "category": "Mondo",
-      "published": "2027-01-01T09:40:06+00:00",
-      "url": "https://www.digi24.ro/stiri/externe/trump-reactiveaza-comunist-control-act-dupa-atacul-asupra-cubei-starnind-controverse-4102055",
-      "source": "Digi24",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Record pentru Coreea de Sud. Exporturile au crescut cu 68% şi au ajuns la 1.190 miliarde de dolari în 2026",
-      "category": "Mondo",
-      "published": "2027-01-01T09:39:58+00:00",
-      "url": "https://www.economica.net/record-pentru-coreea-de-sud-exporturile-aucrescut-cu-68-si-au-ajuns-la-1-190-miliarde-de-dolari-in-2026_1009726.html",
-      "source": "Economica.net",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "L'appartamento diventa una trappola: 7 giovani intossicati in casa dal monossido, uno è grave",
-      "category": "Mondo",
-      "published": "2027-01-01T09:39:47+00:00",
-      "url": "https://www.today.it/cronaca/intossicazione-monossido-verbania-capodanno.html",
-      "source": "Today",
+      "published": "2027-01-01T09:41:33+00:00",
+      "url": "https://www.ansa.it/sito/notizie/politica/2027/01/01/mattarella-conflitti-di-inusitata-drammaticita-e-minacce-nucleari_f1a5ef3a-8fca-4823-9d61-75e37a9dc1b9.html",
+      "source": "ANSA",
       "status": "roșu",
       "words": 0
     },
@@ -717,56 +852,11 @@
       "words": 0
     },
     {
-      "title": "Răsturnare de situație de Revelion 2027. Antena 1 învinge Pro TV la nivel național, pentru prima dată de la plecarea lui Dan Negru",
-      "category": "Mondo",
-      "published": "2027-01-01T09:38:16+00:00",
-      "url": "https://hotnews.ro/rasturnare-de-situatie-de-revelion-2027-antena-1-invinge-pro-tv-la-nivel-national-pentru-prima-data-de-la-plecarea-lui-dan-negru-2447005",
-      "source": "HotNews",
-      "status": "galben",
-      "words": 0
-    },
-    {
       "title": "Caregiver familiare, se il papà è sotto amministrazione di sostegno chi decide chi lo assiste ufficialmente?",
       "category": "Economie și consumatori",
       "published": "2027-01-01T09:34:13+00:00",
       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNQ0VNU2Y3RW9QVFdxWUwyR1pNeTZXc28xY0NQTUhNSGRZelJlaEVKbnFCZ0U2LWJDQlFLYkdTRWJnYVE1Y05iRFhQZDVzZWJwcHUzU0YtTDQtb2RCdDdoTUlZeHBLRU9EN1dXWmFzS3lKVnd6aXdCNTMtYXJ2dEZPQTNR?oc=5",
       "source": "Money.it",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "IA e lavoro, per i giovani a rischio la gavetta - UniversiNet Magazine",
-      "category": "Mondo",
-      "published": "2027-01-01T09:34:05+00:00",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNTHBjRXJsblJWTW1YTmFpWWdNbVE2RzVyTWZhaElsVzlzQThscVpjdHVpLW1RYjBmQVp0YjE4aW9qQ05lYVVtcDRfVHFwZzJGQ3RlRjlrLWdNVFU1d3o0WG1sa3VPTExvWUVEcUN5MHRZMU5vVkVHY0lfZnc1STgwWA?oc=5",
-      "source": "UniversiNet Magazine",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Medicina, secondo appello: date e graduatoria - UniversiNet Magazine",
-      "category": "Mondo",
-      "published": "2027-01-01T09:33:42+00:00",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNWmpUVVlPZmZyWkxHeGEyZFZkNmR4UC1td2dONWdyMktZM0pMRE9NY0Zzem9RSUhlOExUZjBsMlY1SU9ING1yRHlJZUY1cE1mZkxaZlI1OTFkNjRuMkk0azVVNmdYbUpDMkw4Q2ZfYUdDSWZicHVNdjlfOE0wNThBdnhNTQ?oc=5",
-      "source": "UniversiNet Magazine",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "L’ultimo tg di Paolo Celata su La7: l'addio commosso però viene tagliato dallo streaming",
-      "category": "Mondo",
-      "published": "2027-01-01T09:31:00+00:00",
-      "url": "https://www.today.it/tv/news/addio-celata-tgla7.html",
-      "source": "Today",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Crans Montana: Swiss bar fire remembered one year on",
-      "category": "Mondo",
-      "published": "2027-01-01T09:30:32+00:00",
-      "url": "https://www.france24.com/en/crans-montana-swiss-bar-fire-remembered-one-year-on",
-      "source": "France 24",
       "status": "roșu",
       "words": 0
     },
@@ -780,47 +870,11 @@
       "words": 0
     },
     {
-      "title": "A geopolitical outlook for 2027",
-      "category": "Mondo",
-      "published": "2027-01-01T09:29:27+00:00",
-      "url": "https://www.france24.com/en/video/20270101-a-geopolitical-outlook-for-2027",
-      "source": "France 24",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Unifil begins final year in Lebanon",
-      "category": "Mondo",
-      "published": "2027-01-01T09:28:48+00:00",
-      "url": "https://www.france24.com/en/unifil-begins-final-year-in-lebanon",
-      "source": "France 24",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Master Business management Europa-America Latina Unibo - UniversiNet Magazine",
-      "category": "Mondo",
-      "published": "2027-01-01T09:28:40+00:00",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNOHByNkNySnF4WkEtZHRzMmJtNTZNc0NteVA2V2h0WmV2bHM5ZEtyX3VYaVkzc2hva3FRMmFQNGdjUkZYempuQ3I0aTlpQ2E4UVBRR3VQVUZUTXlWYXM1NHNyUjZYa0NnSzc3cFVKazd2RlZkcGpvbW03VFhIZGtERGRPczNRN0RlV05QY0dwTWxOS00?oc=5",
-      "source": "UniversiNet Magazine",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Pubblico dominio: Brecht, Papini e Winnie the Pooh liberi - UniversiNet Magazine",
-      "category": "Mondo",
-      "published": "2027-01-01T09:28:40+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOellpX0JYaFZrUDEtWHVndk90UXpjNlYyVExfLW1Xa29KMFk5WlVWYU8yZXpZNDZOR3laTG1BWHY5SmY5RGNaNUZwX090ZFdfRVdhZEFnUF9XRmRVbXVkcXhoRzlQX2NkZ25Uc1Q3LW85QWNXR2xFNmRsNXBSYXJta043ZWlTbE5C?oc=5",
-      "source": "UniversiNet Magazine",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Avalache in Indian Kashmir buries Himalaya village",
-      "category": "Mondo",
-      "published": "2027-01-01T09:28:10+00:00",
-      "url": "https://www.france24.com/en/avalache-in-indian-kashmir-buries-himalaya-village",
-      "source": "France 24",
+      "title": "Bucuresti.ro - Cum petreceau bucureștenii Anul Nou acum 120 de ani. Felicitările care blocau poșta, goana după trăsuri și balurile protipendadei",
+      "category": "România",
+      "published": "2027-01-01T09:26:00+00:00",
+      "url": "https://www.profit.ro/de-weekend/bucuresti-ro-cum-petreceau-bucurestenii-anul-nou-acum-120-de-ani-felicitarile-care-blocau-posta-goana-dupa-trasuri-si-balurile-protipendadei-23095267?utm_source=Rss&utm_medium=Referral&utm_campaign=Cross",
+      "source": "Profit.ro",
       "status": "roșu",
       "words": 0
     },
@@ -1005,15 +1059,6 @@
       "words": 0
     },
     {
-      "title": "Urban.ro - Ricky Gervais a finanțat construirea unei clinici veterinare în București",
-      "category": "România",
-      "published": "2027-01-01T08:27:00+00:00",
-      "url": "https://www.profit.ro/de-weekend/urban-ro-ricky-gervais-a-finantat-construirea-unei-clinici-veterinare-in-bucuresti-23089690?utm_source=Rss&utm_medium=Referral&utm_campaign=Cross",
-      "source": "Profit.ro",
-      "status": "roșu",
-      "words": 0
-    },
-    {
       "title": "Crans-Montana, un anno dopo. Giovanni e il ricordo che resta a Bologna",
       "category": "Italia",
       "published": "2027-01-01T08:20:00+00:00",
@@ -1023,29 +1068,11 @@
       "words": 0
     },
     {
-      "title": "Premierul Luca Niculescu, la 20 de ani de la aderarea României la UE: „Europa este casa noastră, dar și responsabilitatea noastră”",
-      "category": "România",
-      "published": "2027-01-01T08:11:00+00:00",
-      "url": "https://www.romania-actualitati.ro/stiri/politica/premierul-luca-niculescu-la-20-de-ani-de-la-aderarea-romaniei-la-ue-europa-este-casa-noastra-dar-si-responsabilitatea-noastra-id239879.html",
-      "source": "Radio România Actualități",
-      "status": "roșu",
-      "words": 0
-    },
-    {
       "title": "Lo sport nel 2027: dall’America’s Cup a Napoli ai Mondiali di volley e basket | Il calendario con tutte le date da segnare",
       "category": "Sport",
       "published": "2027-01-01T08:05:44+00:00",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPSnpEMUM3YktXNkFwbzlUUWVvZW1zZUlfRmJvYkh3dTBhM25WYmZyQnlNZjJEY1oxTjVwbXdWSUhxYjRvNmkxX2Z4SWM5SE9UUE9icDAwZ3RxOUVzVEZTMFNyMUx5NVhLMkFnU2tiTlNMdUhpWWdMUGVlbFRaY3JnMEF0bDJoaHBMVlZkRDlzeW45VTJ5Z0tnc1JBOUpnQkRCbWxYLXJLNE5ORkk4c2NaWk5FRFR1UQ?oc=5",
       "source": "Il Fatto Quotidiano",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Cutremur în România, în prima dimineață a anului 2027. Unde a fost înregistrat seismul",
-      "category": "România",
-      "published": "2027-01-01T08:04:06+00:00",
-      "url": "https://adevarul.ro/stiri-interne/evenimente/cutremur-in-romania-in-prima-dimineata-a-anului-2583141.html",
-      "source": "Adevărul",
       "status": "roșu",
       "words": 0
     },
@@ -1194,11 +1221,11 @@
       "words": 0
     },
     {
-      "title": "Calendarul principalelor evenimente sportive din 2027. Un an plin de competiții de neratat pentru pasionați",
-      "category": "Sport",
-      "published": "2027-01-01T05:36:35+00:00",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNSl9UendLaXBPd3NyYldxMUpuRFN2TnhGRGs0Q1BPajJYRHJWQjc5Nk1yUGR5Nm9wSnk0T0V4Wlp4QVBYUndxaURMZWpRLTNyQzQzWUJMOS10bExpa2tiVjlGWXpyMUNVOHB2NHE3Q01GTll4UVhWci01MWhpcW02LVVjVVZPNnNKUXVVTi10ampnV3g2RnYwZTFWbEJXSW42bWY5VXpqZzlQYlN4TTlTV2E0RkhLV0xxMVExUXJOUzZSUmpPOGVWc19nT3UtUFlTWldMckxCVllLV2VsVTVzVQ?oc=5",
-      "source": "Stirile ProTV",
+      "title": "ASOFT lancia la prima piattaforma ERP nativa basata sull'intelligenza artificiale in Vietnam.",
+      "category": "Inteligență artificială",
+      "published": "2027-01-01T05:14:42+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxObUg3SnRnQmFmYzBtQnhUSTBRY0ZZaFhodVRDUDhXOEhVcnpLVlhfd01ZYWJfbkpuMnJRcjUyTU9EU1E5dWJiVklfZjZ3aW1ENHhpbll6YTFicjVDbDkwRF94RzRXazlycVg3b3V1NHZfUXZTOFFuMUxuZlJNdXE2NkxtdTYyeFZHNXcw?oc=5",
+      "source": "Vietnam.vn",
       "status": "roșu",
       "words": 0
     },
@@ -1307,24 +1334,6 @@
       "published": "2027-01-01T00:01:00+00:00",
       "url": "https://www.today.it/dossier/economia/dove-comprare-casa-italia-meno-40mila-euro-mappa-mare-montagna-borghi-2027.html",
       "source": "Today",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Gli Ofenbach a Bologna danno il benvenuto al 2027 tra musica e luci",
-      "category": "Italia",
-      "published": "2027-01-01T00:00:04+00:00",
-      "url": "https://www.ilrestodelcarlino.it/video/gli-ofenbach-a-bologna-danno-il-benvenuto-al-2027-tra-musica-e-luci-ytee85w5",
-      "source": "Il Resto del Carlino",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Capodanno a Vienna e Venezia: ecco dove seguire i concerti più affascinanti delle festività",
-      "category": "Italia",
-      "published": "2027-01-01T00:00:00+00:00",
-      "url": "https://www.repubblica.it/spettacoli/musica/2027/01/01/news/concerto_capodanno_vienna_2027_programma_dove_vederlo-425838340/",
-      "source": "la Repubblica",
       "status": "roșu",
       "words": 0
     },
@@ -1505,15 +1514,6 @@
       "published": "2026-12-31T15:00:02+00:00",
       "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOcEZ4WWxFSXRlVHhPMEFweTcxNWlYNjV1eHprN3NzbVV4ZlktYXpqaGZ6WnFDQXNCU0t2Y1o2dE1GMVpwZnRtc2UxMEJjRi0xZmRMYkt1TWR1QjZfWmdUdUNUSU56ZlN5Q2J5VFFDd2hhdE1iejBjZ25GdUM5eVdUZ3N0UjV6SGp3Z1U1SVlIa1E0NHZGcDlXMUc3MENsVk43YXI5ckFUQTJPejN4MXlZc0tycEktYlVRazVabkdDa3p2VVJyQVZmWmVQUWxmMTRhSGYtVEFPOXhZZw?oc=5",
       "source": "La Fedeltà",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Capodanno 2027 a Napoli con Marco Mengoni e Angelina Mango: programma e orari",
-      "category": "Muzică",
-      "published": "2026-12-31T13:59:04+00:00",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOaVVxWDc0UTZsRDJKNE9LV0RwOUFrNGwzUm04UDlHdm5RSzMzYVFIaEU4VkVMT1A0bDB3M3ljSGRwRTkxdGxHVXo0b20xWlN1ZFhqeHkxbXZtWFdOTFpPUzVLZXF0U3g5ZUR1UG9ELWJ3Vk83YnNmSUZ2dmxVOE1tUVBhQi1JWHJiZG5uQkE1VU1rRGx6VHNWckxR?oc=5",
-      "source": "Team World",
       "status": "roșu",
       "words": 0
     }
