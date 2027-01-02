@@ -1,8 +1,8 @@
 {
   "updatedAt": "2027-01-02",
   "affiliateTag": "rditechitalia-21",
-  "rotationMinutes": 3,
-  "displaySeconds": 45,
+  "rotationMinutes": 0,
+  "displaySeconds": 30,
   "items": [
     {
       "id": "smartplug",
@@ -244,5 +244,6 @@
       "description": "Tablet Android per navigazione, video e attività quotidiane. Verifica memoria, connettività e variante del modello.",
       "query": "Samsung Galaxy Tab A9+ tablet"
     }
-  ]
+  ],
+  "rotationMode": "alternanza"
 }
