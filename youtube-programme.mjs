@@ -1,0 +1,182 @@
+const clock = new Intl.DateTimeFormat('en-GB', {
+  timeZone: 'Europe/Rome', year: 'numeric', month: '2-digit',
+  day: '2-digit', hour: '2-digit', minute: '2-digit', hourCycle: 'h23',
+});
+const storageKey = 'rdi-programme-v1';
+const interval = 8 * 60 * 1000;
+const firstEdition = Date.UTC(2027, 0, 2) / 86400000;
+const busyFlags = [
+  'rdiSpotActive', 'rdiGeoActive', 'rdiTgActive', 'rdiWeatherActive',
+  'rdiDjPromoActive', 'rdiPhilosophyActive', 'rdiStoriaActive', 'rdiTop3Active',
+  'rdiCameraActive', 'rdiLandscapeActive', 'rdiLicensedVideoActive',
+  'rdiListenerMediaActive', 'rdiListenerMessageActive', 'rdiGadgetActive',
+];
+
+export function chooseProgramme(now, catalog, saved, stories = []) {
+  const local = Object.fromEntries(clock.formatToParts(now).map(({type, value}) => [type, value]));
+  const day = [local.year, local.month, local.day].join('-');
+  const ordinal = Math.max(0, Date.UTC(+local.year, +local.month - 1, +local.day) / 86400000 - firstEdition);
+  const minute = Number(local.hour) * 60 + Number(local.minute);
+  const state = {
+    day,
+    aired: saved.day === day && Array.isArray(saved.aired) ? saved.aired : [],
+    lastAt: Number(saved.lastAt) || 0,
+    cursor: saved.day === day && Number.isInteger(saved.cursor) ? saved.cursor : 0,
+  };
+
+  const slot = catalog.slots.find(entry => {
+    const [hour, mins] = entry.at.split(':').map(Number);
+    const start = 60 * hour + mins;
+    return minute >= start && minute < start + 20 && !state.aired.includes(entry.id);
+  });
+  if (slot) {
+    let slides;
+    if (slot.headlines) {
+      slides = [...stories].filter(story => story.reviewedTech && story.title && story.summary)
+        .sort((a, b) => Date.parse(b.published) - Date.parse(a.published))
+        .slice(0, 3).map(story => ({
+          title: story.title, text: story.summary, image: slot.image,
+          photo: story.image, credit: story.source,
+        }));
+    } else {
+      const edition = slot.editions[ordinal % slot.editions.length];
+      slides = [{...edition, image: slot.image}];
+    }
+    if (slides.length) {
+      return {
+        label: slot.title, time: slot.at, slides,
+        state: {...state, aired: [...state.aired, slot.id], lastAt: now.getTime()},
+      };
+    }
+  }
+
+  if (now.getTime() - state.lastAt < interval || !catalog.breaks.length) return null;
+  const item = catalog.breaks[(ordinal + state.cursor) % catalog.breaks.length];
+  return {label: item.label, slides: [item],
+    state: {...state, cursor: state.cursor + 1, lastAt: now.getTime()}};
+}
+
+export function newsIllustration(story) {
+  const content = [story.category, story.title].filter(Boolean).join(' ');
+  if (/smartphone|telefono|iphone|android|whatsapp|pixel|galaxy|app\b/i.test(content)) return 'phone';
+  if (/intelligen|\bIA\b|\bAI\b|chatgpt|gemini|claude|modello/i.test(content)) return 'ai';
+  if (/usb|earbud|auricolar|batteri|power bank|gadget|ricaric/i.test(content)) return 'gear';
+  if (/reti|router|wi.fi|sicurezza|cyber/i.test(content)) return 'wifi';
+  if (/retro|storia|anni\s+\d{2}/i.test(content)) return 'retro';
+  return 'morning';
+}
+
+if (typeof window !== 'undefined') setupProgramme();
+
+function setupProgramme() {
+  const stage = document.getElementById('stage');
+  if (!stage) return;
+  let catalog;
+  let card;
+  let timer;
+  let activeImageTimer;
+  let state = {};
+  try { state = JSON.parse(localStorage.getItem(storageKey) || '{}') || {}; } catch {}
+  const pending = new Image();
+  pending.src = './images/rdi-programme/day.webp';
+  const evening = new Image();
+  evening.src = './images/rdi-programme/evening.webp';
+
+  async function refresh() {
+    try {
+      const response = await fetch('./data/youtube-programme.json', {
+        cache: 'no-store', signal: AbortSignal.timeout(6000),
+      });
+      if (!response.ok) return;
+      const data = await response.json();
+      if (Array.isArray(data.slots) && Array.isArray(data.breaks)) catalog = data;
+    } catch (error) {
+      console.warn('Palinsesto RDI non disponibile', error.message);
+    }
+  }
+  refresh();
+  setInterval(refresh, 15 * 60 * 1000);
+
+  function stop() {
+    clearTimeout(timer);
+    clearTimeout(activeImageTimer);
+    card?.remove();
+    card = null;
+    window.rdiProgrammeActive = false;
+  }
+
+  function showSlide(slide, programme, number) {
+    const visual = card.querySelector('.rdiProgrammeVisual');
+    visual.dataset.scene = slide.image;
+    visual.replaceChildren();
+    const credit = card.querySelector('.rdiProgrammeCredit');
+    credit.textContent = slide.credit
+      ? 'Fonte notizia · ' + slide.credit + ' • Illustrazione RDI'
+      : 'Illustrazione RDI generata con IA';
+    if (slide.photo && /^(https:\/\/|\/(?!\/)|\.\/(?!\/))/.test(slide.photo)) {
+      const photo = document.createElement('img');
+      photo.alt = '';
+      photo.onload = () => {
+        if (photo.parentNode !== visual) return;
+        credit.textContent = 'Fonte notizia · ' + slide.credit;
+        photo.classList.add('loaded');
+      };
+      photo.onerror = () => photo.remove();
+      photo.src = slide.photo;
+      visual.append(photo);
+      activeImageTimer = setTimeout(() => {
+        if (!photo.complete || !photo.naturalWidth) photo.remove();
+      }, 4500);
+    }
+    card.querySelector('.rdiProgrammeTitle').textContent = slide.title;
+    card.querySelector('.rdiProgrammeText').textContent = slide.text;
+    card.querySelector('.rdiProgrammeCounter').textContent = programme.slides.length > 1
+      ? (number + 1) + ' / ' + programme.slides.length : '';
+  }
+
+  window.rdiProgrammeBreak = {
+    stop,
+    decorateFallback(node, story) {
+      node.classList.add('rdiNewsIllustration');
+      node.dataset.scene = newsIllustration(story);
+      node.textContent = '';
+    },
+    startIfDue(next, stories) {
+      if (!catalog || card || busyFlags.some(flag => window[flag])) return false;
+      const programme = chooseProgramme(new Date(), catalog, state, stories);
+      if (!programme) return false;
+      state = programme.state;
+      try { localStorage.setItem(storageKey, JSON.stringify(state)); } catch {}
+      window.rdiPauseNews?.();
+      window.rdiProgrammeActive = true;
+      card = document.createElement('section');
+      card.className = 'rdiProgrammeCard';
+      card.setAttribute('aria-label', programme.label);
+      card.innerHTML = '<div class="rdiProgrammeMedia"><div class="rdiProgrammeVisual"></div><small class="rdiProgrammeCredit"></small></div><div class="rdiProgrammeCopy"><header><span class="rdiProgrammeLabel"></span><span class="rdiProgrammeTime"></span></header><h2 class="rdiProgrammeTitle"></h2><p class="rdiProgrammeText"></p><span class="rdiProgrammeCounter"></span></div>';
+      card.querySelector('.rdiProgrammeLabel').textContent = programme.label;
+      card.querySelector('.rdiProgrammeTime').textContent = programme.time || '';
+      stage.append(card);
+      const ticker = document.getElementById('tickerText');
+      const tickerLabel = document.getElementById('tickerLabel');
+      if (ticker && tickerLabel) {
+        ticker.textContent = programme.label;
+        ticker.style.transform = 'translate(' + (tickerLabel.offsetWidth + 24) + 'px,-50%)';
+      }
+      const duration = programme.slides.length > 1 ? 18000 : 26000;
+      let position = 0;
+      const advance = () => {
+        clearTimeout(activeImageTimer);
+        if (position === programme.slides.length) {
+          stop();
+          next();
+          return;
+        }
+        showSlide(programme.slides[position], programme, position);
+        position++;
+        timer = setTimeout(advance, duration);
+      };
+      advance();
+      return true;
+    },
+  };
+}

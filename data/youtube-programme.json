@@ -1,0 +1,200 @@
+{
+  "slots": [
+    {
+      "id": "morning",
+      "title": "Buongiorno Tech",
+      "at": "07:30",
+      "image": "morning",
+      "headlines": true
+    },
+    {
+      "id": "tips",
+      "title": "Un trucco al volo",
+      "at": "12:30",
+      "image": "phone",
+      "editions": [
+        {
+          "title": "WhatsApp, ritrova i file più pesanti",
+          "text": "In WhatsApp, apri Impostazioni, poi Spazio e dati e Gestisci spazio. Rivedi i video più grandi e seleziona soltanto quelli da eliminare. Puoi controllarli prima di cancellarli."
+        },
+        {
+          "title": "Scansiona un foglio con iPhone",
+          "text": "Apri Note, crea una nota e usa Scansiona documenti dal menu degli allegati. Appoggia il foglio in piano e confronta i bordi prima di salvare."
+        },
+        {
+          "title": "Ritrova il nome di un’app",
+          "text": "Nelle impostazioni del telefono cerca una parola come «notifiche» o «batteria». La ricerca interna porta spesso alla voce corretta anche se il menu è cambiato."
+        },
+        {
+          "title": "Leggi meglio sul telefono",
+          "text": "Cerca Dimensione testo nelle impostazioni di accessibilità. Aumentala di uno scatto e prova subito una chat e una pagina web per valutare l’effetto."
+        },
+        {
+          "title": "Usa una scheda privata quando serve",
+          "text": "Apri una scheda in incognito sul browser per tenere separata la sessione sul dispositivo. I siti visitati possono comunque riconoscere una connessione o un account con cui accedi."
+        },
+        {
+          "title": "Ritrova una foto per luogo",
+          "text": "Apri la ricerca dell’app Foto e scrivi il nome di una città o di un luogo. I risultati dipendono dalle informazioni disponibili nelle foto e dal riconoscimento dell’app."
+        },
+        {
+          "title": "Metti a fuoco le notifiche",
+          "text": "Apri le impostazioni delle notifiche e parti dalle tre app che ti interrompono di più. Tieni visibili gli avvisi che ti servono e disattiva le categorie promozionali."
+        }
+      ]
+    },
+    {
+      "id": "buy",
+      "title": "Prima di comprare",
+      "at": "17:30",
+      "image": "gear",
+      "editions": [
+        {
+          "title": "Power bank, tre cose da confrontare",
+          "text": "Guarda capacità in Wh, potenza di uscita in watt e peso. Controlla se porta e cavo supportano la ricarica che ti serve. Prima di un volo verifica le regole della compagnia."
+        },
+        {
+          "title": "Auricolari, prova anche il microfono",
+          "text": "Controlla comfort, autonomia e qualità del microfono. Se li usi per telefonare spesso, cerca una prova effettuata anche in strada o in una stanza rumorosa."
+        },
+        {
+          "title": "Smartwatch, parti da ciò che usi",
+          "text": "Verifica la compatibilità con il telefono. Poi confronta durata della batteria, leggibilità dello schermo e funzioni che userai ogni giorno."
+        },
+        {
+          "title": "Router, dove lo metteresti?",
+          "text": "Prima di scegliere un nuovo router, guarda dove arriva la linea e dove il segnale si perde. Confronta copertura, numero di porte e possibilità di estendere la rete."
+        },
+        {
+          "title": "Tablet, scegli in base ai documenti",
+          "text": "Per PDF, appunti o video contano aspetti diversi. Controlla dimensioni, peso e compatibilità della penna. Verifica se la penna è inclusa."
+        },
+        {
+          "title": "SSD esterno, controlla il collegamento",
+          "text": "Verifica lo standard USB supportato dal computer e il cavo incluso. Una presa USB‑C indica la forma del connettore, mentre la velocità dipende dagli standard dei dispositivi collegati."
+        },
+        {
+          "title": "Cassa Bluetooth, conta dove ascolti",
+          "text": "In una stanza piccola possono bastare dimensioni compatte. Per usarla fuori confronta peso, batteria e grado di protezione indicato dal produttore."
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "title": "L’IA alla prova",
+      "at": "20:30",
+      "image": "ai",
+      "editions": [
+        {
+          "title": "Prova IA · organizza una lista",
+          "text": "Scrivi: «Dividi questa lista della spesa per reparto e mantieni le quantità». Poi ricontrolla le quantità e confronta il totale delle voci con la lista originale."
+        },
+        {
+          "title": "Prova IA · confronta due schede tecniche",
+          "text": "Fornisci i dati ufficiali di due prodotti e chiedi una tabella con peso, porte e autonomia. Chiedi di segnare «dato assente» quando la scheda non lo dice."
+        },
+        {
+          "title": "Prova IA · spiega una parola difficile",
+          "text": "Chiedi di spiegare la differenza tra memoria e spazio di archiviazione con un esempio concreto. Poi chiedi un esempio per telefono e uno per computer."
+        },
+        {
+          "title": "Prova IA · accorcia un messaggio",
+          "text": "Usa un messaggio privo di dati privati. Chiedi una versione di due righe e controlla che restino l’orario, il luogo e l’azione richiesta."
+        },
+        {
+          "title": "Prova IA · riscrivi istruzioni disordinate",
+          "text": "Fornisci quattro passaggi in ordine sparso e chiedi all’IA di numerarli. Controlla che usi solo le operazioni indicate e non aggiunga passaggi inventati."
+        },
+        {
+          "title": "Prova IA · crea un piccolo quiz",
+          "text": "Fornisci il testo di una notizia verificata e chiedi tre domande con risposta. Controlla che ogni risposta si possa trovare nel testo."
+        },
+        {
+          "title": "Prova IA · prepara una tabella",
+          "text": "Fornisci una lista di attività con le relative date e chiedi una tabella ordinata per scadenza. Rileggi le date in formato giorno, mese e anno."
+        }
+      ]
+    },
+    {
+      "id": "evening",
+      "title": "La giornata in 3 notizie",
+      "at": "23:30",
+      "image": "evening",
+      "headlines": true
+    }
+  ],
+  "breaks": [
+    {
+      "label": "Domanda del live",
+      "image": "retro",
+      "title": "Quale telefono vi è durato di più?",
+      "text": "Scrivete nei commenti il modello e per quanti anni l’avete usato."
+    },
+    {
+      "label": "Tecnologia di ieri",
+      "image": "retro",
+      "title": "Il lettore MP3 in tasca",
+      "text": "Prima dello streaming era normale preparare i brani sul computer e trasferirli su un lettore portatile. Quale modello ricordate?"
+    },
+    {
+      "label": "In un minuto",
+      "image": "wifi",
+      "title": "Il Wi‑Fi è lento in una sola stanza?",
+      "text": "Prova nello stesso momento vicino al router e nella stanza con problemi. La differenza aiuta a capire se la copertura è il primo aspetto da controllare."
+    },
+    {
+      "label": "Glossario tech",
+      "image": "gear",
+      "title": "Che cosa indica mAh?",
+      "text": "È un’unità di capacità elettrica. Per confrontare quanta energia può immagazzinare una batteria a tensioni diverse, guarda anche i Wh."
+    },
+    {
+      "label": "Domanda del live",
+      "image": "city",
+      "title": "Quale tecnologia vi semplifica il viaggio?",
+      "text": "Navigatore, biglietto digitale, traduttore o banca sul telefono? Dite nei commenti quale usereste per prima."
+    },
+    {
+      "label": "Tecnologia di ieri",
+      "image": "retro",
+      "title": "Prima delle mappe sul telefono",
+      "text": "Il navigatore dedicato aveva un proprio schermo e mappe da aggiornare. L’avete mai usato per un viaggio tra Italia e Romania?"
+    },
+    {
+      "label": "In un minuto",
+      "image": "phone",
+      "title": "Fai ordine sulla schermata Home",
+      "text": "Metti a portata di mano le app usate ogni giorno e raccogli le altre in poche cartelle. Prova la nuova disposizione per una settimana."
+    },
+    {
+      "label": "Glossario tech",
+      "image": "wifi",
+      "title": "Che cos’è una VPN?",
+      "text": "Una VPN instrada il traffico attraverso un tunnel verso un altro server. Cambia il percorso della connessione; velocità e privacy dipendono anche dal servizio scelto."
+    },
+    {
+      "label": "Domanda del live",
+      "image": "gear",
+      "title": "Un cavo in meno nella borsa?",
+      "text": "Quale dispositivo vorreste ricaricare con lo stesso cavo del telefono? Scrivetelo nei commenti."
+    },
+    {
+      "label": "Tecnologia di ieri",
+      "image": "retro",
+      "title": "Quando si sfogliava una rivista di computer",
+      "text": "Dai dischetti allegati ai CD dimostrativi, le riviste portavano programmi e giochi a chi aveva una connessione lenta o assente."
+    },
+    {
+      "label": "In un minuto",
+      "image": "ai",
+      "title": "La regola delle tre domande con l’IA",
+      "text": "Che cosa gli ho dato? Che cosa mi ha restituito? Che cosa posso verificare? Usa queste domande per valutare il risultato prima di riutilizzarlo."
+    },
+    {
+      "label": "Glossario tech",
+      "image": "phone",
+      "title": "Backup e sincronizzazione",
+      "text": "La sincronizzazione allinea i dispositivi; un backup è una copia pensata per recuperare dati. Controlla cosa succede a una foto quando la elimini dal telefono."
+    }
+  ]
+}

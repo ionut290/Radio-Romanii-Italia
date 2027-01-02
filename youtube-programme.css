@@ -1,0 +1,51 @@
+/* Each illustration occupies one quadrant of a contact sheet. */
+[data-scene="morning"],[data-scene="phone"],[data-scene="gear"],[data-scene="ai"]{
+ --rdi-scene:url("./images/rdi-programme/day.webp");
+}
+[data-scene="evening"],[data-scene="retro"],[data-scene="wifi"],[data-scene="city"]{
+ --rdi-scene:url("./images/rdi-programme/evening.webp");
+}
+[data-scene="morning"],[data-scene="evening"]{--rdi-position:0% 0%}
+[data-scene="phone"],[data-scene="retro"]{--rdi-position:100% 0%}
+[data-scene="gear"],[data-scene="wifi"]{--rdi-position:0% 100%}
+[data-scene="ai"],[data-scene="city"]{--rdi-position:100% 100%}
+.rdiNewsIllustration::before,.rdiProgrammeVisual{
+ background:var(--rdi-scene) var(--rdi-position)/200% 200% no-repeat,#142d41;
+}
+.rdiNewsIllustration{container-type:size}
+.rdiNewsIllustration::before{
+ content:"";position:absolute;left:50%;top:50%;
+ width:max(100%,calc(100cqh * 1.7778));aspect-ratio:16/9;transform:translate(-50%,-50%);
+}
+.rdiNewsIllustration::after{
+ content:"Illustrazione RDI · IA";position:absolute;bottom:12px;left:12px;
+ padding:5px 8px;border-radius:4px;background:#071321d9;color:#fff;font-size:12px;
+}
+.rdiProgrammeCard{
+ position:absolute;z-index:11;inset:92px 44px 78px;
+ display:grid;grid-template-columns:52% 48%;align-items:stretch;
+ border:1px solid #68d6e68a;border-radius:20px;overflow:hidden;
+ background:#0b1c2b;color:#f5fbff;box-shadow:0 18px 62px #0009;
+}
+.rdiProgrammeMedia{
+ min-width:0;display:flex;flex-direction:column;justify-content:center;position:relative;
+ background:radial-gradient(ellipse at center,#153a54,#07111f 85%);
+}
+.rdiProgrammeVisual{position:relative;width:100%;aspect-ratio:16/9;overflow:hidden}
+.rdiProgrammeVisual img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0}
+.rdiProgrammeVisual img.loaded{opacity:1}
+.rdiProgrammeCredit{position:absolute;left:14px;bottom:12px;color:#d9e8f4;font-size:12px}
+.rdiProgrammeCopy{min-width:0;display:flex;flex-direction:column;justify-content:center;padding:clamp(20px,3vw,46px);gap:18px}
+.rdiProgrammeCopy header{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+.rdiProgrammeLabel{
+ width:max-content;max-width:100%;padding:8px 13px;border-radius:999px;
+ background:#27e0ff;color:#061827;font-size:clamp(13px,1.3vw,19px);font-weight:900;
+}
+.rdiProgrammeTime,.rdiProgrammeCounter{color:#8ed6e7;font-size:15px;font-weight:700}
+.rdiProgrammeTitle{font-size:clamp(25px,3vw,48px);line-height:1.04;margin:0;text-wrap:balance}
+.rdiProgrammeText{font-size:clamp(16px,1.65vw,25px);line-height:1.36;color:#d0dfed;margin:0}
+.rdiProgrammeCounter:empty,.rdiProgrammeTime:empty{display:none}
+@media(max-width:800px){
+ .rdiProgrammeCard{inset-inline:18px;grid-template-columns:46% 54%}
+ .rdiProgrammeCopy{gap:10px}
+}
