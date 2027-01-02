@@ -1,14 +1,8 @@
 import {freshLiveSources, liveSourceKeys} from './youtube-live-sources.mjs?v=2';
 
-const clock = new Intl.DateTimeFormat('en-GB', {
-  timeZone: 'Europe/Rome', year: 'numeric', month: '2-digit',
-  day: '2-digit', hour: '2-digit', minute: '2-digit', hourCycle: 'h23',
-});
-const storageKey = 'rdi-programme-v1';
-const interval = 8 * 60 * 1000;
-const discoveryInterval = 16 * 60 * 1000;
+
+const storageKey = 'rdi-programme-rotation-v2';
 const revealDelay = 12000;
-const firstEdition = Date.UTC(2027, 0, 2) / 86400000;
 const busyFlags = [
   'rdiSpotActive', 'rdiGeoActive', 'rdiTgActive', 'rdiWeatherActive',
   'rdiDjPromoActive', 'rdiPhilosophyActive', 'rdiStoriaActive', 'rdiTop3Active',
@@ -16,64 +10,97 @@ const busyFlags = [
   'rdiListenerMediaActive', 'rdiListenerMessageActive', 'rdiGadgetActive',
 ];
 
-export function chooseProgramme(now, catalog, saved, stories = [], sources = {}) {
-  const local = Object.fromEntries(clock.formatToParts(now).map(({type, value}) => [type, value]));
-  const day = [local.year, local.month, local.day].join('-');
-  const ordinal = Math.max(0, Date.UTC(+local.year, +local.month - 1, +local.day) / 86400000 - firstEdition);
-  const minute = Number(local.hour) * 60 + Number(local.minute);
-  const state = {
-    day,
-    aired: saved.day === day && Array.isArray(saved.aired) ? saved.aired : [],
-    lastAt: Number(saved.lastAt) || 0,
-    cursor: saved.day === day && Number.isInteger(saved.cursor) ? saved.cursor : 0,
-    lastDiscoveryAt: Number(saved.lastDiscoveryAt) || 0,
-    discoveryCursor: saved.day === day && Number.isInteger(saved.discoveryCursor) && saved.discoveryCursor >= 0 ? saved.discoveryCursor : 0,
-  };
+export function shuffle(items, random = Math.random) {
+  const shuffled = [...items];
+  for (let index = shuffled.length - 1; index > 0; index--) {
+    const other = Math.floor(random() * (index + 1));
+    [shuffled[index], shuffled[other]] = [shuffled[other], shuffled[index]];
+  }
+  return shuffled;
+}
 
-  const slot = catalog.slots.find(entry => {
-    const [hour, mins] = entry.at.split(':').map(Number);
-    const start = 60 * hour + mins;
-    return minute >= start && minute < start + 20 && !state.aired.includes(entry.id);
-  });
-  if (slot) {
-    let slides;
-    if (slot.headlines) {
-      slides = [...stories].filter(story => story.reviewedTech && story.title && story.summary)
+function draw(items, saved, random) {
+  const pending = Array.isArray(saved?.pending) ? saved.pending.filter(key => items.has(key)) : [];
+  const order = pending.length ? pending : shuffle(items.keys(), random);
+  if (order.length > 1 && order[0] === saved?.last) order.push(order.shift());
+  const [key, ...remaining] = order;
+  return {key, state: {pending: remaining, last: key}};
+}
+
+function programmeGroups(catalog, stories, sources) {
+  const groups = new Map();
+  for (const rubric of catalog.slots) {
+    if (rubric.headlines) {
+      const headlines = stories.filter(story => story.reviewedTech && story.title && story.summary)
         .sort((a, b) => Date.parse(b.published) - Date.parse(a.published))
         .slice(0, 3).map(story => ({
-          title: story.title, text: story.summary, image: slot.image,
+          title: story.title, text: story.summary, image: rubric.image,
           photo: story.image, credit: story.source,
         }));
-    } else {
-      const edition = slot.editions[ordinal % slot.editions.length];
-      slides = [{...edition, image: slot.image}];
+      if (headlines.length) groups.set(rubric.id, {label: rubric.title, headlines});
+      continue;
     }
-    if (slides.length) {
-      return {
-        label: slot.title, time: slot.at, slides,
-        state: {...state, aired: [...state.aired, slot.id], lastAt: now.getTime()},
-      };
-    }
+    const editions = (rubric.editions || []).map(slide => ({image: rubric.image, ...slide}));
+    if (editions.length) groups.set(rubric.id, {label: rubric.title, editions});
   }
-
-  if (now.getTime() - state.lastAt < interval) return null;
+  for (const entry of catalog.breaks) {
+    const slide = entry.provider ? sources[entry.provider] : entry;
+    if (!slide?.title || !slide.label) continue;
+    const key = entry.provider ? 'source:' + entry.provider : 'break:' + slide.label;
+    if (!groups.has(key)) groups.set(key, {label: slide.label, editions: []});
+    groups.get(key).editions.push(slide);
+  }
   const discoveries = (catalog.discoveries || []).filter(item =>
     Array.isArray(item?.choices) && item.choices[item.correct] && item.explanation && item.source);
-  if (discoveries.length && now.getTime() - state.lastDiscoveryAt >= discoveryInterval) {
-    const item = discoveries[state.discoveryCursor % discoveries.length];
-    return {
-      label: item.label, slides: [{...item, kind: 'discovery'}],
-      state: {...state, lastAt: now.getTime(), lastDiscoveryAt: now.getTime(), discoveryCursor: state.discoveryCursor + 1},
-    };
+  if (discoveries.length) {
+    groups.set('discoveries', {
+      editions: discoveries.map(item => ({...item, kind: 'discovery'})),
+    });
   }
-  for (let offset = 0; offset < catalog.breaks.length; offset++) {
-    const cursor = state.cursor + offset;
-    const entry = catalog.breaks[(ordinal + cursor) % catalog.breaks.length];
-    const item = entry.provider ? sources[entry.provider] : entry;
-    if (item) return {label: item.label, slides: [item],
-      state: {...state, cursor: cursor + 1, lastAt: now.getTime()}};
+  return groups;
+}
+
+export function chooseProgramme(now, catalog, saved, stories = [], sources = {}, random = Math.random) {
+  if (now.getTime() < (saved.nextAt || 0)) return null;
+  const groups = programmeGroups(catalog, stories, sources);
+  if (!groups.size) return null;
+  const {key, state: rubrics} = draw(groups, saved.rubrics, random);
+  const group = groups.get(key);
+  const playedEditions = {...saved.playedEditions};
+  let slides = group.headlines;
+  if (!slides) {
+    const editions = new Map(group.editions.map(slide => [slide.title, slide]));
+    const pick = draw(editions, playedEditions[key], random);
+    playedEditions[key] = pick.state;
+    slides = [editions.get(pick.key)];
   }
-  return null;
+  return {
+    label: group.label || slides[0].label,
+    slides,
+    state: {rubrics, playedEditions, nextAt: now.getTime() + 90000 + Math.floor(random() * 90000)},
+  };
+}
+
+export function createInterludeRotation(rubrics, random = Math.random) {
+  let remaining = [];
+  let previous;
+  return function start(next, stories) {
+    if (!remaining.length) remaining = shuffle(rubrics, random);
+    const candidates = [...remaining, ...shuffle(rubrics.filter(rubric => !remaining.includes(rubric)), random)];
+    if (candidates.length > 1 && candidates.includes(previous)) {
+      candidates.splice(candidates.indexOf(previous), 1);
+      candidates.push(previous);
+    }
+    const started = candidates.find(rubric => rubric(next, stories));
+    if (!started) return false;
+    remaining = remaining.filter(rubric => rubric !== started);
+    previous = started;
+    // A missing feed should get another chance on the next cycle.
+    if (!candidates.slice(candidates.indexOf(started) + 1).some(rubric => remaining.includes(rubric))) {
+      remaining = [];
+    }
+    return true;
+  };
 }
 
 export function newsIllustration(story) {
@@ -117,7 +144,6 @@ function setupProgramme() {
       const data = await response.json();
       if (Array.isArray(data.slots) && Array.isArray(data.breaks)) {
         catalog = data;
-        updateNext();
       }
     } catch (error) {
       console.warn('Palinsesto RDI non disponibile', error.message);
@@ -143,17 +169,6 @@ function setupProgramme() {
   };
   refreshSources();
   setInterval(refreshSources, 10 * 60 * 1000);
-
-  function updateNext() {
-    const label = document.getElementById('rdiNextTitle');
-    if (!label || !catalog?.slots.length) return;
-    const local = Object.fromEntries(clock.formatToParts(new Date()).map(({type,value}) => [type,value]));
-    const now = local.hour + ':' + local.minute;
-    const slot = catalog.slots.find(item => item.at > now);
-    const next = slot || catalog.slots[0];
-    label.textContent = (slot ? '' : 'Domani ') + next.at + ' · ' + next.title;
-  }
-  setInterval(updateNext, 15000);
 
   function stop() {
     clearTimeout(timer);
@@ -259,9 +274,8 @@ function setupProgramme() {
       card = document.createElement('section');
       card.className = 'rdiProgrammeCard';
       card.setAttribute('aria-label', programme.label);
-      card.innerHTML = '<div class="rdiProgrammeMedia"><div class="rdiProgrammeVisual"></div><small class="rdiProgrammeCredit"></small></div><div class="rdiProgrammeCopy"><header><span class="rdiProgrammeLabel"></span><span class="rdiProgrammeTime"></span></header><h2 class="rdiProgrammeTitle"></h2><p class="rdiProgrammeText"></p><div class="rdiDiscovery" hidden><ol class="rdiDiscoveryChoices"></ol><div class="rdiDiscoveryResult" hidden><small>La risposta</small><strong></strong><p></p></div></div><div class="rdiProgrammeMetric" hidden><strong class="rdiProgrammeValue"></strong><small class="rdiProgrammePeriod"></small><div class="rdiProgrammeBars"></div></div><small class="rdiProgrammeSource"></small><span class="rdiProgrammeCounter"></span></div>';
+      card.innerHTML = '<div class="rdiProgrammeMedia"><div class="rdiProgrammeVisual"></div><small class="rdiProgrammeCredit"></small></div><div class="rdiProgrammeCopy"><header><span class="rdiProgrammeLabel"></span></header><h2 class="rdiProgrammeTitle"></h2><p class="rdiProgrammeText"></p><div class="rdiDiscovery" hidden><ol class="rdiDiscoveryChoices"></ol><div class="rdiDiscoveryResult" hidden><small>La risposta</small><strong></strong><p></p></div></div><div class="rdiProgrammeMetric" hidden><strong class="rdiProgrammeValue"></strong><small class="rdiProgrammePeriod"></small><div class="rdiProgrammeBars"></div></div><small class="rdiProgrammeSource"></small><span class="rdiProgrammeCounter"></span></div>';
       card.querySelector('.rdiProgrammeLabel').textContent = programme.label;
-      card.querySelector('.rdiProgrammeTime').textContent = programme.time || '';
       stage.append(card);
       const ticker = document.getElementById('tickerText');
       const tickerLabel = document.getElementById('tickerLabel');
@@ -285,6 +299,23 @@ function setupProgramme() {
       advance();
       return true;
     },
+  };
+  const interludes = createInterludeRotation([
+    (next, stories) => window.rdiProgrammeBreak.startIfDue(next, stories),
+    next => window.rdiGadgetBreak?.startIfDue(next),
+    next => window.rdiWeatherBreak?.startIfDue(next),
+    next => window.rdiPhilosophyBreak?.startIfDue(next),
+    next => window.rdiStoriaBreak?.startIfDue(next),
+    next => window.rdiDjPromoBreak?.startIfDue(next),
+    next => window.rdiLicensedVideoNews?.startIfDue(next),
+    next => window.rdiCameraBreak?.startIfDue(next),
+    next => window.rdiLandscapeBreak?.startIfDue(next),
+    next => window.rdiListenerMediaBreak?.startIfDue(next),
+    next => window.rdiListenerMessageBreak?.startIfDue(next),
+  ]);
+  window.rdiStartRandomInterlude = (next, stories) => {
+    if (window.rdiProgrammeActive || busyFlags.some(flag => window[flag])) return false;
+    return interludes(next, stories);
   };
 }
 

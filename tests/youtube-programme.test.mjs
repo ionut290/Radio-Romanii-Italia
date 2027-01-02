@@ -3,26 +3,29 @@ import {setImmediate as ready} from 'node:timers/promises';
 import {runInNewContext} from 'node:vm';
 import assert from 'node:assert/strict';
 import test from 'node:test';
-import {chooseProgramme, newsIllustration} from '../youtube-programme.mjs';
+import {chooseProgramme, createInterludeRotation, newsIllustration} from '../youtube-programme.mjs';
 
 const read = path => readFileSync(new URL('../' + path, import.meta.url), 'utf8');
 const catalog = JSON.parse(read('data/youtube-programme.json'));
-const winter = time => new Date('2027-01-02T' + time + ':00+01:00');
-const summer = time => new Date('2027-07-02T' + time + ':00+02:00');
+const night = new Date('2027-01-02T03:12:07+01:00');
+const afternoon = new Date('2027-07-14T16:07:31+02:00');
 
-test('uses Italian time in winter and summer and airs each slot once', () => {
-  for (const date of [winter, summer]) {
-    const programme = chooseProgramme(date('12:32'), catalog, {});
-    assert.equal(programme.label, 'Un trucco al volo');
-    assert.equal(programme.slides.length, 1);
-    assert.equal(chooseProgramme(date('12:33'), catalog, programme.state), null);
-    assert.notEqual(chooseProgramme(date('12:43'), catalog, programme.state).label, programme.label);
+test('an editorial rubric can play at any time and retains a variable cooldown', () => {
+  const local = {slots: [catalog.slots.find(rubric => rubric.id === 'digital-practice')], breaks: []};
+  for (const date of [night, afternoon]) {
+    const first = chooseProgramme(date, local, {}, [], {}, () => 0.5);
+    assert.equal(first.label, 'Software e diritti digitali');
+    assert.equal(first.time, undefined);
+    assert.equal(first.state.nextAt - date.getTime(), 135000);
+    assert.equal(chooseProgramme(new Date(date.getTime() + 1000), local, first.state), null);
+    const second = chooseProgramme(new Date(first.state.nextAt), local, first.state, [], {}, () => 0.5);
+    assert.notEqual(second.slides[0].title, first.slides[0].title);
   }
-  assert.equal(chooseProgramme(winter('12:32'), catalog, {}).slides[0].title, 'WhatsApp, ritrova i file più pesanti');
-  assert.equal(chooseProgramme(winter('12:51'), catalog, {}).time, undefined);
+  assert(catalog.slots.every(rubric => !Object.hasOwn(rubric, 'at')));
 });
 
-test('headlines use three recent reviewed stories and the night retains illustrated breaks', () => {
+test('headlines use three recent reviewed stories and local illustrated cards survive an outage', () => {
+  const headlines = {slots: catalog.slots.filter(rubric => rubric.headlines), breaks: []};
   const stories = [
     {reviewedTech: true, title: 'Quarto', summary: 'Testo', published: '2027-01-01T10:00Z'},
     {reviewedTech: false, title: 'Ordinario', summary: 'Testo', published: '2027-01-02T05:30Z'},
@@ -30,11 +33,38 @@ test('headlines use three recent reviewed stories and the night retains illustra
     {reviewedTech: true, title: 'Terzo', summary: 'Testo', published: '2027-01-02T05:10Z'},
     {reviewedTech: true, title: 'Secondo', summary: 'Testo', published: '2027-01-02T05:18Z'},
   ];
-  assert.deepEqual(chooseProgramme(winter('07:31'), catalog, {}, stories).slides.map(x => x.title),
+  assert.deepEqual(chooseProgramme(night, headlines, {}, stories).slides.map(x => x.title),
     ['Prima', 'Secondo', 'Terzo']);
-  assert.equal(chooseProgramme(winter('23:31'), catalog, {}, stories).label, 'La giornata in 3 notizie');
-  assert(chooseProgramme(winter('02:05'), catalog, {}).slides[0].image);
+  assert.equal(chooseProgramme(afternoon, headlines, {}), null);
+  const local = chooseProgramme(night, catalog, {}, [], {}, () => 0);
+  assert(local.slides[0].image);
   assert.equal(newsIllustration({title: 'WhatsApp si aggiorna'}), 'phone');
+});
+
+test('a complete shuffle includes tutorials, quizzes and local rubrics before repeating a group', () => {
+  let state = {};
+  const labels = [];
+  for (let turn = 0; turn < 10; turn++) {
+    const now = new Date(night.getTime() + turn * 180000);
+    const programme = chooseProgramme(now, catalog, state, [], {}, () => 0.5);
+    labels.push(programme.slides[0].kind === 'discovery' ? 'quiz' : programme.label);
+    state = programme.state;
+  }
+  assert.equal(new Set(labels).size, labels.length);
+  for (const expected of ['Software e diritti digitali', 'IA in pratica', 'quiz', 'Tecnologia di ieri']) {
+    assert(labels.includes(expected), expected);
+  }
+});
+
+test('the interlude rotation gives every eligible module a turn and skips unavailable feeds', () => {
+  const seen = [];
+  const handler = label => () => { seen.push(label); return true; };
+  const rotate = createInterludeRotation([handler('meteo'), () => false, handler('gadget'), handler('notizie')], () => 0);
+  for (let i = 0; i < 6; i++) assert(rotate(() => {}, []));
+  assert.equal(new Set(seen.slice(0, 3)).size, 3);
+  assert.equal(new Set(seen.slice(3, 6)).size, 3);
+  assert.notEqual(seen[2], seen[3]);
+  assert.equal(createInterludeRotation([() => false])(() => {}, []), false);
 });
 
 test('the gadget hands control to the next story exactly once', async () => {
@@ -63,16 +93,4 @@ test('the gadget hands control to the next story exactly once', async () => {
   assert.equal(window.rdiGadgetActive, false);
   assert.equal(advanced, 1);
   assert.equal(resumed, 0);
-});
-
-test('discoveries rotate, keep the regular card between them and preserve scheduled shows', () => {
-  const first = chooseProgramme(winter('10:00'), catalog, {});
-  assert.equal(first.slides[0].kind, 'discovery');
-  assert.match(first.slides[0].title, /webcam/);
-  const regular = chooseProgramme(winter('10:08'), catalog, first.state);
-  assert.notEqual(regular.slides[0].kind, 'discovery');
-  const second = chooseProgramme(winter('10:16'), catalog, regular.state);
-  assert.notEqual(second.slides[0].title, first.slides[0].title);
-  assert.equal(second.state.discoveryCursor, 2);
-  assert.equal(chooseProgramme(winter('12:30'), catalog, second.state).label, 'Un trucco al volo');
 });
