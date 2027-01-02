@@ -1,11 +1,227 @@
 {
   "slots": [
     {
+      "id": "digital-practice-night",
+      "title": "Software e diritti digitali",
+      "at": "01:30",
+      "image": "phone",
+      "editions": [
+        {
+          "title": "AI Act · quando va indicato un deepfake",
+          "text": "Un video realistico fa sembrare che un assessore abbia rilasciato un’intervista mai avvenuta. L’articolo 50 dell’AI Act prevede obblighi di trasparenza per chi usa l’IA in ambito professionale per creare deepfake, con regole particolari per opere come la satira.",
+          "source": "Commissione europea · AI Act, art. 50",
+          "source_url": "https://digital-strategy.ec.europa.eu/it/faqs/transparency-obligations-under-article-50-ai-act",
+          "source_urls": [
+            "https://digital-strategy.ec.europa.eu/it/faqs/transparency-obligations-under-article-50-ai-act",
+            "https://eur-lex.europa.eu/eli/reg/2024/1689/oj/ita"
+          ],
+          "image": "ai"
+        },
+        {
+          "title": "GIMP · prepara una foto quadrata",
+          "text": "Apri una foto di prova, scegli Ritaglia e imposta il rapporto fisso a 1:1. Trascina un riquadro attorno al soggetto e conferma con Invio. Esporta la foto con un nome diverso per conservare l’originale.",
+          "source": "GIMP",
+          "source_url": "https://docs.gimp.org/3.0/it/gimp-tutorial-quickie-crop.html",
+          "image": "camera"
+        },
+        {
+          "title": "GDPR · chiedi quali dati hanno su di te",
+          "text": "Vuoi sapere quali dati personali conserva un sito? Cerca il contatto privacy nell’informativa e chiedi conferma del trattamento e una copia dei tuoi dati. Il diritto di accesso è previsto dall’articolo 15 del GDPR.",
+          "source": "Unione europea · GDPR, art. 15",
+          "source_url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj/ita",
+          "source_urls": [
+            "https://eur-lex.europa.eu/eli/reg/2016/679/oj/ita",
+            "https://www.garanteprivacy.it/diritti/diritto_accesso"
+          ],
+          "image": "wifi"
+        },
+        {
+          "title": "Google Drive · condividi in sola lettura",
+          "text": "Seleziona un file di prova e apri Condividi. Aggiungi la persona e scegli Visualizzatore. Controlla che l’accesso generale sia Con limitazioni se vuoi riservare il documento alle persone che hai autorizzato.",
+          "source": "Google",
+          "source_url": "https://support.google.com/a/users/answer/9310248?hl=it",
+          "image": "phone"
+        },
+        {
+          "title": "Digital Services Act · segnala un contenuto",
+          "text": "Se ritieni illegale un contenuto online, cerca il modulo della piattaforma per questo tipo di segnalazioni. Indica il link preciso e spiega perché ritieni il contenuto illegale. Il meccanismo è previsto dall’articolo 16 del DSA.",
+          "source": "Unione europea · DSA, art. 16",
+          "source_url": "https://eur-lex.europa.eu/eli/reg/2022/2065/oj/ita",
+          "image": "wifi"
+        },
+        {
+          "title": "Firefox · controlla i traccianti bloccati",
+          "text": "Apri un sito e seleziona lo scudo nella barra degli indirizzi. Il pannello mostra lo stato della protezione antitracciamento per quella pagina. Apri un secondo sito e confronta le categorie che Firefox segnala.",
+          "source": "Mozilla",
+          "source_url": "https://support.mozilla.org/it/kb/elementi-traccianti-script-protezione-antitracciamento-avanzata",
+          "image": "phone"
+        },
+        {
+          "title": "Creative Commons · riusa una foto con licenza CC BY",
+          "text": "Hai trovato una foto con licenza CC BY 4.0? Quando la riutilizzi, indica l’autore, aggiungi il link alla licenza e segnala eventuali modifiche. Controlla anche se la foto coinvolge altri diritti, come quelli delle persone ritratte.",
+          "source": "Creative Commons · CC BY 4.0",
+          "source_url": "https://creativecommons.org/licenses/by/4.0/deed.it",
+          "image": "camera"
+        },
+        {
+          "title": "LibreOffice Calc · filtra una tabella",
+          "text": "Crea una tabella con le colonne Spesa, Categoria e Importo. Attiva il filtro automatico dal menu Dati e scegli una categoria dalla freccia dell’intestazione. Quando togli il filtro, le righe nascoste tornano visibili.",
+          "source": "LibreOffice",
+          "source_url": "https://help.libreoffice.org/latest/it/text/scalc/guide/filters.html",
+          "image": "analytics"
+        }
+      ]
+    },
+    {
+      "id": "digital-practice-dawn",
+      "title": "Software e diritti digitali",
+      "at": "05:30",
+      "image": "phone",
+      "editions": [
+        {
+          "title": "Google Drive · condividi in sola lettura",
+          "text": "Seleziona un file di prova e apri Condividi. Aggiungi la persona e scegli Visualizzatore. Controlla che l’accesso generale sia Con limitazioni se vuoi riservare il documento alle persone che hai autorizzato.",
+          "source": "Google",
+          "source_url": "https://support.google.com/a/users/answer/9310248?hl=it",
+          "image": "phone"
+        },
+        {
+          "title": "Digital Services Act · segnala un contenuto",
+          "text": "Se ritieni illegale un contenuto online, cerca il modulo della piattaforma per questo tipo di segnalazioni. Indica il link preciso e spiega perché ritieni il contenuto illegale. Il meccanismo è previsto dall’articolo 16 del DSA.",
+          "source": "Unione europea · DSA, art. 16",
+          "source_url": "https://eur-lex.europa.eu/eli/reg/2022/2065/oj/ita",
+          "image": "wifi"
+        },
+        {
+          "title": "Firefox · controlla i traccianti bloccati",
+          "text": "Apri un sito e seleziona lo scudo nella barra degli indirizzi. Il pannello mostra lo stato della protezione antitracciamento per quella pagina. Apri un secondo sito e confronta le categorie che Firefox segnala.",
+          "source": "Mozilla",
+          "source_url": "https://support.mozilla.org/it/kb/elementi-traccianti-script-protezione-antitracciamento-avanzata",
+          "image": "phone"
+        },
+        {
+          "title": "Creative Commons · riusa una foto con licenza CC BY",
+          "text": "Hai trovato una foto con licenza CC BY 4.0? Quando la riutilizzi, indica l’autore, aggiungi il link alla licenza e segnala eventuali modifiche. Controlla anche se la foto coinvolge altri diritti, come quelli delle persone ritratte.",
+          "source": "Creative Commons · CC BY 4.0",
+          "source_url": "https://creativecommons.org/licenses/by/4.0/deed.it",
+          "image": "camera"
+        },
+        {
+          "title": "LibreOffice Calc · filtra una tabella",
+          "text": "Crea una tabella con le colonne Spesa, Categoria e Importo. Attiva il filtro automatico dal menu Dati e scegli una categoria dalla freccia dell’intestazione. Quando togli il filtro, le righe nascoste tornano visibili.",
+          "source": "LibreOffice",
+          "source_url": "https://help.libreoffice.org/latest/it/text/scalc/guide/filters.html",
+          "image": "analytics"
+        },
+        {
+          "title": "AI Act · quando va indicato un deepfake",
+          "text": "Un video realistico fa sembrare che un assessore abbia rilasciato un’intervista mai avvenuta. L’articolo 50 dell’AI Act prevede obblighi di trasparenza per chi usa l’IA in ambito professionale per creare deepfake, con regole particolari per opere come la satira.",
+          "source": "Commissione europea · AI Act, art. 50",
+          "source_url": "https://digital-strategy.ec.europa.eu/it/faqs/transparency-obligations-under-article-50-ai-act",
+          "source_urls": [
+            "https://digital-strategy.ec.europa.eu/it/faqs/transparency-obligations-under-article-50-ai-act",
+            "https://eur-lex.europa.eu/eli/reg/2024/1689/oj/ita"
+          ],
+          "image": "ai"
+        },
+        {
+          "title": "GIMP · prepara una foto quadrata",
+          "text": "Apri una foto di prova, scegli Ritaglia e imposta il rapporto fisso a 1:1. Trascina un riquadro attorno al soggetto e conferma con Invio. Esporta la foto con un nome diverso per conservare l’originale.",
+          "source": "GIMP",
+          "source_url": "https://docs.gimp.org/3.0/it/gimp-tutorial-quickie-crop.html",
+          "image": "camera"
+        },
+        {
+          "title": "GDPR · chiedi quali dati hanno su di te",
+          "text": "Vuoi sapere quali dati personali conserva un sito? Cerca il contatto privacy nell’informativa e chiedi conferma del trattamento e una copia dei tuoi dati. Il diritto di accesso è previsto dall’articolo 15 del GDPR.",
+          "source": "Unione europea · GDPR, art. 15",
+          "source_url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj/ita",
+          "source_urls": [
+            "https://eur-lex.europa.eu/eli/reg/2016/679/oj/ita",
+            "https://www.garanteprivacy.it/diritti/diritto_accesso"
+          ],
+          "image": "wifi"
+        }
+      ]
+    },
+    {
       "id": "morning",
       "title": "Buongiorno Tech",
       "at": "07:30",
       "image": "morning",
       "headlines": true
+    },
+    {
+      "id": "digital-practice-morning",
+      "title": "Software e diritti digitali",
+      "at": "09:30",
+      "image": "phone",
+      "editions": [
+        {
+          "title": "LibreOffice Calc · filtra una tabella",
+          "text": "Crea una tabella con le colonne Spesa, Categoria e Importo. Attiva il filtro automatico dal menu Dati e scegli una categoria dalla freccia dell’intestazione. Quando togli il filtro, le righe nascoste tornano visibili.",
+          "source": "LibreOffice",
+          "source_url": "https://help.libreoffice.org/latest/it/text/scalc/guide/filters.html",
+          "image": "analytics"
+        },
+        {
+          "title": "AI Act · quando va indicato un deepfake",
+          "text": "Un video realistico fa sembrare che un assessore abbia rilasciato un’intervista mai avvenuta. L’articolo 50 dell’AI Act prevede obblighi di trasparenza per chi usa l’IA in ambito professionale per creare deepfake, con regole particolari per opere come la satira.",
+          "source": "Commissione europea · AI Act, art. 50",
+          "source_url": "https://digital-strategy.ec.europa.eu/it/faqs/transparency-obligations-under-article-50-ai-act",
+          "source_urls": [
+            "https://digital-strategy.ec.europa.eu/it/faqs/transparency-obligations-under-article-50-ai-act",
+            "https://eur-lex.europa.eu/eli/reg/2024/1689/oj/ita"
+          ],
+          "image": "ai"
+        },
+        {
+          "title": "GIMP · prepara una foto quadrata",
+          "text": "Apri una foto di prova, scegli Ritaglia e imposta il rapporto fisso a 1:1. Trascina un riquadro attorno al soggetto e conferma con Invio. Esporta la foto con un nome diverso per conservare l’originale.",
+          "source": "GIMP",
+          "source_url": "https://docs.gimp.org/3.0/it/gimp-tutorial-quickie-crop.html",
+          "image": "camera"
+        },
+        {
+          "title": "GDPR · chiedi quali dati hanno su di te",
+          "text": "Vuoi sapere quali dati personali conserva un sito? Cerca il contatto privacy nell’informativa e chiedi conferma del trattamento e una copia dei tuoi dati. Il diritto di accesso è previsto dall’articolo 15 del GDPR.",
+          "source": "Unione europea · GDPR, art. 15",
+          "source_url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj/ita",
+          "source_urls": [
+            "https://eur-lex.europa.eu/eli/reg/2016/679/oj/ita",
+            "https://www.garanteprivacy.it/diritti/diritto_accesso"
+          ],
+          "image": "wifi"
+        },
+        {
+          "title": "Google Drive · condividi in sola lettura",
+          "text": "Seleziona un file di prova e apri Condividi. Aggiungi la persona e scegli Visualizzatore. Controlla che l’accesso generale sia Con limitazioni se vuoi riservare il documento alle persone che hai autorizzato.",
+          "source": "Google",
+          "source_url": "https://support.google.com/a/users/answer/9310248?hl=it",
+          "image": "phone"
+        },
+        {
+          "title": "Digital Services Act · segnala un contenuto",
+          "text": "Se ritieni illegale un contenuto online, cerca il modulo della piattaforma per questo tipo di segnalazioni. Indica il link preciso e spiega perché ritieni il contenuto illegale. Il meccanismo è previsto dall’articolo 16 del DSA.",
+          "source": "Unione europea · DSA, art. 16",
+          "source_url": "https://eur-lex.europa.eu/eli/reg/2022/2065/oj/ita",
+          "image": "wifi"
+        },
+        {
+          "title": "Firefox · controlla i traccianti bloccati",
+          "text": "Apri un sito e seleziona lo scudo nella barra degli indirizzi. Il pannello mostra lo stato della protezione antitracciamento per quella pagina. Apri un secondo sito e confronta le categorie che Firefox segnala.",
+          "source": "Mozilla",
+          "source_url": "https://support.mozilla.org/it/kb/elementi-traccianti-script-protezione-antitracciamento-avanzata",
+          "image": "phone"
+        },
+        {
+          "title": "Creative Commons · riusa una foto con licenza CC BY",
+          "text": "Hai trovato una foto con licenza CC BY 4.0? Quando la riutilizzi, indica l’autore, aggiungi il link alla licenza e segnala eventuali modifiche. Controlla anche se la foto coinvolge altri diritti, come quelli delle persone ritratte.",
+          "source": "Creative Commons · CC BY 4.0",
+          "source_url": "https://creativecommons.org/licenses/by/4.0/deed.it",
+          "image": "camera"
+        }
+      ]
     },
     {
       "id": "tips",
@@ -40,6 +256,78 @@
         {
           "title": "Metti a fuoco le notifiche",
           "text": "Apri le impostazioni delle notifiche e parti dalle tre app che ti interrompono di più. Tieni visibili gli avvisi che ti servono e disattiva le categorie promozionali."
+        }
+      ]
+    },
+    {
+      "id": "digital-practice-afternoon",
+      "title": "Software e diritti digitali",
+      "at": "13:30",
+      "image": "phone",
+      "editions": [
+        {
+          "title": "Digital Services Act · segnala un contenuto",
+          "text": "Se ritieni illegale un contenuto online, cerca il modulo della piattaforma per questo tipo di segnalazioni. Indica il link preciso e spiega perché ritieni il contenuto illegale. Il meccanismo è previsto dall’articolo 16 del DSA.",
+          "source": "Unione europea · DSA, art. 16",
+          "source_url": "https://eur-lex.europa.eu/eli/reg/2022/2065/oj/ita",
+          "image": "wifi"
+        },
+        {
+          "title": "Firefox · controlla i traccianti bloccati",
+          "text": "Apri un sito e seleziona lo scudo nella barra degli indirizzi. Il pannello mostra lo stato della protezione antitracciamento per quella pagina. Apri un secondo sito e confronta le categorie che Firefox segnala.",
+          "source": "Mozilla",
+          "source_url": "https://support.mozilla.org/it/kb/elementi-traccianti-script-protezione-antitracciamento-avanzata",
+          "image": "phone"
+        },
+        {
+          "title": "Creative Commons · riusa una foto con licenza CC BY",
+          "text": "Hai trovato una foto con licenza CC BY 4.0? Quando la riutilizzi, indica l’autore, aggiungi il link alla licenza e segnala eventuali modifiche. Controlla anche se la foto coinvolge altri diritti, come quelli delle persone ritratte.",
+          "source": "Creative Commons · CC BY 4.0",
+          "source_url": "https://creativecommons.org/licenses/by/4.0/deed.it",
+          "image": "camera"
+        },
+        {
+          "title": "LibreOffice Calc · filtra una tabella",
+          "text": "Crea una tabella con le colonne Spesa, Categoria e Importo. Attiva il filtro automatico dal menu Dati e scegli una categoria dalla freccia dell’intestazione. Quando togli il filtro, le righe nascoste tornano visibili.",
+          "source": "LibreOffice",
+          "source_url": "https://help.libreoffice.org/latest/it/text/scalc/guide/filters.html",
+          "image": "analytics"
+        },
+        {
+          "title": "AI Act · quando va indicato un deepfake",
+          "text": "Un video realistico fa sembrare che un assessore abbia rilasciato un’intervista mai avvenuta. L’articolo 50 dell’AI Act prevede obblighi di trasparenza per chi usa l’IA in ambito professionale per creare deepfake, con regole particolari per opere come la satira.",
+          "source": "Commissione europea · AI Act, art. 50",
+          "source_url": "https://digital-strategy.ec.europa.eu/it/faqs/transparency-obligations-under-article-50-ai-act",
+          "source_urls": [
+            "https://digital-strategy.ec.europa.eu/it/faqs/transparency-obligations-under-article-50-ai-act",
+            "https://eur-lex.europa.eu/eli/reg/2024/1689/oj/ita"
+          ],
+          "image": "ai"
+        },
+        {
+          "title": "GIMP · prepara una foto quadrata",
+          "text": "Apri una foto di prova, scegli Ritaglia e imposta il rapporto fisso a 1:1. Trascina un riquadro attorno al soggetto e conferma con Invio. Esporta la foto con un nome diverso per conservare l’originale.",
+          "source": "GIMP",
+          "source_url": "https://docs.gimp.org/3.0/it/gimp-tutorial-quickie-crop.html",
+          "image": "camera"
+        },
+        {
+          "title": "GDPR · chiedi quali dati hanno su di te",
+          "text": "Vuoi sapere quali dati personali conserva un sito? Cerca il contatto privacy nell’informativa e chiedi conferma del trattamento e una copia dei tuoi dati. Il diritto di accesso è previsto dall’articolo 15 del GDPR.",
+          "source": "Unione europea · GDPR, art. 15",
+          "source_url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj/ita",
+          "source_urls": [
+            "https://eur-lex.europa.eu/eli/reg/2016/679/oj/ita",
+            "https://www.garanteprivacy.it/diritti/diritto_accesso"
+          ],
+          "image": "wifi"
+        },
+        {
+          "title": "Google Drive · condividi in sola lettura",
+          "text": "Seleziona un file di prova e apri Condividi. Aggiungi la persona e scegli Visualizzatore. Controlla che l’accesso generale sia Con limitazioni se vuoi riservare il documento alle persone che hai autorizzato.",
+          "source": "Google",
+          "source_url": "https://support.google.com/a/users/answer/9310248?hl=it",
+          "image": "phone"
         }
       ]
     },
@@ -242,6 +530,78 @@
       ]
     },
     {
+      "id": "digital-practice-late-evening",
+      "title": "Software e diritti digitali",
+      "at": "22:30",
+      "image": "phone",
+      "editions": [
+        {
+          "title": "GDPR · chiedi quali dati hanno su di te",
+          "text": "Vuoi sapere quali dati personali conserva un sito? Cerca il contatto privacy nell’informativa e chiedi conferma del trattamento e una copia dei tuoi dati. Il diritto di accesso è previsto dall’articolo 15 del GDPR.",
+          "source": "Unione europea · GDPR, art. 15",
+          "source_url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj/ita",
+          "source_urls": [
+            "https://eur-lex.europa.eu/eli/reg/2016/679/oj/ita",
+            "https://www.garanteprivacy.it/diritti/diritto_accesso"
+          ],
+          "image": "wifi"
+        },
+        {
+          "title": "Google Drive · condividi in sola lettura",
+          "text": "Seleziona un file di prova e apri Condividi. Aggiungi la persona e scegli Visualizzatore. Controlla che l’accesso generale sia Con limitazioni se vuoi riservare il documento alle persone che hai autorizzato.",
+          "source": "Google",
+          "source_url": "https://support.google.com/a/users/answer/9310248?hl=it",
+          "image": "phone"
+        },
+        {
+          "title": "Digital Services Act · segnala un contenuto",
+          "text": "Se ritieni illegale un contenuto online, cerca il modulo della piattaforma per questo tipo di segnalazioni. Indica il link preciso e spiega perché ritieni il contenuto illegale. Il meccanismo è previsto dall’articolo 16 del DSA.",
+          "source": "Unione europea · DSA, art. 16",
+          "source_url": "https://eur-lex.europa.eu/eli/reg/2022/2065/oj/ita",
+          "image": "wifi"
+        },
+        {
+          "title": "Firefox · controlla i traccianti bloccati",
+          "text": "Apri un sito e seleziona lo scudo nella barra degli indirizzi. Il pannello mostra lo stato della protezione antitracciamento per quella pagina. Apri un secondo sito e confronta le categorie che Firefox segnala.",
+          "source": "Mozilla",
+          "source_url": "https://support.mozilla.org/it/kb/elementi-traccianti-script-protezione-antitracciamento-avanzata",
+          "image": "phone"
+        },
+        {
+          "title": "Creative Commons · riusa una foto con licenza CC BY",
+          "text": "Hai trovato una foto con licenza CC BY 4.0? Quando la riutilizzi, indica l’autore, aggiungi il link alla licenza e segnala eventuali modifiche. Controlla anche se la foto coinvolge altri diritti, come quelli delle persone ritratte.",
+          "source": "Creative Commons · CC BY 4.0",
+          "source_url": "https://creativecommons.org/licenses/by/4.0/deed.it",
+          "image": "camera"
+        },
+        {
+          "title": "LibreOffice Calc · filtra una tabella",
+          "text": "Crea una tabella con le colonne Spesa, Categoria e Importo. Attiva il filtro automatico dal menu Dati e scegli una categoria dalla freccia dell’intestazione. Quando togli il filtro, le righe nascoste tornano visibili.",
+          "source": "LibreOffice",
+          "source_url": "https://help.libreoffice.org/latest/it/text/scalc/guide/filters.html",
+          "image": "analytics"
+        },
+        {
+          "title": "AI Act · quando va indicato un deepfake",
+          "text": "Un video realistico fa sembrare che un assessore abbia rilasciato un’intervista mai avvenuta. L’articolo 50 dell’AI Act prevede obblighi di trasparenza per chi usa l’IA in ambito professionale per creare deepfake, con regole particolari per opere come la satira.",
+          "source": "Commissione europea · AI Act, art. 50",
+          "source_url": "https://digital-strategy.ec.europa.eu/it/faqs/transparency-obligations-under-article-50-ai-act",
+          "source_urls": [
+            "https://digital-strategy.ec.europa.eu/it/faqs/transparency-obligations-under-article-50-ai-act",
+            "https://eur-lex.europa.eu/eli/reg/2024/1689/oj/ita"
+          ],
+          "image": "ai"
+        },
+        {
+          "title": "GIMP · prepara una foto quadrata",
+          "text": "Apri una foto di prova, scegli Ritaglia e imposta il rapporto fisso a 1:1. Trascina un riquadro attorno al soggetto e conferma con Invio. Esporta la foto con un nome diverso per conservare l’originale.",
+          "source": "GIMP",
+          "source_url": "https://docs.gimp.org/3.0/it/gimp-tutorial-quickie-crop.html",
+          "image": "camera"
+        }
+      ]
+    },
+    {
       "id": "evening",
       "title": "La giornata in 3 notizie",
       "at": "23:30",
@@ -274,6 +634,14 @@
       "source": "OpenAI",
       "source_url": "https://help.openai.com/it-it/articles/10032626-prompt-engineering-best-practices-for-chatgpt",
       "image": "ai"
+    },
+    {
+      "label": "Software e diritti digitali",
+      "title": "Firefox · controlla i traccianti bloccati",
+      "text": "Apri un sito e seleziona lo scudo nella barra degli indirizzi. Il pannello mostra lo stato della protezione antitracciamento per quella pagina. Apri un secondo sito e confronta le categorie che Firefox segnala.",
+      "source": "Mozilla",
+      "source_url": "https://support.mozilla.org/it/kb/elementi-traccianti-script-protezione-antitracciamento-avanzata",
+      "image": "phone"
     },
     {
       "provider": "museum"
@@ -418,6 +786,14 @@
       "image": "ai",
       "title": "La regola delle tre domande con l’IA",
       "text": "Che cosa gli ho dato? Che cosa mi ha restituito? Che cosa posso verificare? Usa queste domande per valutare il risultato prima di riutilizzarlo."
+    },
+    {
+      "label": "Software e diritti digitali",
+      "title": "Google Drive · condividi in sola lettura",
+      "text": "Seleziona un file di prova e apri Condividi. Aggiungi la persona e scegli Visualizzatore. Controlla che l’accesso generale sia Con limitazioni se vuoi riservare il documento alle persone che hai autorizzato.",
+      "source": "Google",
+      "source_url": "https://support.google.com/a/users/answer/9310248?hl=it",
+      "image": "phone"
     },
     {
       "label": "Glossario tech",
