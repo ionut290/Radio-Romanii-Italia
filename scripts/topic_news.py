@@ -97,7 +97,7 @@ def _fetch_topic(category, query, lang, now, headers):
             "url": link,
             "source": source[:90],
             "published": published.isoformat(),
-            "summary": "",
+            "summary": summary,
             "image": "",
         })
         if len(found) >= topic_limit(category):

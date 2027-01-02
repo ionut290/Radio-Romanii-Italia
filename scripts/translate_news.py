@@ -37,7 +37,7 @@ from news_details import enrich_items
 enrich_items(list(items.values()), ROOT / "data/news-summaries.json")
 
 def source_lang(x):
-    if x.get("content_language") in ("it", "ro"):
+    if x.get("content_language") in ("it", "ro", "en"):
         return x["content_language"]
     url = str(x.get("url", "")).lower()
     source = str(x.get("source", "")).lower()
@@ -108,7 +108,8 @@ for key, x in ordered_items:
         continue
     original = {field: str(x.get(field) or "") for field in ("title", "summary", "body")}
     previous = translations.get(key, {})
-    translated = previous.get("it" if source == "ro" else "ro", {})
+    target = "it" if source in ("ro", "en") else "ro"
+    translated = previous.get(target, {})
     if (previous.get("original", {}).get("title") == original["title"]
             and previous.get("original", {}).get("summary") == original["summary"]
             and translated.get("title") and translated.get("summary")):
@@ -118,7 +119,6 @@ for key, x in ordered_items:
     if not original["title"] or not original["summary"]:
         continue
     record = {"original": original, "source": source, source: original.copy()}
-    target = "it" if source == "ro" else "ro"
     try:
         record[target] = {
             "title": translate(original["title"], source, target),

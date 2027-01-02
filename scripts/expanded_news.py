@@ -109,16 +109,28 @@ def _fetch_one(spec, now, headers):
             age = now - date
             if not dt.timedelta(hours=-1) <= age <= dt.timedelta(hours=48):
                 continue
+            summary = ""
+            if category == "Tehnologie":
+                raw_summary = _text(entry, "description") or _text(entry, "summary") or _text(entry, "content")
+                summary_text = " ".join(html.unescape(re.sub(r"<[^>]+>", " ", raw_summary)).split())
+                if summary_text.casefold().startswith(title.casefold()):
+                    summary_text = summary_text[len(title):].lstrip(" –-:|")
+                if summary_text.casefold().endswith((" - " + publisher).casefold()):
+                    summary_text = summary_text[:-(len(publisher) + 3)].strip()
+                summary = " ".join(summary_text.split()[:22])
             item = {
                 "category": category,
                 "title": title[:240],
                 "url": url,
                 "source": publisher,
                 "published": date.isoformat(),
-                "summary": "",  # Avoid redistributing copyrighted excerpts.
+                "summary": summary,  # Short RSS descriptions only for technology cards.
                 "image": "",
                 "source_tier": "official" if publisher in OFFICIAL_PUBLISHERS else "news",
             }
+            if category == "Tehnologie":
+                item["language"] = "en"
+                item["content_language"] = "en"
             if publisher in OFFICIAL_PUBLISHERS:
                 item["source_type"] = "comunicato_istituzionale"
             results.append(item)
