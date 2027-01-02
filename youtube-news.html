@@ -69,7 +69,7 @@ html,body,body *,body *::before,body *::after{cursor:none!important}
 const $=id=>document.getElementById(id);
 // The Chromium page on the server stays open for days. A small public build
 // marker makes it reload itself after a new YouTube layout is deployed.
-const RDI_YOUTUBE_BUILD='20270102-tech-brief-layout-10';
+const RDI_YOUTUBE_BUILD='20270102-rdi-gadgets-30-v1';
 async function refreshWhenDeployed(){
  try{
   const response=await fetch('./data/youtube-build.json?ts='+Date.now(),{cache:'no-store'});
@@ -391,11 +391,14 @@ function startTicker(brief=false){
   if(window.rdiLandscapeBreak?.startIfDue(nextNews))return;
   if(window.rdiListenerMediaBreak?.startIfDue(nextNews))return;
   if(window.rdiListenerMessageBreak?.startIfDue(nextNews))return;
+  // Gadget affiliati RDI: una scheda visiva ogni 10 minuti; audio invariato.
+  if(window.rdiGadgetBreak?.startIfDue(nextNews))return;
   nextNews();
  },cardDuration);
 }
 load();setInterval(load,300000);
-</script><script defer src="./youtube-licensed-video-news.js?v=20261107-1"></script><script type="module" src="./youtube-philosophy.js?v=20270102-rdi-4"></script><script type="module" src="./youtube-storia.js?v=20270102-rdi-4"></script><script type="module" src="./youtube-ai-top3.js?v=20261107-audio-only-2"></script><script type="module" src="./youtube-dj-promo.js?v=20270102-rdi-4"></script><script type="module" src="./youtube-camera-breaks.js?v=20270102-rdi-4"></script><script type="module" src="./youtube-landscapes.js?v=20270102-rdi-4"></script><script type="module" src="./youtube-weather.js?v=20270102-rdi-4"></script><script type="module" src="./youtube-spots.js?v=20270102-rdi-4"></script><script defer src="./youtube-live-messages.js?v=20270102-rdi-4"></script><script defer src="./youtube-live-media.js?v=20270102-rdi-4"></script><style>
+</script><script defer src="./youtube-licensed-video-news.js?v=20261107-1"></script><script type="module" src="./youtube-philosophy.js?v=20270102-rdi-4"></script><script type="module" src="./youtube-storia.js?v=20270102-rdi-4"></script><script type="module" src="./youtube-ai-top3.js?v=20261107-audio-only-2"></script><script type="module" src="./youtube-dj-promo.js?v=20270102-rdi-4"></script><script type="module" src="./youtube-camera-breaks.js?v=20270102-rdi-4"></script><script type="module" src="./youtube-landscapes.js?v=20270102-rdi-4"></script><script type="module" src="./youtube-weather.js?v=20270102-rdi-4"></script><script type="module" src="./youtube-spots.js?v=20270102-rdi-4"></script><script defer src="./youtube-live-messages.js?v=20270102-rdi-4"></script><script defer src="./youtube-live-media.js?v=20270102-rdi-4"></script>
+<script defer src="./youtube-gadgets.js?v=20270102-rdi-gadgets-30-v1"></script><style>
 /* Small now-playing cover in the existing upper-left broadcast margin. */
 #rdiSongBar{position:absolute;z-index:9;top:12px;left:570px;width:150px;height:60px;display:flex;align-items:center;gap:7px;padding:7px;color:#fff;background:rgba(16,41,70,.96);border:1px solid #6282a0;border-radius:10px;box-shadow:0 4px 12px #0006;pointer-events:none;overflow:hidden}
 #rdiSongArt{height:40px;width:40px;flex:0 0 40px;object-fit:cover;border-radius:6px;background:#17314d;border:1px solid #7390ac}
