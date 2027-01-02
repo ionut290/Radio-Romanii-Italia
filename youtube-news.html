@@ -69,7 +69,7 @@ html,body,body *,body *::before,body *::after{cursor:none!important}
 const $=id=>document.getElementById(id);
 // The Chromium page on the server stays open for days. A small public build
 // marker makes it reload itself after a new YouTube layout is deployed.
-const RDI_YOUTUBE_BUILD='20270102-rdi-live-tech-expanded-v1';
+const RDI_YOUTUBE_BUILD='20270102-rdi-live-tech-reviewed-v1';
 async function refreshWhenDeployed(){
  try{
   const response=await fetch('./data/youtube-build.json?ts='+Date.now(),{cache:'no-store'});
@@ -89,7 +89,11 @@ try{
  const saved=JSON.parse(localStorage.getItem(seenNewsStorageKey)||'[]');
  if(Array.isArray(saved))seenNews=new Set(saved.filter(x=>typeof x==='string').slice(-300));
 }catch{}
-function storyKey(story){return story?String(story.url||story.id||((story.category||'')+'|'+(story.title||''))).trim():'';}
+function storyKey(story){
+ if(!story)return '';
+ const key=String(story.url||story.id||((story.category||'')+'|'+(story.title||''))).trim();
+ return story.reviewedTech?key+'#rdi-reviewed-v1':key;
+}
 function markNewsSeen(story){
  const key=storyKey(story);if(!key)return;
  seenNews.delete(key);seenNews.add(key);
@@ -168,6 +172,7 @@ function italianStory(story,translationItems){
  return null;
 }
 function valid(x){return x&&typeof x.title==='string'&&x.title.trim().length>8}
+function newsUrlKey(url){return String(url||'').trim().replace(/\/+$/,'');}
 function newsTextKey(value){
  return String(value||'').normalize('NFKD').replace(/[\u0300-\u036f]/g,'').toLocaleLowerCase('it').replace(/[^a-z0-9]+/g,' ').trim();
 }
@@ -181,7 +186,9 @@ function usableBrief(x){
 }
 function inNewsWindow(item,now){
  const published=Date.parse(item.published||'');
- return Number.isFinite(published)&&published>=now-48*60*60*1000&&published<=now+60*60*1000;
+ // Give the reviewed pilot briefs an extra day on air after editorial review.
+ const maxAgeHours=item.reviewedTech?72:48;
+ return Number.isFinite(published)&&published>=now-maxAgeHours*60*60*1000&&published<=now+60*60*1000;
 }
 const feedCache=new Map();
 let loadInProgress=false,emptyRetry=null;
@@ -208,9 +215,10 @@ async function load(){
  if(loadInProgress)return;
  loadInProgress=true;
  try{
-  const [news,editorial,eventData,translationData]=await Promise.all([
+  const [news,editorial,eventData,translationData,reviewedData]=await Promise.all([
    readNewsFeed('./news.json'),readNewsFeed('./editorial.json'),
-   readNewsFeed('./events-auto.json'),readNewsFeed('./news-translations.json')
+   readNewsFeed('./events-auto.json'),readNewsFeed('./news-translations.json'),
+   readNewsFeed('./data/youtube-tech-briefs.json')
   ]);
   const today=new Intl.DateTimeFormat('en-CA',{timeZone:'Europe/Rome',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());
   const events=(eventData.events||[]).filter(x=>valid(x)&&(x.endDate||x.date||'')>=today).map(x=>({
@@ -221,15 +229,20 @@ async function load(){
   const technologyCategories=new Set(['tehnologie','tecnologia','technology','technologie','inteligență artificială','intelligenza artificiale','inteligenta artificiala','artificial intelligence','ia','ai','robotică','robotica','robotics','securitate cibernetică','securitate cibernetica','sicurezza informatica','cybersecurity','dispozitive','dispositivi','devices','smartphone','telefonia','elettronica','electronics','computers','computer']);
   const isTechnologyStory=x=>technologyCategories.has(String(x?.category||'').trim().toLocaleLowerCase('it'));
   const liveTech=Array.isArray(news.live_tech_items)?news.live_tech_items:[];
-  const displayItems=[...(editorial.items||[]),...(news.items||[]),...liveTech].filter(isTechnologyStory)
-    .map(x=>italianStory(x,translationData.items||{})).filter(Boolean)
+  const regularItems=[...(editorial.items||[]),...(news.items||[]),...liveTech].filter(isTechnologyStory);
+  const regularByUrl=new Map(regularItems.map(item=>[newsUrlKey(item.url),item]));
+  const reviewedItems=(reviewedData.items||[]).filter(item=>valid(item)&&newsUrlKey(item.url)).map(item=>({
+   ...regularByUrl.get(newsUrlKey(item.url)),...item,reviewedTech:true
+  }));
+  const displayItems=[...reviewedItems,...regularItems].filter(isTechnologyStory)
+    .map(x=>x.reviewedTech?x:italianStory(x,translationData.items||{})).filter(Boolean)
     .filter(valid).filter(usableBrief)
     .filter(x=>!x.promotion&&!/^(publicitate|pubblicit[aà]|advertising|sponsorizat[ăa]?|promovare|activități și servicii)$/i.test(String(x.category||"").trim()));
   const now=Date.now();
   const selectedItems=displayItems.filter(x=>inNewsWindow(x,now));
   const seenUrls=new Set(),seenTitles=new Set();
   const incoming=selectedItems.filter(x=>{
-    const url=String(x.url||'').trim().replace(/\/+$/,'');
+    const url=newsUrlKey(x.url);
     const title=newsTextKey(x.title);
     if((url&&seenUrls.has(url))||seenTitles.has(title))return false;
     if(url)seenUrls.add(url);
@@ -248,6 +261,7 @@ async function load(){
   while([...buckets.values()].some(group=>group.length)){
    for(const group of buckets.values()){if(group.length)updated.push(group.shift())}
   }
+  updated.sort((a,b)=>Number(Boolean(b.reviewedTech))-Number(Boolean(a.reviewedTech)));
   if(updated.length){
    const current=storyKey(stories[index]);
    stories=updated;
