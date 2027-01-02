@@ -80,6 +80,60 @@
       ]
     },
     {
+      "id": "ai-practice",
+      "title": "IA in pratica",
+      "at": "19:30",
+      "image": "ai",
+      "editions": [
+        {
+          "title": "ChatGPT · scrivi un messaggio chiaro",
+          "text": "Apri ChatGPT e scrivi «Avvisa il gruppo che sabato ci troviamo alle 18 in piazza. Usa un tono amichevole e due frasi». Poi chiedi una versione più corta e ricontrolla luogo e orario.",
+          "source": "OpenAI",
+          "source_url": "https://help.openai.com/it-it/articles/10032626-prompt-engineering-best-practices-for-chatgpt"
+        },
+        {
+          "title": "Gemini · organizza un fine settimana",
+          "text": "Scrivi a Gemini «Proponimi attività al chiuso e all’aperto per un sabato a Bologna. Parti dalle 10, evita l’auto e lascia una pausa pranzo». Prima di partire verifica aperture e prezzi sui siti dei luoghi.",
+          "source": "Google",
+          "source_url": "https://support.google.com/a/users/answer/14200040"
+        },
+        {
+          "title": "Claude · estrai le cose da fare",
+          "text": "Incolla appunti fittizi di una riunione e chiedi «Crea una tabella con compito, responsabile e scadenza. Scrivi da definire per ogni dato mancante». Confronta le righe con gli appunti prima di condividerle.",
+          "source": "Anthropic",
+          "source_url": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices"
+        },
+        {
+          "title": "NotebookLM · studia da un documento",
+          "text": "Aggiungi una dispensa che puoi condividere. Chiedi «Fammi tre domande su questo capitolo e dammi un indizio per ciascuna». Poi prova a rispondere e apri le citazioni per ritrovare i passaggi nel testo.",
+          "source": "Google",
+          "source_url": "https://support.google.com/gemininotebook/answer/16179559?hl=it-IT"
+        },
+        {
+          "title": "ChatGPT · prova una conversazione in italiano",
+          "text": "Scrivi «Fai il cameriere in un ristorante. Fammi una domanda alla volta e, dopo ogni risposta, correggi un solo errore». Prova a ordinare un piatto e a chiedere il conto in italiano.",
+          "source": "OpenAI",
+          "source_url": "https://help.openai.com/it-it/articles/10032626-prompt-engineering-best-practices-for-chatgpt"
+        },
+        {
+          "title": "Claude · dai un esempio al modello",
+          "text": "Usa un esempio di annuncio breve, poi incolla un annuncio fittizio più lungo. Chiedi a Claude di riscriverlo nello stesso tono conservando la data e il luogo. Verifica che i due dettagli siano rimasti esatti.",
+          "source": "Anthropic",
+          "source_url": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices"
+        },
+        {
+          "title": "Un prompt, tre assistenti",
+          "text": "Chiedi a ChatGPT, Gemini e Claude «Spiega il Wi-Fi a chi usa solo il telefono, in tre frasi e con un esempio». Confronta chiarezza e rispetto del limite. Verifica il punto tecnico che ti convince meno.",
+          "source": "OpenAI, Google e Anthropic",
+          "source_urls": [
+            "https://help.openai.com/it-it/articles/10032626-prompt-engineering-best-practices-for-chatgpt",
+            "https://support.google.com/a/users/answer/14200040",
+            "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices"
+          ]
+        }
+      ]
+    },
+    {
       "id": "ai",
       "title": "L’IA alla prova",
       "at": "20:30",
@@ -134,6 +188,14 @@
       "text": "Scrivete nei commenti il modello e per quanti anni l’avete usato."
     },
     {
+      "label": "IA in pratica",
+      "title": "ChatGPT · scrivi un messaggio chiaro",
+      "text": "Apri ChatGPT e scrivi «Avvisa il gruppo che sabato ci troviamo alle 18 in piazza. Usa un tono amichevole e due frasi». Poi chiedi una versione più corta e ricontrolla luogo e orario.",
+      "source": "OpenAI",
+      "source_url": "https://help.openai.com/it-it/articles/10032626-prompt-engineering-best-practices-for-chatgpt",
+      "image": "ai"
+    },
+    {
       "provider": "museum"
     },
     {
@@ -152,6 +214,14 @@
       "text": "Prova nello stesso momento vicino al router e nella stanza con problemi. La differenza aiuta a capire se la copertura è il primo aspetto da controllare."
     },
     {
+      "label": "IA in pratica",
+      "title": "Gemini · organizza un fine settimana",
+      "text": "Scrivi a Gemini «Proponimi attività al chiuso e all’aperto per un sabato a Bologna. Parti dalle 10, evita l’auto e lascia una pausa pranzo». Prima di partire verifica aperture e prezzi sui siti dei luoghi.",
+      "source": "Google",
+      "source_url": "https://support.google.com/a/users/answer/14200040",
+      "image": "city"
+    },
+    {
       "provider": "release"
     },
     {
@@ -168,6 +238,14 @@
     },
     {
       "provider": "exchange"
+    },
+    {
+      "label": "IA in pratica",
+      "title": "Claude · estrai le cose da fare",
+      "text": "Incolla appunti fittizi di una riunione e chiedi «Crea una tabella con compito, responsabile e scadenza. Scrivi da definire per ogni dato mancante». Confronta le righe con gli appunti prima di condividerle.",
+      "source": "Anthropic",
+      "source_url": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices",
+      "image": "analytics"
     },
     {
       "label": "Tecnologia di ieri",
@@ -192,6 +270,14 @@
       "image": "gear",
       "title": "Un cavo in meno nella borsa?",
       "text": "Quale dispositivo vorreste ricaricare con lo stesso cavo del telefono? Scrivetelo nei commenti."
+    },
+    {
+      "label": "IA in pratica",
+      "title": "NotebookLM · studia da un documento",
+      "text": "Aggiungi una dispensa che puoi condividere. Chiedi «Fammi tre domande su questo capitolo e dammi un indizio per ciascuna». Poi prova a rispondere e apri le citazioni per ritrovare i passaggi nel testo.",
+      "source": "Google",
+      "source_url": "https://support.google.com/gemininotebook/answer/16179559?hl=it-IT",
+      "image": "qr"
     },
     {
       "label": "Tecnologia di ieri",
