@@ -1,19 +1,19 @@
 {
-  "news_updated_at": "2027-01-02T13:55:45.762256+00:00",
+  "news_updated_at": "2027-01-02T14:24:55.110640+00:00",
   "editorial_updated_at": "2027-01-02T12:20:04.013677+01:00",
-  "translations_updated_at": "2027-01-02T13:50:18.096448+00:00",
+  "translations_updated_at": "2027-01-02T14:05:42.276492+00:00",
   "feed_total": 180,
   "feed_extended_400": 0,
-  "feed_missing_body": 175,
-  "feed_short_body": 5,
+  "feed_missing_body": 176,
+  "feed_short_body": 4,
   "editorial_total": 25,
   "archived_editorials": 765,
-  "translation_records": 17,
+  "translation_records": 36,
   "pending_total": 125,
   "pending_filtered_out": 113,
   "editorial_verde": 0,
-  "editorial_galben": 44,
-  "editorial_rosu": 58,
+  "editorial_galben": 45,
+  "editorial_rosu": 60,
   "pending": [
     {
       "title": "66.000 de tone de petrol adus cu acte false în România. Fost director Oil Terminal, reținut de DIICOT - StiriDiaspora",
@@ -618,20 +618,245 @@
   ],
   "recent_news": [
     {
-      "title": "Domani riunione degli ambasciatori Ue. l'Onu: 'Escalation spaventosa per i civili'",
+      "title": "Căţel căzut într-o prăpastie, salvat de alpinişti / Un bărbat a coborât în rapel 50 de metri pentru a recupera câinele",
       "category": "Mondo",
-      "published": "2027-01-02T13:52:30+00:00",
-      "url": "https://www.ansa.it/sito/notizie/mondo/2027/01/02/von-der-leyen-lescalation-in-medio-oriente-minaccia-la-pace-mondiale_b3f51646-d201-43b4-bad9-971947687fd1.html",
+      "published": "2027-01-02T14:23:36+00:00",
+      "url": "https://www.g4media.ro/catel-cazut-intr-o-prapastie-salvat-de-alpinisti-un-barbat-a-coborat-in-rapel-50-de-metri-pentru-a-recupera-cainele.html",
+      "source": "G4Media",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "După ce un incendiu a distrus Trattoria Roz Cafe Lujerului din București, proprietarii vin cu precizări: Nu avem o poliță de asigurare care să acopere daunele",
+      "category": "România",
+      "published": "2027-01-02T14:22:46+00:00",
+      "url": "https://hotnews.ro/dupa-ce-un-incendiu-a-distrus-trattoria-roz-cafe-lujerului-din-bucuresti-proprietarii-vin-cu-precizari-nu-avem-o-polita-de-asigurare-care-sa-acopere-daunele-2447971",
+      "source": "HotNews",
+      "status": "galben",
+      "words": 0
+    },
+    {
+      "title": "La conferenza stampa di Trump dopo l'attacco congiunto con Israele contro l'Iran",
+      "category": "Mondo",
+      "published": "2027-01-02T14:18:53+00:00",
+      "url": "https://www.ansa.it/sito/notizie/dirette_live/2027/01/02/la-conferenza-stampa-di-trump-dopo-lattacco-congiunto-con-israele-contro-liran_bd307f56-097c-42ac-83e1-6715518cf5ff.html",
       "source": "ANSA",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Donald Trump, conferință de presă în scurt timp după atacurile SUA asupra Iranului",
+      "category": "Mondo",
+      "published": "2027-01-02T14:18:11+00:00",
+      "url": "https://hotnews.ro/donald-trump-conferinta-de-presa-in-scurt-timp-dupa-atacurile-sua-asupra-iranului-2447972",
+      "source": "HotNews",
       "status": "roșu",
       "words": 0
     },
     {
       "title": "SUA și Israelul au reluat atacurile asupra Iranului. Presa israeliană: Mojtaba Khamenei ar fi fost ucis. Teheranul neagă",
       "category": "Mondo",
-      "published": "2027-01-02T13:52:24+00:00",
+      "published": "2027-01-02T14:17:02+00:00",
       "url": "https://www.digi24.ro/stiri/externe/update-fortele-de-aparare-ale-israelului-idf-au-precizat-ca-sirenele-de-alarma-indeamna-populatia-sa-ia-masuri-pentru-a-si-spori-gradul-de-pregatire-si-sa-urmeze-instructiunile-c-4102793",
       "source": "Digi24",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Incident în Gara de Nord: Un tren CFR Călători a lovit opritoarele de la capătul liniei. Garnitura a plecat spre Suceava cu o întârziere de 109 minute",
+      "category": "Mondo",
+      "published": "2027-01-02T14:16:58+00:00",
+      "url": "https://economedia.ro/incident-in-gara-de-nord-un-tren-cfr-calatori-a-lovit-opritoarele-de-la-capatul-liniei-garnitura-a-plecat-spre-suceava-cu-o-intarziere-de-109-minute.html",
+      "source": "Economedia",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Aproximativ 500 de români au cerut sprijin sau informații de la MAE, după reluarea războiului din Iran. Printre ei, familii cu copii",
+      "category": "Mondo",
+      "published": "2027-01-02T14:16:11+00:00",
+      "url": "https://adevarul.ro/stiri-interne/evenimente/aproximativ-500-de-romani-au-cerut-sprijin-sau-2583352.html",
+      "source": "Adevărul",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Românii ar putea primi ajutor pentru programările la medici și găsirea spitalelor potrivite. Ce proiect propune ministrul Sănătății",
+      "category": "Mondo",
+      "published": "2027-01-02T14:14:13+00:00",
+      "url": "https://adevarul.ro/economie/romanii-ar-putea-primi-ajutor-pentru-programarile-2583349.html",
+      "source": "Adevărul",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Un tânăr român, găsit mort în locuința familiei din Italia. Părinții l-au descoperit după ce s-au întors din România, acolo unde au petrecut Sărbătorile - StiriDiaspora",
+      "category": "Diaspora",
+      "published": "2027-01-02T14:14:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPWXdHNFNNT1VvUXdmbFNWdEZaaWV3MEg2eUEydlR0U083LWlWZU0zbE9TQ0tBZ2hlXzIwMjB5cUhDNTJNZGJ4WnNoMVZPdVF1THpId1paa1RtTDJtUkQ4TGUweVNIVU52VUVXaWZKQ1Y5VjRLZjFxU21ULXZCRUFINlJfaUYzbDVzSjR3QnI0ZFlJckRBV0R1NkVEbkJwNDBZY19GVHhUdWYwM2ViRWUzLXRzNzRlMHUtc2FSeDEzUmhSN2ZFcU1jOGVvVDRCN1gzenEwMmU0cTE0Q1I0RURxbUJ2RlJXS1N3cXAtMk5pd0FMVUx1TU5PbmZWNkgyYkNadXo5MEctTHFsVnNXN0NQbU1rRXZXTC04Wnc?oc=5",
+      "source": "StiriDiaspora",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "SUA și Israelul au reluat atacurile asupra Iranului după aproximativ trei luni. Saeed Jalili, consilierul-cheie al liderului suprem al Iranului, a fost ucis. Val de zboruri anulate în Orientul Mijlociu",
+      "category": "Mondo",
+      "published": "2027-01-02T14:13:09+00:00",
+      "url": "https://www.libertatea.ro/stiri/sua-si-israelul-au-lansat-noi-atacuri-aeriene-asupra-iranului-lxl7yl6",
+      "source": "Libertatea",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Il contrattacco di Teheran: 'Colpiti molti obiettivi strategici Usa'. Morti e feriti nel Golfo",
+      "category": "Mondo",
+      "published": "2027-01-02T14:12:41+00:00",
+      "url": "https://www.ansa.it/sito/notizie/mondo/2027/01/02/iran-i-pasdaran-gli-attacchi-di-usa-e-israele-non-hanno-raggiunto-i-loro_1ebf6eab-1ec7-4dc4-a52e-d8890d9548bf.html",
+      "source": "ANSA",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Replica Iranului la acuzațiile Casei Albe privind asasinarea lui Trump. Gardienii Revoluției amenință cu un „răspuns istoric”",
+      "category": "Mondo",
+      "published": "2027-01-02T14:11:47+00:00",
+      "url": "https://www.digi24.ro/stiri/externe/mapamond/replica-iranului-la-acuzatiile-casei-albe-privind-asasinarea-lui-trump-gardienii-revolutiei-ameninta-cu-un-raspuns-istoric-4103205",
+      "source": "Digi24",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Middle East: Airspace over Iran empties out after US-Israeli strikes",
+      "category": "Mondo",
+      "published": "2027-01-02T14:11:47+00:00",
+      "url": "https://www.france24.com/en/video/20270102-middle-east-airspace-over-iran-empties-out-after-us-israeli-strikes",
+      "source": "France 24",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Val de atacuri iraniene în Orientul Mijlociu / Cinci ambasade ale SUA au fost lovite cu drone, ca represalii",
+      "category": "Mondo",
+      "published": "2027-01-02T14:11:21+00:00",
+      "url": "https://www.g4media.ro/val-de-atacuri-iraniene-in-orientul-mijlociu-cinci-ambasade-ale-sua-au-fost-lovite-cu-drone-ca-represalii.html",
+      "source": "G4Media",
+      "status": "galben",
+      "words": 0
+    },
+    {
+      "title": "MAE a convocat celula de criză după atacurile asupra Iranului: Mii de români se află în regiune, 500 dintre ei au cerut ajutorul",
+      "category": "Mondo",
+      "published": "2027-01-02T14:10:54+00:00",
+      "url": "https://www.digi24.ro/stiri/actualitate/mae-convoaca-celula-de-criza-dupa-atacurile-asupra-iranului-recomandari-de-urgenta-pentru-romanii-aflati-in-orientul-mijlociu-4103097",
+      "source": "Digi24",
+      "status": "galben",
+      "words": 0
+    },
+    {
+      "title": "Larry, motanul de pe Downing Street, a împlinit 20 de ani, după ce a prins mandatele a șase prim-miniștri britanici",
+      "category": "Mondo",
+      "published": "2027-01-02T14:10:03+00:00",
+      "url": "https://www.g4media.ro/larry-motanul-de-pe-downing-street-a-implinit-20-de-ani-dupa-ce-a-prins-mandatele-a-sase-prim-ministri-britanici.html",
+      "source": "G4Media",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Anunțul Ministerului de Externe privind românii aflați în Orientul Mijlociu: „Cei mai mulți dintre ei sunt turiști aflați în statele afectate”",
+      "category": "Mondo",
+      "published": "2027-01-02T14:10:01+00:00",
+      "url": "https://hotnews.ro/anuntul-ministerului-de-externe-privind-romanii-aflati-in-orienul-mijlociu-cei-mai-multi-dintre-ei-sunt-turisti-aflati-in-statele-afectate-2447955",
+      "source": "HotNews",
+      "status": "galben",
+      "words": 0
+    },
+    {
+      "title": "Ce este Sift, compania la care au ajuns titlurile discuțiilor purtate de oameni cu Claude",
+      "category": "Mondo",
+      "published": "2027-01-02T14:07:02+00:00",
+      "url": "https://hotnews.ro/ce-este-sift-compania-la-care-au-ajuns-titlurile-discutiilor-purtate-de-oameni-cu-claude-2447781",
+      "source": "HotNews",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "“Il femminicidio di Lethicia, uccisa in quanto donna”: la nuova fase di indagini della Procura di Bologna",
+      "category": "Italia",
+      "published": "2027-01-02T14:06:26+00:00",
+      "url": "https://www.ilrestodelcarlino.it/bologna/cronaca/lethicia-uccisa-in-quanto-donna-ctn7am0w",
+      "source": "Il Resto del Carlino",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Giorgia Meloni își întrerupe vacanța de Anul Nou din cauza războiului din Iran. Motivele de îngrijorare ale premierului italian",
+      "category": "Mondo",
+      "published": "2027-01-02T14:06:22+00:00",
+      "url": "https://adevarul.ro/stiri-externe/giorgia-meloni-isi-intrerupe-vacanta-de-anul-nou-2583348.html",
+      "source": "Adevărul",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Caos voli in molti scali nel Golfo, ritardi e cancellazioni",
+      "category": "Italia",
+      "published": "2027-01-02T14:06:04+00:00",
+      "url": "https://www.ansa.it/sito/notizie/mondo/2027/01/02/caos-voli-in-molti-scali-nel-golfo-ritardi-e-cancellazioni_3697124a-a02e-49c4-912d-b9041cdde590.html",
+      "source": "ANSA",
+      "status": "galben",
+      "words": 0
+    },
+    {
+      "title": "What we know about US and Israel's latest strikes on Iran",
+      "category": "Mondo",
+      "published": "2027-01-02T14:05:09+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Un fost ministru cere măsuri și spune că motorina se scumpise chiar și înainte de atacurile din Orientul Mijlociu: „Trebuie să ne pregătim pentru o criză mai lungă”",
+      "category": "Mondo",
+      "published": "2027-01-02T14:05:07+00:00",
+      "url": "https://hotnews.ro/un-fost-ministru-cere-masuri-si-spune-ca-motorina-se-scumpise-chiar-si-inainte-de-atacurile-din-orientul-mijlociu-trebuie-sa-ne-pregatim-pentru-o-criza-mai-lunga-2447951",
+      "source": "HotNews",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "L’IA si misura con un enigma matematico che resiste dal 1859",
+      "category": "Tehnologie",
+      "published": "2027-01-02T14:02:34+00:00",
+      "url": "https://www.macitynet.it/dimostrazione-ipotesi-riemann/",
+      "source": "Macitynet",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Sanremo 2011: classifica, canzoni, cantanti e vincitore",
+      "category": "Muzică",
+      "published": "2027-01-02T14:00:45+00:00",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQVHNxZVlSb3RTZkNHUmtZQWZ0ck9yenJrNm1rMGF3bF9MV1M3YmhqOXozTEJ1NERBaVZEV3BvR0w3RU5sYjBYRDZVcjBqTUROSXBrbFh4bjBaYmM2cjJsZUJtc3hwOFhVNlQ3NUs1MFBZY1U0TXRFckJJWnNsUmtlSHBGbWl6Tm5maEV3Yg?oc=5",
+      "source": "All Music Italia",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Ce sunt rachetele Mistral, folosite pentru prima dată pentru doborârea unei drone în România",
+      "category": "România",
+      "published": "2027-01-02T13:59:43+00:00",
+      "url": "https://www.libertatea.ro/stiri/rachetele-mistral-folosite-pentru-prima-data-pentru-doborarea-unei-drone-in-romania-chrqgc9",
+      "source": "Libertatea",
+      "status": "galben",
+      "words": 0
+    },
+    {
+      "title": "Cyberattacchi con l’IA, le banche olandesi limitano i servizi digitali HYBRID THREAT",
+      "category": "Securitate cibernetică",
+      "published": "2027-01-02T13:55:21+00:00",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNaXp2VVZ3d2kyank4R1ZVOXFJUTVfVzlSdkozam50aUZOYm9CQWdZMV9WMXpSbm1XUnc1SkcydEptM1ZTRm94MmtRVUkwZ2dTaDVwNUVDbnl3OTVzNDlkbkNLTHpxcVVFcmRsaVotSklHQnJUZ21PbVdnSWRBQjZQa2ZkdjhSTVFqVFd5NXppN3BFdDRkZG03bDlNZDI?oc=5",
+      "source": "PRP Channel",
       "status": "roșu",
       "words": 0
     },
@@ -645,138 +870,12 @@
       "words": 0
     },
     {
-      "title": "Un avion cu peste 140 de oameni la bord a aterizat de urgență fără roata din față. Același avion, incident la indigo acum 21 de ani",
-      "category": "Mondo",
-      "published": "2027-01-02T13:52:06+00:00",
-      "url": "https://www.digi24.ro/stiri/externe/sua/un-avion-cu-peste-130-de-oameni-la-bord-a-aterizat-de-urgenta-fara-roata-din-fata-acelasi-avion-incident-la-indigo-acum-21-de-ani-4103281",
-      "source": "Digi24",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Master nel business del vino: corsi, costi e scadenze - UniversiNet Magazine",
-      "category": "Mondo",
-      "published": "2027-01-02T13:52:02+00:00",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1mUUtzWWNKWXc4TkhxcUVwWkxmb2pqcE9SSzJOM2JtcTRCRkVIMmg3M0ZwUk5GcnZPbXdqTV9SeVhieGk3aGNYeVZKOFZ4TldwTWFYTUJCOXFvUnVVTFNRY1VSc0lsLXVXS2szOQ?oc=5",
-      "source": "UniversiNet Magazine",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Replica Iranului la acuzațiile Casei Albe privind asasinarea lui Trump. Gardienii Revoluției amenință cu un „răspuns istoric”",
-      "category": "Mondo",
-      "published": "2027-01-02T13:51:44+00:00",
-      "url": "https://www.digi24.ro/stiri/externe/mapamond/replica-iranului-la-acuzatiile-casei-albe-privind-asasinarea-lui-trump-gardienii-revolutiei-ameninta-cu-un-raspuns-istoric-4103205",
-      "source": "Digi24",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Șeful Gărzilor Revoluționare din Iran dezminte moartea ayatollahului Mojtaba Khamenei, neconfirmată nici de Israel",
-      "category": "Mondo",
-      "published": "2027-01-02T13:49:45+00:00",
-      "url": "https://hotnews.ro/seful-garzilor-revolutionare-din-iran-dezminte-moartea-ayatollahului-mojtaba-khamenei-neconfirmata-nici-de-israel-2447911",
-      "source": "HotNews",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "De la Suceava la Vatican: Primul român numit nunțiu apostolic primește o nouă misiune diplomatică de la Suveranul Pontif / Ionuț Paul Strejac a fost desemnat nunțiu apostolic în Regatul Bahrain",
-      "category": "Mondo",
-      "published": "2027-01-02T13:49:27+00:00",
-      "url": "https://www.g4media.ro/de-la-suceava-la-vatican-primul-roman-numit-nuntiu-apostolic-primeste-o-noua-misiune-diplomatica-de-la-suveranul-pontif-ionut-paul-strejac-a-fost-desemnat-nuntiu-apostolic-in-regatul-bahrain.html",
-      "source": "G4Media",
+      "title": "Premieră militară în România: Militarii francezii din NATO au doborât o dronă de la sol, cu un sistem Mistral, la Plauru",
+      "category": "România",
+      "published": "2027-01-02T13:42:58+00:00",
+      "url": "https://www.libertatea.ro/stiri/premiera-romania-tinta-aeriana-doborata-sol-sistem-mistral-plauru-tulcea-wk6zx17",
+      "source": "Libertatea",
       "status": "galben",
-      "words": 0
-    },
-    {
-      "title": "Gli Usa sganciano la 'madre di tutte le bombe' contro un'isola iraniana",
-      "category": "Mondo",
-      "published": "2027-01-02T13:48:41+00:00",
-      "url": "https://www.ansa.it/sito/notizie/mondo/2027/01/02/gli-usa-sganciano-la-madre-di-tutte-le-bombe-contro-unisola-iraniana_101b576d-e643-41c4-b9c9-4851681de563.html",
-      "source": "ANSA",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Teheran: 'Colpiremo interessi Usa-Israele, una lezione storica e indimenticabile'",
-      "category": "Mondo",
-      "published": "2027-01-02T13:47:30+00:00",
-      "url": "https://www.ansa.it/sito/notizie/mondo/2027/01/02/teheran-colpiremo-interessi-usa-israele-una-lezione-storica-e-indimenticabile_00d9004a-9f9a-4305-925b-adcceba0c082.html",
-      "source": "ANSA",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Mașină scăpată de sub control, proiectată în curtea unei case. Patru persoane au fost rănite",
-      "category": "Mondo",
-      "published": "2027-01-02T13:45:36+00:00",
-      "url": "https://adevarul.ro/stiri-interne/evenimente/masina-scapata-de-sub-control-proiectata-in-2583342.html",
-      "source": "Adevărul",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Un bărbat a căzut într-o fântână adâncă de 15 metri, în Neamț. Pompierii l-au scos și l-au predat medicilor",
-      "category": "Mondo",
-      "published": "2027-01-02T13:45:01+00:00",
-      "url": "https://adevarul.ro/stiri-interne/un-barbat-a-cazut-intr-o-fantana-adanca-de-15-2583343.html",
-      "source": "Adevărul",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Proiect \"de navigare a pacienților în sistemul public de sănătate\", prin care aceștia să fie sprijiniți și îndrumați în identificarea serviciilor medicale de care au nevoie, pregătit de Ministerul Sănătății",
-      "category": "Mondo",
-      "published": "2027-01-02T13:45:00+00:00",
-      "url": "https://www.profit.ro/stiri/social/proiect-navigare-pacientilor-sistemul-public-sanatate-acestia-fie-sprijiniti-indrumati-identificarea-serviciilor-medicale-au-nevoie-pregatit-ministerul-sanatatii-23112701?utm_source=Rss&utm_medium=Referral&utm_campaign=Cross",
-      "source": "Profit.ro",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Radu Miruță cere Guvernului un plan pentru o eventuală criză energetică și de securitate provocată de războiul din Iran",
-      "category": "Mondo",
-      "published": "2027-01-02T13:42:16+00:00",
-      "url": "https://economedia.ro/radu-miruta-cere-guvernului-un-plan-pentru-o-eventuala-criza-energetica-si-de-securitate-provocata-de-razboiul-din-iran.html",
-      "source": "Economedia",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Cum ne formăm obiceiurile care ne ajută să respectăm rezoluțiile de Anul Nou pe termen lung?",
-      "category": "Mondo",
-      "published": "2027-01-02T13:42:08+00:00",
-      "url": "https://www.g4media.ro/cum-ne-formam-obiceiurile-care-ne-ajuta-sa-respectam-rezolutiile-de-anul-nou-pe-termen-lung.html",
-      "source": "G4Media",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Lista zborurilor anulate pe Otopeni din cauza reluării războiului SUA – Iran",
-      "category": "Mondo",
-      "published": "2027-01-02T13:41:24+00:00",
-      "url": "https://hotnews.ro/cea-mai-mare-companie-care-zboara-in-romania-a-inceput-sa-anuleze-zborurile-din-bucuresti-din-cauza-reluarii-razboiului-sua-iran-ce-zboruri-au-apucat-sa-plece-2447483",
-      "source": "HotNews",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Demonstrația de forță a lui Trump nu va reface dominația globală a SUA. Rusia și China încearcă să profite de moment",
-      "category": "Mondo",
-      "published": "2027-01-02T13:38:33+00:00",
-      "url": "https://adevarul.ro/stiri-externe/sua/demonstratia-de-forta-a-lui-trump-nu-va-reface-2583323.html",
-      "source": "Adevărul",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "What we know about US and Israel's latest strikes on Iran",
-      "category": "Mondo",
-      "published": "2027-01-02T13:36:05+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "status": "roșu",
       "words": 0
     },
     {
@@ -787,42 +886,6 @@
       "source": "SmartWorld",
       "status": "roșu",
       "words": 152
-    },
-    {
-      "title": "Radu Miruţă se așteaptă la o scumpire a carburanţilor: Trebuie să ne pregătim pentru o criză mai lungă / ”Motorina se scumpise deja cu circa 17 bani pe litru de la 1 ianuarie”",
-      "category": "Mondo",
-      "published": "2027-01-02T13:34:14+00:00",
-      "url": "https://www.g4media.ro/radu-miruta-se-asteapta-la-o-scumpire-a-carburantilor-trebuie-sa-ne-pregatim-pentru-o-criza-mai-lunga-motorina-se-scumpise-deja-cu-circa-17-bani-pe-litru-de-la-1-ianuarie.html",
-      "source": "G4Media",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Jeremy Bowen: Successful wars have clear strategic objectives - this one hasn't",
-      "category": "Mondo",
-      "published": "2027-01-02T13:33:15+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/c5399x2vlkvwo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Cât câștigă Prințul William pe an. Cifrele, dezvăluite într-un raport regal",
-      "category": "Mondo",
-      "published": "2027-01-02T13:31:59+00:00",
-      "url": "https://hotnews.ro/cat-castiga-printul-william-pe-an-cifrele-dezvaluite-intr-un-raport-regal-2447909",
-      "source": "HotNews",
-      "status": "galben",
-      "words": 0
-    },
-    {
-      "title": "Premieră militară în România: Militarii francezii din NATO au doborât o dronă de la sol, cu un sistem Mistral, la Plauru",
-      "category": "România",
-      "published": "2027-01-02T13:30:18+00:00",
-      "url": "https://www.libertatea.ro/stiri/premiera-romania-tinta-aeriana-doborata-sol-sistem-mistral-plauru-tulcea-wk6zx17",
-      "source": "Libertatea",
-      "status": "galben",
-      "words": 0
     },
     {
       "title": "MApN: O dronă care a intrat în spațiul aerian al României a fost doborâtă de la sol de un sistem de apărare antiaeriană Mistral",
@@ -1050,6 +1113,15 @@
       "words": 0
     },
     {
+      "title": "Ghana’s unwanted textiles find new life as acoustic panels and speakers",
+      "category": "Istituzioni",
+      "published": "2027-01-02T12:00:00+00:00",
+      "url": "https://news.un.org/feed/view/en/story/2027/01/1169097",
+      "source": "ONU",
+      "status": "roșu",
+      "words": 0
+    },
+    {
       "title": "Morto a Faenza Rodolfo Ridolfi: l'addio allo storico esponente di Forza Italia, aveva 77 anni",
       "category": "Italia",
       "published": "2027-01-02T11:59:14+00:00",
@@ -1145,24 +1217,6 @@
       "published": "2027-01-02T11:20:58+00:00",
       "url": "https://www.tuttoandroid.net/news/2027/01/02/samsung-galaxy-z-flip9-fold9-ultra-memoria-1191157/",
       "source": "TuttoAndroid",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Opt zboruri anulate pe Aeroportul Otopeni, după închiderea spațiului aerian din Orientul Mijlociu. Două aeronave s-au întors la București",
-      "category": "România",
-      "published": "2027-01-02T11:16:40+00:00",
-      "url": "https://economedia.ro/opt-zboruri-anulate-pe-aeroportul-otopeni-dupa-inchiderea-spatiului-aerian-din-orientul-mijlociu-doua-aeronave-s-au-intors-la-bucuresti.html",
-      "source": "Economedia",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Un ucrainean a trecut Prutul cu un deltaplan cu motor și a cerut protecție în România - Monden.ro",
-      "category": "România",
-      "published": "2027-01-02T11:04:59+00:00",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxONWM0YmZ6amxfaTlkXzZlX0pUXzFjZlVKQ3Y2ZVl6UzJfb21QY0dfNk1wQzdIcjZwbHJVbzJUSkh2NndPOFFEa0I1aEhQN0ZGM2IxR0ZjZ0RObTNWVWk4UmdCVE50SExYanZWT1ZUdnNSWDFYR3ppeWxZWmI3cVUyUUJMQkkxcDZpdDM3Nnp0c1l3ZDZZUjRyNjlNVExleldrYjNIUW9ZRS1pTi1RcHZYck1R?oc=5",
-      "source": "Monden.ro",
       "status": "roșu",
       "words": 0
     },
@@ -1329,6 +1383,15 @@
       "words": 0
     },
     {
+      "title": "Caregiver familiare - INPS",
+      "category": "Istituzioni",
+      "published": "2027-01-02T09:56:25+00:00",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZURJSEJMaTZCbGVybG1jVWtVTmQtNlFnbGhOVDZ4X1prY2plN05GcndfdDRMdmQ2ZWN2a0RuUXZJMGFKNURPU2ZTYThZN0FJcjlNeWY0bXdlN0d4MVhqU2lGUDFoN0Qxb2dUOWpETF9vRFV4cVdCeWhuMFV1ZlVGdURnRDFyNTRfV294V2dveU42c0x1aEtNTnNjTGZSUmMwaW55LWtzQ3BMcEFYdXJvVQ?oc=5",
+      "source": "INPS",
+      "status": "roșu",
+      "words": 0
+    },
+    {
       "title": "Plaud, violazione dei dati: registrazioni e trascrizioni AI a rischio",
       "category": "Tehnologie",
       "published": "2027-01-02T09:55:00+00:00",
@@ -1410,15 +1473,6 @@
       "words": 0
     },
     {
-      "title": "Juventus a refuzat o ofertă de 100 de milioane de euro din partea lui PSG pentru Kenan Yildiz",
-      "category": "Italia",
-      "published": "2027-01-02T09:16:32+00:00",
-      "url": "https://www.g4media.ro/juventus-a-refuzat-o-oferta-de-100-de-milioane-de-euro-din-partea-lui-psg-pentru-kenan-yildiz.html",
-      "source": "G4Media",
-      "status": "galben",
-      "words": 0
-    },
-    {
       "title": "20 app CarPlay che forse non conoscete e che vi faranno viaggiare meglio",
       "category": "Tehnologie",
       "published": "2027-01-02T09:07:13+00:00",
@@ -1460,60 +1514,6 @@
       "published": "2027-01-02T08:59:49+00:00",
       "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQSDlXX2J4TkczMkl2UEJuSDhfUW5lcTUwOVludXBfTW1SOEVnRmFabGh5eGFnQlNzOThTREVSQWctdGZIbWZ0bkVLSWFNS09kcUltYm05NHpjWUo3d3EzR1FqVkZsbW82M0dxU0JfUEZEeC0xb3pDa2dVS01hYTAtUXVaSXh4VFgzWUsxV1BMcWp5Y3BKb0tsVXJmZkJTVkdiMWM4ZHVTNUVwUU1UYmtzUEVuRjJ4MkV2QllIVzVXNWJ4RG9ncUlwYTY3ZlZSOUJFS25PTVl2cmg?oc=5",
       "source": "Ministero degli Esteri",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "AI, la sfida del 2027 è rimettere l'uomo al centro. Frontoni: \"L'intelligenza artificiale deve aiutarci a fare meglio, non prima\"",
-      "category": "Inteligență artificială",
-      "published": "2027-01-02T08:58:15+00:00",
-      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxONGxmdjJ0UXZ4dFJXMjVTbTkwMy1zdjJMSmZ2RDYyTGI5a2JjMHYtZnFoNXl1Z09xaDBDT3loaUUyYjFueHdVQzZtbUtRUlBmd3Rmc29vWGt5VUVaUU5fN1BrOHVQdzdVTV9nZUUzVHRQa0o2STl3dHVadTBLWUdLVm05b3JpazlaSllnRy1NLXZ0THI3Q3hpRzBiUE96bFl1RE5XeWo4NG5ucE0ydE15SzhPcUdXbk5iR0U3d2JTMmJYMWNQbkpxRXhJRTJ6Z1h6ZVJrVW4tbDExQW80U29SRXF6NjUwLWxYbkIzVFh3?oc=5",
-      "source": "Laprovinciadifermo.com",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Linux 7.5 porterà il supporto HDR sui vecchi notebook Intel",
-      "category": "Tehnologie",
-      "published": "2027-01-02T08:55:00+00:00",
-      "url": "https://www.hdblog.it/portatili/articoli/n681806/linux-7-5-hdr-notebook-intel-ice-lake/",
-      "source": "HDblog",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Statement by President von der Leyen and President Costa on the escalation in the Middle East",
-      "category": "Unione europea",
-      "published": "2027-01-02T08:54:45+00:00",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_27_41",
-      "source": "Commissione europea",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Când cunoașterea științifică se „blochează” la ușa pieței.",
-      "category": "Inteligență artificială",
-      "published": "2027-01-02T08:54:15+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPMUhvbVo1YXNwS1hPZi1TVlhuMzBQclNMS1lWQ09JYVhzLVIzandZc2hMQnVKZldfWmpCZDA3WGtOLVp4NHEtWkJkeEhKc2ZMYnp0TUhBaHVpMTdQQ3BVODkyTkh2clhNQkhpbG1RQkdPSy1NOUhWeDc4M2pEZ08tYmVR?oc=5",
-      "source": "Vietnam.vn",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Powerline, ripetitore Wi-Fi e switch Ethernet: tre dispositivi per migliorare la rete di casa a partire da 8,99 euro",
-      "category": "Tehnologie",
-      "published": "2027-01-02T08:51:06+00:00",
-      "url": "https://www.hwupgrade.it/news/periferiche/powerline-ripetitore-wi-fi-e-switch-ethernet-tre-dispositivi-per-migliorare-la-rete-di-casa-a-partire-da-8-99-euro_164287.html",
-      "source": "Hardware Upgrade",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "BitCorp punta sulla cybersecurity quantistica Made in Italy: in arrivo Zadig ITD e nuovi firewall",
-      "category": "Securitate cibernetică",
-      "published": "2027-01-02T08:44:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOLTZ4TG9pUVJLYmFQeDhjdmMwbEpRQ2g3UEhZUjJIMk13VXBEX3N0ajhuMjJHbk5uMkp3WWhzYkprMFEteWpMeHpidmNWVHZMRGVKaHZ1WjMwVkdjZlpmcWNCMWxfS0dzaHJIVFFJYjVSZEdKNTFJX0VNU21uZEoyZWUxdUh6eUdEUkd2VmtudzVzRWJOTWQzXzBQV0RWUzUySG0yX2k4UTlZN2NOVGNHUUhfMUNRcUVBbGQ0WE9KZkhqV2lkclp4alBR?oc=5",
-      "source": "Red Hot Cyber",
       "status": "roșu",
       "words": 0
     }
