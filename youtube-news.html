@@ -45,15 +45,15 @@ html,body,body *,body *::before,body *::after{cursor:none!important}
 }
 #logo{letter-spacing:1.15px;text-shadow:0 2px 18px rgba(27,218,255,.25)}
 #badge{background:#1ee0ff!important;color:#04131f!important;border:1px solid #a6f5ff;box-shadow:0 0 22px rgba(30,224,255,.28)!important;animation:none!important}
-#panel{z-index:1;background:#081727;border:1px solid rgba(54,213,243,.46);box-shadow:0 18px 62px rgba(0,0,0,.62),0 0 28px rgba(19,174,208,.10)}
+#panel{z-index:1;grid-template-columns:40% 60%;background:#081727;border:1px solid rgba(54,213,243,.46);box-shadow:0 18px 62px rgba(0,0,0,.62),0 0 28px rgba(19,174,208,.10)}
 #photoBox{background:radial-gradient(ellipse at center,#153a54,#07111f 75%)}
 #photo{object-fit:cover;background:linear-gradient(140deg,#123650,#07111f)}
 #fallback{background:radial-gradient(ellipse at center,#153a54,#07111f 75%)}
-#copy{color:#f2f8ff;background:linear-gradient(145deg,#0b2035,#071321);border-left:1px solid rgba(71,193,222,.22)}
+#copy{color:#f2f8ff;background:linear-gradient(145deg,#0b2035,#071321);border-left:1px solid rgba(71,193,222,.22);justify-content:flex-start;padding:30px 38px;gap:8px}
 #category{color:#73eaff;background:rgba(30,224,255,.10);border:1px solid rgba(71,221,255,.34);padding:8px 15px;letter-spacing:1.2px;text-transform:uppercase}
-#headline{color:#f3f8ff;text-shadow:0 2px 16px rgba(17,189,230,.10)}
-#summary{color:#b8cce0}
-#source{color:#82a8c1}
+#headline{color:#f3f8ff;text-shadow:0 2px 16px rgba(17,189,230,.10);font-size:clamp(25px,2.15vw,35px);line-height:1.12;-webkit-line-clamp:3;margin:0 0 8px}
+#summaryLabel{color:#53dff4;font-size:12px;line-height:1;text-transform:uppercase;letter-spacing:1.7px;font-weight:900;margin-top:3px}#summary{color:#c4d6e8;font-size:clamp(16px,1.15vw,19px);line-height:1.42;-webkit-line-clamp:9;margin:0;max-height:calc(1.42em * 9)}
+#source{color:#82a8c1;margin-top:auto;padding-top:13px;border-top:1px solid rgba(71,193,222,.18);font-size:13px}
 #ticker{z-index:3;background:rgba(5,16,30,.97);color:#eafaff;border-top:1px solid rgba(68,214,244,.45)}
 #tickerLabel{background:#1ee0ff;color:#061522;letter-spacing:1px}
 #tickerText{color:#dffaff}
@@ -63,7 +63,7 @@ html,body,body *,body *::before,body *::after{cursor:none!important}
 #appQr{box-shadow:0 0 16px rgba(30,224,255,.22)}
 </style></head><body><div id="stage"><div id="logo">RDI</div><div id="badge">● TECNOLOGIA LIVE</div><div id="rdiClock" aria-label="Ora Italiei"><span id="rdiClockTime">--:--</span><span id="rdiClockDate">ITALIA</span></div>
 <div id="appQr"><img src="https://api.qrserver.com/v1/create-qr-code/?size=220x220&amp;margin=6&amp;data=https%3A%2F%2Fradioromanii.duckdns.org%2F" alt="Codice QR app RDI" onerror="this.style.display='none'"><span>APP RDI</span></div>
-<div id="panel"><div id="photoBox"><img id="photo" alt=""><div id="fallback">📰</div></div><div id="copy"><div id="category">TECH</div><h1 id="headline">Caricamento notizie tech in italiano...</h1><p id="summary">IA, smartphone, app, computer e nuovi dispositivi.</p><div id="source">RDI</div></div></div>
+<div id="panel"><div id="photoBox"><img id="photo" alt=""><div id="fallback">📰</div></div><div id="copy"><div id="category">TECH</div><h1 id="headline">Caricamento notizie tech in italiano...</h1><div id="summaryLabel">IN BREVE</div><p id="summary">Il riassunto della notizia comparirà qui.</p><div id="source">RDI</div></div></div>
 <div id="rdiExtras" hidden><span id="rdiExtraLabel"></span><span id="rdiExtraValue"></span></div><div id="progress"></div><div id="ticker"><div id="tickerLabel">TECNOLOGIA · IA · DISPOSITIVI</div><div id="tickerText">TECNOLOGIA · IA · SMARTPHONE · APP · COMPUTER · DISPOSITIVI</div></div></div>
 <script>
 const $=id=>document.getElementById(id);
@@ -211,7 +211,8 @@ async function load(){
   const isTechnologyStory=x=>technologyCategories.has(String(x?.category||'').trim().toLocaleLowerCase('it'));
   const displayItems=[...(editorial.items||[]),...(news.items||[])].filter(isTechnologyStory)
     .map(x=>italianStory(x,translationData.items||{})).filter(Boolean)
-    .filter(valid).filter(x=>!x.promotion&&!/^(publicitate|pubblicit[aà]|advertising|sponsorizat[ăa]?|promovare|activități și servicii)$/i.test(String(x.category||"").trim()));
+    .filter(valid).filter(x=>String(x.summary||x.description||x.body||'').trim().split(/\s+/).filter(Boolean).length>=8)
+    .filter(x=>!x.promotion&&!/^(publicitate|pubblicit[aà]|advertising|sponsorizat[ăa]?|promovare|activități și servicii)$/i.test(String(x.category||"").trim()));
   const now=Date.now();
   const selectedItems=displayItems.filter(x=>inNewsWindow(x,now));
   const seen=new Set();
@@ -245,7 +246,7 @@ async function load(){
  }
 }
 // YouTube uses a short display excerpt; stored articles and Facebook copies stay complete.
-function tvExcerpt(value,limit=160){
+function tvExcerpt(value,limit=480){
  const text=String(value||'').replace(/\s+/g,' ').trim();
  if(text.length<=limit)return text;
  const cut=text.slice(0,limit-1),space=cut.lastIndexOf(' ');
@@ -260,7 +261,7 @@ function show(){
  markNewsSeen(x);
  $('category').textContent=italianCategory(x.category);
  $('headline').textContent=x.title;
- const displaySummary=tvExcerpt(x.summary);
+ const displaySummary=tvExcerpt(x.summary||x.description||x.body||'',480);
  $('summary').textContent=displaySummary||'Leggi gli approfondimenti sul sito di RDI.';
  $('source').textContent=[x.source||'RDI',x.published?new Date(x.published).toLocaleDateString('it-IT'):null].filter(Boolean).join(' • ');
  const img=$('photo'),fb=$('fallback');

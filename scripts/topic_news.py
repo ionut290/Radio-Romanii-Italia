@@ -79,6 +79,17 @@ def _fetch_topic(category, query, lang, now, headers):
             continue
         if not now - dt.timedelta(hours=48) <= published <= now + dt.timedelta(hours=1):
             continue
+        raw_summary = entry.findtext("description") or ""
+        summary_text = html.unescape(re.sub(r"<[^>]+>", " ", raw_summary))
+        summary_text = re.sub(r"\s+", " ", summary_text).strip()
+        if summary_text.casefold().startswith(title.casefold()):
+            summary_text = summary_text[len(title):].lstrip(" –-:|")
+        if source and summary_text.endswith(" - " + source):
+            summary_text = summary_text[:-(len(source) + 3)].strip()
+        summary = ""
+        if category in {"Tehnologie", "Inteligență artificială", "Robotică", "Securitate cibernetică"}:
+            # Keep a short RSS summary for the live card, never a full article excerpt.
+            summary = " ".join(summary_text.split()[:22])
         found.append({
             "category": category,
             "language": lang,
