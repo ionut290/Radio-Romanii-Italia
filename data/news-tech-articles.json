@@ -1,6 +1,57 @@
 {
   "items": [
     {
+      "url": "https://www.hdblog.it/sicurezza/articoli/n681803/plaud-attacco-cloud-registrazioni-trascrizioni/",
+      "title": "Plaud conferma l’accesso non autorizzato a registrazioni e trascrizioni nel cloud",
+      "summary": "Plaud ha confermato che un accesso non autorizzato al suo archivio cloud ha coinvolto registrazioni, trascrizioni e riepiloghi di alcuni clienti. L’azienda avvisa per email le persone interessate e non ha finora trovato prove di un uso improprio dei file.",
+      "source": "HDblog",
+      "published": "2027-01-02T09:55:00+00:00",
+      "category": "Tehnologie",
+      "language": "it",
+      "content_language": "it",
+      "extended_summary": true,
+      "body": "Plaud, che vende registratori e servizi di trascrizione, ha comunicato che qualcuno ha avuto accesso a file conservati nel suo archivio cloud su AWS. La società riferisce di aver rilevato l’attività il 15 dicembre 2026 e di avere identificato il 31 dicembre i tipi di file coinvolti in alcuni account. L’elenco comprende registrazioni audio, trascrizioni e riepiloghi elaborati con l’intelligenza artificiale. Le informazioni interessate variano da persona a persona.\n\nSecondo Plaud, l’accesso è stato interrotto e gli esperti esterni incaricati dall’azienda hanno confermato che la via di accesso non è più disponibile. Al momento del suo avviso, l’azienda dichiarava di non avere trovato prove di un uso improprio dei dati. Il comunicato non indica il numero complessivo dei clienti coinvolti.\n\nPer verificare la propria situazione, Plaud invita a cercare la comunicazione indirizzata al proprio account. Il portale ufficiale offre altre informazioni dopo l’accesso, ma l’azienda precisa che non mostra ancora quali singoli file siano stati interessati. Per evitare messaggi che imitano l’avviso, si può raggiungere il portale direttamente dal sito del servizio.",
+      "source_urls": [
+        "https://security.plaud.ai/notice",
+        "https://9to5mac.com/2027/01/01/plaud-discloses-data-breach-says-recordings-transcriptions-and-ai-summaries-were-accessed/"
+      ],
+      "reviewed_at": "2027-01-02T15:53:31Z"
+    },
+    {
+      "url": "https://www.macitynet.it/20-app-carplay-che-forse-non-conoscete-e-che-vi-faranno-viaggiare-meglio/",
+      "title": "CarPlay, come scegliere e ordinare le app prima di partire",
+      "summary": "Con un iPhone e un’auto compatibili, CarPlay mostra le app supportate sul display di bordo. Dalle impostazioni dell’iPhone puoi scegliere quali tenere a portata di mano e spostare in alto navigazione e audio prima di partire.",
+      "source": "Macitynet",
+      "published": "2027-01-02T09:07:13+00:00",
+      "category": "Tehnologie",
+      "language": "it",
+      "content_language": "it",
+      "extended_summary": true,
+      "body": "Un modo per rendere CarPlay più comodo è partire dalle app che apri durante un viaggio. Apple spiega che il display dell’auto mostra le app compatibili installate sull’iPhone. Ci puoi usare la navigazione, ascoltare contenuti audio e accedere alle funzioni di comunicazione supportate. Le possibilità di collegamento, via USB o in modalità wireless, dipendono anche dal sistema dell’auto.\n\nPer sistemare la schermata, con l’auto ferma apri Impostazioni sull’iPhone, entra in Generali e tocca CarPlay. Seleziona l’auto e apri Personalizza. Da lì puoi aggiungere o rimuovere le app che compaiono e trascinarle per cambiare l’ordine. Le modifiche si vedono quando ricolleghi l’iPhone. Un punto di partenza pratico è mettere nelle prime posizioni il navigatore che usi più spesso e l’app con cui ascolti la radio o i podcast.\n\nPrima di un viaggio, vale la pena impostare la destinazione e controllare che le app desiderate siano effettivamente visibili. Se nello schermo trovi meno app di quelle che hai sul telefono, controlla il supporto per CarPlay indicato dallo sviluppatore dell’app.",
+      "source_urls": [
+        "https://support.apple.com/it-it/108415",
+        "https://support.apple.com/it-it/guide/iphone/iph206c570e3/ios"
+      ],
+      "reviewed_at": "2027-01-02T15:53:31Z"
+    },
+    {
+      "url": "https://www.hdblog.it/windows/articoli/n681786/windows-nt-4-playstation-2-ps2nt-porting/",
+      "title": "Ps2nt avvia Windows NT 4.0 su una PlayStation 2 Slim",
+      "summary": "Lo sviluppatore Ricardo Gomes da Silva ha pubblicato ps2nt, un progetto che avvia Windows NT 4.0 su una PlayStation 2 Slim. Il porting sfrutta l’edizione per processori MIPS e aggiunge componenti per adattarla all’hardware della console.",
+      "source": "HDblog",
+      "published": "2027-01-01T16:15:00+00:00",
+      "category": "Tehnologie",
+      "language": "it",
+      "content_language": "it",
+      "extended_summary": true,
+      "body": "Una PlayStation 2 Slim può avviare Windows NT 4.0 Workstation grazie a ps2nt, il progetto pubblicato dallo sviluppatore Ricardo Gomes da Silva. Il sistema di partenza è l’edizione di Windows NT concepita per processori MIPS. Anche l’Emotion Engine della console Sony appartiene a quella famiglia. L’architettura in comune aiuta, ma alcune istruzioni e il modo in cui si accede alle periferiche differiscono dall’hardware per cui Microsoft aveva scritto il sistema.\n\nIl progetto fornisce il firmware di avvio e componenti software che compensano alcune di quelle differenze. La documentazione riporta prove su una PS2 Slim della serie SCPH-90006. Tom’s Hardware segnala che l’esperimento consente l’uso di tastiera e mouse e l’esecuzione di programmi compilati per Windows NT su MIPS. Restano limitazioni, tra cui l’assenza di accelerazione grafica e il mancato riconoscimento di alcune periferiche della console.\n\nIl repository pubblica il codice del porting. La documentazione chiarisce che chi ripete la prova deve procurarsi la propria copia con licenza di Windows NT 4.0 Workstation. I risultati si riferiscono alla console testata.",
+      "source_urls": [
+        "https://github.com/rgsilva/ps2nt",
+        "https://www.tomshardware.com/video-games/retro-gaming/windows-nt-4-0-runs-natively-on-playstation-2-with-open-source-ps2nt-firmware-shareware-titles-like-doom-work-after-rebuilding-their-source-code-for-mips-emotionengine-cpu"
+      ],
+      "reviewed_at": "2027-01-02T15:53:31Z"
+    },
+    {
       "url": "https://www.tuttoandroid.net/news/2027/01/02/app-zepp-saluta-il-2027-con-un-aggiornamento-che-porta-unimportante-novita-1191188/",
       "title": "Zepp Coach 2.0 debutta su iOS per gli utenti statunitensi",
       "summary": "L’app Zepp si aggiorna su iOS. La nuova funzione Zepp Coach 2.0 consente di parlare con l’allenatore virtuale e al debutto è disponibile per gli utenti negli Stati Uniti.",
