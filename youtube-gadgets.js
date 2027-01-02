@@ -1,6 +1,6 @@
 (()=>{'use strict';
 const TAG='rditechitalia-21';
-const STORAGE='rdi-gadgets-rotation-v2';
+const STORAGE='rdi-gadgets-rotation-v3';
 const DISCLOSURE='In qualità di Affiliato Amazon io ricevo un guadagno dagli acquisti idonei.';
 let products=[],active=false;
 const stage=document.getElementById('stage');
@@ -48,8 +48,7 @@ function readState(){
 }
 function startIfDue(next){
  if(active||!products.length||!stage)return false;
- const state=readState(),now=Date.now(),interval=3*60*1000;
- if(state.lastAt&&now-state.lastAt<interval)return false;
+ const state=readState(),now=Date.now();
  const index=Number.isInteger(state.index)?(state.index+1)%products.length:0;
  const product=products[index];
  active=true;window.rdiGadgetActive=true;
@@ -57,12 +56,12 @@ function startIfDue(next){
  window.rdiPauseNews?.();
  makeCard(product,index);rotateTicker(product);
  const progress=document.getElementById('progress');
- if(progress){progress.style.transition='none';progress.style.width='0%';requestAnimationFrame(()=>{progress.style.transition='width 45s linear';progress.style.width='100%'})}
+ if(progress){progress.style.transition='none';progress.style.width='0%';requestAnimationFrame(()=>{progress.style.transition='width 30s linear';progress.style.width='100%'})}
  window.setTimeout(()=>{
   document.getElementById('rdiGadgetCard')?.remove();
   active=false;window.rdiGadgetActive=false;
   window.rdiResumeNews?.();
- },45000);
+ },30000);
  return true;
 }
 window.rdiGadgetBreak={startIfDue};
