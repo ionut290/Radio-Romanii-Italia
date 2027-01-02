@@ -80,6 +80,78 @@
       ]
     },
     {
+      "id": "digital-practice",
+      "title": "Software e diritti digitali",
+      "at": "18:30",
+      "image": "phone",
+      "editions": [
+        {
+          "title": "LibreOffice Calc · filtra una tabella",
+          "text": "Crea una tabella con le colonne Spesa, Categoria e Importo. Attiva il filtro automatico dal menu Dati e scegli una categoria dalla freccia dell’intestazione. Quando togli il filtro, le righe nascoste tornano visibili.",
+          "source": "LibreOffice",
+          "source_url": "https://help.libreoffice.org/latest/it/text/scalc/guide/filters.html",
+          "image": "analytics"
+        },
+        {
+          "title": "AI Act · quando va indicato un deepfake",
+          "text": "Un video realistico fa sembrare che un assessore abbia rilasciato un’intervista mai avvenuta. L’articolo 50 dell’AI Act prevede obblighi di trasparenza per chi usa l’IA in ambito professionale per creare deepfake, con regole particolari per opere come la satira.",
+          "source": "Commissione europea · AI Act, art. 50",
+          "source_url": "https://digital-strategy.ec.europa.eu/it/faqs/transparency-obligations-under-article-50-ai-act",
+          "source_urls": [
+            "https://digital-strategy.ec.europa.eu/it/faqs/transparency-obligations-under-article-50-ai-act",
+            "https://eur-lex.europa.eu/eli/reg/2024/1689/oj/ita"
+          ],
+          "image": "ai"
+        },
+        {
+          "title": "GIMP · prepara una foto quadrata",
+          "text": "Apri una foto di prova, scegli Ritaglia e imposta il rapporto fisso a 1:1. Trascina un riquadro attorno al soggetto e conferma con Invio. Esporta la foto con un nome diverso per conservare l’originale.",
+          "source": "GIMP",
+          "source_url": "https://docs.gimp.org/3.0/it/gimp-tutorial-quickie-crop.html",
+          "image": "camera"
+        },
+        {
+          "title": "GDPR · chiedi quali dati hanno su di te",
+          "text": "Vuoi sapere quali dati personali conserva un sito? Cerca il contatto privacy nell’informativa e chiedi conferma del trattamento e una copia dei tuoi dati. Il diritto di accesso è previsto dall’articolo 15 del GDPR.",
+          "source": "Unione europea · GDPR, art. 15",
+          "source_url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj/ita",
+          "source_urls": [
+            "https://eur-lex.europa.eu/eli/reg/2016/679/oj/ita",
+            "https://www.garanteprivacy.it/diritti/diritto_accesso"
+          ],
+          "image": "wifi"
+        },
+        {
+          "title": "Google Drive · condividi in sola lettura",
+          "text": "Seleziona un file di prova e apri Condividi. Aggiungi la persona e scegli Visualizzatore. Controlla che l’accesso generale sia Con limitazioni se vuoi riservare il documento alle persone che hai autorizzato.",
+          "source": "Google",
+          "source_url": "https://support.google.com/a/users/answer/9310248?hl=it",
+          "image": "phone"
+        },
+        {
+          "title": "Digital Services Act · segnala un contenuto",
+          "text": "Se ritieni illegale un contenuto online, cerca il modulo della piattaforma per questo tipo di segnalazioni. Indica il link preciso e spiega perché ritieni il contenuto illegale. Il meccanismo è previsto dall’articolo 16 del DSA.",
+          "source": "Unione europea · DSA, art. 16",
+          "source_url": "https://eur-lex.europa.eu/eli/reg/2022/2065/oj/ita",
+          "image": "wifi"
+        },
+        {
+          "title": "Firefox · controlla i traccianti bloccati",
+          "text": "Apri un sito e seleziona lo scudo nella barra degli indirizzi. Il pannello mostra lo stato della protezione antitracciamento per quella pagina. Apri un secondo sito e confronta le categorie che Firefox segnala.",
+          "source": "Mozilla",
+          "source_url": "https://support.mozilla.org/it/kb/elementi-traccianti-script-protezione-antitracciamento-avanzata",
+          "image": "phone"
+        },
+        {
+          "title": "Creative Commons · riusa una foto con licenza CC BY",
+          "text": "Hai trovato una foto con licenza CC BY 4.0? Quando la riutilizzi, indica l’autore, aggiungi il link alla licenza e segnala eventuali modifiche. Controlla anche se la foto coinvolge altri diritti, come quelli delle persone ritratte.",
+          "source": "Creative Commons · CC BY 4.0",
+          "source_url": "https://creativecommons.org/licenses/by/4.0/deed.it",
+          "image": "camera"
+        }
+      ]
+    },
+    {
       "id": "ai-practice",
       "title": "IA in pratica",
       "at": "19:30",
@@ -188,6 +260,14 @@
       "text": "Scrivete nei commenti il modello e per quanti anni l’avete usato."
     },
     {
+      "label": "Software e diritti digitali",
+      "title": "LibreOffice Calc · filtra una tabella",
+      "text": "Crea una tabella con le colonne Spesa, Categoria e Importo. Attiva il filtro automatico dal menu Dati e scegli una categoria dalla freccia dell’intestazione. Quando togli il filtro, le righe nascoste tornano visibili.",
+      "source": "LibreOffice",
+      "source_url": "https://help.libreoffice.org/latest/it/text/scalc/guide/filters.html",
+      "image": "analytics"
+    },
+    {
       "label": "IA in pratica",
       "title": "ChatGPT · scrivi un messaggio chiaro",
       "text": "Apri ChatGPT e scrivi «Avvisa il gruppo che sabato ci troviamo alle 18 in piazza. Usa un tono amichevole e due frasi». Poi chiedi una versione più corta e ricontrolla luogo e orario.",
@@ -203,6 +283,18 @@
       "image": "retro",
       "title": "Il lettore MP3 in tasca",
       "text": "Prima dello streaming era normale preparare i brani sul computer e trasferirli su un lettore portatile. Quale modello ricordate?"
+    },
+    {
+      "label": "Software e diritti digitali",
+      "title": "AI Act · quando va indicato un deepfake",
+      "text": "Un video realistico fa sembrare che un assessore abbia rilasciato un’intervista mai avvenuta. L’articolo 50 dell’AI Act prevede obblighi di trasparenza per chi usa l’IA in ambito professionale per creare deepfake, con regole particolari per opere come la satira.",
+      "source": "Commissione europea · AI Act, art. 50",
+      "source_url": "https://digital-strategy.ec.europa.eu/it/faqs/transparency-obligations-under-article-50-ai-act",
+      "source_urls": [
+        "https://digital-strategy.ec.europa.eu/it/faqs/transparency-obligations-under-article-50-ai-act",
+        "https://eur-lex.europa.eu/eli/reg/2024/1689/oj/ita"
+      ],
+      "image": "ai"
     },
     {
       "provider": "wiki"
@@ -222,6 +314,14 @@
       "image": "city"
     },
     {
+      "label": "Software e diritti digitali",
+      "title": "GIMP · prepara una foto quadrata",
+      "text": "Apri una foto di prova, scegli Ritaglia e imposta il rapporto fisso a 1:1. Trascina un riquadro attorno al soggetto e conferma con Invio. Esporta la foto con un nome diverso per conservare l’originale.",
+      "source": "GIMP",
+      "source_url": "https://docs.gimp.org/3.0/it/gimp-tutorial-quickie-crop.html",
+      "image": "camera"
+    },
+    {
       "provider": "release"
     },
     {
@@ -235,6 +335,18 @@
       "image": "city",
       "title": "Quale tecnologia vi semplifica il viaggio?",
       "text": "Navigatore, biglietto digitale, traduttore o banca sul telefono? Dite nei commenti quale usereste per prima."
+    },
+    {
+      "label": "Software e diritti digitali",
+      "title": "GDPR · chiedi quali dati hanno su di te",
+      "text": "Vuoi sapere quali dati personali conserva un sito? Cerca il contatto privacy nell’informativa e chiedi conferma del trattamento e una copia dei tuoi dati. Il diritto di accesso è previsto dall’articolo 15 del GDPR.",
+      "source": "Unione europea · GDPR, art. 15",
+      "source_url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj/ita",
+      "source_urls": [
+        "https://eur-lex.europa.eu/eli/reg/2016/679/oj/ita",
+        "https://www.garanteprivacy.it/diritti/diritto_accesso"
+      ],
+      "image": "wifi"
     },
     {
       "provider": "exchange"
@@ -254,6 +366,14 @@
       "text": "Il navigatore dedicato aveva un proprio schermo e mappe da aggiornare. L’avete mai usato per un viaggio tra Italia e Romania?"
     },
     {
+      "label": "Software e diritti digitali",
+      "title": "Digital Services Act · segnala un contenuto",
+      "text": "Se ritieni illegale un contenuto online, cerca il modulo della piattaforma per questo tipo di segnalazioni. Indica il link preciso e spiega perché ritieni il contenuto illegale. Il meccanismo è previsto dall’articolo 16 del DSA.",
+      "source": "Unione europea · DSA, art. 16",
+      "source_url": "https://eur-lex.europa.eu/eli/reg/2022/2065/oj/ita",
+      "image": "wifi"
+    },
+    {
       "label": "In un minuto",
       "image": "phone",
       "title": "Fai ordine sulla schermata Home",
@@ -270,6 +390,14 @@
       "image": "gear",
       "title": "Un cavo in meno nella borsa?",
       "text": "Quale dispositivo vorreste ricaricare con lo stesso cavo del telefono? Scrivetelo nei commenti."
+    },
+    {
+      "label": "Software e diritti digitali",
+      "title": "Creative Commons · riusa una foto con licenza CC BY",
+      "text": "Hai trovato una foto con licenza CC BY 4.0? Quando la riutilizzi, indica l’autore, aggiungi il link alla licenza e segnala eventuali modifiche. Controlla anche se la foto coinvolge altri diritti, come quelli delle persone ritratte.",
+      "source": "Creative Commons · CC BY 4.0",
+      "source_url": "https://creativecommons.org/licenses/by/4.0/deed.it",
+      "image": "camera"
     },
     {
       "label": "IA in pratica",
