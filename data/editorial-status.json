@@ -1,5 +1,5 @@
 {
-  "news_updated_at": "2027-01-02T12:05:19.235207+00:00",
+  "news_updated_at": "2027-01-02T12:09:57.595076+00:00",
   "editorial_updated_at": "2027-01-02T12:20:04.013677+01:00",
   "translations_updated_at": "2027-01-02T10:27:01.601868+00:00",
   "feed_total": 180,
@@ -12,8 +12,8 @@
   "pending_total": 125,
   "pending_filtered_out": 113,
   "editorial_verde": 0,
-  "editorial_galben": 45,
-  "editorial_rosu": 53,
+  "editorial_galben": 44,
+  "editorial_rosu": 55,
   "pending": [
     {
       "title": "66.000 de tone de petrol adus cu acte false în România. Fost director Oil Terminal, reținut de DIICOT - StiriDiaspora",
@@ -618,11 +618,56 @@
   ],
   "recent_news": [
     {
+      "title": "Tehran vows “crushing response” as US and Israel relaunch war, now engulfing the region",
+      "category": "Mondo",
+      "published": "2027-01-02T12:07:58+00:00",
+      "url": "https://www.euronews.com/2027/01/02/tehran-vows-crushing-response-as-us-and-israel-relaunch-war-now-engulfing-the-region",
+      "source": "Euronews English",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Producătorii de pe Broadway anticipează încasări record în 2027, în ciuda provocărilor financiare",
+      "category": "Mondo",
+      "published": "2027-01-02T12:07:43+00:00",
+      "url": "https://www.g4media.ro/producatorii-de-pe-broadway-anticipeaza-incasari-record-in-2027-in-ciuda-provocarilor-financiare.html",
+      "source": "G4Media",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Un judecător italian a donat 9.000 de euro din salariu în scopuri caritabile / „Eu fac parte dintr-o elită supra-plătită” / ”Unii nu ajung cu banii la sfârșitul lunii” / ”Contribuabilul îmi oferă mult, iar eu nu îi ofer ",
+      "category": "Italia",
+      "published": "2027-01-02T12:06:10+00:00",
+      "url": "https://www.g4media.ro/un-judecator-italian-a-donat-9-000-de-euro-din-salariu-in-scopuri-caritabile-eu-fac-parte-dintr-o-elita-supra-platita-unii-nu-ajung-cu-banii-la-sfarsitul-lunii.html",
+      "source": "G4Media",
+      "status": "galben",
+      "words": 0
+    },
+    {
+      "title": "“Buon 2027” da Google con rincari importanti sui modelli della gamma Pixel 11",
+      "category": "Tehnologie",
+      "published": "2027-01-02T12:05:51+00:00",
+      "url": "https://www.tuttoandroid.net/news/2027/01/02/aumento-prezzi-google-pixel-11-pro-xl-in-italia-1191160/",
+      "source": "TuttoAndroid",
+      "status": "galben",
+      "words": 0
+    },
+    {
       "title": "Ce spun democrații că vor face în Congresul SUA după noile atacuri ordonate de Trump în Iran: „Vom folosi toate mijloacele”",
       "category": "Mondo",
       "published": "2027-01-02T12:04:33+00:00",
       "url": "https://hotnews.ro/ce-spun-democratii-ca-vor-face-in-congresul-sua-dupa-noile-atacuri-ordonate-de-trump-in-iran-vom-folosi-toate-mijloacele-2447754",
       "source": "HotNews",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Statele Unite și Israelul au lansat mai multe valuri de bombardamente asupra Iranului",
+      "category": "Mondo",
+      "published": "2027-01-02T12:03:44+00:00",
+      "url": "https://www.romania-actualitati.ro/stiri/in-lume/statele-unite-si-israelul-au-lansat-mai-multe-valuri-de-bombardamente-asupra-iranului-id239902.html",
+      "source": "Radio România Actualități",
       "status": "roșu",
       "words": 0
     },
@@ -636,11 +681,38 @@
       "words": 0
     },
     {
+      "title": "Il contrattacco di Teheran: 'Colpiti molti obiettivi strategici Usa'",
+      "category": "Mondo",
+      "published": "2027-01-02T12:02:31+00:00",
+      "url": "https://www.ansa.it/sito/notizie/mondo/2027/01/02/iran-i-pasdaran-gli-attacchi-di-usa-e-israele-non-hanno-raggiunto-i-loro_1ebf6eab-1ec7-4dc4-a52e-d8890d9548bf.html",
+      "source": "ANSA",
+      "status": "roșu",
+      "words": 0
+    },
+    {
       "title": "Iraq counts dead and wounded as US-Israeli strikes hit Karbala religious sites",
       "category": "Mondo",
       "published": "2027-01-02T12:01:26+00:00",
       "url": "https://www.euronews.com/video/2027/01/02/iraq-counts-dead-and-wounded-as-us-israeli-strikes-hit-karbala-religious-sites",
       "source": "Euronews English",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "2027 se anunță un an spectaculos pentru iubitorii de muzică! Jennifer Lopez, Pitbull, Limp Bizkit și zeci de artiști internaționali vin în România",
+      "category": "România",
+      "published": "2027-01-02T12:00:02+00:00",
+      "url": "https://www.libertatea.ro/stiri/2027-se-anunta-un-an-spectaculos-pentru-iubitorii-de-muzica-jennifer-lopez-pitbull-limp-bizkit-si-zeci-de-artisti-internationali-vin-in-romania-y87j6wx",
+      "source": "Libertatea",
+      "status": "galben",
+      "words": 0
+    },
+    {
+      "title": "Serie A: Cagliari-Genoa - DIRETTA",
+      "category": "Mondo",
+      "published": "2027-01-02T11:59:53+00:00",
+      "url": "https://www.ansa.it/sito/notizie/sport/calcio/2027/01/02/serie-a-cagliari-genoa-diretta_80f3e866-43c9-4ce0-aad4-bcdf76803503.html",
+      "source": "ANSA",
       "status": "roșu",
       "words": 0
     },
@@ -780,15 +852,6 @@
       "words": 0
     },
     {
-      "title": "Dezinformare „pe steroizi”: cum ne-a afectat în 2026 propaganda despre sănătate generată de inteligența artificială",
-      "category": "Mondo",
-      "published": "2027-01-02T11:47:03+00:00",
-      "url": "https://www.g4media.ro/dezinformare-pe-steroizi-cum-ne-a-afectat-in-2026-propaganda-despre-sanatate-generata-de-inteligenta-artificiala.html",
-      "source": "G4Media",
-      "status": "roșu",
-      "words": 0
-    },
-    {
       "title": "Quando l’IA inizia a lavorare: ecco chi saranno i vincitori",
       "category": "Inteligență artificială",
       "published": "2027-01-02T11:45:40+00:00",
@@ -798,38 +861,11 @@
       "words": 0
     },
     {
-      "title": "La seconda vita di Raffaele: “Vedere una città pulita è la mia soddisfazione”",
-      "category": "Mondo",
-      "published": "2027-01-02T11:45:07+00:00",
-      "url": "https://www.ilrestodelcarlino.it/modena/cronaca/seconda-vita-raffaele-okr1uk39",
-      "source": "Il Resto del Carlino",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Casa Albă susține că Iranul accelerează comploturile pentru asasinarea lui Donald Trump și a altor oficiali americani",
-      "category": "Mondo",
-      "published": "2027-01-02T11:44:02+00:00",
-      "url": "https://www.libertatea.ro/stiri/casa-alba-sustine-ca-iranul-accelereaza-comploturile-pentru-asasinarea-lui-donald-trump-si-a-altor-oficiali-americani-sc1bv8d",
-      "source": "Libertatea",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Iran reels from deadly US-Israeli strikes as death toll rises to at least 58",
-      "category": "Mondo",
-      "published": "2027-01-02T11:43:32+00:00",
-      "url": "https://www.euronews.com/video/2027/01/02/iran-reels-from-deadly-us-israeli-strikes-as-death-toll-rises-to-at-least-58",
-      "source": "Euronews English",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Replica Iranului la acuzațiile Casei Albe privind asasinarea lui Trump. Gardienii Revoluției amenință cu un „răspuns istoric”",
-      "category": "Mondo",
-      "published": "2027-01-02T11:41:52+00:00",
-      "url": "https://www.digi24.ro/stiri/externe/mapamond/replica-iranului-la-acuzatiile-casei-albe-privind-asasinarea-lui-trump-gardienii-revolutiei-ameninta-cu-un-raspuns-istoric-4103205",
-      "source": "Digi24",
+      "title": "WhatsApp lega l’account alla SIM fisica: il numero da solo non basta più",
+      "category": "Tehnologie",
+      "published": "2027-01-02T11:39:38+00:00",
+      "url": "https://www.tuttoandroid.net/news/2027/01/02/whatsapp-sim-binding-india-come-funziona-1191167/",
+      "source": "TuttoAndroid",
       "status": "roșu",
       "words": 0
     },
@@ -861,6 +897,15 @@
       "words": 0
     },
     {
+      "title": "Svelati il processore e la batteria di REDMI A8 Pro 5G in vista del lancio",
+      "category": "Tehnologie",
+      "published": "2027-01-02T11:30:37+00:00",
+      "url": "https://www.tuttoandroid.net/news/2027/01/02/redmi-a8-pro-5g-processore-batteria-1191149/",
+      "source": "TuttoAndroid",
+      "status": "roșu",
+      "words": 0
+    },
+    {
       "title": "Medio Oriente e Golfo: Tajani dispone di rafforzare assistenza ai connazionali, chieste consultazioni con ministri dell’UE e del Golfo – Ministero degli Affari Esteri e della Cooperazione Internazionale - Ministero degli",
       "category": "Istituzioni",
       "published": "2027-01-02T11:29:28+00:00",
@@ -875,6 +920,24 @@
       "published": "2027-01-02T11:25:00+00:00",
       "url": "https://www.profit.ro/stiri/social/foto-anunt-agentiile-de-turism-din-romania-cauta-solutii-pentru-intoarcerea-in-siguranta-a-turistilor-romani-din-orientul-mijlociu-23112264?utm_source=Rss&utm_medium=Referral&utm_campaign=Cross",
       "source": "Profit.ro",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "App Zepp saluta il 2027 con un aggiornamento che porta un’importante novità",
+      "category": "Tehnologie",
+      "published": "2027-01-02T11:22:54+00:00",
+      "url": "https://www.tuttoandroid.net/news/2027/01/02/app-zepp-saluta-il-2027-con-un-aggiornamento-che-porta-unimportante-novita-1191188/",
+      "source": "TuttoAndroid",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Un leak svela la memoria di Samsung Galaxy Z Flip9, Fold9, Fold9 Ultra e TriFold2",
+      "category": "Tehnologie",
+      "published": "2027-01-02T11:20:58+00:00",
+      "url": "https://www.tuttoandroid.net/news/2027/01/02/samsung-galaxy-z-flip9-fold9-ultra-memoria-1191157/",
+      "source": "TuttoAndroid",
       "status": "roșu",
       "words": 0
     },
@@ -911,6 +974,15 @@
       "published": "2027-01-02T11:01:46+00:00",
       "url": "https://adevarul.ro/stiri-interne/evenimente/un-ucrainean-a-ajuns-in-romania-cu-un-deltaplan-2583322.html",
       "source": "Adevărul",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Sanremo 77, chi è Lumiero: biografia, carriera, curiosità e il debutto al Festival con Ridere",
+      "category": "Cinema și seriale",
+      "published": "2027-01-02T11:00:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUW1ZYUtUWUVJaUNZU0pwVXBOaTlpemtqN3l2di1BdnJYQ0dsVjlDR00xNjNIOHB2WVpfcHpGSEkyMTYxS2tZWGc2cFlKcmpBTVVyOFFCdmFtek1lemNiZGRDODlwLURsLVRLZHNCa1RzWWplanpvdjFwTGt3YzkwbDZRSDVGd3JsR0gweWdXM1lFbEtEajJMTzBQZDRrTHhlMzZxWlRLNWZqZ1ljd1RSQ3h5NA?oc=5",
+      "source": "ComingSoon.it",
       "status": "roșu",
       "words": 0
     },
@@ -957,6 +1029,15 @@
       "url": "https://www.libertatea.ro/stiri/incendiu-restaurant-soseaua-virtutii-bucuresti-ro-alert-prabusire-acoperis-k689tzn",
       "source": "Libertatea",
       "status": "galben",
+      "words": 0
+    },
+    {
+      "title": "„Cinstitul” Dominic Fritz recunoaște că a dat mită la vamă ca să intre în România | VIDEO - Realitatea.NET",
+      "category": "România",
+      "published": "2027-01-02T10:40:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxObXJud1AyR2psX21DVTN2bWxNczlpT0JlUjJ4d2FzRDNXajRkWmhJSUhQVS03Q1h4OUtfOGFQOWVSOFNmMi05OFNyQV9Gc2d0bWQ0OXU4TjVWcGNOc2VvVjBXZ1l0YUFhTVNkMVJ4UW51WnhnMmlvNHZVNU9Ma05mbGNOSDhIMDdsVFpDbWFuQnFYaUxDQkp3ZjdfVTNRMWRqSzRpVE9Zd2E0ZzkwajhBOTQ5SjVWWGtRNGFIMXpQVE1YVnJrV2xlaUM5c0haTGM?oc=5",
+      "source": "Realitatea.NET",
+      "status": "roșu",
       "words": 0
     },
     {
@@ -1158,24 +1239,6 @@
       "words": 0
     },
     {
-      "title": "Curse aeriene spre și dinspre Tel Aviv și Dubai pe relația București au fost anulate în contextul reluării atacurilor americano-israeliene asupra Iranului și al ripostei Teheranului",
-      "category": "România",
-      "published": "2027-01-02T09:52:00+00:00",
-      "url": "https://www.profit.ro/stiri/social/curse-aeriene-spre-si-dinspre-tel-aviv-si-dubai-pe-relatia-bucuresti-au-fost-anulate-in-contextul-reluarii-atacurilor-americano-israeliene-asupra-iranului-si-al-ripostei-teheranului-23112047?utm_source=Rss&utm_medium=Referral&utm_campaign=Cross",
-      "source": "Profit.ro",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Poarta spre un tărâm mitologic se deschide pe o străduță din București. Aici poți să bei o cafea cu zeitățile",
-      "category": "România",
-      "published": "2027-01-02T09:50:09+00:00",
-      "url": "https://hotnews.ro/poarta-spre-un-taram-mitologic-se-deschide-pe-o-straduta-din-bucuresti-aici-poti-sa-bei-o-cafea-cu-zeitatile-2447662",
-      "source": "HotNews",
-      "status": "galben",
-      "words": 0
-    },
-    {
       "title": "Scattano i saldi invernali: 9 italiani su 10 a caccia di sconti",
       "category": "Italia",
       "published": "2027-01-02T09:42:44+00:00",
@@ -1245,6 +1308,15 @@
       "url": "https://www.g4media.ro/juventus-a-refuzat-o-oferta-de-100-de-milioane-de-euro-din-partea-lui-psg-pentru-kenan-yildiz.html",
       "source": "G4Media",
       "status": "galben",
+      "words": 0
+    },
+    {
+      "title": "20 app CarPlay che forse non conoscete e che vi faranno viaggiare meglio",
+      "category": "Tehnologie",
+      "published": "2027-01-02T09:07:13+00:00",
+      "url": "https://www.macitynet.it/20-app-carplay-che-forse-non-conoscete-e-che-vi-faranno-viaggiare-meglio/",
+      "source": "Macitynet",
+      "status": "roșu",
       "words": 0
     },
     {
@@ -1383,6 +1455,15 @@
       "words": 0
     },
     {
+      "title": "Una manina al posto del mouse, l’app gratuita per Mac che aiuta nelle presentazioni",
+      "category": "Tehnologie",
+      "published": "2027-01-02T08:29:11+00:00",
+      "url": "https://www.macitynet.it/tinyhand-mac-puntatore-a-forma-di-mano-schermo/",
+      "source": "Macitynet",
+      "status": "roșu",
+      "words": 0
+    },
+    {
       "title": "Schlein: “L’Italia ripudia la guerra, Meloni condanni”. Tajani: “Task force per gli italiani bloccati”",
       "category": "Italia",
       "published": "2027-01-02T08:26:25+00:00",
@@ -1410,6 +1491,15 @@
       "words": 0
     },
     {
+      "title": "Extinderea oportunităților de a învăța despre inteligența artificială",
+      "category": "Inteligență artificială",
+      "published": "2027-01-02T08:16:12+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5fVFllY3JFenlLMmc1c2RiZzBUUmU5NG1YR2RESFAwbzlFUUg2c0pTemthc2plcU90QkE4X2NRWEFyeWRKXzk2cndXVWU2aVBXS2VERlpUWERUS3M?oc=5",
+      "source": "Vietnam.vn",
+      "status": "roșu",
+      "words": 0
+    },
+    {
       "title": "LG OLED 65 pollici da 2.299 a 1.299 euro: 4K a 120 Hz e Dolby Vision, non c'è di meglio tra gli OLED",
       "category": "Tehnologie",
       "published": "2027-01-02T08:15:03+00:00",
@@ -1424,96 +1514,6 @@
       "published": "2027-01-02T08:15:00+00:00",
       "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQa1ZCWEMxa3h5NkZJSDhQXy05V2haQWJVZ3VMTVRFZjFWQmZHZVE1dVJOSjlWam5VQzIyUEpxaExkLWFwQ2dKSl9lYnNHUXdxTEFEUUR6YWVzaVlQRFlvVUNnUjlWVUxUcXB0TGFwSnRybVhtQ2RkdUZ6cUNLdnBQVGkyRWp1R29LVmllQnNqdzd3U3JXVG4telpQcndpdFF6VktWVS1RbGltRWloa09xdjdsUWROS0VFQThmcFlPWTk5ckZyWUp0eGlCdldzSHRSb3NlRTM3bEZmMnVIeXJkaXJyMG1DbXVXYmVVbzJvaWhtbERaeWNVTGE5U3F3YXVnSUZSczFZSlJvdXla0gGSAkFVX3lxTFBtWFIyXzl3VkpDY2RLRmpRT1Y0ZmhTeXFQaXIxMGtHaGsyclZUR3FOR1QwMmljSHpMc21xMGFqYlNDUWlxeWp",
       "source": "ANSA",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Portatili HP OmniBook super scontati, due modelli con Ryzen AI e Intel Core 7: display fino a 17,3 pollici",
-      "category": "Tehnologie",
-      "published": "2027-01-02T08:05:19+00:00",
-      "url": "https://www.hwupgrade.it/news/portatili/portatili-hp-omnibook-super-scontati-due-modelli-con-ryzen-ai-e-intel-core-7-display-fino-a-17-3-pollici_164283.html",
-      "source": "Hardware Upgrade",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Prevenzione, la sfida del 2027: investire sulla salute prima che sulla malattia",
-      "category": "Sănătate",
-      "published": "2027-01-02T08:04:17+00:00",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQQ012enlOSU1XaVk0UnFqWXNiejVNNnJBODZLN1JSMmUwNkNiSkxRbTdncHdMZVR3LUxLYnJTd2dRZTY5ZHE4MHRWNEZwdnI1bzZpLUtScmNwUEp1OTIweHBLZi1kdUxMS0NFTEc5SzViZ2JnaGVUaGZOdEdnaDRkWFNKNlRmb3VwdGotZXplZ1hNQi0xZ2xYY09fdFZVd2FfVUpJRFEwTV93RjJic0tEUWVGQkZkUF82OFRFSmlCU2hKV0hiNVlGNTBFLU40LUVSdlB1c0xrTDNhVUJfUm9CYWZB?oc=5",
-      "source": "Dedalomultimedia",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Agenti AI senza limiti: come funziona il nuovo progetto 9Router",
-      "category": "Tehnologie",
-      "published": "2027-01-02T07:30:42+00:00",
-      "url": "https://www.ilsoftware.it/agenti-ai-senza-limiti-come-funziona-il-nuovo-progetto-9router/",
-      "source": "IlSoftware.it",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Pioggia e vento forte: allerta meteo a Bologna",
-      "category": "Italia",
-      "published": "2027-01-02T07:04:00+00:00",
-      "url": "https://www.bolognatoday.it/meteo/allerta-meteo-pioggia-maltempo-2-gennaio.html",
-      "source": "BolognaToday",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Raport PISA: Elevii din Anglia folosesc mai puțin AI la școală, dar excelează la competențe digitale",
-      "category": "Educație",
-      "published": "2027-01-02T07:00:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPNWpZN0ZCQms5MHUtbDdXX3RhbDZyWVFmTFJXcGVSVVVsakNsUm44Z0E3XzNCeDNteWJMSzliMERrcWh5Q3Qwc00xajRhdlFIaDAteDdKMzNTYjQteU8xc0U0N1NVMlgxRWkzaVNGcDJOQzg5Snk0OFgxNVFUOGxJekpmei1ab2dXZTcza2tzd2xJRGxEaVYteEwzWURxRmRPTy1KS0oyOV8xTnNGaDNpTDFOdzVPZjFrUnFTaWdFVnFlcXBrc2t4NWZYMWU?oc=5",
-      "source": "Tribuna Învățământului",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Codex inviava codice ai server con la telemetria disattivata: il bug",
-      "category": "Tehnologie",
-      "published": "2027-01-02T06:55:00+00:00",
-      "url": "https://www.hdblog.it/linux/articoli/n681802/codex-bug-telemetria-invio-codice-openai/",
-      "source": "HDblog",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Il telecomando della Fire TV Stick può spiare le conversazioni in casa",
-      "category": "Securitate cibernetică",
-      "published": "2027-01-02T06:22:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPS2R6SEROM2pDdlM4ZDFXbElBOXhMTnNBOEVRalpfSDhaek0tUmk1Y01ENVJZNnlqLVlfYV91Y05JYWU2eEF3NmRyZ1ZnS3ZDWXNremFqWlBTeUZfSXMtMVlWa2tkLWZvNFBBdzVzSFliYk5UV3hhR0lVbjFDSDZET1BBNVhDQUJTN1ZCLTduRUtmbmF6aE04NnV0b3ZSYURIVngyaVVuOA?oc=5",
-      "source": "Red Hot Cyber",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Le 15 mostre d’arte più attese del 2027 in Italia: Hockney, Velázquez, Basquiat, Giacometti, Picasso",
-      "category": "Cultură și cărți",
-      "published": "2027-01-02T06:04:28+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZ21kaW5aTlZia1NZSWF4MEtUS2o0d1pyaElPNGZady04TmpXc0cwQVB2UkpKQTE3UF80MTNoT2VhOE56UHd2X3hNX2hlSkE1VUxhNVNVb1RsOXUxMlItb2Y5VldWMUhrUllZSlNSeHZwX09BUG56U3p3WmNUVm5ybzhTQmVKZWNYWG9V?oc=5",
-      "source": "Corriere Style",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "De la Velázquez la Miró, Kahlo, Monet și Rembrandt / Marile expoziții de neratat în Europa în 2027",
-      "category": "Italia",
-      "published": "2027-01-02T06:01:07+00:00",
-      "url": "https://www.g4media.ro/de-la-velazquez-la-miro-kahlo-monet-si-rembrandt-marile-expozitii-de-neratat-in-europa-in-2027.html",
-      "source": "G4Media",
-      "status": "galben",
-      "words": 0
-    },
-    {
-      "title": "Le Prime Pagine di Sportpress24 - Sabato 2 Gennaio 2027",
-      "category": "Sport",
-      "published": "2027-01-02T05:22:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOZ1Vpc1lxamcwSno2VFB2Z28wN3p3TE5PSVFad0QxZDNYbFpMZ055OGhpMlh1eWprajd5YnRKNlVDMzlFYnIxNnhwMWQwN2FaUDBUQjR3TDBMNmIyajdlS2E2VU0tWU9kYzdfc3RUOXl4bkFpVks0Tk05YWVORmswQ0pVN3dWSWRmVlR5ZU5iNHZpTTl4YWF1Y2dR?oc=5",
-      "source": "SportPress24",
       "status": "roșu",
       "words": 0
     }
