@@ -302,16 +302,7 @@ function setupProgramme() {
   };
   const interludes = createInterludeRotation([
     (next, stories) => window.rdiProgrammeBreak.startIfDue(next, stories),
-    next => window.rdiGadgetBreak?.startIfDue(next),
-    next => window.rdiWeatherBreak?.startIfDue(next),
-    next => window.rdiPhilosophyBreak?.startIfDue(next),
-    next => window.rdiStoriaBreak?.startIfDue(next),
-    next => window.rdiDjPromoBreak?.startIfDue(next),
-    next => window.rdiLicensedVideoNews?.startIfDue(next),
-    next => window.rdiCameraBreak?.startIfDue(next),
-    next => window.rdiLandscapeBreak?.startIfDue(next),
-    next => window.rdiListenerMediaBreak?.startIfDue(next),
-    next => window.rdiListenerMessageBreak?.startIfDue(next),
+    ...(window.rdiInterludeHandlers || []),
   ]);
   window.rdiStartRandomInterlude = (next, stories) => {
     if (window.rdiProgrammeActive || busyFlags.some(flag => window[flag])) return false;

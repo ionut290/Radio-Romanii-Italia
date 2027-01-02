@@ -67,6 +67,15 @@ test('the interlude rotation gives every eligible module a turn and skips unavai
   assert.equal(createInterludeRotation([() => false])(() => {}, []), false);
 });
 
+test('the live page registers other interludes with the shared rotation', () => {
+  const page = read('youtube-news.html');
+  assert.match(page, /rdiStartRandomInterlude\?\.\(nextNews,stories\)/);
+  for (const widget of ['Gadget', 'Weather', 'Philosophy', 'Storia', 'Camera', 'Landscape']) {
+    assert(page.includes('window.rdi' + widget + 'Break?.startIfDue(nextNews)'));
+  }
+  assert(!page.includes('PROSSIMO APPUNTAMENTO'));
+});
+
 test('the gadget hands control to the next story exactly once', async () => {
   const timers = [];
   let resumed = 0;
