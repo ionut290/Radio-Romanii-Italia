@@ -304,6 +304,97 @@
           "text": "Fornisci una lista di attività con le relative date e chiedi una tabella ordinata per scadenza. Rileggi le date in formato giorno, mese e anno."
         }
       ]
+    },
+    {
+      "id": "device-curiosities",
+      "title": "Dentro i dispositivi",
+      "image": "gear",
+      "editions": [
+        {
+          "title": "Come fa uno schermo E Ink a tenere l’immagine senza corrente?",
+          "text": "La carta elettronica E Ink mantiene la pagina anche quando il pannello non riceve corrente. Lo schermo usa energia per cambiare l’immagine. Luce integrata, Wi‑Fi e altri componenti del lettore continuano ad avere consumi propri.",
+          "source": "E Ink",
+          "source_url": "https://www.eink.com/tech/detail/Benefits",
+          "image": "retro"
+        },
+        {
+          "title": "Un joystick che sente un magnete",
+          "text": "Nei joystick a effetto Hall, un sensore misura come cambia il campo magnetico quando sposti la levetta. Il sistema evita il contatto strisciante usato da alcuni joystick tradizionali. È una delle soluzioni per ridurre l’usura del rilevamento.",
+          "source": "iFixit",
+          "source_url": "https://www.ifixit.com/Wiki/Hall-Effect_Joysticks",
+          "image": "gear"
+        },
+        {
+          "title": "Perché uno smartwatch usa due frequenze GPS?",
+          "text": "Un ricevitore GPS a doppia frequenza può usare segnali diversi dello stesso satellite per stimare meglio la posizione. La funzione è particolarmente utile in ambienti difficili, come le strade tra edifici alti, dove i segnali possono rimbalzare.",
+          "source": "Garmin",
+          "source_url": "https://www.garmin.com/en-US/blog/outdoor/why-multi-band-qa-with-garmin-engineer-jared-bancroft/",
+          "image": "city"
+        },
+        {
+          "title": "Il tablet che fa da metro",
+          "text": "L’app Metro di iPad usa la fotocamera per stimare le dimensioni di oggetti vicini. Puoi provare su un libro, indicando i due estremi sullo schermo. Poi confronta il risultato con un righello, soprattutto se ti serve una misura precisa.",
+          "source": "Apple",
+          "source_url": "https://support.apple.com/it-it/guide/ipad/ipad8ac2cfea/27/ipados/27",
+          "image": "camera"
+        },
+        {
+          "title": "Il Bluetooth può misurare la distanza",
+          "text": "Con la funzione Channel Sounding, due dispositivi compatibili possono stimare quanto sono lontani. Una possibile applicazione è il localizzatore per le chiavi. Il numero sul telefono può aiutarti a capire se ti stai avvicinando all’oggetto.",
+          "source": "Bluetooth SIG",
+          "source_url": "https://www.bluetooth.com/learn-about-bluetooth/feature-enhancements/channel-sounding/",
+          "image": "wifi"
+        }
+      ]
+    },
+    {
+      "id": "future-projects",
+      "title": "Progetti del futuro",
+      "image": "robotics",
+      "editions": [
+        {
+          "title": "Dragonfly, un velivolo per la luna di Saturno",
+          "text": "La NASA prepara Dragonfly per esplorare più siti su Titano con un velivolo a rotori. Il team ha già simulato la ricerca di un punto di atterraggio al computer. La missione è ancora in fase di integrazione e collaudo.",
+          "source": "NASA",
+          "source_url": "https://science.nasa.gov/blogs/dragonfly/2026/10/23/nasas-dragonfly-completes-first-simulated-flight/",
+          "image": "robotics"
+        },
+        {
+          "title": "LISA, tre veicoli spaziali collegati da laser",
+          "text": "L’ESA sta sviluppando LISA, un osservatorio formato da tre veicoli spaziali. Fasci laser misureranno variazioni minuscole nelle distanze tra i veicoli. L’obiettivo è rilevare onde gravitazionali a frequenze più basse di quelle normalmente osservate da Terra.",
+          "source": "ESA",
+          "source_url": "https://www.esa.int/articles/about-us/directorates/science/lisa/lisa-factsheet",
+          "image": "solar"
+        },
+        {
+          "title": "ELT, un telescopio con 798 segmenti",
+          "text": "L’ESO sta costruendo in Cile un telescopio con uno specchio principale da 39 metri. Sarà composto da 798 segmenti che lavoreranno insieme. Assemblare molti pezzi permette di ottenere una superficie che sarebbe impraticabile costruire e trasportare intera.",
+          "source": "ESO",
+          "source_url": "https://elt.eso.org/about/facts/",
+          "image": "camera"
+        },
+        {
+          "title": "Moonlight, un navigatore per le missioni lunari",
+          "text": "L’ESA progetta una rete di satelliti per dati e navigazione vicino alla Luna. Una priorità è il polo sud lunare. L’idea è offrire un’infrastruttura condivisa, così più missioni potranno usare gli stessi servizi per orientarsi e comunicare.",
+          "source": "ESA",
+          "source_url": "https://resilience.esa.int/moon-projects/moonlight",
+          "image": "solar"
+        },
+        {
+          "title": "Un muscolo artificiale che si contrae con l’elettricità",
+          "text": "Ricercatori del MIT hanno realizzato in laboratorio fibre che trasformano un segnale elettrico in movimento sfruttando un fluido. L’obiettivo è ottenere muscoli morbidi e compatti per futuri robot, evitando pompe esterne ingombranti nei dispositivi che li useranno.",
+          "source": "MIT",
+          "source_url": "https://news.mit.edu/2026/new-type-electrically-driven-artificial-muscle-fiber-0409",
+          "image": "robotics"
+        },
+        {
+          "title": "NanoIC, il circuito che collega più chip",
+          "text": "La linea pilota europea NanoIC studia come collegare piccoli chip specializzati nello stesso componente. Imec ha presentato i primi processi per una piastra di silicio che fa da ponte tra i chip, un passo verso la prototipazione.",
+          "source": "imec",
+          "source_url": "https://www.imec-int.com/en/press/imec-advances-europes-silicon-interposer-technology-capabilities-through-nanoic-pilot-line",
+          "image": "gear"
+        }
+      ]
     }
   ],
   "breaks": [
