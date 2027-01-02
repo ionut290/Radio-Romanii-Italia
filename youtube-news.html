@@ -184,7 +184,7 @@ async function load(){
    source:x.source||'Eventi RDI',published:x.published||x.date||today,
    image:x.image||'',url:x.url||'',city:x.city||''
   }));
-  const technologyCategories=new Set(['tehnologie','tecnologia','technology','technologie','intelligenza artificiale','inteligenta artificiala','artificial intelligence','ia','ai','robotica','robotics','securitate cibernetica','sicurezza informatica','cybersecurity','dispozitive','dispositivi','devices','smartphone','telefonia','elettronica','electronics','computers','computer']);
+  const technologyCategories=new Set(['tehnologie','tecnologia','technology','technologie','inteligență artificială','intelligenza artificiale','inteligenta artificiala','artificial intelligence','ia','ai','robotică','robotica','robotics','securitate cibernetică','securitate cibernetica','sicurezza informatica','cybersecurity','dispozitive','dispositivi','devices','smartphone','telefonia','elettronica','electronics','computers','computer']);
   const isTechnologyStory=x=>technologyCategories.has(String(x?.category||'').trim().toLocaleLowerCase('it'));
   const displayItems=[...(editorial.items||[]),...(news.items||[])].filter(isTechnologyStory)
     .map(x=>italianStory(x,translationData.items||{})).filter(Boolean)
