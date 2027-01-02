@@ -61,7 +61,7 @@ html,body,body *,body *::before,body *::after{cursor:none!important}
 #rdiClock{background:rgba(7,25,42,.96);border-color:#28bddb;box-shadow:0 0 16px rgba(30,224,255,.11)}
 #rdiClockDate{color:#a7d6e8}
 #appQr{box-shadow:0 0 16px rgba(30,224,255,.22)}
-</style><link rel="stylesheet" href="./youtube-programme.css?v=2"></head><body><div id="stage"><div id="logo"><span id="rdiLogoMark">RDI</span><span id="rdiLogoName">Radio Românii din Italia</span></div><div id="rdiNextSlot"><small>PROSSIMO APPUNTAMENTO</small><span id="rdiNextTitle"></span></div><div id="badge">● TECNOLOGIA LIVE</div><div id="rdiClock" aria-label="Ora Italiei"><span id="rdiClockTime">--:--</span><span id="rdiClockDate">ITALIA</span></div>
+</style><link rel="stylesheet" href="./youtube-programme.css?v=3"></head><body><div id="stage"><div id="logo"><span id="rdiLogoMark">RDI</span><span id="rdiLogoName">Radio Românii din Italia</span></div><div id="rdiNextSlot"><small>PROSSIMO APPUNTAMENTO</small><span id="rdiNextTitle"></span></div><div id="badge">● TECNOLOGIA LIVE</div><div id="rdiClock" aria-label="Ora Italiei"><span id="rdiClockTime">--:--</span><span id="rdiClockDate">ITALIA</span></div>
 <div id="appQr"><img src="https://api.qrserver.com/v1/create-qr-code/?size=220x220&amp;margin=6&amp;data=https%3A%2F%2Fradioromanii.duckdns.org%2F" alt="Codice QR app RDI" onerror="this.style.display='none'"><span>APP RDI</span></div>
 <div id="panel"><div id="photoBox"><img id="photo" alt=""><div id="fallback">📰</div></div><div id="copy"><div id="category">TECH</div><h1 id="headline">Caricamento notizie tech in italiano...</h1><div id="summaryLabel">IN BREVE</div><p id="summary">Il riassunto della notizia comparirà qui.</p><div id="source">RDI</div></div></div>
 <div id="rdiExtras" hidden><span id="rdiExtraLabel"></span><span id="rdiExtraValue"></span></div><div id="progress"></div><div id="ticker"><div id="tickerLabel">TECNOLOGIA · IA · DISPOSITIVI</div><div id="tickerText">TECNOLOGIA · IA · SMARTPHONE · APP · COMPUTER · DISPOSITIVI</div></div></div>
@@ -69,7 +69,7 @@ html,body,body *,body *::before,body *::after{cursor:none!important}
 const $=id=>document.getElementById(id);
 // The Chromium page on the server stays open for days. A small public build
 // marker makes it reload itself after a new YouTube layout is deployed.
-const RDI_YOUTUBE_BUILD='20270102-rdi-sources-v1';
+const RDI_YOUTUBE_BUILD='20270102-rdi-regia-v2';
 async function refreshWhenDeployed(){
  try{
   const response=await fetch('./data/youtube-build.json?ts='+Date.now(),{cache:'no-store'});
@@ -400,7 +400,9 @@ function startTicker(brief=false){
   const nextNews=()=>{index=nextUnseenIndex(stories,index);show();};
   // Alternanza editoriale richiesta: una notizia, poi un gadget.
   const afterGadget=()=>{
-   if(!window.rdiProgrammeBreak?.startIfDue(nextNews,stories))nextNews();
+   if(window.rdiProgrammeBreak?.startIfDue(nextNews,stories))return;
+   if(window.rdiWeatherBreak?.startIfDue(nextNews))return;
+   nextNews();
   };
   if(window.rdiGadgetBreak?.startIfDue(afterGadget))return;
   if(window.rdiProgrammeBreak?.startIfDue(nextNews,stories))return;
@@ -428,7 +430,7 @@ setInterval(()=>{
  if(!stories.length)window.rdiProgrammeBreak?.startIfDue(load,[]);
 },30000);
 </script><script defer src="./youtube-licensed-video-news.js?v=20261107-1"></script><script type="module" src="./youtube-philosophy.js?v=20270102-rdi-4"></script><script type="module" src="./youtube-storia.js?v=20270102-rdi-4"></script><script type="module" src="./youtube-ai-top3.js?v=20261107-audio-only-2"></script><script type="module" src="./youtube-dj-promo.js?v=20270102-rdi-4"></script><script type="module" src="./youtube-camera-breaks.js?v=20270102-rdi-4"></script><script type="module" src="./youtube-landscapes.js?v=20270102-rdi-4"></script><script type="module" src="./youtube-weather.js?v=20270102-rdi-4"></script><script type="module" src="./youtube-spots.js?v=20270102-rdi-4"></script><script defer src="./youtube-live-messages.js?v=20270102-rdi-4"></script><script defer src="./youtube-live-media.js?v=20270102-rdi-4"></script>
-<script type="module" src="./youtube-programme.mjs?v=2"></script><script defer src="./youtube-gadgets.js?v=20270102-rdi-programme-v1"></script><style>
+<script type="module" src="./youtube-programme.mjs?v=3"></script><script defer src="./youtube-gadgets.js?v=20270102-rdi-programme-v1"></script><style>
 /* Small now-playing cover in the existing upper-left broadcast margin. */
 #rdiSongBar{position:absolute;z-index:9;top:12px;left:570px;width:150px;height:60px;display:flex;align-items:center;gap:7px;padding:7px;color:#fff;background:rgba(16,41,70,.96);border:1px solid #6282a0;border-radius:10px;box-shadow:0 4px 12px #0006;pointer-events:none;overflow:hidden}
 #rdiSongArt{height:40px;width:40px;flex:0 0 40px;object-fit:cover;border-radius:6px;background:#17314d;border:1px solid #7390ac}

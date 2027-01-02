@@ -1,4 +1,4 @@
-import {freshLiveSources} from './youtube-live-sources.mjs?v=1';
+import {freshLiveSources, liveSourceKeys} from './youtube-live-sources.mjs?v=2';
 
 const clock = new Intl.DateTimeFormat('en-GB', {
   timeZone: 'Europe/Rome', year: 'numeric', month: '2-digit',
@@ -53,11 +53,14 @@ export function chooseProgramme(now, catalog, saved, stories = [], sources = {})
   }
 
   if (now.getTime() - state.lastAt < interval) return null;
-  const breaks = catalog.breaks.map(item => item.provider ? sources[item.provider] : item).filter(Boolean);
-  if (!breaks.length) return null;
-  const item = breaks[(ordinal + state.cursor) % breaks.length];
-  return {label: item.label, slides: [item],
-    state: {...state, cursor: state.cursor + 1, lastAt: now.getTime()}};
+  for (let offset = 0; offset < catalog.breaks.length; offset++) {
+    const cursor = state.cursor + offset;
+    const entry = catalog.breaks[(ordinal + cursor) % catalog.breaks.length];
+    const item = entry.provider ? sources[entry.provider] : entry;
+    if (item) return {label: item.label, slides: [item],
+      state: {...state, cursor: cursor + 1, lastAt: now.getTime()}};
+  }
+  return null;
 }
 
 export function newsIllustration(story) {
@@ -80,7 +83,9 @@ function setupProgramme() {
   let timer;
   let activeImageTimer;
   let state = {};
-  let sources = {};
+  const sources = {};
+  const attemptedAt = {};
+  const loadedAt = {};
   try { state = JSON.parse(localStorage.getItem(storageKey) || '{}') || {}; } catch {}
   const pending = new Image();
   pending.src = './images/rdi-programme/day.webp';
@@ -105,13 +110,23 @@ function setupProgramme() {
   refresh();
   setInterval(refresh, 15 * 60 * 1000);
   const refreshSources = async () => {
-    const data = await freshLiveSources();
-    for (const [key, slide] of Object.entries(data)) {
-      if (slide) sources[key] = slide;
+    const now = Date.now();
+    const minute = 60 * 1000;
+    const due = liveSourceKeys.filter(key=>!attemptedAt[key] ||
+      now - attemptedAt[key] >= (sources[key] && attemptedAt[key] === loadedAt[key] ? 60 : 10) * minute);
+    if (!due.length) return;
+    for (const key of due) attemptedAt[key] = now;
+    for (const [key, slide] of Object.entries(await freshLiveSources(new Date(now),fetch,due))) {
+      if (slide) {
+        sources[key] = slide;
+        loadedAt[key] = now;
+      } else if (now - (loadedAt[key] || 0) > 24 * 60 * minute) {
+        delete sources[key];
+      }
     }
   };
   refreshSources();
-  setInterval(refreshSources, 60 * 60 * 1000);
+  setInterval(refreshSources, 10 * 60 * 1000);
 
   function updateNext() {
     const label = document.getElementById('rdiNextTitle');
@@ -148,7 +163,7 @@ function setupProgramme() {
       photo.onload = () => {
         if (photo.parentNode !== visual) return;
         credit.textContent = slide.photoCredit ? 'Foto · ' + slide.photoCredit : 'Fonte notizia · ' + slide.credit;
-        if (slide.kind === 'nasa') visual.style.setProperty('--rdi-archive-photo', 'url(' + JSON.stringify(photo.src) + ')');
+        if (slide.photoCredit) visual.style.setProperty('--rdi-archive-photo', 'url(' + JSON.stringify(photo.src) + ')');
         photo.classList.add('loaded');
       };
       photo.onerror = () => photo.remove();
@@ -162,13 +177,15 @@ function setupProgramme() {
     card.querySelector('.rdiProgrammeText').textContent = slide.text;
     card.querySelector('.rdiProgrammeSource').textContent = slide.source ? 'Fonte · ' + slide.source : '';
     const metrics = card.querySelector('.rdiProgrammeMetric');
-    metrics.hidden = !slide.bars;
-    if (slide.bars) {
+    metrics.hidden = !slide.value;
+    if (slide.value) {
       metrics.querySelector('.rdiProgrammeValue').textContent = slide.value;
       metrics.querySelector('.rdiProgrammePeriod').textContent = slide.period;
-      const max = Math.max(1,...slide.bars.map(({views})=>views));
+      const points = slide.bars || [];
+      const max = Math.max(1,...points.map(({views})=>views));
       const bars = metrics.querySelector('.rdiProgrammeBars');
-      bars.replaceChildren(...slide.bars.map(({label,views})=>{
+      bars.hidden = !points.length;
+      bars.replaceChildren(...points.map(({label,views})=>{
         const row = document.createElement('span');
         row.setAttribute('aria-label', label + ': ' + views + ' visualizzazioni');
         const bar = document.createElement('i');

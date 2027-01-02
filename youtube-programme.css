@@ -126,9 +126,13 @@
 [data-scene="camera"]{--rdi-position:100% 0%}
 [data-scene="solar"]{--rdi-position:0% 100%}
 [data-scene="analytics"]{--rdi-position:100% 100%}
-#stage:has(#rdiNextSlot) .rdiProgrammeCard[data-kind="nasa"] .rdiProgrammeVisual:has(img.loaded)::before{
+#stage:has(#rdiNextSlot) .rdiProgrammeCard:is([data-kind="nasa"],[data-kind="museum"]) .rdiProgrammeVisual:has(img.loaded)::before{
  width:100%;height:100%;aspect-ratio:auto;background:var(--rdi-archive-photo) center/cover no-repeat,#101d24;
  filter:blur(16px) brightness(.46);
 }
-#stage:has(#rdiNextSlot) .rdiProgrammeCard[data-kind="nasa"] .rdiProgrammeVisual img{object-fit:contain}
+#stage:has(#rdiNextSlot) .rdiProgrammeCard:is([data-kind="nasa"],[data-kind="museum"]) .rdiProgrammeVisual img{object-fit:contain}
 .rdiProgrammeBars span{font-size:12px}
+.rdiProgrammeBars[hidden]{display:none}
+.rdiProgrammeCard:is([data-kind="release"],[data-kind="exchange"]) .rdiProgrammeMetric{grid-template-columns:1fr}
+.rdiProgrammeCard[data-kind="release"] .rdiProgrammeValue{font-size:clamp(24px,3.8vw,52px);overflow-wrap:anywhere}
+.rdiProgrammeCard[data-kind="exchange"] .rdiProgrammeValue{font-size:clamp(24px,4.2vw,59px)}

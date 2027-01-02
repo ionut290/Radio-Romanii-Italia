@@ -34,6 +34,20 @@ const articles = [
   ['Software_libero', 'Software libero', 'analytics'],
   ['Energia_solare', 'Energia solare', 'solar'],
 ];
+const museumWorks = [
+  {id:383480,title:'Quando il vapore faceva immaginare ogni viaggio',text:'Intorno al 1830 Robert Seymour raffigurò il vapore come una forza capace di cambiare persino il modo di camminare e volare. La stampa era una satira sulle promesse della tecnologia.'},
+  {id:271707,title:'La Torre Eiffel in una stampa degli anni 1890',text:'Una stampa all’albumina di autore sconosciuto mostra la Torre Eiffel poco dopo il completamento. La tecnica fotografica usava carta trattata con albume d’uovo.'},
+  {id:269071,title:'Dalla lastra fotografica alla stampa',text:'Intorno al 1841 Fizeau sperimentò un modo per incidere direttamente la lastra di un dagherrotipo. Poteva così ricavarne più stampe, consumando l’immagine originale.'},
+  {id:268267,title:'Un ponte trasportabile sul fiume James',text:'Questa fotografia del 1864 di Andrew Joseph Russell mostra un convoglio destinato a trasportare i materiali di un ponte di barche sul fiume James.'},
+  {id:193609,title:'Un orologio rinascimentale che mostra il cielo',text:'Realizzato a Norimberga intorno al 1565–70, questo orologio incorpora un quadrante astronomico. L’astrolabio al centro rappresenta il cielo stellato.'},
+];
+const projects = [
+  {repo:'obsproject/obs-studio',title:'OBS Studio',text:'Lo strumento open source per comporre scene, registrare lo schermo e trasmettere in diretta.'},
+  {repo:'godotengine/godot',title:'Godot',text:'Un motore open source per realizzare giochi e applicazioni interattive in due e tre dimensioni.'},
+  {repo:'localsend/localsend',title:'LocalSend',text:'Un progetto open source per trasferire file fra dispositivi connessi alla stessa rete locale.'},
+  {repo:'audacity/audacity',title:'Audacity',text:'Un editor open source per registrare, tagliare ed elaborare l’audio.'},
+];
+export const liveSourceKeys = ['nasa','wiki','museum','release','exchange'];
 const dayMs = 86400000;
 const dayKey = date => date.toISOString().slice(0, 10).replace(/-/g, '');
 const italyDay = new Intl.DateTimeFormat('fr-CA', {
@@ -47,11 +61,16 @@ export function liveSourceRequests(now = new Date()) {
   const position = Math.floor(Date.parse(localDay + 'T00:00:00Z') / dayMs);
   const nasa = archive[position % archive.length];
   const [wikiArticle, wikiTitle, wikiImage] = articles[position % articles.length];
+  const museum = museumWorks[position % museumWorks.length];
+  const release = projects[position % projects.length];
   const end = now.getTime() - 2 * dayMs;
   const start = end - 6 * dayMs;
   return {
-    nasa, wikiArticle, wikiTitle, wikiImage,
+    nasa, museum, release, wikiArticle, wikiTitle, wikiImage,
     nasaUrl: 'https://images-api.nasa.gov/search?nasa_id=' + encodeURIComponent(nasa.id),
+    museumUrl: 'https://collectionapi.metmuseum.org/public/collection/v1/objects/' + museum.id,
+    releaseUrl: 'https://api.github.com/repos/' + release.repo + '/releases/latest',
+    exchangeUrl: 'https://data-api.ecb.europa.eu/service/data/EXR/D.RON.EUR.SP00.A?format=csvdata&detail=dataonly&lastNObservations=7',
     wikiUrl: 'https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/it.wikipedia.org/all-access/user/' +
       encodeURIComponent(wikiArticle) + '/daily/' + dayKey(new Date(start)) + '/' + dayKey(new Date(end)),
   };
@@ -90,22 +109,80 @@ export function wikiSlide(request, payload) {
   };
 }
 
-export async function freshLiveSources(now = new Date(), request = fetch) {
+export function museumSlide(work, data) {
+  const photo = data?.primaryImageSmall || data?.primaryImage;
+  if (data?.objectID !== work.id || data.isPublicDomain !== true ||
+      typeof photo !== 'string' || !/^https:\/\/images\.metmuseum\.org\//i.test(photo)) return null;
+  const creator = data.artistDisplayName && data.artistDisplayName !== 'Unknown'
+    ? ' · ' + data.artistDisplayName : '';
+  return {
+    kind:'museum',label:'Tecnologia d’archivio',title:work.title,
+    text:work.text,image:'retro',photo,photoCredit:'The Met · Open Access' + creator,
+    source:'The Metropolitan Museum of Art',
+  };
+}
+
+export function releaseSlide(project, data, now) {
+  const published = Date.parse(data?.published_at || '');
+  const version = data?.tag_name;
+  if (data?.draft !== false || data.prerelease !== false ||
+      !Number.isFinite(published) || published > now.getTime() || now.getTime() - published > 100 * dayMs ||
+      typeof version !== 'string' || !/^[a-z0-9._+-]{1,28}$/i.test(version) ||
+      typeof data.html_url !== 'string' || !data.html_url.startsWith('https://github.com/' + project.repo + '/releases/')) return null;
+  return {
+    kind:'release',label:'Radar open source',title:project.title,
+    text:project.text,image:'analytics',value:version,
+    period:'Rilascio stabile · ' + new Date(published).toLocaleDateString('it-IT',{timeZone:'Europe/Rome'}),
+    source:'GitHub · ' + project.repo,
+  };
+}
+
+export function exchangeSlide(csv, now) {
+  const [header,...lines] = String(csv || '').replace(/^\uFEFF/,'').trim().split(/\r?\n/);
+  const columns = header.split(',');
+  const dateIndex = columns.indexOf('TIME_PERIOD');
+  const valueIndex = columns.indexOf('OBS_VALUE');
+  const keyIndex = columns.indexOf('KEY');
+  if (dateIndex < 0 || valueIndex < 0 || keyIndex < 0) return null;
+  const observations = new Map();
+  for (const line of lines) {
+    const fields = line.split(',');
+    const date = fields[dateIndex];
+    const value = Number(fields[valueIndex]);
+    if (fields[keyIndex] !== 'EXR.D.RON.EUR.SP00.A' || !/^\d{4}-\d{2}-\d{2}$/.test(date) ||
+        !Number.isFinite(value) || value <= 0 || date > now.toISOString().slice(0,10)) continue;
+    observations.set(date,value);
+  }
+  const [day, rate] = [...observations].sort(([a],[b]) => a.localeCompare(b)).at(-1) || [];
+  if (!day || now.getTime() - Date.parse(day) > 10 * dayMs) return null;
+  return {
+    kind:'exchange',label:'Italia e Romania in cifre',title:'Quanto vale un euro in lei',
+    text:'Tasso di riferimento. Il cambio effettivo può variare in base all’operatore.',
+    image:'city',value:new Intl.NumberFormat('it-IT',{minimumFractionDigits:4,maximumFractionDigits:4}).format(rate)+' RON',
+    period:'1 EUR · Rilevazione ' + day.split('-').reverse().join('/'),
+    source:'Banca centrale europea · EUR/RON',
+  };
+}
+
+export async function freshLiveSources(now = new Date(), request = fetch, keys = liveSourceKeys) {
   const urls = liveSourceRequests(now);
-  const get = async (url, parse) => {
+  const requests = {
+    nasa:[urls.nasaUrl, 'json', data => nasaSlide(urls.nasa, data)],
+    wiki:[urls.wikiUrl, 'json', data => wikiSlide(urls, data)],
+    museum:[urls.museumUrl, 'json', data => museumSlide(urls.museum, data)],
+    release:[urls.releaseUrl, 'json', data => releaseSlide(urls.release, data, now)],
+    exchange:[urls.exchangeUrl, 'text', data => exchangeSlide(data, now)],
+  };
+  const get = async ([url, format, parse]) => {
     try {
       const response = await request(url, {
         cache: 'no-store', signal: AbortSignal.timeout(6500),
       });
-      if (response.ok) return parse(await response.json());
+      if (response.ok) return parse(await response[format]());
     } catch (error) {
       console.warn('Fonte live RDI temporaneamente indisponibile', error.message);
     }
     return null;
   };
-  const [nasa, wiki] = await Promise.all([
-    get(urls.nasaUrl, data => nasaSlide(urls.nasa, data)),
-    get(urls.wikiUrl, data => wikiSlide(urls, data)),
-  ]);
-  return {nasa, wiki};
+  return Object.fromEntries(await Promise.all(keys.map(async key => [key, await get(requests[key])])));
 }
