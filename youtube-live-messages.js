@@ -10,7 +10,7 @@
   layer.setAttribute("aria-label","Messaggi approvati dalla redazione RDI");
   layer.innerHTML=
     '<div class="rdi-listener-message-card">' +
-      '<header class="rdi-listener-message-header"><span>🇷🇴 🇮🇹 RADIO ROMÂNII DIN ITALIA</span><b>RDI LIVE</b></header>' +
+      '<header class="rdi-listener-message-header"><span>RDI</span><b>RDI LIVE</b></header>' +
       '<div class="rdi-listener-message-kicker">MESSAGGI DALLA COMUNITÀ</div>' +
       '<div class="rdi-listener-message-window"><div class="rdi-listener-message-list" id="rdiListenerMessageList"></div></div>' +
       '<div class="rdi-listener-message-footer">Messaggi selezionati dalla redazione</div>' +

@@ -11,7 +11,7 @@ import {validStoriaDay,storyDue} from "./youtube-storia-core.mjs";
   layer.hidden=true;
   layer.setAttribute("aria-label","RDI STORIA, accadde oggi nella storia");
   layer.innerHTML=
-    '<div class="rdi-storia-top"><div class="rdi-storia-brand"><img src="./RADIO-LOGO.png" alt=""><span>RADIO ROMÂNII DIN ITALIA</span></div><span class="rdi-storia-label">RDI STORIA · ACCADDE OGGI</span></div>'+
+    '<div class="rdi-storia-top"><div class="rdi-storia-brand"><span class="rdi-storia-mark">RDI</span></div><span class="rdi-storia-label">RDI STORIA · ACCADDE OGGI</span></div>'+
     '<div class="rdi-storia-stage"><div class="rdi-storia-image-wrap"><div class="rdi-storia-image-fallback"><span>RDI</span><strong>STORIA</strong><i>⌛</i></div><img class="rdi-storia-image" alt="" hidden><div class="rdi-storia-image-caption">ARCHIVIO STORICO · RDI</div></div>'+
     '<div class="rdi-storia-story"><div class="rdi-storia-dateline"></div><div class="rdi-storia-year"></div><div class="rdi-storia-heading"></div><div class="rdi-storia-summary"></div><div class="rdi-storia-attribution"></div></div></div>'+
     '<div class="rdi-storia-bottom"><span>📜 MEMORIA · CULTURA · ISTORIE</span><span>RADIOROMANII.DUCKDNS.ORG/STORIA.HTML</span></div>'+

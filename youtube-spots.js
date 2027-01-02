@@ -107,7 +107,7 @@ function render(){
  photo.animate([{opacity:.42},{opacity:1}],{duration:850,fill:'forwards',easing:'ease-out'});
  heading.textContent=scene.title||active.title;
  copy.textContent=scene.text||'';
- box.querySelector('.spot-footer strong').textContent=active.footer||'Radio Românii din Italia';
+ box.querySelector('.spot-footer strong').textContent=active.footer||'RDI';
  box.querySelector('.spot-footer span').textContent=active.website||'radioromanii.duckdns.org';
  box.querySelector('.spot-count').textContent=(index+1)+' / '+active.scenes.length;
 }

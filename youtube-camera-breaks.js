@@ -13,7 +13,7 @@ import {parseCameraConfig,slotDue} from './youtube-camera-core.mjs';
   layer.setAttribute('aria-label','Immagini dalla città durante il notiziario');
   layer.innerHTML='<div class="rdi-camera-view" id="rdiCameraView"></div>'+
     '<div class="rdi-camera-shade"></div>'+
-    '<div class="rdi-camera-top"><span>RADIO ROMÂNII DIN ITALIA</span><span class="rdi-camera-pill" id="rdiCameraType">● WEBCAM</span></div>'+
+    '<div class="rdi-camera-top"><span>RDI</span><span class="rdi-camera-pill" id="rdiCameraType">● WEBCAM</span></div>'+
     '<div class="rdi-camera-labels"><div class="rdi-camera-country" id="rdiCameraCountry"></div>'+
     '<h2 class="rdi-camera-city" id="rdiCameraCity"></h2>'+
     '<div class="rdi-camera-source" id="rdiCameraCredit"></div></div>'+

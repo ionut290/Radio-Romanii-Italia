@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="it" translate="no" class="notranslate"><head><meta charset="utf-8"><meta name="google" content="notranslate"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Radio Românii din Italia — Notizie TV</title>
+<html lang="it" translate="no" class="notranslate"><head><meta charset="utf-8"><meta name="google" content="notranslate"><meta name="viewport" content="width=device-width,initial-scale=1"><title>RDI — Notizie TV</title>
 <style>
 /* The broadcast page must never show the virtual desktop pointer. */
 html,body,body *,body *::before,body *::after{cursor:none!important}
@@ -31,7 +31,7 @@ html,body,body *,body *::before,body *::after{cursor:none!important}
  0%,100%{background:#80242b;box-shadow:0 0 0 rgba(229,52,57,0)}
  50%{background:#f13b40;box-shadow:0 0 18px rgba(229,52,57,.65)}
 }
-</style><link rel="stylesheet" href="./youtube-camera-breaks.css?v=20261029-city-1"><link rel="stylesheet" href="./youtube-landscapes.css?v=20261107-shuffle-1"><link rel="stylesheet" href="./youtube-weather.css?v=20261030-weather-2"><link rel="stylesheet" href="./youtube-dj-promo.css?v=20261030-dj-1"><link rel="stylesheet" href="./youtube-philosophy.css?v=20261030-2"><link rel="stylesheet" href="./youtube-storia.css?v=20261106-storia-tv-1"><link rel="stylesheet" href="./youtube-ai-top3.css?v=20261107-audio-only-2"><style id="rdi-tech-skin">
+</style><link rel="stylesheet" href="./youtube-camera-breaks.css?v=20261029-city-1"><link rel="stylesheet" href="./youtube-landscapes.css?v=20261107-shuffle-1"><link rel="stylesheet" href="./youtube-weather.css?v=20261030-weather-2"><link rel="stylesheet" href="./youtube-dj-promo.css?v=20261030-dj-1"><link rel="stylesheet" href="./youtube-philosophy.css?v=20270102-rdi-4"><link rel="stylesheet" href="./youtube-storia.css?v=20261106-storia-tv-1"><link rel="stylesheet" href="./youtube-ai-top3.css?v=20261107-audio-only-2"><style id="rdi-tech-skin">
 #stage{
  background:
   radial-gradient(ellipse at 82% 12%,rgba(0,216,255,.20),transparent 34%),
@@ -61,9 +61,9 @@ html,body,body *,body *::before,body *::after{cursor:none!important}
 #rdiClock{background:rgba(7,25,42,.96);border-color:#28bddb;box-shadow:0 0 16px rgba(30,224,255,.11)}
 #rdiClockDate{color:#a7d6e8}
 #appQr{box-shadow:0 0 16px rgba(30,224,255,.22)}
-</style></head><body><div id="stage"><div id="logo">🇷🇴 🇮🇹 RADIO ROMÂNII DIN ITALIA</div><div id="badge">● TECNOLOGIA LIVE</div><div id="rdiClock" aria-label="Ora Italiei"><span id="rdiClockTime">--:--</span><span id="rdiClockDate">ITALIA</span></div>
+</style></head><body><div id="stage"><div id="logo">RDI</div><div id="badge">● TECNOLOGIA LIVE</div><div id="rdiClock" aria-label="Ora Italiei"><span id="rdiClockTime">--:--</span><span id="rdiClockDate">ITALIA</span></div>
 <div id="appQr"><img src="https://api.qrserver.com/v1/create-qr-code/?size=220x220&amp;margin=6&amp;data=https%3A%2F%2Fradioromanii.duckdns.org%2F" alt="Codice QR app RDI" onerror="this.style.display='none'"><span>APP RDI</span></div>
-<div id="panel"><div id="photoBox"><img id="photo" alt=""><div id="fallback">📰</div></div><div id="copy"><div id="category">TECH</div><h1 id="headline">Caricamento notizie tech in italiano...</h1><p id="summary">IA, smartphone, app, computer e nuovi dispositivi.</p><div id="source">Radio Românii din Italia</div></div></div>
+<div id="panel"><div id="photoBox"><img id="photo" alt=""><div id="fallback">📰</div></div><div id="copy"><div id="category">TECH</div><h1 id="headline">Caricamento notizie tech in italiano...</h1><p id="summary">IA, smartphone, app, computer e nuovi dispositivi.</p><div id="source">RDI</div></div></div>
 <div id="rdiExtras" hidden><span id="rdiExtraLabel"></span><span id="rdiExtraValue"></span></div><div id="progress"></div><div id="ticker"><div id="tickerLabel">TECNOLOGIA · IA · DISPOSITIVI</div><div id="tickerText">TECNOLOGIA · IA · SMARTPHONE · APP · COMPUTER · DISPOSITIVI</div></div></div>
 <script>
 const $=id=>document.getElementById(id);
@@ -236,7 +236,7 @@ async function load(){
    stories=updated;
    index=current?stories.findIndex(x=>storyKey(x)===current):-1;
    if(!started){started=true;index=nextUnseenIndex(stories,index);show();}
-  }else{stories=[];index=0;started=false;clearTimeout(nextTimer);nextTimer=null;$('headline').textContent='Aggiornamenti tech momentaneamente non disponibili';$('summary').textContent='Torneremo presto con novità su IA, tecnologia e dispositivi.';$('category').textContent='TECH';$('source').textContent='Radio Românii din Italia';$('tickerText').textContent='Aggiornamento delle notizie tech in corso';if(tickerAnimation){tickerAnimation.cancel();tickerAnimation=null;}$('photo').removeAttribute('src');$('photo').style.display='none';$('fallback').style.display='flex';}
+  }else{stories=[];index=0;started=false;clearTimeout(nextTimer);nextTimer=null;$('headline').textContent='Aggiornamenti tech momentaneamente non disponibili';$('summary').textContent='Torneremo presto con novità su IA, tecnologia e dispositivi.';$('category').textContent='TECH';$('source').textContent='RDI';$('tickerText').textContent='Aggiornamento delle notizie tech in corso';if(tickerAnimation){tickerAnimation.cancel();tickerAnimation=null;}$('photo').removeAttribute('src');$('photo').style.display='none';$('fallback').style.display='flex';}
  }catch(e){console.warn('News update failed',e)}
  finally{
   loadInProgress=false;
@@ -261,8 +261,8 @@ function show(){
  $('category').textContent=italianCategory(x.category);
  $('headline').textContent=x.title;
  const displaySummary=tvExcerpt(x.summary);
- $('summary').textContent=displaySummary||'Leggi gli approfondimenti sul sito di Radio Românii din Italia.';
- $('source').textContent=[x.source||'Radio Românii din Italia',x.published?new Date(x.published).toLocaleDateString('it-IT'):null].filter(Boolean).join(' • ');
+ $('summary').textContent=displaySummary||'Leggi gli approfondimenti sul sito di RDI.';
+ $('source').textContent=[x.source||'RDI',x.published?new Date(x.published).toLocaleDateString('it-IT'):null].filter(Boolean).join(' • ');
  const img=$('photo'),fb=$('fallback');
  img.onload=null;img.onerror=null;img.removeAttribute('src');
  img.style.display='none';fb.style.display='flex';
@@ -385,7 +385,7 @@ function startTicker(brief=false){
  },cardDuration);
 }
 load();setInterval(load,300000);
-</script><script defer src="./youtube-licensed-video-news.js?v=20261107-1"></script><script type="module" src="./youtube-philosophy.js?v=20261030-2"></script><script type="module" src="./youtube-storia.js?v=20261106-storia-tv-3"></script><script type="module" src="./youtube-ai-top3.js?v=20261107-audio-only-2"></script><script type="module" src="./youtube-dj-promo.js?v=20261030-dj-1"></script><script type="module" src="./youtube-camera-breaks.js?v=20261029-city-1"></script><script type="module" src="./youtube-landscapes.js?v=20261227-local-video-1"></script><script type="module" src="./youtube-extras.js?v=20261101-clean-song-1"></script><script type="module" src="./youtube-weather.js?v=20261030-weather-4"></script><script type="module" src="./youtube-spots.js?v=20261102-oriflame-live-1"></script><script defer src="./youtube-live-messages.js?v=20261030-telegram-media-2"></script><script defer src="./youtube-live-media.js?v=20261030-telegram-media-3"></script><style>
+</script><script defer src="./youtube-licensed-video-news.js?v=20261107-1"></script><script type="module" src="./youtube-philosophy.js?v=20270102-rdi-4"></script><script type="module" src="./youtube-storia.js?v=20270102-rdi-4"></script><script type="module" src="./youtube-ai-top3.js?v=20261107-audio-only-2"></script><script type="module" src="./youtube-dj-promo.js?v=20270102-rdi-4"></script><script type="module" src="./youtube-camera-breaks.js?v=20270102-rdi-4"></script><script type="module" src="./youtube-landscapes.js?v=20270102-rdi-4"></script><script type="module" src="./youtube-extras.js?v=20261101-clean-song-1"></script><script type="module" src="./youtube-weather.js?v=20270102-rdi-4"></script><script type="module" src="./youtube-spots.js?v=20270102-rdi-4"></script><script defer src="./youtube-live-messages.js?v=20270102-rdi-4"></script><script defer src="./youtube-live-media.js?v=20270102-rdi-4"></script><style>
 /* Small now-playing cover in the existing upper-left broadcast margin. */
 #rdiSongBar{position:absolute;z-index:9;top:12px;left:570px;width:150px;height:60px;display:flex;align-items:center;gap:7px;padding:7px;color:#fff;background:rgba(16,41,70,.96);border:1px solid #6282a0;border-radius:10px;box-shadow:0 4px 12px #0006;pointer-events:none;overflow:hidden}
 #rdiSongArt{height:40px;width:40px;flex:0 0 40px;object-fit:cover;border-radius:6px;background:#17314d;border:1px solid #7390ac}
@@ -395,7 +395,7 @@ load();setInterval(load,300000);
 (()=>{'use strict';
 const bar=document.createElement('div');bar.id='rdiSongBar';bar.setAttribute('aria-label','Brano in onda');
 const image=document.createElement('img');image.id='rdiSongArt';image.alt='Copertina';
-const name=document.createElement('span');name.id='rdiSongName';name.textContent='Radio Românii din Italia';
+const name=document.createElement('span');name.id='rdiSongName';name.textContent='RDI';
 bar.append(image,name);document.getElementById('stage').append(bar);
 const fallback=new URL('./RADIO-LOGO.png',location.href).href;
 image.src=fallback;
@@ -411,7 +411,7 @@ const clean=v=>String(v||'').replace(/\[\s*\d{8,}\s*\]/g,'').replace(/\s+/g,' ')
 const meaningful=v=>v&&!/^(untitled|unknown|unknown artist|unknown title|undefined|null)$/i.test(v)&&!/^\d{8,}$/.test(v);
 const artist=clean(song.artist),title=clean(song.title);
 const track=[meaningful(artist)?artist:'',meaningful(title)?title:''].filter(Boolean).join(' — ');
-name.textContent=track||'Radio Românii din Italia';
+name.textContent=track||'RDI';
 const art=String(song.art||'').trim();
 const next=art.startsWith('https://')?art:fallback;
 if(image.src!==next)image.src=next;

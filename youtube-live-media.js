@@ -10,7 +10,7 @@
   layer.setAttribute("aria-label","Contenuto multimediale approvato dalla redazione RDI");
   layer.innerHTML=
     '<div class="rdi-listener-media-card">' +
-      '<header class="rdi-listener-media-header"><span>🇷🇴 🇮🇹 RADIO ROMÂNII DIN ITALIA</span><b>RDI LIVE</b></header>' +
+      '<header class="rdi-listener-media-header"><span>RDI</span><b>RDI LIVE</b></header>' +
       '<div class="rdi-listener-media-kicker" id="rdiListenerMediaKicker"></div>' +
       '<div class="rdi-listener-media-content" id="rdiListenerMediaContent"></div>' +
       '<div class="rdi-listener-media-caption" id="rdiListenerMediaCaption"></div>' +

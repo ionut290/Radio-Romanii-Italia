@@ -13,3 +13,6 @@
 .rdi-philosophy-progress{position:absolute;z-index:3;bottom:0;left:0;height:6px;width:0;background:#c78b43}
 body.rdi-philosophy-active #rdiExtras{visibility:hidden}
 @media(max-width:760px){.rdi-philosophy-layout{grid-template-columns:1fr;grid-template-rows:auto 1fr;padding:5%;gap:4%}.rdi-philosophy-mark-img{width:96px;height:96px}.rdi-philosophy-mark p{font-size:20px}.rdi-philosophy-shade{background:linear-gradient(180deg,rgba(3,13,24,.25),rgba(3,13,24,.18) 38%,rgba(3,13,24,.35))}.rdi-philosophy-copy{align-self:start}.rdi-philosophy-quote{font-size:clamp(25px,6vw,38px)}}
+
+.rdi-philosophy-mark-text{width:clamp(130px,18vw,230px);height:clamp(130px,18vw,230px);display:grid;place-items:center;border:5px solid #fff;border-radius:50%;background:rgba(7,22,40,.76);color:#fff;font:900 clamp(42px,8vw,82px)/1 Arial,sans-serif;letter-spacing:.08em;box-shadow:0 5px 25px #091a2f88;text-shadow:0 2px 8px #0c223dcc}
+@media(max-width:760px){.rdi-philosophy-mark-text{width:96px;height:96px;font-size:36px}}

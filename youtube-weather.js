@@ -9,7 +9,7 @@
   layer.setAttribute("aria-label","Rubrica meteo RDI: città");
   layer.innerHTML=
     '<section class="rdi-weather-view" aria-label="Meteo delle città">' +
-      '<header class="rdi-weather-header"><div class="rdi-weather-brand">🇷🇴 🇮🇹 RADIO ROMÂNII DIN ITALIA<small>METEO PER LA COMUNITÀ</small></div><span class="rdi-weather-pill">METEO</span></header>' +
+      '<header class="rdi-weather-header"><div class="rdi-weather-brand">RDI<small>METEO PER LA COMUNITÀ</small></div><span class="rdi-weather-pill">METEO</span></header>' +
       '<div class="rdi-weather-title">METEO ITALIA · ROMANIA</div>' +
       '<div class="rdi-weather-subtitle">Condizioni attuali nelle città · scorrono da destra verso sinistra</div>' +
       '<div class="rdi-weather-country"><div class="rdi-weather-country-head">ITALIA <span>AGGIORNAMENTO AUTOMATICO</span></div><div class="rdi-weather-city-window"><div class="rdi-weather-city-track" id="rdiWeatherItaly"></div></div></div>' +

@@ -7,7 +7,7 @@ if(!stage)return;
 const layer=document.createElement("section");
 layer.id="rdiDjPromo";
 layer.hidden=true;
-layer.setAttribute("aria-label","Radio Românii din Italia: anteprima fasce musicali");
+layer.setAttribute("aria-label","RDI: anteprima fasce musicali");
 const image=document.createElement("img");
 image.alt="Programmazione oraria musicale RDI: relax, risveglio, urban e pop, energia, melodie, relax. Anteprima.";
 image.decoding="async";

@@ -13,7 +13,7 @@ import {parseLandscapeConfig,landscapeDue,withLocalLandscapeVideos} from "./yout
   layer.setAttribute("aria-label","Immagini di repertorio dell'Italia e della Romania");
   layer.innerHTML='<div class="rdi-landscape-view"></div>'+
     '<div class="rdi-landscape-shade"></div>'+
-    '<div class="rdi-landscape-head"><strong>RADIO ROMÂNII DIN ITALIA</strong>'+
+    '<div class="rdi-landscape-head"><strong>RDI</strong>'+
       '<span>IMAGINI DE ARHIVĂ · FĂRĂ SUNET</span></div>'+
     '<div class="rdi-landscape-footer"><p class="rdi-landscape-country"></p>'+
       '<h2 class="rdi-landscape-title"></h2><p class="rdi-landscape-credit"></p></div>'+
