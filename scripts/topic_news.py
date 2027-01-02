@@ -52,7 +52,34 @@ ITALIAN_TECHNOLOGY_FEEDS = (
     ("Tehnologie", "Hardware Upgrade", "https://feeds.hwupgrade.it/rss_news.xml", "hwupgrade.it"),
     ("Tehnologie", "IlSoftware.it", "https://www.ilsoftware.it/feed/", "ilsoftware.it"),
     ("Tehnologie", "DDay.it", "https://www.dday.it/rss", "dday.it"),
+    ("Tehnologie", "SmartWorld", "https://www.smartworld.it/feed", "smartworld.it"),
+    ("Tehnologie", "Tom's Hardware Italia", "https://www.tomshw.it/feed/hardware/no-offerte", "tomshw.it"),
+    ("Tehnologie", "Tom's Hardware Italia", "https://www.tomshw.it/feed/smartphone/no-offerte", "tomshw.it"),
+    ("Tehnologie", "Tom's Hardware Italia", "https://www.tomshw.it/feed/aioperator/no-offerte", "tomshw.it"),
+    ("Tehnologie", "Macitynet", "https://www.macitynet.it/feed/", "macitynet.it"),
+    ("Tehnologie", "TuttoAndroid", "https://www.tuttoandroid.net/feed/", "tuttoandroid.net"),
+    ("Tehnologie", "Agenda Digitale", "https://www.agendadigitale.eu/feed/", "agendadigitale.eu"),
+    ("Tehnologie", "Cybersecurity360", "https://www.cybersecurity360.it/feed/", "cybersecurity360.it"),
+    ("Tehnologie", "Il Post Tecnologia", "https://www.ilpost.it/tecnologia/feed/", "ilpost.it"),
 )
+
+
+def collect_italian_technology(now, headers):
+    """Fetch Italian publishers independently so the live can use every recent brief."""
+    from expanded_news import _fetch_one
+
+    articles = []
+    with ThreadPoolExecutor(max_workers=10, thread_name_prefix="rdi-tech-it") as pool:
+        futures = [
+            pool.submit(_fetch_one, spec, now, headers, tech_language="it", item_limit=30)
+            for spec in ITALIAN_TECHNOLOGY_FEEDS
+        ]
+        for future in as_completed(futures):
+            publisher, items, error = future.result()
+            if error:
+                print(f"RDI tecnologia italiana ({publisher}): {error}")
+            articles.extend(items)
+    return articles
 
 
 def _fetch_topic(category, query, lang, now, headers):
@@ -111,7 +138,7 @@ def _fetch_topic(category, query, lang, now, headers):
     return found
 
 
-def collect_topic_news(now, seen_urls, headers):
+def collect_topic_news(now, seen_urls, headers, *, italian_technology=None):
     """Fetch topics concurrently; keep a small balanced IT/RO selection per topic."""
     results = defaultdict(lambda: {"it": [], "ro": []})
     with ThreadPoolExecutor(max_workers=6, thread_name_prefix="rdi-topic") as pool:
@@ -158,13 +185,12 @@ def collect_topic_news(now, seen_urls, headers):
             # Tech outlets continue to provide reliable dated headlines when
             # the broad Google News technology query produces zero entries.
             from expanded_news import _fetch_one
-            fallbacks = []
-            with ThreadPoolExecutor(max_workers=7, thread_name_prefix="rdi-tech") as pool:
+            fallbacks = (
+                collect_italian_technology(now, headers)
+                if italian_technology is None else list(italian_technology)
+            )
+            with ThreadPoolExecutor(max_workers=3, thread_name_prefix="rdi-tech") as pool:
                 futures = [pool.submit(_fetch_one, spec, now, headers) for spec in TECHNOLOGY_FEEDS]
-                futures.extend(
-                    pool.submit(_fetch_one, spec, now, headers, tech_language="it")
-                    for spec in ITALIAN_TECHNOLOGY_FEEDS
-                )
                 for future in as_completed(futures):
                     try:
                         _publisher, articles, error = future.result()

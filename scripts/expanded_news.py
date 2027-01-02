@@ -90,12 +90,14 @@ def _article_link(entry):
 
 _TECH_PROMOTION = re.compile(
     r"\b(?:offert[ae]|scont[oi]|coupon|codice sconto|black friday|cyber monday|"
-    r"prezzo minimo|prezzo stracciato|prezzo record|in promozione|contenuto sponsorizzato)\b",
+    r"prezzo minimo|prezzo stracciato|prezzo record|in promozione|sponsorizzat\w*|"
+    r"abbonati ora|solo \d+ euro|da \d+ euro|\d+ euro in meno)\b|"
+    r"^\s*(?:(?:i|le)\s+)?migliori\b|\d\s*€",
     re.IGNORECASE,
 )
 
 
-def _fetch_one(spec, now, headers, *, tech_language="en"):
+def _fetch_one(spec, now, headers, *, tech_language="en", item_limit=6):
     category, publisher, feed, publisher_host = spec
     try:
         request = urllib.request.Request(feed, headers=headers)
@@ -104,7 +106,7 @@ def _fetch_one(spec, now, headers, *, tech_language="en"):
                 # Some feeds use application/octet-stream; parse the body in that case.
                 if response.headers.get("Content-Type", "").lower().startswith("text/html"):
                     raise ValueError("RSS returned HTML")
-            root = ET.fromstring(response.read(1_700_000))
+            root = ET.fromstring(response.read(1_700_000).lstrip())
         results = []
         for entry in root.iter():
             if entry.tag.split("}")[-1].lower() not in ("item", "entry"):
@@ -119,7 +121,10 @@ def _fetch_one(spec, now, headers, *, tech_language="en"):
                 continue
             summary = ""
             if category == "Tehnologie":
-                if tech_language == "it" and _TECH_PROMOTION.search(title):
+                if tech_language == "it" and (
+                    _TECH_PROMOTION.search(title)
+                    or re.search(r"/(?:offerte|promozioni|shopping|comunicati-stampa)/", url)
+                ):
                     continue
                 raw_summary = _text(entry, "description") or _text(entry, "summary") or _text(entry, "content")
                 summary_text = " ".join(html.unescape(re.sub(r"<[^>]+>", " ", raw_summary)).split())
@@ -146,7 +151,7 @@ def _fetch_one(spec, now, headers, *, tech_language="en"):
             if publisher in OFFICIAL_PUBLISHERS:
                 item["source_type"] = "comunicato_istituzionale"
             results.append(item)
-            if len(results) >= 6:
+            if len(results) >= item_limit:
                 break
         return publisher, results, None
     except Exception as exc:

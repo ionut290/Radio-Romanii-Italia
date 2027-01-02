@@ -69,7 +69,7 @@ html,body,body *,body *::before,body *::after{cursor:none!important}
 const $=id=>document.getElementById(id);
 // The Chromium page on the server stays open for days. A small public build
 // marker makes it reload itself after a new YouTube layout is deployed.
-const RDI_YOUTUBE_BUILD='20270102-rdi-gadgets-30-v5';
+const RDI_YOUTUBE_BUILD='20270102-rdi-live-tech-expanded-v1';
 async function refreshWhenDeployed(){
  try{
   const response=await fetch('./data/youtube-build.json?ts='+Date.now(),{cache:'no-store'});
@@ -168,11 +168,13 @@ function italianStory(story,translationItems){
  return null;
 }
 function valid(x){return x&&typeof x.title==='string'&&x.title.trim().length>8}
+function newsTextKey(value){
+ return String(value||'').normalize('NFKD').replace(/[\u0300-\u036f]/g,'').toLocaleLowerCase('it').replace(/[^a-z0-9]+/g,' ').trim();
+}
 function usableBrief(x){
  const brief=String(x?.summary||x?.description||'').replace(/\s+/g,' ').trim();
  const words=brief.split(/\s+/).filter(Boolean);
- const normalize=value=>String(value||'').normalize('NFKD').replace(/[\u0300-\u036f]/g,'').toLocaleLowerCase('it').replace(/[^a-z0-9]+/g,' ').trim();
- const briefKey=normalize(brief),titleKey=normalize(x?.title);
+ const briefKey=newsTextKey(brief),titleKey=newsTextKey(x?.title);
  const briefWords=briefKey.split(/\s+/).filter(Boolean).length,titleWords=titleKey.split(/\s+/).filter(Boolean).length;
  const repeatsTitle=briefKey===titleKey||(briefKey.startsWith(titleKey)&&briefWords<=titleWords+4);
  return words.length>=8&&briefKey.length>0&&!repeatsTitle;
@@ -218,16 +220,21 @@ async function load(){
   }));
   const technologyCategories=new Set(['tehnologie','tecnologia','technology','technologie','inteligență artificială','intelligenza artificiale','inteligenta artificiala','artificial intelligence','ia','ai','robotică','robotica','robotics','securitate cibernetică','securitate cibernetica','sicurezza informatica','cybersecurity','dispozitive','dispositivi','devices','smartphone','telefonia','elettronica','electronics','computers','computer']);
   const isTechnologyStory=x=>technologyCategories.has(String(x?.category||'').trim().toLocaleLowerCase('it'));
-  const displayItems=[...(editorial.items||[]),...(news.items||[])].filter(isTechnologyStory)
+  const liveTech=Array.isArray(news.live_tech_items)?news.live_tech_items:[];
+  const displayItems=[...(editorial.items||[]),...(news.items||[]),...liveTech].filter(isTechnologyStory)
     .map(x=>italianStory(x,translationData.items||{})).filter(Boolean)
     .filter(valid).filter(usableBrief)
     .filter(x=>!x.promotion&&!/^(publicitate|pubblicit[aà]|advertising|sponsorizat[ăa]?|promovare|activități și servicii)$/i.test(String(x.category||"").trim()));
   const now=Date.now();
   const selectedItems=displayItems.filter(x=>inNewsWindow(x,now));
-  const seen=new Set();
+  const seenUrls=new Set(),seenTitles=new Set();
   const incoming=selectedItems.filter(x=>{
-    const key=(x.url||x.title.trim()).toLocaleLowerCase('ro');
-    if(seen.has(key))return false;seen.add(key);return true;
+    const url=String(x.url||'').trim().replace(/\/+$/,'');
+    const title=newsTextKey(x.title);
+    if((url&&seenUrls.has(url))||seenTitles.has(title))return false;
+    if(url)seenUrls.add(url);
+    seenTitles.add(title);
+    return true;
   });
   // Round-robin among categories so no category or event gets buried behind dozens of headlines.
   const buckets=new Map();

@@ -223,9 +223,10 @@ print(f"Altri titoli raccolti da fonti verificate: {len(extra)}")
 
 # Dedicated culture, science and daily-life topics, balanced by language.
 # Existing diaspora and public-service reporting remains intact.
-from topic_news import TOPIC_SEARCHES, collect_topic_news, topic_limit
+from topic_news import TOPIC_SEARCHES, collect_italian_technology, collect_topic_news, topic_limit
 CATEGORY_LIMITS.update({category: topic_limit(category) for category, _, _ in TOPIC_SEARCHES})
-topic_items = collect_topic_news(now, seen, HEADERS)
+italian_technology = collect_italian_technology(now, HEADERS)
+topic_items = collect_topic_news(now, seen, HEADERS, italian_technology=italian_technology)
 items.extend(topic_items)
 print(f"Nuovi titoli tematici raccolti: {len(topic_items)}")
 
@@ -255,9 +256,12 @@ if output.exists():
         print(f"Arhiva consulară nu poate fi citită: {exc}")
 # If an RSS endpoint temporarily returns no items, do not erase valid recent
 # reporting from the last published feed. Articles are still removed after 48h.
+previous_live_tech = []
 if output.exists():
     try:
-        previous_items = json.loads(output.read_text(encoding="utf-8")).get("items", [])
+        previous_feed = json.loads(output.read_text(encoding="utf-8"))
+        previous_items = previous_feed.get("items", [])
+        previous_live_tech = previous_feed.get("live_tech_items", [])
         current_urls = {str(article.get("url", "")).strip() for article in items}
         restored = 0
         for old in previous_items:
@@ -395,8 +399,23 @@ from news_illustrations import fill_missing_images
 # Preserve publisher imagery; otherwise draw a distinct cover from the categorized photo bank,
 # with a unique SVG fallback when no relevant unused photo remains.
 fill_missing_images(items)
+public_by_url = {item["url"]: item for item in items}
+live_tech_items = []
+live_urls = set()
+live_titles = set()
+for item in sorted(italian_technology + previous_live_tech, key=lambda x: x["published"], reverse=True):
+    if not is_recent(item):
+        continue
+    url = item["url"].rstrip("/")
+    title = re.sub(r"[^\w]+", " ", item["title"].casefold()).strip()
+    if url in live_urls or title in live_titles:
+        continue
+    live_urls.add(url)
+    live_titles.add(title)
+    live_tech_items.append(public_by_url.get(item["url"], item))
 output.write_text(json.dumps({
-    "updated_at": now.isoformat(), "items": items
+    "updated_at": now.isoformat(), "items": items, "live_tech_items": live_tech_items
 }, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 print(f"Publicate {len(items)} știri.")
+print(f"RDI live: {len(live_tech_items)} notizie tech italiane.")
 

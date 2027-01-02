@@ -43,7 +43,7 @@ class TopicNewsTests(unittest.TestCase):
     def test_technology_has_verified_publisher_fallback(self):
         def empty_query(category, query, lang, now, headers):
             return []
-        def tech_publisher(spec, now, headers, *, tech_language="en"):
+        def tech_publisher(spec, now, headers, *, tech_language="en", item_limit=6):
             category, publisher, _rss, _host = spec
             articles = [
                 {"category": category, "title": f"{publisher} gadget {i}",
