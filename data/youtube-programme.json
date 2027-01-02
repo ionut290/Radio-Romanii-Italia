@@ -398,6 +398,22 @@
   "discoveries": [
     {
       "label": "Quiz RDI",
+      "title": "A cosa servono i riflettori lasciati sulla Luna da Apollo 11?",
+      "choices": [
+        "Misurare la distanza Terra–Luna",
+        "Rilevare il vento solare",
+        "Illuminare il luogo di allunaggio"
+      ],
+      "correct": 0,
+      "explanation": "Dalla Terra si invia un impulso laser. I riflettori lo rimandano verso l’osservatorio. Misurando il tempo di andata e ritorno della luce si ricava la distanza della Luna.",
+      "source": "NASA",
+      "source_url": "https://www.nasa.gov/missions/apollo/apollo-11/the-apollo-experiment-that-keeps-on-giving/",
+      "added_on": "2027-01-02",
+      "text": "Prova a rispondere nei commenti. Tra poco scopri il perché.",
+      "image": "solar"
+    },
+    {
+      "label": "Quiz RDI",
       "title": "Che cosa riprendeva una delle primissime webcam?",
       "image": "coffee",
       "choices": [
