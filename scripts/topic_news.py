@@ -124,6 +124,7 @@ def collect_topic_news(now, seen_urls, headers):
                 print(f"RDI topic {category} ({lang}): RSS indisponibile ({exc})")
 
     output = []
+    technology_candidates = []
     seen_titles = set()
     for category, _, _ in TOPIC_SEARCHES:
         accepted = 0
@@ -140,7 +141,10 @@ def collect_topic_news(now, seen_urls, headers):
                     continue
                 seen_urls.add(article["url"])
                 seen_titles.add(title_key)
-                output.append(article)
+                if category == "Tehnologie":
+                    technology_candidates.append(article)
+                else:
+                    output.append(article)
                 accepted += 1
             if accepted >= limit:
                 break
@@ -166,9 +170,20 @@ def collect_topic_news(now, seen_urls, headers):
                     continue
                 seen_urls.add(article["url"])
                 seen_titles.add(title_key)
-                output.append(article)
+                technology_candidates.append(article)
                 accepted += 1
                 if accepted >= limit + 15:
                     break
         print(f"RDI topic {category}: {accepted} titoli")
+    # Prefer records with a real RSS description, while keeping the published
+    # topic capped at its configured limit. The on-screen page filters out
+    # title-only cards.
+    technology_candidates.sort(
+        key=lambda item: (
+            len(str(item.get("summary") or "").split()) >= 8,
+            item["published"],
+        ),
+        reverse=True,
+    )
+    output.extend(technology_candidates[:topic_limit("Tehnologie")])
     return output
