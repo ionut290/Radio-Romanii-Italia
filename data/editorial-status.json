@@ -1,5 +1,5 @@
 {
-  "news_updated_at": "2027-01-02T03:22:10.540833+00:00",
+  "news_updated_at": "2027-01-02T06:01:08.782317+00:00",
   "editorial_updated_at": "2027-01-02T02:29:19.695014+01:00",
   "translations_updated_at": "2027-01-01T23:51:22.120988+00:00",
   "feed_total": 180,
@@ -12,8 +12,8 @@
   "pending_total": 125,
   "pending_filtered_out": 113,
   "editorial_verde": 0,
-  "editorial_galben": 38,
-  "editorial_rosu": 62,
+  "editorial_galben": 40,
+  "editorial_rosu": 60,
   "pending": [
     {
       "title": "66.000 de tone de petrol adus cu acte false în România. Fost director Oil Terminal, reținut de DIICOT - StiriDiaspora",
@@ -618,47 +618,335 @@
   ],
   "recent_news": [
     {
-      "title": "Statul oferă bani firmelor care angajează persoane cu dizabilități. După zece luni, abia a depășit jumătate din țintă",
-      "category": "Mondo",
-      "published": "2027-01-02T03:12:25+00:00",
-      "url": "https://adevarul.ro/economie/statul-ofera-bani-firmelor-care-angajeaza-persoane-2581869.html",
+      "title": "De la Velázquez la Miró, Kahlo, Monet și Rembrandt / Marile expoziții de neratat în Europa în 2027",
+      "category": "Italia",
+      "published": "2027-01-02T06:01:07+00:00",
+      "url": "https://www.g4media.ro/de-la-velazquez-la-miro-kahlo-monet-si-rembrandt-marile-expozitii-de-neratat-in-europa-in-2027.html",
+      "source": "G4Media",
+      "status": "galben",
+      "words": 0
+    },
+    {
+      "title": "Bursele europene au depășit Wall Street în 2026. De ce au câștigat teren acțiunile din Europa și cum a evoluat Bursa de la București",
+      "category": "România",
+      "published": "2027-01-02T05:59:25+00:00",
+      "url": "https://adevarul.ro/economie/bursele-europene-au-depasit-wall-street-in-2026-2583168.html",
       "source": "Adevărul",
       "status": "roșu",
       "words": 0
     },
     {
-      "title": "Trump a declasificat informaţii despre un pretins complot al Iranului de asasinare a unor oficiali americani",
+      "title": "Weekend trending în București, 2-3 ianuarie: retrospective de stand-up, concert regal de Anul Nou, Jumanji și Vârcolacul pe marile ecrane",
+      "category": "România",
+      "published": "2027-01-02T05:58:54+00:00",
+      "url": "https://hotnews.ro/weekend-trending-in-bucuresti-2-3-ianuarie-retrospective-de-stand-up-concert-regal-de-anul-nou-jumanji-si-varcolacul-pe-marile-ecrane-2445739",
+      "source": "HotNews",
+      "status": "galben",
+      "words": 0
+    },
+    {
+      "title": "SUA și Israelul au reluat bombardamentele masive asupra Iranului. Trump amenință cu distrugerea infrastructurii energetice a țării",
       "category": "Mondo",
-      "published": "2027-01-02T03:03:32+00:00",
-      "url": "https://hotnews.ro/trump-a-declasificat-informatii-despre-un-pretins-complot-al-iranului-de-asasinare-a-unor-oficiali-americani-2447370",
+      "published": "2027-01-02T05:57:30+00:00",
+      "url": "https://adevarul.ro/stiri-externe/in-lume/sua-si-israelul-au-reluat-bombardamentele-masive-2583257.html",
+      "source": "Adevărul",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Due minorenni feriti dallo scoppio dei petardi. Un 16enne ustionato alla mano, l’altro alla gamba",
+      "category": "Mondo",
+      "published": "2027-01-02T05:56:11+00:00",
+      "url": "https://www.ilrestodelcarlino.it/reggio-emilia/cronaca/due-minorenni-feriti-dallo-scoppio-a91d8053",
+      "source": "Il Resto del Carlino",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Un minibù va a fuoco con passeggeri a bordo",
+      "category": "Mondo",
+      "published": "2027-01-02T05:55:11+00:00",
+      "url": "https://www.ilrestodelcarlino.it/reggio-emilia/cronaca/un-minibu-va-a-fuoco-f19f3d8e",
+      "source": "Il Resto del Carlino",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Lotta allo spaccio. Polizia in prima linea. Sequestri per 11 chili",
+      "category": "Mondo",
+      "published": "2027-01-02T05:55:03+00:00",
+      "url": "https://www.ilrestodelcarlino.it/ascoli/cronaca/lotta-allo-spaccio-polizia-in-1b6f23ab",
+      "source": "Il Resto del Carlino",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "In marcia per la pace e l’accoglienza. Bandiere e striscioni contro tutte le guerre",
+      "category": "Mondo",
+      "published": "2027-01-02T05:54:53+00:00",
+      "url": "https://www.ilrestodelcarlino.it/rimini/cronaca/in-marcia-per-la-pace-ecfb88e2",
+      "source": "Il Resto del Carlino",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Lite tra quattro persone per futili motivi. Poi la violenza: un 19enne preso a pugni",
+      "category": "Mondo",
+      "published": "2027-01-02T05:54:43+00:00",
+      "url": "https://www.ilrestodelcarlino.it/reggio-emilia/cronaca/lite-tra-quattro-persone-per-89cde8c8",
+      "source": "Il Resto del Carlino",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "I grandi processi del 2027. Wick in attesa di sentenza. Binni aspetta la Cassazione",
+      "category": "Mondo",
+      "published": "2027-01-02T05:54:41+00:00",
+      "url": "https://www.ilrestodelcarlino.it/ascoli/cronaca/i-grandi-processi-del-2027-a6dc4f07",
+      "source": "Il Resto del Carlino",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "SUA și Israel au lansat lovituri asupra Iranului: A fost folosită „mama tuturor bombelor”, a fost vizat Mojtaba Khamenei",
+      "category": "Mondo",
+      "published": "2027-01-02T05:54:37+00:00",
+      "url": "https://www.digi24.ro/stiri/externe/update-fortele-de-aparare-ale-israelului-idf-au-precizat-ca-sirenele-de-alarma-indeamna-populatia-sa-ia-masuri-pentru-a-si-spori-gradul-de-pregatire-si-sa-urmeze-instructiunile-c-4102793",
+      "source": "Digi24",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Zboruri anulate sau întârziate în urma atacului asupra Iranului. Cursele care îi afectează pe pasagerii români",
+      "category": "România",
+      "published": "2027-01-02T05:49:15+00:00",
+      "url": "https://www.digi24.ro/stiri/actualitate/zboruri-anulate-sau-intarziate-in-urma-atacului-asupra-iranului-cursele-care-ii-afecteaza-pe-pasagerii-romani-4102865",
+      "source": "Digi24",
+      "status": "galben",
+      "words": 0
+    },
+    {
+      "title": "Incendiu la un restaurant de pe Șoseaua Virtuții din București. Există riscul ca flăcările să se extindă la un alt local, iar ISU a emis RO-Alert",
+      "category": "România",
+      "published": "2027-01-02T05:49:14+00:00",
+      "url": "https://www.libertatea.ro/stiri/incendiu-restaurant-soseaua-virtutii-bucuresti-ro-alert-prabusire-acoperis-k689tzn",
+      "source": "Libertatea",
+      "status": "galben",
+      "words": 0
+    },
+    {
+      "title": "Ce este „mama tuturor bombelor”, arma pe care armata SUA spune că a folosit-o împotriva Iranului",
+      "category": "Mondo",
+      "published": "2027-01-02T05:47:24+00:00",
+      "url": "https://www.libertatea.ro/stiri/ce-este-mama-tuturor-bombelor-arma-pe-care-armata-sua-spune-ca-a-folosit-o-impotriva-iranului-n8b9tnx",
+      "source": "Libertatea",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Cele mai bune restaurante din lume în 2026. Un sat spaniol a ocupat primul loc cu Asador Etxebarri, specializat în prepararea alimentelor la foc de lemne. Niciun restaurant din România nu figurează în clasament INFOGRAFI",
+      "category": "România",
+      "published": "2027-01-02T05:47:00+00:00",
+      "url": "https://www.profit.ro/povesti-cu-profit/cele-bune-restaurante-lume-2026-sat-spaniol-ocupat-primul-loc-asador-etxebarri-specializat-prepararea-alimentelor-foc-lemne-niciun-restaurant-romania-figureaza-clasament-infografic-23093785?utm_source=Rss&utm_medium=Referral&utm_campaign=Cross",
+      "source": "Profit.ro",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Răspunsul Iranului: rachete lansate spre mai multe țări din Golf și spre Israel. O persoană a murit în Dubai",
+      "category": "Mondo",
+      "published": "2027-01-02T05:46:39+00:00",
+      "url": "https://hotnews.ro/explozii-si-interceptari-de-rachete-in-dubai-o-persoana-a-murit-2447403",
       "source": "HotNews",
       "status": "roșu",
       "words": 0
     },
     {
-      "title": "Attacco in Iran, usata la “Madre di tutte le bombe”. Così gli Usa vogliono distruggere la montagna nucleare",
+      "title": "Cum găsim echilibrul între răsfăț și rigiditate în educația copiilor. Anca Nedelcu, expert în educație: „Putem avea grijă de un vis fără să devenim autorii lui”",
+      "category": "România",
+      "published": "2027-01-02T05:46:24+00:00",
+      "url": "https://www.libertatea.ro/stiri/anca-nedelcu-expert-educatie-interviu-crescuti-in-puf-visele-copiilor-parenting-pcqr2e9",
+      "source": "Libertatea",
+      "status": "galben",
+      "words": 0
+    },
+    {
+      "title": "SUA și Israelul au reluat atacurile asupra Iranului după aproximativ trei luni. Donald Trump a amenințat cu distrugeri masive",
       "category": "Mondo",
-      "published": "2027-01-02T02:54:02+00:00",
-      "url": "https://www.repubblica.it/esteri/2027/01/02/news/attacco_iran_stati_uniti_moab_madre_tutte_bombe_armi_nucleare-425840725/",
-      "source": "la Repubblica",
+      "published": "2027-01-02T05:45:34+00:00",
+      "url": "https://www.libertatea.ro/stiri/sua-si-israelul-au-lansat-noi-atacuri-aeriene-asupra-iranului-lxl7yl6",
+      "source": "Libertatea",
       "status": "roșu",
       "words": 0
     },
     {
-      "title": "Explosions rock Baghdad’s Green Zone after strikes on PMF headquarters",
+      "title": "Incendiu puternic la un restaurant de pe Șoseaua Virtuții din Capitală / Intervin 11 autospeciale / Mesaj Ro-Alert, locuitorilor din zonă li se cere să țină geamurile închise din cauza fumului",
+      "category": "România",
+      "published": "2027-01-02T05:45:24+00:00",
+      "url": "https://www.g4media.ro/incendiu-puternic-la-un-restaurant-de-pe-soseaua-virtutii-din-capitala-intervin-11-autospeciale-mesaj-ro-alert-locuitorilor-din-zona-li-se-cere-sa-tina-geamurile-inchise-din-cauza-fumului.html",
+      "source": "G4Media",
+      "status": "galben",
+      "words": 0
+    },
+    {
+      "title": "VIDEO SUA și Israel au atacat Iranul. Americanii au folosit “Mama tuturor bombelor” pentru a distruge o insulă. Trump anunță că există șanse ca noul lider suprem să fi fost ucis",
       "category": "Mondo",
-      "published": "2027-01-02T02:47:19+00:00",
-      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/explosions-rock-baghdads-green-zone-after-strikes-on-pmf-headquarters?traffic_source=rss",
+      "published": "2027-01-02T05:45:00+00:00",
+      "url": "https://www.profit.ro/stiri/social/video-sua-si-israel-au-atacat-iranul-americanii-au-folosit-mama-tuturor-bombelor-pentru-a-distruge-o-insula-trump-anunta-ca-exista-sanse-ca-noul-lider-suprem-sa-fi-fost-ucis-23111483?utm_source=Rss&utm_medium=Referral&utm_campaign=Cross",
+      "source": "Profit.ro",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Motorina s-a scumpit sâmbătă, 2 ianuarie 2027, după reducerea accizei. Cât costă un litru carburant în București, Cluj-Napoca, Timișoara, Iași și Constanța",
+      "category": "România",
+      "published": "2027-01-02T05:44:54+00:00",
+      "url": "https://www.libertatea.ro/stiri/motorina-s-a-scumpit-sambata-2-ianuarie-2027-dupa-reducerea-accizei-cat-costa-un-litru-carburant-in-bucuresti-cluj-napoca-timisoara-iasi-si-constanta-jwln308",
+      "source": "Libertatea",
+      "status": "galben",
+      "words": 0
+    },
+    {
+      "title": "SUA și Israelul au atacat iar masiv Iranul. Trump: „E mai ușor să-i învingem decât să încheiem un acord cu ei”. Primele informații despre riposta Teheranului",
+      "category": "Mondo",
+      "published": "2027-01-02T05:42:37+00:00",
+      "url": "https://hotnews.ro/sua-si-israelul-au-atacat-iar-masiv-iranul-trump-e-mai-usor-sa-i-invingem-decat-sa-incheiem-un-acord-cu-ei-primele-informatii-despre-riposta-teheranului-2447404",
+      "source": "HotNews",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Pe Profit Insider: Oferte pentru firmele care vor să încheie contracte",
+      "category": "Mondo",
+      "published": "2027-01-02T05:41:00+00:00",
+      "url": "https://www.profit.ro/povesti-cu-profit/pe-profit-insider-oferte-pentru-firmele-care-vor-sa-incheie-contracte-22226941?utm_source=Rss&utm_medium=Referral&utm_campaign=Cross",
+      "source": "Profit.ro",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Lamine Yamal available for Barcelona derby after month out with injury",
+      "category": "Mondo",
+      "published": "2027-01-02T05:37:43+00:00",
+      "url": "https://www.aljazeera.com/sports/2027/1/2/lamine-yamal-barcelona-espanyol-injury-available-la-liga-spain?traffic_source=rss",
       "source": "Al Jazeera English",
       "status": "roșu",
       "words": 0
     },
     {
-      "title": "Brighton vs Manchester United: Premier League – teams, prediction, lineups",
+      "title": "India news: US-Israel strikes on Iran raise concerns for India",
       "category": "Mondo",
-      "published": "2027-01-02T02:43:38+00:00",
-      "url": "https://www.aljazeera.com/sports/2027/1/2/brighton-vs-manchester-united-premier-league-teams-prediction-lineups?traffic_source=rss",
-      "source": "Al Jazeera English",
+      "published": "2027-01-02T05:35:00+00:00",
+      "url": "https://www.dw.com/en/india-news-us-israel-strikes-on-iran-raise-concerns-for-india/live-80334337?maca=en-rss-en-all-1573-xml-mrss",
+      "source": "Deutsche Welle",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Un timișorean a devenit milionar în euro în ultima zi a anului 2026 / Cu doar 200 de lei, un jucător a câștigat2,5 milioane de euro la Loto 6/49",
+      "category": "România",
+      "published": "2027-01-02T05:34:20+00:00",
+      "url": "https://www.g4media.ro/un-timisorean-a-devenit-milionar-in-euro-in-ultima-zi-a-anului-2026-cu-doar-200-de-lei-un-jucator-a-castigat25-milioane-de-euro-la-loto-6-49.html",
+      "source": "G4Media",
+      "status": "galben",
+      "words": 0
+    },
+    {
+      "title": "Quadrantidele 2027: prima ploaie de stele a anului atinge maximul luni dimineață, în jur de 5:30 - Monden.ro",
+      "category": "Mondo",
+      "published": "2027-01-02T05:33:47+00:00",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOTUE0d1NmejFGM3Z2YUxvYkVleUxjb3ZMaFhENF9KZWtVLU51UDNsdUtlaVZjVFVkMHhtVnFBdElGNDFwNjQ5THdDMUpOYS1OZXZxMlZYamxBcFJ3VmhrVG1hbFViWG1xWHd3Uk1kTTJFXzlIWHA4LUUxcUNEQ3VRYm5PVnBSNWlyUDdNTG9kaWpDbjJrXzdKNEFTczR4dnlLcUd4UkRTV21IWlNwZUFvR0lqaFZBYXZ5RDBaNQ?oc=5",
+      "source": "Monden.ro",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Incendiu în Bucureşti. Arde un restaurant din zona Lujerului, risc mare de propagare a incendiului",
+      "category": "Mondo",
+      "published": "2027-01-02T05:31:38+00:00",
+      "url": "https://www.economica.net/incendiu-in-bucuresti-arde-un-restaurant-din-zona-lujerului-risc-mare-de-propagare-a-incendiului_1009836.html",
+      "source": "Economica.net",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Grâul primit ca arendă valorează mai puțin în acte decât pe piață. Cum stabilesc consiliile județene impozitul proprietarilor",
+      "category": "Mondo",
+      "published": "2027-01-02T05:29:25+00:00",
+      "url": "https://adevarul.ro/stiri-locale/slatina/graul-primit-ca-arenda-valoreaza-mai-putin-in-acte-2580614.html",
+      "source": "Adevărul",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Avionul care „s-a întors în timp” de Revelion / Un Boeing 777 decolat în 2027 și a aterizat în 2026 / Pasagerii au avut timp 10 ore să se pregătească pentru al doilea Revelion",
+      "category": "România",
+      "published": "2027-01-02T05:23:47+00:00",
+      "url": "https://www.g4media.ro/avionul-care-s-a-intors-in-timp-de-revelion-un-boeing-777-decolat-in-2027-si-a-aterizat-in-2026-pasagerii-au-avut-timp-10-ore-sa-se-pregateasca-pentru-al-doilea-revelion.html",
+      "source": "G4Media",
+      "status": "galben",
+      "words": 0
+    },
+    {
+      "title": "Le Prime Pagine di Sportpress24 - Sabato 2 Gennaio 2027",
+      "category": "Sport",
+      "published": "2027-01-02T05:22:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOZ1Vpc1lxamcwSno2VFB2Z28wN3p3TE5PSVFad0QxZDNYbFpMZ055OGhpMlh1eWprajd5YnRKNlVDMzlFYnIxNnhwMWQwN2FaUDBUQjR3TDBMNmIyajdlS2E2VU0tWU9kYzdfc3RUOXl4bkFpVks0Tk05YWVORmswQ0pVN3dWSWRmVlR5ZU5iNHZpTTl4YWF1Y2dR?oc=5",
+      "source": "SportPress24",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Incendiu puternic la un restaurant din București. Degajări mari de fum, a fost emis mesaj RO-Alert",
+      "category": "România",
+      "published": "2027-01-02T05:07:51+00:00",
+      "url": "https://hotnews.ro/incendiu-puternic-la-un-restaurant-din-bucuresti-degajari-mari-de-fum-a-fost-emis-mesaj-ro-alert-2447382",
+      "source": "HotNews",
+      "status": "galben",
+      "words": 0
+    },
+    {
+      "title": "Che aria respiriamo davvero a Bologna? I dati, i rischi per la salute e la sfida del 2030",
+      "category": "Italia",
+      "published": "2027-01-02T04:59:00+00:00",
+      "url": "https://www.bolognatoday.it/dossier/ambiente/inquinamento-qualita-aria-dati-bologna-2026.html",
+      "source": "BolognaToday",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Cât de profitabil este să ai o firmă în România. Cu câți bani rămâne un patron din încasări de 120.000 de lei pe an",
+      "category": "România",
+      "published": "2027-01-02T04:08:25+00:00",
+      "url": "https://adevarul.ro/economie/cat-de-profitabil-este-sa-ai-o-firma-in-romania-2582261.html",
+      "source": "Adevărul",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "România, la 20 de ani de la aderarea la UE: Cum s-a schimbat țara în două decenii - Stiri.md",
+      "category": "România",
+      "published": "2027-01-02T04:07:30+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNZHBrWnIxUkxKMkdtbXF2dTZRSzNuNUZVUUpTcmZJaG9Idkg5d1lobVFHd1NyX28zcFpaaG9VVy1rN19BcjIxVkhoX1dWX3dwaXZPdVFTUXlxcDVCTGp6NEZRV0d2LVJXY0g4Nl95cW1vVS1BTk43X2FJWkN5VWtra0tPS0JmTmpLMkx6UWRseFV5YXdldlRkSkRzQ3lzRHZVV2xQekpKYklPaGVQdENNRFEzTWtSN3FoTWc?oc=5",
+      "source": "Stiri.md",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "Primăvara leagă munții înalți de siturile de patrimoniu: Un traseu de călătorie încântător pentru primăvară în 2027.",
+      "category": "Călătorii",
+      "published": "2027-01-02T03:32:23+00:00",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQRzdkNlBESDZLZ1VhVjhUclQ4Q0RoZkhCQ3VWNDZRZXR5Zk1UNjBrRHpTYWQ3OVdRX1B5SXJ4M2dZQ0FwU3lOUTNjQWdFcjlWaTBhamVHZ3l6aGhKeV9USU11Ml8wYjV4aUhQTkJDcy1aTlhtUnM0dFJLOVlaZm9YZlRmMFlMRTdmU3Y5NExrUkpVS2Vka1djaW53?oc=5",
+      "source": "Vietnam.vn",
+      "status": "roșu",
+      "words": 0
+    },
+    {
+      "title": "SISDA: dal 1° gennaio 2027 procedure valide in tutta Italia - INPS",
+      "category": "Istituzioni",
+      "published": "2027-01-02T03:24:36+00:00",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPaWdmV3lCb3VfUWhEcUtlZWhQQ3pPeEtUaC1QM2M2RnhyS3hrSTNkbW1pNER3QklqTkc1RDQ3MXVVaG5UOHhSTEdQa3FueVVtYWV0WGg3VE9GbUc2SXpfN1FoNWtOQWJPSVZVU19faTliR284Z1dFUTJZTl81UnU3X2prWDdkWDdGYjFLblNkRWgtN3F1M29NanhpS3RtWVMxTU5UZ2FOaGRKS0dJRnJZXzEyUnJ0RGxMN1NXN1dtcjYyUjM5alBsejBTSTJuUlAxcjIwdUE5OXJkNk0?oc=5",
+      "source": "INPS",
       "status": "roșu",
       "words": 0
     },
@@ -672,33 +960,6 @@
       "words": 0
     },
     {
-      "title": "Antonelli, Vasco e la sfida nelle urne. L'alfabeto del 2027, il nuovo anno in Emilia-Romagna e Marche",
-      "category": "Mondo",
-      "published": "2027-01-02T02:30:00+00:00",
-      "url": "https://www.ilrestodelcarlino.it/cronaca/antonelli-vasco-tamberi-urne-2027-l8f3r1iq",
-      "source": "Il Resto del Carlino",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "US and Israel launch strikes on Iran",
-      "category": "Mondo",
-      "published": "2027-01-02T02:29:23+00:00",
-      "url": "https://www.france24.com/en/video/20270102-us-and-israel-launch-strikes-on-iran",
-      "source": "France 24",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Trump lashes out with madness and fire in Iran as his power grows weaker at home",
-      "category": "Mondo",
-      "published": "2027-01-02T02:24:40+00:00",
-      "url": "https://www.theguardian.com/us-news/2027/jan/01/trump-israel-iran-strikes-analysis",
-      "source": "The Guardian",
-      "status": "roșu",
-      "words": 0
-    },
-    {
       "title": "Conectarea resurselor pentru dezvoltarea autonomă a inteligenței artificiale.",
       "category": "Inteligență artificială",
       "published": "2027-01-02T02:22:25+00:00",
@@ -708,128 +969,11 @@
       "words": 0
     },
     {
-      "title": "Cât ajunge să coste o urgență medicală pentru un copil. O operație poate depăși 14.000 de lei",
-      "category": "Mondo",
-      "published": "2027-01-02T02:12:25+00:00",
-      "url": "https://adevarul.ro/economie/cat-ajunge-sa-coste-o-urgenta-medicala-pentru-un-2581755.html",
-      "source": "Adevărul",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "SUA și Israelul au reluat atacurile asupra Iranului după aproximativ trei luni. Donald Trump a amenințat cu distrugeri masive",
-      "category": "Mondo",
-      "published": "2027-01-02T02:10:57+00:00",
-      "url": "https://www.libertatea.ro/stiri/sua-si-israelul-au-lansat-noi-atacuri-aeriene-asupra-iranului-lxl7yl6",
-      "source": "Libertatea",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "SUA și Israelul lansează atacuri cu rachete și drone asupra Iranului; explozii auzite în mai multe orașe",
-      "category": "Mondo",
-      "published": "2027-01-02T02:07:46+00:00",
-      "url": "https://hotnews.ro/sua-si-israelul-lanseaza-atacuri-cu-rachete-si-drone-asupra-iranului-explozii-auzite-in-mai-multe-orase-2447356",
-      "source": "HotNews",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "France reels as ‘unprecedented’ Storm Eric leaves 550,000 without power",
-      "category": "Mondo",
-      "published": "2027-01-02T02:06:00+00:00",
-      "url": "https://www.aljazeera.com/news/2027/1/2/france-reels-as-unprecedented-storm-eric-leaves-550000-without-power?traffic_source=rss",
-      "source": "Al Jazeera English",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "US and Israel launch strikes on Iran, Tehran responds with missiles",
-      "category": "Mondo",
-      "published": "2027-01-02T02:04:40+00:00",
-      "url": "https://www.france24.com/en/middle-east/20270102-us-and-israel-launch-strikes-on-iran-tehran-responds-with-missiles",
-      "source": "France 24",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "E-bike, tv e una katana nel furgone sospetto. Denunciato un 22enne",
-      "category": "Mondo",
-      "published": "2027-01-02T02:02:00+00:00",
-      "url": "https://www.ilrestodelcarlino.it/imola/cronaca/e-bike-tv-e-una-katana-d72b6941",
-      "source": "Il Resto del Carlino",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Come risparmiare fino a 3.700 euro l'anno sulla spesa: giorni segreti, discount e trucco del prezzo medio",
-      "category": "Mondo",
-      "published": "2027-01-02T02:01:00+00:00",
-      "url": "https://www.today.it/dossier/economia/guida-risparmiare-spesa-supermercato-discount-giorni-migliori-prezzo-medio.html",
-      "source": "Today",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Ragazzina al pronto soccorso, la denuncia: “Violentata al cenone di San Silvestro”",
-      "category": "Mondo",
-      "published": "2027-01-02T02:00:00+00:00",
-      "url": "https://www.ilrestodelcarlino.it/ascoli/cronaca/ragazzina-pronto-soccorso-violenza-ekqynw2w",
-      "source": "Il Resto del Carlino",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Balneari, via alle perizie: i bandi nel mese di marzo. “Gli operatori temono espropri”",
-      "category": "Mondo",
-      "published": "2027-01-02T02:00:00+00:00",
-      "url": "https://www.ilrestodelcarlino.it/ravenna/economia/balneari-perizie-bando-owsar8vu",
-      "source": "Il Resto del Carlino",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Delitto di via San Vitale, i vicini di casa dell’indagato: \"Un uomo misterioso, la persona più strana del palazzo\"",
-      "category": "Mondo",
-      "published": "2027-01-02T01:59:00+00:00",
-      "url": "https://www.ilrestodelcarlino.it/bologna/cronaca/i-vicini-di-via-saragozza-305c4b4c",
-      "source": "Il Resto del Carlino",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "US Media reports Israel tried to assassinate Iran’s Supreme Leader",
-      "category": "Mondo",
-      "published": "2027-01-02T01:30:16+00:00",
-      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/us-media-reports-israel-tried-to-assassinate-irans-supreme-leader?traffic_source=rss",
-      "source": "Al Jazeera English",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Spiagge, l’anno zero dei bagnini. \"I nostri stabilimenti fanno gola. Tanti albergatori in corsa alle aste\"",
-      "category": "Mondo",
-      "published": "2027-01-02T01:30:00+00:00",
-      "url": "https://www.ilrestodelcarlino.it/rimini/cronaca/spiagge-l-anno-zero-dei-bagnini-9b5a302d",
-      "source": "Il Resto del Carlino",
-      "status": "roșu",
-      "words": 0
-    },
-    {
       "title": "Amprenta creativă a unui tânăr doctor",
       "category": "Inteligență artificială",
       "published": "2027-01-02T00:39:27+00:00",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE40TlF2RmhnOU1QOGVGcUIzTEVvdWZ2QU5xa3VJOVFaV19FQWNKOWtTMWUtb3pHUm84N2ZrWXJFTmJ6OVBlQ05jMFY2ZDlBeHdkYmdGQ0hZalhoSEZTUlBCZGhXbVdnbzly?oc=5",
       "source": "Vietnam.vn",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "SISDA: dal 1° gennaio 2027 procedure valide in tutta Italia - INPS",
-      "category": "Istituzioni",
-      "published": "2027-01-02T00:21:46+00:00",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPaWdmV3lCb3VfUWhEcUtlZWhQQ3pPeEtUaC1QM2M2RnhyS3hrSTNkbW1pNER3QklqTkc1RDQ3MXVVaG5UOHhSTEdQa3FueVVtYWV0WGg3VE9GbUc2SXpfN1FoNWtOQWJPSVZVU19faTliR284Z1dFUTJZTl81UnU3X2prWDdkWDdGYjFLblNkRWgtN3F1M29NanhpS3RtWVMxTU5UZ2FOaGRKS0dJRnJZXzEyUnJ0RGxMN1NXN1dtcjYyUjM5alBsejBTSTJuUlAxcjIwdUE5OXJkNk0?oc=5",
-      "source": "INPS",
       "status": "roșu",
       "words": 0
     },
@@ -969,15 +1113,6 @@
       "words": 0
     },
     {
-      "title": "Michelin anunță un incident de securitate cibernetică / Măsurile de protecție adoptate ar putea perturba furnizarea unor servicii / Grupul francez are trei fabrici în România",
-      "category": "România",
-      "published": "2027-01-01T19:39:22+00:00",
-      "url": "https://www.g4media.ro/michelin-anunta-un-incident-de-securitate-cibernetica-grupul-francez-detine-trei-fabrici-in-romania.html",
-      "source": "G4Media",
-      "status": "galben",
-      "words": 0
-    },
-    {
       "title": "Tutto lo sport del 2027: l’America’s Cup a Napoli, i Mondiali femminili e la sfida di Sinner",
       "category": "Sport",
       "published": "2027-01-01T19:37:11+00:00",
@@ -996,29 +1131,11 @@
       "words": 0
     },
     {
-      "title": "Mișcarea făcută de frații Pavăl (Dedeman) în prima zi a anului. Exclusiv Carrefour. „Această schimbare ne va permite să îți oferim o experiență mai rapidă”",
-      "category": "România",
-      "published": "2027-01-01T19:13:18+00:00",
-      "url": "https://hotnews.ro/miscarea-facuta-de-fratii-paval-dedeman-in-prima-zi-a-anului-exclusiv-carrefour-aceasta-schimbare-ne-va-permite-sa-iti-oferim-o-experienta-mai-rapida-2447272",
-      "source": "HotNews",
-      "status": "galben",
-      "words": 0
-    },
-    {
       "title": "Virtus Bologna, un 2026 sulle montagne russe. Dalla crisi primaverile alla rinascita di Mumbrù",
       "category": "Italia",
       "published": "2027-01-01T19:11:00+00:00",
       "url": "https://www.ilrestodelcarlino.it/bologna/sport/virtus/virtus-bologna-riassunto-2026-490fa52d",
       "source": "Il Resto del Carlino",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "SIE își caută viitorii ofițeri printre elevii de liceu. Cum poți ajunge în serviciile secrete ale României imediat după Bacalaureat",
-      "category": "România",
-      "published": "2027-01-01T19:00:45+00:00",
-      "url": "https://www.economica.net/sie-isi-cauta-viitorii-ofiteri-printre-elevii-de-liceu-cum-poti-ajunge-in-serviciile-secrete-ale-romaniei-imediat-dupa-bacalaureat_1009798.html",
-      "source": "Economica.net",
       "status": "roșu",
       "words": 0
     },
@@ -1032,15 +1149,6 @@
       "words": 0
     },
     {
-      "title": "VIDEO Dominic Fritz: Mi s-a cerut șpagă chiar când am intrat prima dată în România, pe la Nădlac, în 2003. Au vrut 20 euro, am dat 10",
-      "category": "România",
-      "published": "2027-01-01T18:42:00+00:00",
-      "url": "https://www.profit.ro/stiri/politic/video-dominic-fritz-mi-s-a-cerut-spaga-chiar-cand-am-intrat-prima-data-in-romania-pe-la-nadlac-in-2003-au-vrut-20-euro-am-dat-10-23110346?utm_source=Rss&utm_medium=Referral&utm_campaign=Cross",
-      "source": "Profit.ro",
-      "status": "roșu",
-      "words": 0
-    },
-    {
       "title": "O româncă din Italia a adus pe lume prima fetiță născută în 2027 într-o regiune a țării - Rotalianul – Revista românului din Italia",
       "category": "Diaspora",
       "published": "2027-01-01T18:39:31+00:00",
@@ -1050,38 +1158,11 @@
       "words": 0
     },
     {
-      "title": "20 de ani de la aderarea la UE. Dominic Fritz povestește cum a dat șpagă la prima intrare în România. „Ne-au cerut 20 de euro, am dat doar 10”",
-      "category": "România",
-      "published": "2027-01-01T18:17:14+00:00",
-      "url": "https://adevarul.ro/politica/20-de-ani-de-la-aderarea-la-ue-dominic-fritz-2583242.html",
-      "source": "Adevărul",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "La doar șase luni de la deschidere, magazinul din București al unui cunoscut om de afaceri s-a închis chiar de pe 1 ianuarie",
-      "category": "România",
-      "published": "2027-01-01T18:14:39+00:00",
-      "url": "https://hotnews.ro/la-doar-sase-luni-de-la-deschidere-magazinul-unui-cunoscut-om-de-afaceri-s-a-inchis-chiar-de-pe-1-ianuarie-2447244",
-      "source": "HotNews",
-      "status": "galben",
-      "words": 0
-    },
-    {
       "title": "2026 - jfcnaples.nato.int",
       "category": "NATO e sicurezza",
       "published": "2027-01-01T18:11:17+00:00",
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOSGdQWlBxeE9fSl9fY2FXaFVGYkpZNjM2al9MYTZJLUhvQXpKOW9tWWR3QUo4OUc2bk1VdUxPNUxuT1JpY04xNERWLVhsUTcwYWkzdThSUlg0OWpURE56NklYQmh0X3NGQnBCQ2pzS1ZMaDZwQ25sVGEtRHYzSmZPdQ?oc=5",
       "source": "NATO",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Un nou lanț de magazine din România, lovit de un atac cibernetic. Datele clienților Animax au fost accesate și extrase fără autorizare",
-      "category": "România",
-      "published": "2027-01-01T18:09:23+00:00",
-      "url": "https://economedia.ro/un-nou-lant-de-magazine-din-romania-lovit-de-un-atac-cibernetic-datele-clientilor-animax-au-fost-accesate-si-extrase-fara-autorizare.html",
-      "source": "Economedia",
       "status": "roșu",
       "words": 0
     },
@@ -1101,33 +1182,6 @@
       "url": "https://www.ilrestodelcarlino.it/bologna/cronaca/marcia-pace-zuppi-lepore-pghxy7mb",
       "source": "Il Resto del Carlino",
       "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "Un nou atac cibernetic la un lanț de magazine din România: Animax. „Anumite date au fost accesate și extrase fără autorizare”",
-      "category": "România",
-      "published": "2027-01-01T17:56:13+00:00",
-      "url": "https://www.libertatea.ro/stiri/animax-atac-cibernetic-date-personale-clienti-program-fidelizare-avertisment-nyw6egc",
-      "source": "Libertatea",
-      "status": "galben",
-      "words": 0
-    },
-    {
-      "title": "Val de gripă în România. Pediatru: „Copiii sub 5 ani sunt cei mai expuși complicațiilor severe”. Cum trebuie să procedeze părinții",
-      "category": "România",
-      "published": "2027-01-01T17:44:46+00:00",
-      "url": "https://www.digi24.ro/stiri/actualitate/sanatate/val-de-gripa-in-romania-pediatru-copiii-sub-5-ani-sunt-cei-mai-expusi-complicatiilor-severe-cum-trebuie-sa-procedeze-parintii-4102619",
-      "source": "Digi24",
-      "status": "galben",
-      "words": 0
-    },
-    {
-      "title": "INTERVIU. „Pentru țări precum România, care nu sunt superputeri, solidaritatea și sprijinul reciproc vor fi singurele mijloace de supraviețuire”, spune un scriitor francez de succes",
-      "category": "România",
-      "published": "2027-01-01T17:30:09+00:00",
-      "url": "https://hotnews.ro/interviu-pentru-tari-precum-romania-care-nu-sunt-superputeri-solidaritatea-si-sprijinul-reciproc-vor-fi-singurele-mijloace-de-supravietuire-spune-un-scriitor-francez-de-succes-2447174",
-      "source": "HotNews",
-      "status": "galben",
       "words": 0
     },
     {
@@ -1167,29 +1221,11 @@
       "words": 0
     },
     {
-      "title": "A sunat la Poliția Locală din cauza gălăgiei din noaptea de Revelion și a fost amendat cu 400 de lei. Judecător: „Este plauzibil să fi fost difuzată muzică la intensitate ridicată”",
-      "category": "România",
-      "published": "2027-01-01T16:49:57+00:00",
-      "url": "https://www.libertatea.ro/stiri/a-sunat-la-politia-locala-din-cauza-galagiei-din-noaptea-de-revelion-si-a-fost-amendat-cu-400-de-lei-judecator-este-plauzibil-sa-fi-fost-difuzata-muzica-la-intensitate-ridicata-6tv9y27",
-      "source": "Libertatea",
-      "status": "galben",
-      "words": 0
-    },
-    {
       "title": "Crans-Montana, il ricordo un anno dopo. Il padre di una ferita: 'Il Comune si vergogni, si dimettano'",
       "category": "Italia",
       "published": "2027-01-01T16:38:11+00:00",
       "url": "https://www.ansa.it/sito/notizie/cronaca/2027/01/01/crans-montana-il-ricordo-un-anno-dopo.-il-padre-di-una-ferita-il-comune-si-vergogni_deff658f-e7f6-4f1a-9e63-556438928e87.html",
       "source": "ANSA",
-      "status": "galben",
-      "words": 0
-    },
-    {
-      "title": "Dominic Fritz, la Nădlac: Aici am intrat pentru prima dată în România, în 2003, și am dat șpagă. Ne-au cerut 20 de euro, am dat doar 10",
-      "category": "România",
-      "published": "2027-01-01T16:28:36+00:00",
-      "url": "https://hotnews.ro/dominic-fritz-la-nadlac-aici-am-intrat-pentru-prima-data-in-romania-in-2003-si-am-dat-spaga-ne-au-cerut-20-de-euro-am-dat-doar-10-2447197",
-      "source": "HotNews",
       "status": "galben",
       "words": 0
     },
@@ -1226,15 +1262,6 @@
       "published": "2027-01-01T16:04:27+00:00",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE82STA0WFNmTENpUEg1TzY1S3d1TmREZ1VZN19lbDJ4QzJDdXhtUTl3VjhkcVRpd0tWWmY5bUR5ZG5fVU8tdFIyekJ1am5jOEZnTFFKLUFn?oc=5",
       "source": "NATO",
-      "status": "roșu",
-      "words": 0
-    },
-    {
-      "title": "NuScale Power, compania americană care urma să construiască reactoare modulare mici în România, pierde proiectul de la Doicești. Ce viitor mai are compania după ruperea parteneriatului cu Nuclearelectrica",
-      "category": "România",
-      "published": "2027-01-01T16:00:12+00:00",
-      "url": "https://economedia.ro/nuscale-power-compania-americana-care-urma-sa-construiasca-reactoare-modulare-mici-in-romania-pierde-proiectul-de-la-doicesti-ce-viitor-mai-are-compania-dupa-ruperea-parteneriatului-cu-nuclearelect.html",
-      "source": "Economedia",
       "status": "roșu",
       "words": 0
     },
@@ -1488,33 +1515,6 @@
       "url": "https://www.gazetaromaneasca.com/observator/actualitate/italia-factura-electricitate-maggior-tutela-arera-trimestrul-1-2027/",
       "source": "Gazeta Românească",
       "status": "galben",
-      "words": 0
-    },
-    {
-      "title": "Italia menține în 2027 regula care permite contracte de muncă de până la 24 de luni",
-      "category": "Diaspora",
-      "published": "2027-01-01T11:45:24+00:00",
-      "url": "https://www.gazetaromaneasca.com/integrare/italia/italia-contracte-determinate-24-luni-milleproroghe-2027/",
-      "source": "Gazeta Românească",
-      "status": "galben",
-      "words": 0
-    },
-    {
-      "title": "Taxele de autostradă se schimbă în Italia de la 1 ianuarie",
-      "category": "Diaspora",
-      "published": "2027-01-01T11:45:14+00:00",
-      "url": "https://www.gazetaromaneasca.com/integrare/italia/italia-autostrazi-taxe-1-ianuarie-2027-majorari-exceptii/",
-      "source": "Gazeta Românească",
-      "status": "galben",
-      "words": 0
-    },
-    {
-      "title": "Cine transmite la tv în România în 2027 meciurile din preliminariile Euro 2028, SuperLiga, Champions League, Europa League, cursele de Formula 1 sau turneele de tenis",
-      "category": "Sport",
-      "published": "2027-01-01T11:37:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxOczEtaGYyb0xodEE1ZE5qT3VoMmdVa3VSTDlHa2VIa1pGa3BseTN0LUF5S21xRzBqdVFTQXpBelk5OVNVOVVYYVJ0cmlZUXZKdnlhNnRWR2pFZ2hoY1pBQm1JN0Rpcm0wTVpiNF9IWmRLb1AzSzZpdWZYSmFWckhPb2plOXRwZVZtaGI3aWphVjBBNTY5LTVkcVJyYWtUdDNKRXB0QlJpUkFjby1ic1dtTnE4ZVpHM2padHMydUEtVEJjTnlQanlsUXo3U1pKVjlMcFVzQ2xsMXpfOTR1dWw5bUt1QWNMRUliYTV0bE9BSDNYM2FYUUxQWDJZcDcyS3pMeTF2Zlhxa2k0MkhTelJZTi1kOUxrSDZHb2czLWZoUQ?oc=5",
-      "source": "Fanatik.ro",
-      "status": "roșu",
       "words": 0
     }
   ],
