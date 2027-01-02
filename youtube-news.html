@@ -185,7 +185,7 @@ async function load(){
    image:x.image||'',url:x.url||'',city:x.city||''
   }));
   const technologyCategories=new Set(['tehnologie','tecnologia','technology','technologie','intelligenza artificiale','inteligenta artificiala','artificial intelligence','ia','ai','robotica','robotics','securitate cibernetica','sicurezza informatica','cybersecurity','dispozitive','dispositivi','devices','smartphone','telefonia','elettronica','electronics','computers','computer']);
-  const isTechnologyStory=x=>technologyCategories.has(String(x?.category||'').normalize('NFD').replace(/[\\u0300-\\u036f]/g,'').trim().toLocaleLowerCase('it'));
+  const isTechnologyStory=x=>technologyCategories.has(String(x?.category||'').trim().toLocaleLowerCase('it'));
   const displayItems=[...(editorial.items||[]),...(news.items||[])].filter(isTechnologyStory)
     .map(x=>italianStory(x,translationData.items||{})).filter(Boolean)
     .filter(valid).filter(x=>!x.promotion&&!/^(publicitate|pubblicit[aà]|advertising|sponsorizat[ăa]?|promovare|activități și servicii)$/i.test(String(x.category||"").trim()));
