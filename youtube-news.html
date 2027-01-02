@@ -69,7 +69,7 @@ html,body,body *,body *::before,body *::after{cursor:none!important}
 const $=id=>document.getElementById(id);
 // The Chromium page on the server stays open for days. A small public build
 // marker makes it reload itself after a new YouTube layout is deployed.
-const RDI_YOUTUBE_BUILD='20270102-tech-brief-layout-9';
+const RDI_YOUTUBE_BUILD='20270102-tech-brief-layout-10';
 async function refreshWhenDeployed(){
  try{
   const response=await fetch('./data/youtube-build.json?ts='+Date.now(),{cache:'no-store'});
@@ -270,7 +270,7 @@ function show(){
  markNewsSeen(x);
  $('category').textContent=italianCategory(x.category);
  $('headline').textContent=x.title;
- const displaySummary=tvExcerpt(x.summary||x.description||'',480);
+ const displaySummary=tvExcerpt(x.summary||x.description||'',640);
  $('summary').textContent=displaySummary||'Leggi gli approfondimenti sul sito di RDI.';
  $('source').textContent=[x.source||'RDI',x.published?new Date(x.published).toLocaleDateString('it-IT'):null].filter(Boolean).join(' • ');
  const img=$('photo'),fb=$('fallback');

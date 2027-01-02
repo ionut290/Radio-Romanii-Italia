@@ -1,23 +1,92 @@
 {
-  "updated_at": "2027-01-02T10:56:23.770589+01:00",
+  "updated_at": "2027-01-02T10:20:00+01:00",
   "items": [
     {
-      "id": "rdi-it-56994b503f8c2c2c7f55",
+      "id": "rdi-tech-editorial-20270102-1",
       "editorial": true,
+      "editorial_verified": true,
       "category": "Tehnologie",
-      "title": "Fotocamera iPhone non funziona, le soluzioni di Apple - Meteora Web",
-      "summary": "Fotocamera iPhone non funziona, le soluzioni di Apple Meteora Web",
-      "body": "Fotocamera iPhone non funziona, le soluzioni di Apple Meteora Web",
-      "image": "",
-      "published": "2027-01-01T10:15:38+00:00",
-      "source": "Meteora Web",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOUk12cGxCek5SMEVwcDdGV1RvR1BnLU5RVThCbHJqaTVFbXRtNGJMcmV2djRrTm13NU13MUZCN1FVYk1qWmt3cnV2RmhTU3JUN1hFLUlNSWNOY0w2QnpnNFhraWZVTVlWREhnSlFoakN0eXJDYUd5WG8weXhiNDBRdExNX0lQcmczSjAya1dzWlFCRGxJWV80MWxOTng3b0VtNVlUY09ES1I3VlNuSllBZDVjTVRWQjhRN2tnSHBR?oc=5",
-      "byline": "Selezione notizie in italiano · RDI",
+      "title": "Dati degli utenti esposti nel servizio cloud Plaud",
+      "summary": "RDI ha confrontato l’avviso ufficiale di Plaud con le ricostruzioni di The Verge e 9to5Google. L’azienda dice di aver scoperto attività non autorizzate nel cloud il 15 dicembre e di aver individuato il 31 alcuni file di una parte degli utenti consultati dall’intruso: registrazioni, trascrizioni e sintesi generate dall’IA. Plaud riferisce che l’accesso è stato chiuso e che finora non ha prove di uso improprio; il numero delle persone coinvolte non è stato comunicato.",
+      "body": "RDI ha confrontato l’avviso ufficiale di Plaud con le ricostruzioni di The Verge e 9to5Google. L’azienda dice di aver scoperto attività non autorizzate nel cloud il 15 dicembre e di aver individuato il 31 alcuni file di una parte degli utenti consultati dall’intruso: registrazioni, trascrizioni e sintesi generate dall’IA. Plaud riferisce che l’accesso è stato chiuso e che finora non ha prove di uso improprio; il numero delle persone coinvolte non è stato comunicato.",
+      "image": "./editorial-images/rdi-auto-v2-866a936d2cbc04786895.svg",
+      "published": "2027-01-01T21:08:31+00:00",
+      "source": "RDI · fonti incrociate: Plaud, The Verge, 9to5Google",
+      "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+      "byline": "Sintesi redazionale RDI · confronto tra più fonti",
       "content_language": "it",
+      "language": "it",
       "source_urls": [
-        "https://news.google.com/rss/articles/CBMivgFBVV95cUxOUk12cGxCek5SMEVwcDdGV1RvR1BnLU5RVThCbHJqaTVFbXRtNGJMcmV2djRrTm13NU13MUZCN1FVYk1qWmt3cnV2RmhTU3JUN1hFLUlNSWNOY0w2QnpnNFhraWZVTVlWREhnSlFoakN0eXJDYUd5WG8weXhiNDBRdExNX0lQcmczSjAya1dzWlFCRGxJWV80MWxOTng3b0VtNVlUY09ES1I3VlNuSllBZDVjTVRWQjhRN2tnSHBR?oc=5"
+        "https://security.plaud.ai/notice",
+        "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+        "https://9to5google.com/2027/01/01/plaud-says-data-breach-compromised-user-recordings-and-ai-transcripts/"
       ],
-      "extended_summary": false
+      "extended_summary": true
+    },
+    {
+      "id": "rdi-tech-editorial-20270102-2",
+      "editorial": true,
+      "editorial_verified": true,
+      "category": "Tehnologie",
+      "title": "Google aumenta i prezzi di alcuni Pixel 11",
+      "summary": "Abbiamo confrontato i prezzi riportati da The Verge, TechRadar e GSMArena. Gli aumenti riguardano la serie Pixel 11 in diversi mercati e colpiscono soprattutto alcune versioni con più memoria: negli Stati Uniti il rincaro massimo riportato arriva a 350 dollari. In Europa gli importi cambiano secondo modello e configurazione. Le testate collegano il rialzo ai maggiori costi della memoria; Google non ha fornito una spiegazione specifica per ogni variazione.",
+      "body": "Abbiamo confrontato i prezzi riportati da The Verge, TechRadar e GSMArena. Gli aumenti riguardano la serie Pixel 11 in diversi mercati e colpiscono soprattutto alcune versioni con più memoria: negli Stati Uniti il rincaro massimo riportato arriva a 350 dollari. In Europa gli importi cambiano secondo modello e configurazione. Le testate collegano il rialzo ai maggiori costi della memoria; Google non ha fornito una spiegazione specifica per ogni variazione.",
+      "image": "./editorial-images/rdi-auto-v2-36acc1d6577328877e28.svg",
+      "published": "2027-01-01T18:03:32+00:00",
+      "source": "RDI · fonti incrociate: The Verge, TechRadar, GSMArena",
+      "url": "https://www.theverge.com/tech/1063999/google-pixel-11-price-hike",
+      "byline": "Sintesi redazionale RDI · confronto tra più fonti",
+      "content_language": "it",
+      "language": "it",
+      "source_urls": [
+        "https://www.theverge.com/tech/1063999/google-pixel-11-price-hike",
+        "https://www.techradar.com/phones/google-pixel-phones/happy-new-year-google-celebrates-by-pushing-up-the-price-of-the-pixel-11-worldwide-heres-how-much-youll-have-to-pay-now",
+        "https://www.gsmarena.com/google_pixel_11_series_prices_go_up_across_the_board-news-76142.php"
+      ],
+      "extended_summary": true
+    },
+    {
+      "id": "rdi-tech-editorial-20270102-3",
+      "editorial": true,
+      "editorial_verified": true,
+      "category": "Tehnologie",
+      "title": "Anthropic e la condivisione di dati di Claude con Sift",
+      "summary": "Abbiamo incrociato la nota del centro assistenza Claude con i resoconti di Reuters e The Verge. Anthropic afferma che titoli di chat, progetti e artefatti sono stati inviati per errore a Sift, fornitore antifrode; in alcuni casi sarebbe stata condivisa anche la posizione dell’app mobile. Non risultano condivise le conversazioni complete, ma titoli e indirizzi web potevano contenere parti di un prompt. Anthropic dice che Sift sta eliminando i dati e che sta verificando i rapporti con gli altri fornitori.",
+      "body": "Abbiamo incrociato la nota del centro assistenza Claude con i resoconti di Reuters e The Verge. Anthropic afferma che titoli di chat, progetti e artefatti sono stati inviati per errore a Sift, fornitore antifrode; in alcuni casi sarebbe stata condivisa anche la posizione dell’app mobile. Non risultano condivise le conversazioni complete, ma titoli e indirizzi web potevano contenere parti di un prompt. Anthropic dice che Sift sta eliminando i dati e che sta verificando i rapporti con gli altri fornitori.",
+      "image": "./editorial-images/rdi-auto-v2-84992e71ae9fb1443ab5.svg",
+      "published": "2027-01-01T16:56:47+00:00",
+      "source": "RDI · fonti incrociate: Anthropic, Reuters, The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+      "byline": "Sintesi redazionale RDI · confronto tra più fonti",
+      "content_language": "it",
+      "language": "it",
+      "source_urls": [
+        "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
+        "https://www.reuters.com/business/anthropic-audit-data-practices-vendor-ties-after-privacy-incidents-2027-01-01/",
+        "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift"
+      ],
+      "extended_summary": true
+    },
+    {
+      "id": "rdi-tech-editorial-20270102-4",
+      "editorial": true,
+      "editorial_verified": true,
+      "category": "Tehnologie",
+      "title": "CES 2027: cosa aspettarsi dalla fiera della tecnologia",
+      "summary": "Abbiamo confrontato le anteprime di The Verge e Tom’s Guide. Al CES di Las Vegas sono attese novità su dispositivi indossabili con IA, occhiali intelligenti, robot umanoidi, computer, televisori e tecnologie per la salute. Si tratta di previsioni basate sulle anticipazioni delle testate: annunci ufficiali e prove pratiche in fiera dovranno confermare quali prodotti arriveranno davvero sul mercato.",
+      "body": "Abbiamo confrontato le anteprime di The Verge e Tom’s Guide. Al CES di Las Vegas sono attese novità su dispositivi indossabili con IA, occhiali intelligenti, robot umanoidi, computer, televisori e tecnologie per la salute. Si tratta di previsioni basate sulle anticipazioni delle testate: annunci ufficiali e prove pratiche in fiera dovranno confermare quali prodotti arriveranno davvero sul mercato.",
+      "image": "./editorial-images/rdi-auto-v2-bd284e6c4ff1b3346e99.svg",
+      "published": "2027-01-01T13:00:00+00:00",
+      "source": "RDI · fonti incrociate: The Verge, Tom’s Guide",
+      "url": "https://www.theverge.com/tech/1063871/ces-2027-what-to-expect",
+      "byline": "Sintesi redazionale RDI · confronto tra più fonti",
+      "content_language": "it",
+      "language": "it",
+      "source_urls": [
+        "https://www.theverge.com/tech/1063871/ces-2027-what-to-expect",
+        "https://www.tomsguide.com/tech-events/ces-2027-7-biggest-tech-trends-to-watch-including-samsungs-humanoid-robot-agentic-ai-tvs-camera-earbuds-and-the-electric-bmw-m3"
+      ],
+      "extended_summary": true
     },
     {
       "id": "rdi-it-d9d214556f6135f385b8",
