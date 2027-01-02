@@ -7,6 +7,7 @@ Sources are isolated, fetched concurrently and may fail without blocking RDI.
 from concurrent.futures import ThreadPoolExecutor, as_completed
 import datetime as dt
 import email.utils
+import re
 import html
 import urllib.parse
 import urllib.request
