@@ -413,6 +413,7 @@ for item in sorted(italian_technology + previous_live_tech, key=lambda x: x["pub
     live_urls.add(url)
     live_titles.add(title)
     live_tech_items.append(public_by_url.get(item["url"], item))
+enrich_items(live_tech_items)
 output.write_text(json.dumps({
     "updated_at": now.isoformat(), "items": items, "live_tech_items": live_tech_items
 }, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
