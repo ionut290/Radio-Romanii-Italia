@@ -99,8 +99,9 @@ def priority(pair):
     x = pair[1]
     stamp = dt.datetime.fromisoformat(str(x["published"]).replace("Z", "+00:00"))
     is_today = stamp.astimezone(ZoneInfo("Europe/Rome")).date() == today_rome
+    is_tech = x.get("category") in {"Tehnologie", "Tecnologia", "Inteligență artificială", "Intelligenza artificiale"}
     is_diaspora = x.get("category") == "Diaspora"
-    return (0 if is_today else 1, 0 if is_diaspora else 1, -stamp.timestamp())
+    return (0 if is_today else 1, 0 if is_tech else 1, 0 if is_diaspora else 1, -stamp.timestamp())
 ordered_items = sorted(items.items(), key=priority)
 for key, x in ordered_items:
     source = source_lang(x)
