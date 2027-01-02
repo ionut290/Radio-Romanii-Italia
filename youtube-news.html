@@ -31,15 +31,45 @@ html,body,body *,body *::before,body *::after{cursor:none!important}
  0%,100%{background:#80242b;box-shadow:0 0 0 rgba(229,52,57,0)}
  50%{background:#f13b40;box-shadow:0 0 18px rgba(229,52,57,.65)}
 }
-</style><link rel="stylesheet" href="./youtube-camera-breaks.css?v=20261029-city-1"><link rel="stylesheet" href="./youtube-landscapes.css?v=20261107-shuffle-1"><link rel="stylesheet" href="./youtube-weather.css?v=20261030-weather-2"><link rel="stylesheet" href="./youtube-dj-promo.css?v=20261030-dj-1"><link rel="stylesheet" href="./youtube-philosophy.css?v=20261030-2"><link rel="stylesheet" href="./youtube-storia.css?v=20261106-storia-tv-1"><link rel="stylesheet" href="./youtube-ai-top3.css?v=20261107-audio-only-2"></head><body><div id="stage"><div id="logo">🇷🇴 🇮🇹 RADIO ROMÂNII DIN ITALIA</div><div id="badge">● TECNOLOGIA LIVE</div><div id="rdiClock" aria-label="Ora Italiei"><span id="rdiClockTime">--:--</span><span id="rdiClockDate">ITALIA</span></div>
+</style><link rel="stylesheet" href="./youtube-camera-breaks.css?v=20261029-city-1"><link rel="stylesheet" href="./youtube-landscapes.css?v=20261107-shuffle-1"><link rel="stylesheet" href="./youtube-weather.css?v=20261030-weather-2"><link rel="stylesheet" href="./youtube-dj-promo.css?v=20261030-dj-1"><link rel="stylesheet" href="./youtube-philosophy.css?v=20261030-2"><link rel="stylesheet" href="./youtube-storia.css?v=20261106-storia-tv-1"><link rel="stylesheet" href="./youtube-ai-top3.css?v=20261107-audio-only-2"><style id="rdi-tech-skin">
+#stage{
+ background:
+  radial-gradient(ellipse at 82% 12%,rgba(0,216,255,.20),transparent 34%),
+  radial-gradient(ellipse at 8% 82%,rgba(118,84,255,.16),transparent 38%),
+  linear-gradient(135deg,#050b17 0%,#08172a 52%,#071321 100%);
+}
+#stage::before{
+ content:"";position:absolute;inset:0;pointer-events:none;z-index:0;opacity:.14;
+ background-image:linear-gradient(rgba(99,191,224,.22) 1px,transparent 1px),linear-gradient(90deg,rgba(99,191,224,.22) 1px,transparent 1px);
+ background-size:44px 44px;mask-image:linear-gradient(to bottom,black,transparent 90%);
+}
+#logo{letter-spacing:1.15px;text-shadow:0 2px 18px rgba(27,218,255,.25)}
+#badge{background:#1ee0ff!important;color:#04131f!important;border:1px solid #a6f5ff;box-shadow:0 0 22px rgba(30,224,255,.28)!important;animation:none!important}
+#panel{z-index:1;background:#081727;border:1px solid rgba(54,213,243,.46);box-shadow:0 18px 62px rgba(0,0,0,.62),0 0 28px rgba(19,174,208,.10)}
+#photoBox{background:radial-gradient(ellipse at center,#153a54,#07111f 75%)}
+#photo{object-fit:cover;background:linear-gradient(140deg,#123650,#07111f)}
+#fallback{background:radial-gradient(ellipse at center,#153a54,#07111f 75%)}
+#copy{color:#f2f8ff;background:linear-gradient(145deg,#0b2035,#071321);border-left:1px solid rgba(71,193,222,.22)}
+#category{color:#73eaff;background:rgba(30,224,255,.10);border:1px solid rgba(71,221,255,.34);padding:8px 15px;letter-spacing:1.2px;text-transform:uppercase}
+#headline{color:#f3f8ff;text-shadow:0 2px 16px rgba(17,189,230,.10)}
+#summary{color:#b8cce0}
+#source{color:#82a8c1}
+#ticker{z-index:3;background:rgba(5,16,30,.97);color:#eafaff;border-top:1px solid rgba(68,214,244,.45)}
+#tickerLabel{background:#1ee0ff;color:#061522;letter-spacing:1px}
+#tickerText{color:#dffaff}
+#progress{z-index:10;background:#26e2ff;box-shadow:0 0 12px rgba(38,226,255,.62)}
+#rdiClock{background:rgba(7,25,42,.96);border-color:#28bddb;box-shadow:0 0 16px rgba(30,224,255,.11)}
+#rdiClockDate{color:#a7d6e8}
+#appQr{box-shadow:0 0 16px rgba(30,224,255,.22)}
+</style></head><body><div id="stage"><div id="logo">🇷🇴 🇮🇹 RADIO ROMÂNII DIN ITALIA</div><div id="badge">● TECNOLOGIA LIVE</div><div id="rdiClock" aria-label="Ora Italiei"><span id="rdiClockTime">--:--</span><span id="rdiClockDate">ITALIA</span></div>
 <div id="appQr"><img src="https://api.qrserver.com/v1/create-qr-code/?size=220x220&amp;margin=6&amp;data=https%3A%2F%2Fradioromanii.duckdns.org%2F" alt="Codice QR app RDI" onerror="this.style.display='none'"><span>APP RDI</span></div>
-<div id="panel"><div id="photoBox"><img id="photo" alt=""><div id="fallback">📰</div></div><div id="copy"><div id="category">NOTIZIE</div><h1 id="headline">Caricamento notizie...</h1><p id="summary">IA, smartphone, app, computer e nuovi dispositivi.</p><div id="source">Radio Românii din Italia</div></div></div>
-<div id="rdiExtras" hidden><span id="rdiExtraLabel"></span><span id="rdiExtraValue"></span></div><div id="progress"></div><div id="ticker"><div id="tickerLabel">TECNOLOGIA · IA · DISPOSITIVI</div><div id="tickerText">RADIO ROMÂNII DIN ITALIA • A casa, ovunque tu sia! • Notizie, musica e comunità</div></div></div>
+<div id="panel"><div id="photoBox"><img id="photo" alt=""><div id="fallback">📰</div></div><div id="copy"><div id="category">TECH</div><h1 id="headline">Caricamento notizie tech in italiano...</h1><p id="summary">IA, smartphone, app, computer e nuovi dispositivi.</p><div id="source">Radio Românii din Italia</div></div></div>
+<div id="rdiExtras" hidden><span id="rdiExtraLabel"></span><span id="rdiExtraValue"></span></div><div id="progress"></div><div id="ticker"><div id="tickerLabel">TECNOLOGIA · IA · DISPOSITIVI</div><div id="tickerText">TECNOLOGIA · IA · SMARTPHONE · APP · COMPUTER · DISPOSITIVI</div></div></div>
 <script>
 const $=id=>document.getElementById(id);
 // The Chromium page on the server stays open for days. A small public build
 // marker makes it reload itself after a new YouTube layout is deployed.
-const RDI_YOUTUBE_BUILD='20270102-tech-only-1';
+const RDI_YOUTUBE_BUILD='20270102-tech-italian-neon-2';
 async function refreshWhenDeployed(){
  try{
   const response=await fetch('./data/youtube-build.json?ts='+Date.now(),{cache:'no-store'});
@@ -127,22 +157,14 @@ function italianStory(story,translationItems){
  if(!story||typeof story.title!=='string')return null;
  const translated=(translationItems[story.id]||translationItems[story.url])?.it;
  if(translated&&typeof translated.title==='string'&&translated.title.trim()&&
-    typeof translated.summary==='string'&&translated.summary.trim()){
-  return {...story,title:translated.title,summary:translated.summary};
+    typeof translated.summary==='string'){
+  return {...story,title:translated.title,summary:translated.summary,language:'it',content_language:'it'};
  }
- // Already Italian, including trusted Italian news providers.
- const knownItalianSource=/^(?:ANSA|la Repubblica|Eunews|Diario FVG|Borsa Italiana|PMI\.it)(?:\b|$)/i;
- if(knownItalianSource.test(String(story.source||'')))return story;
- if((story.language==='it'||story.content_language==='it')&&story.title)return story;
- // Romanian-only fallback: do not accidentally broadcast untranslated English.
- const source=String(story.source||'').toLowerCase();
- const url=String(story.url||'').toLowerCase();
- const romanianSources=/digi24|agerpres|mediafax|antena 3|adevărul|adevarul|știridiaspora|stiridiaspora|libertatea|informat\.ro|kanal d romania|gazeta românească|gazeta romaneasca|rotalianul|aktual24|stirileprotv|hotnews|g4media|ziare\.com/i;
- const romanianDomain=/https?:\/\/[^/]*\.(?:ro|md)(?:[/:?#]|$)/i;
- const isRomanian=story.content_language==='ro'||story.language==='ro'||romanianSources.test(source)||romanianDomain.test(url);
- if(isRomanian&&story.title)return {...story,rdiFallbackLanguage:'ro'};
- // Keep an untranslatable story in its original language instead of dropping it.
- return {...story,rdiFallbackLanguage:story.content_language||story.language||'original'};
+ const knownItalianSource=/^(?:ANSA|la Repubblica|Eunews|Diario FVG|Borsa Italiana|PMI\\.it)(?:\\b|$)/i;
+ if(knownItalianSource.test(String(story.source||'')))return {...story,language:'it'};
+ if(String(story.language||story.content_language||'').trim().toLowerCase()==='it')return {...story,language:'it'};
+ // Keep the live strictly Italian: untranslated Romanian or English stories are skipped.
+ return null;
 }
 function valid(x){return x&&typeof x.title==='string'&&x.title.trim().length>8}
 function inNewsWindow(item,now){
@@ -213,7 +235,7 @@ async function load(){
    stories=updated;
    index=current?stories.findIndex(x=>storyKey(x)===current):-1;
    if(!started){started=true;index=nextUnseenIndex(stories,index);show();}
-  }else{stories=[];index=0;started=false;clearTimeout(nextTimer);nextTimer=null;$('headline').textContent='Aggiornamenti tech momentaneamente non disponibili';$('summary').textContent='Torneremo presto con novità su IA, tecnologia e dispositivi.';$('category').textContent='NOTIZIE';$('source').textContent='Radio Românii din Italia';$('tickerText').textContent='Aggiornamento delle notizie tech in corso';if(tickerAnimation){tickerAnimation.cancel();tickerAnimation=null;}$('photo').removeAttribute('src');$('photo').style.display='none';$('fallback').style.display='flex';}
+  }else{stories=[];index=0;started=false;clearTimeout(nextTimer);nextTimer=null;$('headline').textContent='Aggiornamenti tech momentaneamente non disponibili';$('summary').textContent='Torneremo presto con novità su IA, tecnologia e dispositivi.';$('category').textContent='TECH';$('source').textContent='Radio Românii din Italia';$('tickerText').textContent='Aggiornamento delle notizie tech in corso';if(tickerAnimation){tickerAnimation.cancel();tickerAnimation=null;}$('photo').removeAttribute('src');$('photo').style.display='none';$('fallback').style.display='flex';}
  }catch(e){console.warn('News update failed',e)}
  finally{
   loadInProgress=false;
