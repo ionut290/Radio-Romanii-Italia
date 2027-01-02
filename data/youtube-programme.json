@@ -158,24 +158,6 @@
       "image": "phone",
       "editions": [
         {
-          "title": "LibreOffice Calc · filtra una tabella",
-          "text": "Crea una tabella con le colonne Spesa, Categoria e Importo. Attiva il filtro automatico dal menu Dati e scegli una categoria dalla freccia dell’intestazione. Quando togli il filtro, le righe nascoste tornano visibili.",
-          "source": "LibreOffice",
-          "source_url": "https://help.libreoffice.org/latest/it/text/scalc/guide/filters.html",
-          "image": "analytics"
-        },
-        {
-          "title": "AI Act · quando va indicato un deepfake",
-          "text": "Un video realistico fa sembrare che un assessore abbia rilasciato un’intervista mai avvenuta. L’articolo 50 dell’AI Act prevede obblighi di trasparenza per chi usa l’IA in ambito professionale per creare deepfake, con regole particolari per opere come la satira.",
-          "source": "Commissione europea · AI Act, art. 50",
-          "source_url": "https://digital-strategy.ec.europa.eu/it/faqs/transparency-obligations-under-article-50-ai-act",
-          "source_urls": [
-            "https://digital-strategy.ec.europa.eu/it/faqs/transparency-obligations-under-article-50-ai-act",
-            "https://eur-lex.europa.eu/eli/reg/2024/1689/oj/ita"
-          ],
-          "image": "ai"
-        },
-        {
           "title": "GIMP · prepara una foto quadrata",
           "text": "Apri una foto di prova, scegli Ritaglia e imposta il rapporto fisso a 1:1. Trascina un riquadro attorno al soggetto e conferma con Invio. Esporta la foto con un nome diverso per conservare l’originale.",
           "source": "GIMP",
@@ -220,6 +202,24 @@
           "source": "Creative Commons · CC BY 4.0",
           "source_url": "https://creativecommons.org/licenses/by/4.0/deed.it",
           "image": "camera"
+        },
+        {
+          "title": "LibreOffice Calc · filtra una tabella",
+          "text": "Crea una tabella con le colonne Spesa, Categoria e Importo. Attiva il filtro automatico dal menu Dati e scegli una categoria dalla freccia dell’intestazione. Quando togli il filtro, le righe nascoste tornano visibili.",
+          "source": "LibreOffice",
+          "source_url": "https://help.libreoffice.org/latest/it/text/scalc/guide/filters.html",
+          "image": "analytics"
+        },
+        {
+          "title": "AI Act · quando va indicato un deepfake",
+          "text": "Un video realistico fa sembrare che un assessore abbia rilasciato un’intervista mai avvenuta. L’articolo 50 dell’AI Act prevede obblighi di trasparenza per chi usa l’IA in ambito professionale per creare deepfake, con regole particolari per opere come la satira.",
+          "source": "Commissione europea · AI Act, art. 50",
+          "source_url": "https://digital-strategy.ec.europa.eu/it/faqs/transparency-obligations-under-article-50-ai-act",
+          "source_urls": [
+            "https://digital-strategy.ec.europa.eu/it/faqs/transparency-obligations-under-article-50-ai-act",
+            "https://eur-lex.europa.eu/eli/reg/2024/1689/oj/ita"
+          ],
+          "image": "ai"
         }
       ]
     },
