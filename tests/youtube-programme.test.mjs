@@ -64,3 +64,15 @@ test('the gadget hands control to the next story exactly once', async () => {
   assert.equal(advanced, 1);
   assert.equal(resumed, 0);
 });
+
+test('discoveries rotate, keep the regular card between them and preserve scheduled shows', () => {
+  const first = chooseProgramme(winter('10:00'), catalog, {});
+  assert.equal(first.slides[0].kind, 'discovery');
+  assert.match(first.slides[0].title, /webcam/);
+  const regular = chooseProgramme(winter('10:08'), catalog, first.state);
+  assert.notEqual(regular.slides[0].kind, 'discovery');
+  const second = chooseProgramme(winter('10:16'), catalog, regular.state);
+  assert.notEqual(second.slides[0].title, first.slides[0].title);
+  assert.equal(second.state.discoveryCursor, 2);
+  assert.equal(chooseProgramme(winter('12:30'), catalog, second.state).label, 'Un trucco al volo');
+});

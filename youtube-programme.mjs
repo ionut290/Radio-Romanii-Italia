@@ -6,6 +6,8 @@ const clock = new Intl.DateTimeFormat('en-GB', {
 });
 const storageKey = 'rdi-programme-v1';
 const interval = 8 * 60 * 1000;
+const discoveryInterval = 16 * 60 * 1000;
+const revealDelay = 12000;
 const firstEdition = Date.UTC(2027, 0, 2) / 86400000;
 const busyFlags = [
   'rdiSpotActive', 'rdiGeoActive', 'rdiTgActive', 'rdiWeatherActive',
@@ -24,6 +26,8 @@ export function chooseProgramme(now, catalog, saved, stories = [], sources = {})
     aired: saved.day === day && Array.isArray(saved.aired) ? saved.aired : [],
     lastAt: Number(saved.lastAt) || 0,
     cursor: saved.day === day && Number.isInteger(saved.cursor) ? saved.cursor : 0,
+    lastDiscoveryAt: Number(saved.lastDiscoveryAt) || 0,
+    discoveryCursor: saved.day === day && Number.isInteger(saved.discoveryCursor) && saved.discoveryCursor >= 0 ? saved.discoveryCursor : 0,
   };
 
   const slot = catalog.slots.find(entry => {
@@ -53,6 +57,15 @@ export function chooseProgramme(now, catalog, saved, stories = [], sources = {})
   }
 
   if (now.getTime() - state.lastAt < interval) return null;
+  const discoveries = (catalog.discoveries || []).filter(item =>
+    Array.isArray(item?.choices) && item.choices[item.correct] && item.explanation && item.source);
+  if (discoveries.length && now.getTime() - state.lastDiscoveryAt >= discoveryInterval) {
+    const item = discoveries[state.discoveryCursor % discoveries.length];
+    return {
+      label: item.label, slides: [{...item, kind: 'discovery'}],
+      state: {...state, lastAt: now.getTime(), lastDiscoveryAt: now.getTime(), discoveryCursor: state.discoveryCursor + 1},
+    };
+  }
   for (let offset = 0; offset < catalog.breaks.length; offset++) {
     const cursor = state.cursor + offset;
     const entry = catalog.breaks[(ordinal + cursor) % catalog.breaks.length];
@@ -82,6 +95,7 @@ function setupProgramme() {
   let card;
   let timer;
   let activeImageTimer;
+  let answerTimer;
   let state = {};
   const sources = {};
   const attemptedAt = {};
@@ -91,6 +105,8 @@ function setupProgramme() {
   pending.src = './images/rdi-programme/day.webp';
   const evening = new Image();
   evening.src = './images/rdi-programme/evening.webp';
+  const discovery = new Image();
+  discovery.src = './images/rdi-programme/discoveries.webp';
 
   async function refresh() {
     try {
@@ -142,6 +158,7 @@ function setupProgramme() {
   function stop() {
     clearTimeout(timer);
     clearTimeout(activeImageTimer);
+    clearTimeout(answerTimer);
     card?.remove();
     card = null;
     window.rdiProgrammeActive = false;
@@ -174,8 +191,11 @@ function setupProgramme() {
       }, 4500);
     }
     card.querySelector('.rdiProgrammeTitle').textContent = slide.title;
-    card.querySelector('.rdiProgrammeText').textContent = slide.text;
-    card.querySelector('.rdiProgrammeSource').textContent = slide.source ? 'Fonte · ' + slide.source : '';
+    card.querySelector('.rdiProgrammeText').textContent = slide.text || '';
+    card.querySelector('.rdiProgrammeSource').textContent = slide.kind !== 'discovery' && slide.source ? 'Fonte · ' + slide.source : '';
+    const quiz = card.querySelector('.rdiDiscovery');
+    quiz.hidden = slide.kind !== 'discovery';
+    if (!quiz.hidden) showDiscovery(quiz, slide);
     const metrics = card.querySelector('.rdiProgrammeMetric');
     metrics.hidden = !slide.value;
     if (slide.value) {
@@ -198,6 +218,29 @@ function setupProgramme() {
       ? (number + 1) + ' / ' + programme.slides.length : '';
   }
 
+  function showDiscovery(quiz, slide) {
+    const choices = quiz.querySelector('.rdiDiscoveryChoices');
+    const result = quiz.querySelector('.rdiDiscoveryResult');
+    choices.hidden = false;
+    result.hidden = true;
+    choices.replaceChildren(...slide.choices.map((choice, index) => {
+      const option = document.createElement('li');
+      const badge = document.createElement('span');
+      badge.textContent = 'ABC'[index];
+      option.append(badge, document.createTextNode(choice));
+      return option;
+    }));
+    answerTimer = setTimeout(() => {
+      if (!card || !quiz.isConnected) return;
+      choices.hidden = true;
+      result.hidden = false;
+      card.querySelector('.rdiProgrammeText').textContent = '';
+      result.querySelector('strong').textContent = slide.choices[slide.correct];
+      result.querySelector('p').textContent = slide.explanation;
+      card.querySelector('.rdiProgrammeSource').textContent = 'Fonte · ' + slide.source;
+    }, revealDelay);
+  }
+
   window.rdiProgrammeBreak = {
     stop,
     decorateFallback(node, story) {
@@ -216,7 +259,7 @@ function setupProgramme() {
       card = document.createElement('section');
       card.className = 'rdiProgrammeCard';
       card.setAttribute('aria-label', programme.label);
-      card.innerHTML = '<div class="rdiProgrammeMedia"><div class="rdiProgrammeVisual"></div><small class="rdiProgrammeCredit"></small></div><div class="rdiProgrammeCopy"><header><span class="rdiProgrammeLabel"></span><span class="rdiProgrammeTime"></span></header><h2 class="rdiProgrammeTitle"></h2><p class="rdiProgrammeText"></p><div class="rdiProgrammeMetric" hidden><strong class="rdiProgrammeValue"></strong><small class="rdiProgrammePeriod"></small><div class="rdiProgrammeBars"></div></div><small class="rdiProgrammeSource"></small><span class="rdiProgrammeCounter"></span></div>';
+      card.innerHTML = '<div class="rdiProgrammeMedia"><div class="rdiProgrammeVisual"></div><small class="rdiProgrammeCredit"></small></div><div class="rdiProgrammeCopy"><header><span class="rdiProgrammeLabel"></span><span class="rdiProgrammeTime"></span></header><h2 class="rdiProgrammeTitle"></h2><p class="rdiProgrammeText"></p><div class="rdiDiscovery" hidden><ol class="rdiDiscoveryChoices"></ol><div class="rdiDiscoveryResult" hidden><small>La risposta</small><strong></strong><p></p></div></div><div class="rdiProgrammeMetric" hidden><strong class="rdiProgrammeValue"></strong><small class="rdiProgrammePeriod"></small><div class="rdiProgrammeBars"></div></div><small class="rdiProgrammeSource"></small><span class="rdiProgrammeCounter"></span></div>';
       card.querySelector('.rdiProgrammeLabel').textContent = programme.label;
       card.querySelector('.rdiProgrammeTime').textContent = programme.time || '';
       stage.append(card);

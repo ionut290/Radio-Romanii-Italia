@@ -211,5 +211,109 @@
       "title": "Backup e sincronizzazione",
       "text": "La sincronizzazione allinea i dispositivi; un backup è una copia pensata per recuperare dati. Controlla cosa succede a una foto quando la elimini dal telefono."
     }
+  ],
+  "discoveries": [
+    {
+      "label": "Quiz RDI",
+      "title": "Che cosa riprendeva una delle primissime webcam?",
+      "image": "coffee",
+      "choices": [
+        "Una porta del laboratorio",
+        "Una caffettiera",
+        "Un telescopio"
+      ],
+      "correct": 1,
+      "explanation": "A Cambridge i ricercatori puntarono una telecamera sulla caffettiera per vedere se c’era ancora caffè. L’immagine arrivò sul Web nel novembre 1993.",
+      "source": "Università di Cambridge",
+      "source_url": "https://www.cl.cam.ac.uk/coffee/qsf/timeline.html",
+      "text": "Prova a rispondere nei commenti. Tra poco scopri il perché."
+    },
+    {
+      "label": "Quiz RDI",
+      "title": "In quale settore prese piede per primo il QR Code?",
+      "image": "qr",
+      "choices": [
+        "Industria automobilistica",
+        "Biglietterie dei cinema",
+        "Servizi di consegna a domicilio"
+      ],
+      "correct": 0,
+      "explanation": "DENSO WAVE presentò il QR Code nel 1994. Le aziende automobilistiche lo usarono per gestire attività come produzione e spedizioni.",
+      "source": "DENSO WAVE",
+      "source_url": "https://www.qrcode.com/en/history/",
+      "text": "Prova a rispondere nei commenti. Tra poco scopri il perché."
+    },
+    {
+      "label": "Vero o falso?",
+      "title": "Il primo sito web spiegava che cos’era il Web.",
+      "image": "first-web",
+      "choices": [
+        "Vero",
+        "Falso"
+      ],
+      "correct": 0,
+      "explanation": "Il primo sito descriveva il progetto World Wide Web e come usarlo. Fu ospitato sul computer NeXT di Tim Berners-Lee al CERN.",
+      "source": "CERN",
+      "source_url": "https://home.cern/science/computing/the-birth-of-the-web",
+      "text": "Prova a rispondere nei commenti. Tra poco scopri il perché."
+    },
+    {
+      "label": "Vero o falso?",
+      "title": "Venere gira intorno al Sole più in fretta di quanto ruoti su se stessa.",
+      "image": "venus",
+      "choices": [
+        "Vero",
+        "Falso"
+      ],
+      "correct": 0,
+      "explanation": "Venere completa un’orbita in circa 225 giorni terrestri. Per una rotazione su se stessa ne impiega circa 243.",
+      "source": "NASA Science",
+      "source_url": "https://science.nasa.gov/venus/venus-facts/",
+      "text": "Prova a rispondere nei commenti. Tra poco scopri il perché."
+    },
+    {
+      "label": "Quiz RDI",
+      "title": "Quale insetto finì nel registro di un computer nel 1947?",
+      "image": "first-web",
+      "choices": [
+        "Un’ape",
+        "Una coccinella",
+        "Una falena"
+      ],
+      "correct": 2,
+      "explanation": "Una falena fu trovata in un componente del computer Harvard Mark II. Gli addetti la fissarono al registro con del nastro. La parola «bug» era già in uso per indicare un guasto.",
+      "source": "Smithsonian Institution",
+      "source_url": "https://www.si.edu/object/log-book-computer-bug%3Anmah_334663",
+      "text": "Prova a rispondere nei commenti. Tra poco scopri il perché."
+    },
+    {
+      "label": "Vero o falso?",
+      "title": "Due cavi USB‑C hanno sempre la stessa velocità.",
+      "image": "gear",
+      "choices": [
+        "Vero",
+        "Falso"
+      ],
+      "correct": 1,
+      "explanation": "USB‑C descrive il tipo di connettore. La velocità dipende dalle specifiche supportate dal cavo e dalle porte a cui è collegato.",
+      "source": "USB Implementers Forum",
+      "source_url": "https://usb.org/sites/default/files/usb_type-c_language_product_and_packaging_guidelines_20230320.pdf",
+      "text": "Prova a rispondere nei commenti. Tra poco scopri il perché."
+    },
+    {
+      "label": "Quiz RDI",
+      "title": "Quale formato ingrandisce un logo vettoriale senza sgranarlo?",
+      "image": "analytics",
+      "choices": [
+        "JPEG",
+        "SVG",
+        "PNG"
+      ],
+      "correct": 1,
+      "explanation": "Un disegno SVG descrive forme e linee. Il browser le ridisegna alla dimensione richiesta, perciò il logo resta nitido anche su uno schermo grande.",
+      "source": "MDN Web Docs",
+      "source_url": "https://developer.mozilla.org/en-US/docs/Web/SVG",
+      "text": "Prova a rispondere nei commenti. Tra poco scopri il perché."
+    }
   ]
 }
