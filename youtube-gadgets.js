@@ -1,7 +1,7 @@
 (()=>{'use strict';
 const TAG='rditechitalia-21';
 const STORAGE='rdi-gadgets-rotation-v1';
-const DISCLOSURE='In qualità di Affiliato Amazon, RDI riceve un guadagno dagli acquisti idonei.';
+const DISCLOSURE='In qualità di Affiliato Amazon io ricevo un guadagno dagli acquisti idonei.';
 let products=[],active=false;
 const stage=document.getElementById('stage');
 function amazonUrl(product){
