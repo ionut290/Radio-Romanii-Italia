@@ -1,5 +1,10 @@
 name: RDI - Notizie automatiche in italiano
 on:
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/publish_italian_news.py'
+      - '.github/workflows/italian-news.yml'
   schedule:
     - cron: '33 * * * *'
   workflow_dispatch:

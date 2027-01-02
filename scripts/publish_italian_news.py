@@ -19,6 +19,7 @@ items = archive.get("items", [])
 if not isinstance(items, list):
     raise SystemExit("editorial.json: items non validi")
 queries = [
+    ("Tehnologie", "tecnologia intelligenza artificiale smartphone dispositivi app computer sicurezza informatica when:2d"),
     ("Diaspora", "romeni in Italia comunità lavoro scuola consolato when:2d"),
     ("Italia", "Italia notizie lavoro economia sanità società when:1d"),
     ("Diaspora", "Romania Italia cittadini romeni pensioni documenti when:3d"),
@@ -28,6 +29,7 @@ existing_titles = {re.sub(r"\W+", " ", str(i.get("title", "")).casefold()).strip
 new = []
 failures = []
 for category, query in queries:
+    accepted_for_query = 0
     params = urllib.parse.urlencode({"q": query, "hl": "it", "gl": "IT", "ceid": "IT:it"})
     url = "https://news.google.com/rss/search?" + params
     try:
@@ -51,9 +53,15 @@ for category, query in queries:
                 continue
             raw = entry.findtext("description") or ""
             summary = " ".join(html.unescape(re.sub(r"<[^>]+>", " ", raw)).split())
+            if summary.casefold().startswith(title.casefold()):
+                summary = summary[len(title):].lstrip(" –-:|")
+            if source and summary.endswith(" - " + source):
+                summary = summary[:-(len(source) + 3)].strip()
             if len(summary) < 60:
                 continue
-            # Feed snippet may include the title. Avoid fake elaboration.
+            # Keep tech cards concise and tied to the RSS description.
+            if category == "Tehnologie":
+                summary = " ".join(summary.split()[:22])
             item = {
                 "id": "rdi-it-" + hashlib.sha256(link.encode()).hexdigest()[:20],
                 "editorial": True,
@@ -71,9 +79,10 @@ for category, query in queries:
                 "extended_summary": False,
             }
             new.append(item)
+            accepted_for_query += 1
             existing_urls.add(link.rstrip("/"))
             existing_titles.add(title_key)
-            if len(new) >= 3:
+            if accepted_for_query >= 1:
                 break
     except Exception as exc:
         failures.append(f"{category}: {exc}")
