@@ -43,13 +43,14 @@ class TopicNewsTests(unittest.TestCase):
     def test_technology_has_verified_publisher_fallback(self):
         def empty_query(category, query, lang, now, headers):
             return []
-        def tech_publisher(spec, now, headers):
+        def tech_publisher(spec, now, headers, *, tech_language="en"):
             category, publisher, _rss, _host = spec
             articles = [
                 {"category": category, "title": f"{publisher} gadget {i}",
                  "url": f"https://example.com/{publisher.replace(' ', '-')}/{i}",
                  "source": publisher, "published": self.NOW.isoformat(),
-                 "summary": "", "image": ""}
+                 "summary": "Un riassunto italiano che aggiunge dettagli alla notizia." if tech_language == "it" else "",
+                 "language": tech_language, "image": ""}
                 for i in range(8)
             ]
             return publisher, articles, None
@@ -58,6 +59,8 @@ class TopicNewsTests(unittest.TestCase):
             articles = collect_topic_news(self.NOW, set(), {})
         technology = [item for item in articles if item["category"] == "Tehnologie"]
         self.assertEqual(len(technology), topic_limit("Tehnologie"))
+        self.assertEqual(sum(item["language"] == "it" for item in technology[:18]), 18)
+        self.assertTrue(any(item["language"] == "en" for item in technology))
         self.assertEqual(len({item["url"] for item in technology}), topic_limit("Tehnologie"))
 
     def test_rss_requires_source_https_and_fresh_date(self):

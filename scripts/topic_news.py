@@ -34,7 +34,7 @@ TOPIC_SEARCHES = (
     ("Economie și consumatori", "consumatori prezzi risparmio economia famiglie when:2d", "consumatori prețuri economii familie when:2d"),
 )
 MAX_PER_TOPIC = 4
-TOPIC_LIMITS = {"Tehnologie": 15, "Inteligență artificială": 15, "Știință": 15, "Robotică": 10, "Spațiu și astronomie": 10, "Securitate cibernetică": 10}
+TOPIC_LIMITS = {"Tehnologie": 24, "Inteligență artificială": 15, "Știință": 15, "Robotică": 10, "Spațiu și astronomie": 10, "Securitate cibernetică": 10}
 
 def topic_limit(category):
     return TOPIC_LIMITS.get(category, MAX_PER_TOPIC)
@@ -46,6 +46,12 @@ TECHNOLOGY_FEEDS = (
     ("Tehnologie", "TechCrunch Hardware", "https://techcrunch.com/category/hardware/feed/", "techcrunch.com"),
     ("Tehnologie", "The Verge", "https://www.theverge.com/rss/index.xml", "theverge.com"),
     ("Tehnologie", "Ars Technica Gadgets", "https://feeds.arstechnica.com/arstechnica/gadgets", "arstechnica.com"),
+)
+ITALIAN_TECHNOLOGY_FEEDS = (
+    ("Tehnologie", "HDblog", "https://www.hdblog.it/feed/", "hdblog.it"),
+    ("Tehnologie", "Hardware Upgrade", "https://feeds.hwupgrade.it/rss_news.xml", "hwupgrade.it"),
+    ("Tehnologie", "IlSoftware.it", "https://www.ilsoftware.it/feed/", "ilsoftware.it"),
+    ("Tehnologie", "DDay.it", "https://www.dday.it/rss", "dday.it"),
 )
 
 
@@ -153,8 +159,12 @@ def collect_topic_news(now, seen_urls, headers):
             # the broad Google News technology query produces zero entries.
             from expanded_news import _fetch_one
             fallbacks = []
-            with ThreadPoolExecutor(max_workers=3, thread_name_prefix="rdi-tech") as pool:
+            with ThreadPoolExecutor(max_workers=7, thread_name_prefix="rdi-tech") as pool:
                 futures = [pool.submit(_fetch_one, spec, now, headers) for spec in TECHNOLOGY_FEEDS]
+                futures.extend(
+                    pool.submit(_fetch_one, spec, now, headers, tech_language="it")
+                    for spec in ITALIAN_TECHNOLOGY_FEEDS
+                )
                 for future in as_completed(futures):
                     try:
                         _publisher, articles, error = future.result()
@@ -164,7 +174,7 @@ def collect_topic_news(now, seen_urls, headers):
                             fallbacks.extend(articles)
                     except Exception as exc:
                         print(f"RDI technology backup unavailable: {exc}")
-            for article in sorted(fallbacks, key=lambda item: item["published"], reverse=True):
+            for article in sorted(fallbacks, key=lambda item: (item["published"], item["url"]), reverse=True):
                 title_key = re.sub(r"[^\w]+", " ", article["title"].casefold()).strip()
                 if article["url"] in seen_urls or title_key in seen_titles:
                     continue
@@ -172,8 +182,6 @@ def collect_topic_news(now, seen_urls, headers):
                 seen_titles.add(title_key)
                 technology_candidates.append(article)
                 accepted += 1
-                if accepted >= limit + 15:
-                    break
         print(f"RDI topic {category}: {accepted} titoli")
     # Prefer records with a real RSS description, while keeping the published
     # topic capped at its configured limit. The on-screen page filters out
@@ -185,5 +193,14 @@ def collect_topic_news(now, seen_urls, headers):
         ),
         reverse=True,
     )
-    output.extend(technology_candidates[:topic_limit("Tehnologie")])
+    # Reserve room for Italian stories with a brief, which the live can show
+    # immediately. Keep space for the existing bilingual news selection.
+    live_italian = [
+        item for item in technology_candidates
+        if item.get("language") == "it" and len(str(item.get("summary") or "").split()) >= 8
+    ][:18]
+    live_urls = {item["url"] for item in live_italian}
+    remaining = [item for item in technology_candidates if item["url"] not in live_urls]
+    remaining.sort(key=lambda item: item.get("language") == "it")
+    output.extend(live_italian + remaining[:topic_limit("Tehnologie") - len(live_italian)])
     return output

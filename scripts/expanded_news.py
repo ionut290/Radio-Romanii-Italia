@@ -88,7 +88,14 @@ def _article_link(entry):
     return ""
 
 
-def _fetch_one(spec, now, headers):
+_TECH_PROMOTION = re.compile(
+    r"\b(?:offert[ae]|scont[oi]|coupon|codice sconto|black friday|cyber monday|"
+    r"prezzo minimo|prezzo stracciato|prezzo record|in promozione|contenuto sponsorizzato)\b",
+    re.IGNORECASE,
+)
+
+
+def _fetch_one(spec, now, headers, *, tech_language="en"):
     category, publisher, feed, publisher_host = spec
     try:
         request = urllib.request.Request(feed, headers=headers)
@@ -112,6 +119,8 @@ def _fetch_one(spec, now, headers):
                 continue
             summary = ""
             if category == "Tehnologie":
+                if tech_language == "it" and _TECH_PROMOTION.search(title):
+                    continue
                 raw_summary = _text(entry, "description") or _text(entry, "summary") or _text(entry, "content")
                 summary_text = " ".join(html.unescape(re.sub(r"<[^>]+>", " ", raw_summary)).split())
                 if summary_text.casefold().startswith(title.casefold()):
@@ -119,6 +128,8 @@ def _fetch_one(spec, now, headers):
                 if summary_text.casefold().endswith((" - " + publisher).casefold()):
                     summary_text = summary_text[:-(len(publisher) + 3)].strip()
                 summary = " ".join(summary_text.split()[:22])
+                if tech_language == "it" and len(summary.split()) < 8:
+                    continue
             item = {
                 "category": category,
                 "title": title[:240],
@@ -130,8 +141,8 @@ def _fetch_one(spec, now, headers):
                 "source_tier": "official" if publisher in OFFICIAL_PUBLISHERS else "news",
             }
             if category == "Tehnologie":
-                item["language"] = "en"
-                item["content_language"] = "en"
+                item["language"] = tech_language
+                item["content_language"] = tech_language
             if publisher in OFFICIAL_PUBLISHERS:
                 item["source_type"] = "comunicato_istituzionale"
             results.append(item)
