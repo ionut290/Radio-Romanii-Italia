@@ -1,6 +1,42 @@
 {
   "items": [
     {
+      "url": "https://www.hdblog.it/portatili/articoli/n681806/linux-7-5-hdr-notebook-intel-ice-lake/",
+      "title": "Linux 7.5 estende il supporto HDR ad alcuni notebook Intel più vecchi",
+      "summary": "Una correzione del driver grafico Intel i915 è entrata nel ramo preparatorio di Linux 7.5. Riguarda alcuni pannelli interni HDR anteriori a Ice Lake che usano una vecchia interfaccia Intel. Il risultato dipenderà anche dal display e dall’ambiente grafico.",
+      "source": "HDblog",
+      "published": "2027-01-02T08:55:00+00:00",
+      "category": "Tehnologie",
+      "language": "it",
+      "content_language": "it",
+      "extended_summary": true,
+      "body": "Nel lavoro preparatorio di Linux 7.5 è entrata una serie di correzioni per i notebook Intel con alcuni dei primi schermi interni compatibili con HDR. È una novità circoscritta: riguarda i pannelli collegati tramite eDP che usano l’interfaccia Intel AUX HDR, precedente alla standardizzazione di alcune funzioni HDR da parte di VESA. Le modifiche fanno parte del driver grafico i915 e sono state elencate fra le correzioni per la prima versione di prova del kernel.\n\nLa distinzione conta per chi usa un portatile di quella generazione. Uno schermo può essere progettato per mostrare contenuti ad ampia gamma dinamica, ma perché la funzione sia utilizzabile il sistema deve trasmettere al pannello le informazioni richieste nel formato previsto. Le modifiche riguardano quella comunicazione fra driver e schermo.\n\nIl supporto nel kernel è solo una parte del percorso: servono anche un pannello adatto e un ambiente grafico con supporto HDR. L’integrazione delle correzioni nel lavoro per Linux 7.5 non equivale ancora alla distribuzione tramite gli aggiornamenti di tutte le distribuzioni. Per chi vuole verificare il proprio notebook, il primo dato da controllare è il modello del pannello.",
+      "source_urls": [
+        "https://www.phoronix.com/news/Linux-7.5-Older-Laptops-HDR",
+        "https://lore.jethome.com/lkml/CAPM%3D9txDowuwFV%2BZNZv%2B%3D7SjMh5hdyQF8BCEhs7a3xZrHhCHRA%40mail.gmail.com/t/",
+        "https://www.linux.org.hk/archive/20270101-12469-linux-7-5-opens-the-door-to-hdr-on-pre-i.html"
+      ],
+      "reviewed_at": "2027-01-02T17:57:40Z"
+    },
+    {
+      "url": "https://www.tomshw.it/hardware/outlook-com-non-scarica-allegati-browser-windows-11",
+      "title": "Outlook.com, come capire perché un allegato non compare nei download",
+      "summary": "Se un allegato di Outlook.com non compare dopo aver premuto Scarica, controlla prima la cronologia dei download del browser. Un file completato, un download bloccato e un allegato che non parte richiedono verifiche diverse.",
+      "source": "Tom's Hardware Italia",
+      "published": "2027-01-01T19:00:00+00:00",
+      "category": "Tehnologie",
+      "language": "it",
+      "content_language": "it",
+      "extended_summary": true,
+      "body": "Quando un allegato di Outlook.com sembra non scaricarsi, il primo controllo utile è capire se il browser ha ricevuto il file. Apri il messaggio, avvia il download dall’allegato e guarda la cronologia del browser. In Chrome su computer si trova nel menu Altro, alla voce Download. Se il file risulta completato, puoi ritrovarlo nella cartella di destinazione. Se compare invece un avviso, leggi la motivazione prima di riprovare.\n\nGuarda anche quale azione hai scelto in Outlook. L’anteprima serve a vedere il documento nel browser, mentre salvare in OneDrive lo conserva nello spazio online. Per avere il file sul computer serve il comando di scaricamento. Microsoft segnala inoltre che alcuni tipi di allegato possono essere bloccati per sicurezza. Se hai dubbi su un file, verifica la richiesta con il mittente attraverso un canale che conosci.\n\nSe il problema si presenta anche con un normale PDF che ti sei inviato come prova, verifica che il browser sia aggiornato. Microsoft indica Edge, Firefox e Chrome fra quelli supportati su Windows 11. Provare lo stesso messaggio in un secondo browser supportato aiuta a capire se il comportamento riguarda soltanto quello che usi di solito.",
+      "source_urls": [
+        "https://support.microsoft.com/it-it/outlook/mail/open-save-and-edit-attachments-received-in-outlook",
+        "https://support.google.com/chrome/answer/95759?hl=it",
+        "https://support.microsoft.com/it-it/outlook/supported-browsers-for-outlook-on-the-web-and-outlook-com"
+      ],
+      "reviewed_at": "2027-01-02T17:57:40Z"
+    },
+    {
       "url": "https://www.macitynet.it/robot-umanoidi-come-aiuto-domestico/",
       "title": "Bosch, sei intervistati su dieci accoglierebbero un robot umanoide in casa",
       "summary": "Nel sondaggio Bosch Tech Compass, il 60% degli intervistati in sette Paesi si dice a proprio agio con un robot umanoide che aiuta in casa. La quota scende al 44% quando si parla di fare compagnia a bambini o anziani.",
