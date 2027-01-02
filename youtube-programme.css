@@ -49,3 +49,86 @@
  .rdiProgrammeCard{inset-inline:18px;grid-template-columns:46% 54%}
  .rdiProgrammeCopy{gap:10px}
 }
+
+/* Broadcast masthead and picture-led newsroom layout. */
+#stage:has(#rdiNextSlot){
+ --rdi-ink:#0c1920;--rdi-lime:#e4ff91;--rdi-moss:#162730;--rdi-line:#78948b55;
+ background:radial-gradient(ellipse at 70% 0%,#203f3c,transparent 58%),#0a161c;
+}
+#stage:has(#rdiNextSlot)::before{opacity:.08}
+#stage:has(#rdiNextSlot) #logo{display:flex;align-items:center;gap:12px;left:36px;top:20px;letter-spacing:0;text-shadow:none}
+#rdiLogoMark{display:grid;place-items:center;min-width:55px;min-height:44px;background:var(--rdi-lime);color:#152520;border-radius:8px;font-size:23px}
+#rdiLogoName{max-width:145px;color:#e4eee6;font-size:12px;line-height:1.2;font-weight:800;letter-spacing:1px}
+#rdiNextSlot{position:absolute;z-index:6;left:22%;top:20px;padding:3px 0 3px 13px;border-left:2px solid #d5f09c80;max-width:22%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#rdiNextSlot small{display:block;color:#a6bcaa;font-size:10px;font-weight:800;letter-spacing:1.5px}
+#rdiNextTitle{display:block;margin-top:3px;color:#f2f4da;font-size:14px;font-weight:800;overflow:hidden;text-overflow:ellipsis}
+#stage:has(#rdiNextSlot) #rdiSongBar{left:46%;top:20px;width:min(17vw,205px);height:44px;border-color:var(--rdi-line);background:#101f23}
+#stage:has(#rdiNextSlot) #rdiSongArt{width:30px;height:30px;flex-basis:30px;border-radius:5px}
+#stage:has(#rdiNextSlot) #rdiClock{right:275px;top:20px;padding:4px 12px;min-width:143px;border-color:var(--rdi-line);background:#102225}
+#stage:has(#rdiNextSlot) #rdiClockTime{font-size:21px;color:#edf7ce;text-shadow:none}
+#stage:has(#rdiNextSlot) #rdiClockDate{font-size:10px;color:#cad7ca}
+#stage:has(#rdiNextSlot) #badge{right:103px;top:24px;padding:8px 13px;border:1px solid #d5fa9696!important;background:#dafa9c!important;color:#152520!important;font-size:14px;box-shadow:none!important}
+#stage:has(#rdiNextSlot) #appQr{right:36px;top:13px}
+#stage:has(#rdiNextSlot) #panel{
+ left:36px;right:36px;grid-template-columns:52% 48%;border-color:var(--rdi-line);border-radius:16px;
+ background:#12242a;box-shadow:0 12px 40px #0006;
+}
+#stage:has(#rdiNextSlot) #copy{background:linear-gradient(145deg,#172e32,#0e2028);border-color:#b1cc9a22;padding:clamp(22px,3vw,44px);justify-content:center;gap:12px}
+#stage:has(#rdiNextSlot) #category{color:#e4ff91;background:#d5fa9c17;border-color:#d5fa9c51;font-size:14px;margin-bottom:0}
+#stage:has(#rdiNextSlot) #headline{font-size:clamp(25px,3vw,47px);color:#f1f5ee;text-shadow:none;text-wrap:balance;line-height:1.05;-webkit-line-clamp:4}
+#stage:has(#rdiNextSlot) #summaryLabel{color:#b4d789}
+#stage:has(#rdiNextSlot) #summary{color:#d5e0dc;font-size:clamp(15px,1.4vw,20px)}
+#stage:has(#rdiNextSlot) #source{color:#a7beb3;border-color:#a7beb33d;margin-top:8px}
+#stage:has(#rdiNextSlot) #ticker{border-color:var(--rdi-line);background:#0b1c22}
+#stage:has(#rdiNextSlot) #tickerLabel{background:var(--rdi-lime);color:#152520}
+#stage:has(#rdiNextSlot) #progress{background:var(--rdi-lime)}
+#stage:has(#rdiNextSlot) .rdiProgrammeCard{
+ left:36px;right:36px;grid-template-columns:52% 48%;border-radius:16px;
+ border-color:#a5c5a95f;background:linear-gradient(140deg,#172e32,#0e2028);
+}
+#stage:has(#rdiNextSlot) .rdiProgrammeMedia{overflow:hidden;background:#13272c}
+#stage:has(#rdiNextSlot) .rdiProgrammeVisual{position:absolute;inset:0;width:100%;height:100%;aspect-ratio:auto;background:#112828;container-type:size}
+#stage:has(#rdiNextSlot) .rdiProgrammeVisual::before{
+ content:"";position:absolute;left:50%;top:50%;
+ width:max(100%,calc(100cqh * 1.7778));aspect-ratio:16/9;
+ transform:translate(-50%,-50%);background:var(--rdi-scene) var(--rdi-position)/200% 200% no-repeat,#142d41;
+}
+#stage:has(#rdiNextSlot) .rdiProgrammeCredit{padding:5px 9px;border-radius:5px;background:#091418e8;color:#eef3ec}
+#stage:has(#rdiNextSlot) .rdiProgrammeCopy{gap:16px}
+#stage:has(#rdiNextSlot) .rdiProgrammeLabel{background:var(--rdi-lime);color:#152520}
+#stage:has(#rdiNextSlot) .rdiProgrammeTime,#stage:has(#rdiNextSlot) .rdiProgrammeCounter{color:#d3e6ba}
+#stage:has(#rdiNextSlot) .rdiProgrammeText{font-size:clamp(16px,1.55vw,24px);color:#e3eae4}
+.rdiProgrammeMetric{display:grid;grid-template-columns:auto 1fr;gap:7px 16px;align-items:end}
+.rdiProgrammeMetric[hidden]{display:none}
+.rdiProgrammeValue{font-size:clamp(30px,5vw,68px);font-weight:900;color:var(--rdi-lime);line-height:1;font-variant-numeric:tabular-nums}
+.rdiProgrammePeriod{color:#c1d0c3;font-size:13px;padding-bottom:4px}
+.rdiProgrammeBars{grid-column:1/-1;display:grid;grid-template-columns:repeat(7,1fr);gap:8px;align-items:end;height:84px}
+.rdiProgrammeBars span{display:grid;grid-template-rows:1fr 16px;gap:3px;height:100%;text-align:center;align-items:end;font-size:10px;color:#b9c9b9;font-variant-numeric:tabular-nums}
+.rdiProgrammeBars i{display:block;height:var(--rdi-bar);min-height:2px;background:#dafa9c;border-radius:3px 3px 0 0}
+.rdiProgrammeSource{color:#a6beae;font-size:13px}
+.rdiProgrammeSource:empty{display:none}
+@media(max-width:1050px){
+ #stage:has(#rdiNextSlot) #rdiSongBar{display:none}
+ #rdiNextSlot{left:28%;max-width:27%}
+}
+@media(max-width:800px){
+ #rdiNextSlot,#rdiLogoName{display:none}
+ #stage:has(#rdiNextSlot) #panel,#stage:has(#rdiNextSlot) .rdiProgrammeCard{inset-inline:18px;grid-template-columns:46% 54%}
+ #stage:has(#rdiNextSlot) #copy,#stage:has(#rdiNextSlot) .rdiProgrammeCopy{padding:15px;gap:8px}
+ #stage:has(#rdiNextSlot) #rdiClock{right:214px;min-width:98px}
+ #stage:has(#rdiNextSlot) #badge{right:76px;font-size:11px}
+ #stage:has(#rdiNextSlot) #appQr{right:18px}
+}
+[data-scene="robotics"],[data-scene="camera"],[data-scene="solar"],[data-scene="analytics"]{
+ --rdi-scene:url("./images/rdi-programme/sources.webp");
+}
+[data-scene="robotics"]{--rdi-position:0% 0%}
+[data-scene="camera"]{--rdi-position:100% 0%}
+[data-scene="solar"]{--rdi-position:0% 100%}
+[data-scene="analytics"]{--rdi-position:100% 100%}
+#stage:has(#rdiNextSlot) .rdiProgrammeCard[data-kind="nasa"] .rdiProgrammeVisual:has(img.loaded)::before{
+ width:100%;height:100%;aspect-ratio:auto;background:var(--rdi-archive-photo) center/cover no-repeat,#101d24;
+ filter:blur(16px) brightness(.46);
+}
+#stage:has(#rdiNextSlot) .rdiProgrammeCard[data-kind="nasa"] .rdiProgrammeVisual img{object-fit:contain}
+.rdiProgrammeBars span{font-size:12px}

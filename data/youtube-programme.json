@@ -125,6 +125,9 @@
   ],
   "breaks": [
     {
+      "provider": "nasa"
+    },
+    {
       "label": "Domanda del live",
       "image": "retro",
       "title": "Quale telefono vi è durato di più?",
@@ -135,6 +138,9 @@
       "image": "retro",
       "title": "Il lettore MP3 in tasca",
       "text": "Prima dello streaming era normale preparare i brani sul computer e trasferirli su un lettore portatile. Quale modello ricordate?"
+    },
+    {
+      "provider": "wiki"
     },
     {
       "label": "In un minuto",

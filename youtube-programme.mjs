@@ -1,3 +1,5 @@
+import {freshLiveSources} from './youtube-live-sources.mjs?v=1';
+
 const clock = new Intl.DateTimeFormat('en-GB', {
   timeZone: 'Europe/Rome', year: 'numeric', month: '2-digit',
   day: '2-digit', hour: '2-digit', minute: '2-digit', hourCycle: 'h23',
@@ -12,7 +14,7 @@ const busyFlags = [
   'rdiListenerMediaActive', 'rdiListenerMessageActive', 'rdiGadgetActive',
 ];
 
-export function chooseProgramme(now, catalog, saved, stories = []) {
+export function chooseProgramme(now, catalog, saved, stories = [], sources = {}) {
   const local = Object.fromEntries(clock.formatToParts(now).map(({type, value}) => [type, value]));
   const day = [local.year, local.month, local.day].join('-');
   const ordinal = Math.max(0, Date.UTC(+local.year, +local.month - 1, +local.day) / 86400000 - firstEdition);
@@ -50,8 +52,10 @@ export function chooseProgramme(now, catalog, saved, stories = []) {
     }
   }
 
-  if (now.getTime() - state.lastAt < interval || !catalog.breaks.length) return null;
-  const item = catalog.breaks[(ordinal + state.cursor) % catalog.breaks.length];
+  if (now.getTime() - state.lastAt < interval) return null;
+  const breaks = catalog.breaks.map(item => item.provider ? sources[item.provider] : item).filter(Boolean);
+  if (!breaks.length) return null;
+  const item = breaks[(ordinal + state.cursor) % breaks.length];
   return {label: item.label, slides: [item],
     state: {...state, cursor: state.cursor + 1, lastAt: now.getTime()}};
 }
@@ -76,6 +80,7 @@ function setupProgramme() {
   let timer;
   let activeImageTimer;
   let state = {};
+  let sources = {};
   try { state = JSON.parse(localStorage.getItem(storageKey) || '{}') || {}; } catch {}
   const pending = new Image();
   pending.src = './images/rdi-programme/day.webp';
@@ -89,13 +94,35 @@ function setupProgramme() {
       });
       if (!response.ok) return;
       const data = await response.json();
-      if (Array.isArray(data.slots) && Array.isArray(data.breaks)) catalog = data;
+      if (Array.isArray(data.slots) && Array.isArray(data.breaks)) {
+        catalog = data;
+        updateNext();
+      }
     } catch (error) {
       console.warn('Palinsesto RDI non disponibile', error.message);
     }
   }
   refresh();
   setInterval(refresh, 15 * 60 * 1000);
+  const refreshSources = async () => {
+    const data = await freshLiveSources();
+    for (const [key, slide] of Object.entries(data)) {
+      if (slide) sources[key] = slide;
+    }
+  };
+  refreshSources();
+  setInterval(refreshSources, 60 * 60 * 1000);
+
+  function updateNext() {
+    const label = document.getElementById('rdiNextTitle');
+    if (!label || !catalog?.slots.length) return;
+    const local = Object.fromEntries(clock.formatToParts(new Date()).map(({type,value}) => [type,value]));
+    const now = local.hour + ':' + local.minute;
+    const slot = catalog.slots.find(item => item.at > now);
+    const next = slot || catalog.slots[0];
+    label.textContent = (slot ? '' : 'Domani ') + next.at + ' · ' + next.title;
+  }
+  setInterval(updateNext, 15000);
 
   function stop() {
     clearTimeout(timer);
@@ -106,8 +133,10 @@ function setupProgramme() {
   }
 
   function showSlide(slide, programme, number) {
+    card.dataset.kind = slide.kind || '';
     const visual = card.querySelector('.rdiProgrammeVisual');
     visual.dataset.scene = slide.image;
+    visual.style.removeProperty('--rdi-archive-photo');
     visual.replaceChildren();
     const credit = card.querySelector('.rdiProgrammeCredit');
     credit.textContent = slide.credit
@@ -118,7 +147,8 @@ function setupProgramme() {
       photo.alt = '';
       photo.onload = () => {
         if (photo.parentNode !== visual) return;
-        credit.textContent = 'Fonte notizia · ' + slide.credit;
+        credit.textContent = slide.photoCredit ? 'Foto · ' + slide.photoCredit : 'Fonte notizia · ' + slide.credit;
+        if (slide.kind === 'nasa') visual.style.setProperty('--rdi-archive-photo', 'url(' + JSON.stringify(photo.src) + ')');
         photo.classList.add('loaded');
       };
       photo.onerror = () => photo.remove();
@@ -130,6 +160,23 @@ function setupProgramme() {
     }
     card.querySelector('.rdiProgrammeTitle').textContent = slide.title;
     card.querySelector('.rdiProgrammeText').textContent = slide.text;
+    card.querySelector('.rdiProgrammeSource').textContent = slide.source ? 'Fonte · ' + slide.source : '';
+    const metrics = card.querySelector('.rdiProgrammeMetric');
+    metrics.hidden = !slide.bars;
+    if (slide.bars) {
+      metrics.querySelector('.rdiProgrammeValue').textContent = slide.value;
+      metrics.querySelector('.rdiProgrammePeriod').textContent = slide.period;
+      const max = Math.max(1,...slide.bars.map(({views})=>views));
+      const bars = metrics.querySelector('.rdiProgrammeBars');
+      bars.replaceChildren(...slide.bars.map(({label,views})=>{
+        const row = document.createElement('span');
+        row.setAttribute('aria-label', label + ': ' + views + ' visualizzazioni');
+        const bar = document.createElement('i');
+        bar.style.setProperty('--rdi-bar', Math.round(100 * views / max) + '%');
+        row.append(bar,document.createTextNode(label));
+        return row;
+      }));
+    }
     card.querySelector('.rdiProgrammeCounter').textContent = programme.slides.length > 1
       ? (number + 1) + ' / ' + programme.slides.length : '';
   }
@@ -143,7 +190,7 @@ function setupProgramme() {
     },
     startIfDue(next, stories) {
       if (!catalog || card || busyFlags.some(flag => window[flag])) return false;
-      const programme = chooseProgramme(new Date(), catalog, state, stories);
+      const programme = chooseProgramme(new Date(), catalog, state, stories, sources);
       if (!programme) return false;
       state = programme.state;
       try { localStorage.setItem(storageKey, JSON.stringify(state)); } catch {}
@@ -152,7 +199,7 @@ function setupProgramme() {
       card = document.createElement('section');
       card.className = 'rdiProgrammeCard';
       card.setAttribute('aria-label', programme.label);
-      card.innerHTML = '<div class="rdiProgrammeMedia"><div class="rdiProgrammeVisual"></div><small class="rdiProgrammeCredit"></small></div><div class="rdiProgrammeCopy"><header><span class="rdiProgrammeLabel"></span><span class="rdiProgrammeTime"></span></header><h2 class="rdiProgrammeTitle"></h2><p class="rdiProgrammeText"></p><span class="rdiProgrammeCounter"></span></div>';
+      card.innerHTML = '<div class="rdiProgrammeMedia"><div class="rdiProgrammeVisual"></div><small class="rdiProgrammeCredit"></small></div><div class="rdiProgrammeCopy"><header><span class="rdiProgrammeLabel"></span><span class="rdiProgrammeTime"></span></header><h2 class="rdiProgrammeTitle"></h2><p class="rdiProgrammeText"></p><div class="rdiProgrammeMetric" hidden><strong class="rdiProgrammeValue"></strong><small class="rdiProgrammePeriod"></small><div class="rdiProgrammeBars"></div></div><small class="rdiProgrammeSource"></small><span class="rdiProgrammeCounter"></span></div>';
       card.querySelector('.rdiProgrammeLabel').textContent = programme.label;
       card.querySelector('.rdiProgrammeTime').textContent = programme.time || '';
       stage.append(card);
@@ -180,3 +227,4 @@ function setupProgramme() {
     },
   };
 }
+
