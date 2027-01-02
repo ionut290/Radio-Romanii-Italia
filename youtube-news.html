@@ -69,7 +69,7 @@ html,body,body *,body *::before,body *::after{cursor:none!important}
 const $=id=>document.getElementById(id);
 // The Chromium page on the server stays open for days. A small public build
 // marker makes it reload itself after a new YouTube layout is deployed.
-const RDI_YOUTUBE_BUILD='20270102-tech-brief-layout-7';
+const RDI_YOUTUBE_BUILD='20270102-tech-brief-layout-8';
 async function refreshWhenDeployed(){
  try{
   const response=await fetch('./data/youtube-build.json?ts='+Date.now(),{cache:'no-store'});
@@ -168,6 +168,15 @@ function italianStory(story,translationItems){
  return null;
 }
 function valid(x){return x&&typeof x.title==='string'&&x.title.trim().length>8}
+function usableBrief(x){
+ const brief=String(x?.summary||x?.description||'').replace(/\s+/g,' ').trim();
+ const words=brief.split(/\s+/).filter(Boolean);
+ const normalize=value=>String(value||'').normalize('NFKD').replace(/[\u0300-\u036f]/g,'').toLocaleLowerCase('it').replace(/[^a-z0-9]+/g,' ').trim();
+ const briefKey=normalize(brief),titleKey=normalize(x?.title);
+ const briefWords=briefKey.split(/\s+/).filter(Boolean).length,titleWords=titleKey.split(/\s+/).filter(Boolean).length;
+ const repeatsTitle=briefKey===titleKey||(briefKey.startsWith(titleKey)&&briefWords<=titleWords+4);
+ return words.length>=8&&briefKey.length>0&&!repeatsTitle;
+}
 function inNewsWindow(item,now){
  const published=Date.parse(item.published||'');
  return Number.isFinite(published)&&published>=now-48*60*60*1000&&published<=now+60*60*1000;
@@ -211,7 +220,7 @@ async function load(){
   const isTechnologyStory=x=>technologyCategories.has(String(x?.category||'').trim().toLocaleLowerCase('it'));
   const displayItems=[...(editorial.items||[]),...(news.items||[])].filter(isTechnologyStory)
     .map(x=>italianStory(x,translationData.items||{})).filter(Boolean)
-    .filter(valid).filter(x=>String(x.summary||x.description||x.body||'').trim().split(/\s+/).filter(Boolean).length>=8)
+    .filter(valid).filter(usableBrief)
     .filter(x=>!x.promotion&&!/^(publicitate|pubblicit[aà]|advertising|sponsorizat[ăa]?|promovare|activități și servicii)$/i.test(String(x.category||"").trim()));
   const now=Date.now();
   const selectedItems=displayItems.filter(x=>inNewsWindow(x,now));
@@ -261,7 +270,7 @@ function show(){
  markNewsSeen(x);
  $('category').textContent=italianCategory(x.category);
  $('headline').textContent=x.title;
- const displaySummary=tvExcerpt(x.summary||x.description||x.body||'',480);
+ const displaySummary=tvExcerpt(x.summary||x.description||'',480);
  $('summary').textContent=displaySummary||'Leggi gli approfondimenti sul sito di RDI.';
  $('source').textContent=[x.source||'RDI',x.published?new Date(x.published).toLocaleDateString('it-IT'):null].filter(Boolean).join(' • ');
  const img=$('photo'),fb=$('fallback');

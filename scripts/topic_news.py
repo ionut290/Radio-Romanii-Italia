@@ -144,7 +144,7 @@ def collect_topic_news(now, seen_urls, headers):
                 accepted += 1
             if accepted >= limit:
                 break
-        if category == "Tehnologie" and accepted < limit:
+        if category == "Tehnologie":
             # Tech outlets continue to provide reliable dated headlines when
             # the broad Google News technology query produces zero entries.
             from expanded_news import _fetch_one
@@ -168,7 +168,7 @@ def collect_topic_news(now, seen_urls, headers):
                 seen_titles.add(title_key)
                 output.append(article)
                 accepted += 1
-                if accepted >= limit:
+                if accepted >= limit + 15:
                     break
         print(f"RDI topic {category}: {accepted} titoli")
     return output
