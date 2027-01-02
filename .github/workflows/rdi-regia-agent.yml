@@ -1,0 +1,51 @@
+name: RDI - Agente di regia
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/rdi-regia-agent.yml'
+      - 'scripts/rdi_regia_agent.py'
+  schedule:
+    - cron: '17,47 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: rdi-regia-agent
+  cancel-in-progress: false
+
+jobs:
+  control-room:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Controlla encoder e browser su Oracle in sola lettura
+        env:
+          SSH_KEY_B64: ${{ secrets.RDI_ORACLE_SSH_KEY_B64 }}
+          SSH_KNOWN_HOSTS: ${{ secrets.RDI_ORACLE_KNOWN_HOSTS }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          if [[ -z "$SSH_KEY_B64" || -z "$SSH_KNOWN_HOSTS" ]]; then exit 0; fi
+          ssh_dir=$(mktemp -d)
+          trap 'rm -rf -- "$ssh_dir"' EXIT
+          printf '%s' "$SSH_KEY_B64" | tr -d '[:space:]' | base64 --decode > "$ssh_dir/key"
+          printf '%s\n' "$SSH_KNOWN_HOSTS" | tr -d '\r' > "$ssh_dir/known_hosts"
+          chmod 600 "$ssh_dir/key" "$ssh_dir/known_hosts"
+          for attempt in 1 2; do
+            if ssh -T -i "$ssh_dir/key" -o UserKnownHostsFile="$ssh_dir/known_hosts" -o StrictHostKeyChecking=yes -o IdentitiesOnly=yes -o BatchMode=yes -o ConnectTimeout=10 -o ServerAliveInterval=5 -o ServerAliveCountMax=2 ubuntu@129.151.255.41 'if pgrep -x ffmpeg >/dev/null; then echo encoder=on; else echo encoder=off; fi; if pgrep -u "$(id -u)" -f "[c]hromium" >/dev/null; then echo browser=on; else echo browser=off; fi' > "$RUNNER_TEMP/rdi-oracle.tmp"; then
+              if ! grep -q '=off' "$RUNNER_TEMP/rdi-oracle.tmp" || [[ "$attempt" == 2 ]]; then
+                mv "$RUNNER_TEMP/rdi-oracle.tmp" "$RUNNER_TEMP/rdi-oracle"
+                break
+              fi
+            fi
+            sleep 3
+          done
+      - name: Verifica pagina, fonti, schede e riproduzione
+        if: always()
+        run: python3 scripts/rdi_regia_agent.py --oracle-status "$RUNNER_TEMP/rdi-oracle"
