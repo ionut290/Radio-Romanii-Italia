@@ -160,8 +160,9 @@ function italianStory(story,translationItems){
     typeof translated.summary==='string'){
   return {...story,title:translated.title,summary:translated.summary,language:'it',content_language:'it'};
  }
- const knownItalianSource=/^(?:ANSA|la Repubblica|Eunews|Diario FVG|Borsa Italiana|PMI\\.it)(?:\\b|$)/i;
- if(knownItalianSource.test(String(story.source||'')))return {...story,language:'it'};
+ const source=String(story.source||'').trim().toLocaleLowerCase('it');
+ const knownItalianSources=['ansa','la repubblica','eunews','diario fvg','borsa italiana','pmi.it'];
+ if(knownItalianSources.some(name=>source===name||source.startsWith(name+' ')))return {...story,language:'it'};
  if(String(story.language||story.content_language||'').trim().toLowerCase()==='it')return {...story,language:'it'};
  // Keep the live strictly Italian: untranslated Romanian or English stories are skipped.
  return null;
